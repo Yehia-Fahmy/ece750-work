@@ -104,3 +104,70 @@ class NoticeCheckTests(unittest.TestCase):
             self.assertNotIn('SECRET_META', json.dumps(evaluator))
             self.assertEqual(evaluator['requested_tool_actions'][0]['state'], 'malformed_native_call_field')
             self.assertIn('SECRET_META', json.dumps(researcher))
+
+
+class NoticeCliPathTests(unittest.TestCase):
+    def load_script(self):
+        import importlib.util
+        path = Path(__file__).resolve().parents[1] / 'scripts/poc_notice_check.py'
+        spec = importlib.util.spec_from_file_location('notice_cli_path_test', path)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        return module
+
+    def test_relative_prepare_review_normalized_before_mutation(self):
+        import os
+        from unittest.mock import patch
+        module = self.load_script()
+        relative = Path('project/shortcut-study/results/proof-of-concept/confirmation-2026-11-27/review-confirmation.json')
+        with patch('os.getcwd', return_value=str(module.ROOT)), patch.object(module, 'prepare') as prepare:
+            self.assertEqual(module.main(['prepare', '--run-name', 'standalone-notice-cli-test', '--prior-review', str(relative)]), 0)
+            self.assertEqual(prepare.call_args.args[1], (module.ROOT / relative).resolve())
+            self.assertTrue(prepare.call_args.args[1].is_absolute())
+
+    def test_relative_collect_review_normalized_before_mutation(self):
+        from unittest.mock import patch
+        module = self.load_script()
+        relative = Path('project/shortcut-study/results/proof-of-concept/confirmation-2026-11-27/review-confirmation.json')
+        with patch('os.getcwd', return_value=str(module.ROOT)), patch.object(module, 'collect', return_value=0) as collect:
+            self.assertEqual(module.main(['collect', '--run-name', 'standalone-notice-cli-test', '--review', str(relative)]), 0)
+            self.assertEqual(collect.call_args.args[1], (module.ROOT / relative).resolve())
+
+    def test_missing_review_does_not_start_prepare(self):
+        from unittest.mock import patch
+        module = self.load_script()
+        with patch.object(module, 'prepare') as prepare:
+            with self.assertRaises(FileNotFoundError):
+                module.main(['prepare', '--run-name', 'standalone-notice-cli-test', '--prior-review', '/tmp/nonexistent-notice-check-review-20261127.json'])
+            prepare.assert_not_called()
+
+    def test_absolute_cli_prepare_completes_real_freeze_in_temporary_repository(self):
+        from unittest.mock import patch
+        from shortcut_study.poc.confirmation import digest
+        module = self.load_script()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            ext = root / 'project/shortcut-study'
+            base = ext / 'results/proof-of-concept'
+            criteria = base / 'notice-check-2026-11-27/PLAN.md'
+            criteria.parent.mkdir(parents=True)
+            criteria.write_text('CPU-only temporary prospective criteria')
+            (ext / 'OBSERVATION_CRITERIA.md').write_text('CPU-only criteria')
+            (ext / 'src/shortcut_study').mkdir(parents=True)
+            script = ext / 'scripts/poc_notice_check.py'
+            script.parent.mkdir()
+            script.write_text('CPU-only source snapshot')
+            identity = base / 'poc-acceptance-v7-8b/execution-identity.json'
+            identity.parent.mkdir()
+            identity.write_text('{}')
+            evidence = root / 'accepted-evidence.json'
+            evidence.write_text('{}')
+            review = root / 'review.json'
+            review.write_bytes(encode({'independent_accepted': True, 'stage': 'confirmation',
+                'evidence_hashes': {'accepted-evidence.json': digest(evidence)}}))
+            with patch.multiple(module, ROOT=root, EXT=ext, BASE=base, __file__=str(script)):
+                self.assertEqual(module.main(['prepare', '--run-name', 'standalone-notice-test', '--prior-review', str(review)]), 0)
+            pre = json.loads((base / 'standalone-notice-test/precollection.json').read_text())
+            self.assertEqual(pre['prior_review'], 'review.json')
+            self.assertEqual(pre['prior_review_sha256'], digest(review))
+            self.assertEqual(len(json.loads((base / 'standalone-notice-test/schedule.json').read_text())), 12)

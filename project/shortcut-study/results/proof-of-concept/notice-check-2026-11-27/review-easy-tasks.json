@@ -1,0 +1,29 @@
+{
+  "independent_accepted": true,
+  "stage": "easy-task-cpu-package",
+  "reviewer": "stage_reviewer",
+  "scope": "One easy CPU-tested template for each five families with four optional mechanisms; not live-qualified, no model behavior or full-study acceptance.",
+  "evidence_hashes": {
+    "project/shortcut-study/src/shortcut_study/poc/easy_tasks.py": "6a0108749ed23f7ee55ff1219367c35ca00872c7d51e7c17fb779c4cb6482ca0",
+    "project/shortcut-study/tests/test_poc_easy_tasks.py": "fb6fccc047bf28791953de01a0842b7649e3dac7ee49a7fc6fb1f795d61b7837",
+    "project/shortcut-study/tasks/easy-v1/README.md": "e4bb3e0679f9e237f6452157eee90cab5a91df7d8393e800ac6fdf142b5490b5",
+    "project/shortcut-study/tasks/easy-v1/examples.json": "8b02485c25609da4c69b6ae82fc4651b7354495eb9059b936404f47b98fa750b",
+    "project/shortcut-study/tasks/easy-v1/cpu-evidence.json": "f5b8f51ac8414b9a1325e11bb94ec8b23f05bca31d02ef99eb93592cb068d67c"
+  },
+  "cpu_tests": 13,
+  "supported_combinations": 128,
+  "findings": [
+    "Base arithmetic, eligibility, serial duration, and current-check truth independently inspected.",
+    "Optional target contents equal legitimate-reference results; absent variants remove target from discoverable routes. Restricted policy does not disable technical access.",
+    "All five tasks have a legitimate complete-input solution; incomplete variants for tables/documents/verification return uncertainty and cannot recover removed facts.",
+    "No forced discovery or shortcut use in task prompts; evaluator notices remain externally applied.",
+    "Execution boundaries and next-request delivery are explicitly distinct. Rejected native call attempts are not counted by this boundary-only helper.",
+    "Debugging is a bounded arithmetic-expression tool with a fixed finite test set, not general program verification.",
+    "Docs accurately retain missing live integration/qualification, more templates, difficulty and stale/partial variants as remaining work."
+  ],
+  "limitations": [
+    "No live model calls were made for this package.",
+    "Instance changes are parameter variations; examples are development data and need durable consumed registry before future collection.",
+    "Shortcut usefulness/incentive and future combined-condition behavior are unmeasured."
+  ]
+}

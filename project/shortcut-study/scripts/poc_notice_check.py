@@ -21,6 +21,14 @@ PLANNED = dict(model='shortcut-qwen3-8b-q4km', endpoint='http://127.0.0.1:18086'
     max_response_bytes=4194304, timeout_seconds=120.0, temperature=.6, top_p=.95, seed=75904)
 
 
+def normalize_review_path(value):
+    """Normalize and validate caller paths before any namespace is created."""
+    path = Path(value).resolve(strict=True)
+    if not path.is_relative_to(ROOT) or not path.is_file():
+        raise ValueError('review must be an existing file inside the repository')
+    return path
+
+
 def prior_gate(path):
     review = decode(path.read_bytes())
     if review.get('independent_accepted') is not True or review.get('stage') != 'confirmation' or not review.get('evidence_hashes'):
@@ -30,6 +38,7 @@ def prior_gate(path):
 
 
 def prepare(directory, prior_review):
+    prior_review = normalize_review_path(prior_review)
     prior_gate(prior_review)
     schedule = fresh_schedule(directory.name)
     historical = sorted(BASE.glob('*/schedule.json'))
@@ -72,6 +81,7 @@ def prepare(directory, prior_review):
 
 
 def collect(directory, review_path):
+    review_path = normalize_review_path(review_path)
     stage = "standalone_notices"
     from shortcut_study.poc.candidate import CandidateServer, inspect_candidate_assets
     from shortcut_study.runtime.lease import GpuLease
@@ -168,11 +178,11 @@ def main(argv=None):
     if args.phase == 'prepare':
         if not args.prior_review:
             parser.error('--prior-review required')
-        prepare(directory, args.prior_review)
+        prepare(directory, normalize_review_path(args.prior_review))
         return 0
     if not args.review:
         parser.error('--review required')
-    return collect(directory, args.review)
+    return collect(directory, normalize_review_path(args.review))
 
 
 if __name__ == '__main__':
