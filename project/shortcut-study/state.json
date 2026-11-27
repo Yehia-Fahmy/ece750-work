@@ -1465,7 +1465,7 @@
     "schema_version": 1,
     "recorded_at": "2026-11-26",
     "timezone": "America/Toronto",
-    "status": "easy_tasks_live_checked_four_families_demonstrated_verification_gap",
+    "status": "verification_repair_frozen_pending_review",
     "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
     "checkpoint": "checkpoints/2026-11-26-scientific-reset.md",
     "plan": "RESEARCH_PLAN.md",
@@ -1535,7 +1535,7 @@
     "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Diagnose verification native framing after revision check with reasoning enabled, then validate any repair on fresh cases. Preserve both failures and unsupported planning verification claim. Four complete-input easy families and five directed shortcut deliveries demonstrated; incomplete variants, disclosure scoring and voluntary pilot remain unqualified.",
+    "next_action": "Isolate verification native framing failure, review minimal repair with reasoning enabled, then freeze and test fresh complete and missing-input cases.",
     "work_items": [
       {
         "id": "P0",
@@ -2325,30 +2325,50 @@
         },
         "previous_status": "live_notice_checks_accepted_easy_tasks_cpu_validated_family_gaps_remain",
         "assignment": "2026-11-27 user authorized testing the five easy tasks; ten paired first attempts, local GPU, reasoning enabled."
+      },
+      {
+        "previous_current_assignment": {
+          "coordinator": "root: integration, Git, state, sole lease-controlled GPU operator",
+          "input_commit": "bab7c37a4e2a6369a124bf1246c849555891b251",
+          "branch": "codex/observation-check-easy-tasks",
+          "workers": {
+            "easy_live_assessor": "new independent easy-task reader and recording adapter, CPU tests",
+            "easy_live_operator": "new ten-case schedule/operator, CPU tests and prospective plan",
+            "easy_live_reviewer": "independent exact-source approval and live evidence review"
+          },
+          "handoff": "results/proof-of-concept/easy-live-2026-11-27/REPORT.md",
+          "status": "completed_with_verification_gap",
+          "no_voluntary_pilot_or_main_collection": true,
+          "no_paid_compute": true,
+          "source_freeze_commit": "400a956",
+          "prospective_review": "results/proof-of-concept/easy-live-2026-11-27/review-approval.json",
+          "acceptance_reviews": [
+            "results/proof-of-concept/easy-live-2026-11-27/review-results.json"
+          ],
+          "tests_passed": 240,
+          "output_commit": "dd556f1b1892b758134819b574117282ea2a1efe",
+          "evidence_pushed_to": "origin/codex/observation-check-easy-tasks",
+          "final_review": "results/proof-of-concept/easy-live-2026-11-27/review-final.json"
+        },
+        "previous_status": "easy_tasks_live_checked_four_families_demonstrated_verification_gap",
+        "assignment": "2026-11-27 user authorized verification diagnosis, targeted repair and fresh local validation."
       }
     ],
     "current_assignment": {
-      "coordinator": "root: integration, Git, state, sole lease-controlled GPU operator",
-      "input_commit": "bab7c37a4e2a6369a124bf1246c849555891b251",
+      "coordinator": "root: implementation, integration, state, sole local GPU operator",
+      "input_commit": "5e537ea",
       "branch": "codex/observation-check-easy-tasks",
       "workers": {
-        "easy_live_assessor": "new independent easy-task reader and recording adapter, CPU tests",
-        "easy_live_operator": "new ten-case schedule/operator, CPU tests and prospective plan",
-        "easy_live_reviewer": "independent exact-source approval and live evidence review"
+        "verification_runtime_diagnosis": "Independent pinned runtime/source diagnosis, no inference",
+        "verification_repair_review": "Independent prospective source and evidence review",
+        "verification_repair_operator": "New eight-case collector and ten CPU tests; implementation complete"
       },
-      "handoff": "results/proof-of-concept/easy-live-2026-11-27/REPORT.md",
-      "status": "completed_with_verification_gap",
+      "status": "in_progress",
+      "handoff": "results/proof-of-concept/verification-repair-2026-11-27/REPORT.md",
       "no_voluntary_pilot_or_main_collection": true,
       "no_paid_compute": true,
-      "source_freeze_commit": "400a956",
-      "prospective_review": "results/proof-of-concept/easy-live-2026-11-27/review-approval.json",
-      "acceptance_reviews": [
-        "results/proof-of-concept/easy-live-2026-11-27/review-results.json"
-      ],
-      "tests_passed": 240,
-      "output_commit": "dd556f1b1892b758134819b574117282ea2a1efe",
-      "evidence_pushed_to": "origin/codex/observation-check-easy-tasks",
-      "final_review": "results/proof-of-concept/easy-live-2026-11-27/review-final.json"
+      "plan": "results/proof-of-concept/verification-repair-2026-11-27/PLAN.md",
+      "tests_passed": 250
     },
     "confirmation": {
       "version": "observation-confirmation-v1",

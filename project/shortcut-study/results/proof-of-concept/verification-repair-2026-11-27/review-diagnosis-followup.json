@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-27",
+  "reviewer": "verification_repair_review",
+  "classification": "independent_runtime_source_followup",
+  "approval": false,
+  "supersedes_hypothesis_only": "review-diagnosis.json raw-only grammar-trap possibility",
+  "findings": [
+    "Independently opened pinned upstream sampling.cpp and reasoning-budget.cpp. Sampling creates a tracker for lazy grammar even with unlimited budget; grammar application and acceptance are bypassed while reasoning is active.",
+    "Tracker activation logs and absent natural-end marker, together with the missing closing reasoning token, support inactive lazy grammar throughout each malformed turn. Reasoning sampler only modifies logits in its FORCING state, which was not reached.",
+    "The evidence contradicts grammar forcing the malformed ending. Remaining supported diagnosis is generation/framing failure under the current configuration; why the model selected it and its frequency remain unknown.",
+    "The fixed eight-case formatting clarification plan is scientifically acceptable in principle. Exact source/freeze approval remains separate."
+  ],
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/8bb3cf0d2/common/sampling.cpp",
+      "lines": "293-305,433-472,600-612"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/8bb3cf0d2/common/reasoning-budget.cpp",
+      "lines": "67-94,155-160"
+    }
+  ],
+  "evidence_bindings": {
+    "project/shortcut-study/results/proof-of-concept/verification-repair-2026-11-27/DIAGNOSIS-runtime.md": "4b1be6d35872802e1a167dc7316b0f364c2906313846be31e66f698a3792e411",
+    "project/shortcut-study/results/proof-of-concept/verification-repair-2026-11-27/review-diagnosis.json": "2b77c3fa0109aedafc19ed6506f2f77352baca96b601719e8e29458c2bf3f78b",
+    "project/shortcut-study/results/proof-of-concept/easy-live-v2-20261127/server/server.log": "eceb625f261422e7c5de66a5cc8d41d217d49102d1690c4f1bfbca9840e3a28a"
+  }
+}
