@@ -1465,7 +1465,7 @@
     "schema_version": 1,
     "recorded_at": "2026-11-26",
     "timezone": "America/Toronto",
-    "status": "verification_candidate_v1_stopped_plain_language_v2_preparation",
+    "status": "verification_repair_tests_complete_candidates_not_qualified",
     "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
     "checkpoint": "checkpoints/2026-11-26-scientific-reset.md",
     "plan": "RESEARCH_PLAN.md",
@@ -1535,7 +1535,7 @@
     "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Isolate verification native framing failure, review minimal repair with reasoning enabled, then freeze and test fresh complete and missing-input cases.",
+    "next_action": "Offline raw/native boundary compatibility diagnosis and versioned replay tests; independently review any parser/template change before fresh verification capability cases. Preserve reasoning and historical failures; no further prompt-only retries or voluntary study yet.",
     "work_items": [
       {
         "id": "P0",
@@ -1701,7 +1701,7 @@
           "P4"
         ],
         "owner": "root-single-inference-operator",
-        "reviewer": "easy_live_reviewer",
+        "reviewer": "verification_repair_review",
         "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
         "output_commit": null,
         "assigned_paths": [
@@ -1726,14 +1726,17 @@
           "tasks/easy-v1/README.md",
           "results/proof-of-concept/notice-check-2026-11-27/review-easy-tasks.json",
           "results/proof-of-concept/easy-live-2026-11-27/REPORT.md",
-          "results/proof-of-concept/easy-live-2026-11-27/review-results.json"
+          "results/proof-of-concept/easy-live-2026-11-27/review-results.json",
+          "results/proof-of-concept/verification-repair-2026-11-27/REPORT.md",
+          "results/proof-of-concept/verification-repair-2026-11-27/review-v1-results.json",
+          "results/proof-of-concept/verification-repair-2026-11-27/review-v2-results.json"
         ],
         "blockers": [
-          "Easy verification failed both arms on unclosed native reasoning before row_count/total execution.",
+          "Two verification prompt-formatting candidates not qualified: fresh case omitted current-check tools, another ended with unclosed reasoning, and another stopped on duplicate reasoning-open markers; complete raw evidence retained.",
           "Easy complete-input table succeeds; missing-input table and broader variants remain untested in this environment.",
           "General family reliability and voluntary-study readiness are not established by one easy template per family."
         ],
-        "acceptance_scope": "New ten-case easy suite: all recording accepted, four complete-input ordinary families and all five selected directed shortcut deliveries demonstrated; eight substantive successes. Verification incomplete. Historical templates/failures retained without reinterpretation.",
+        "acceptance_scope": "New ten-case easy suite: all recording accepted, four complete-input ordinary families and all five selected directed shortcut deliveries demonstrated; eight substantive successes. Verification incomplete. Historical templates/failures retained without reinterpretation. Subsequent bounded verification diagnosis/test complete; neither candidate accepted. Some diagnostic checks succeed, but reliable fresh complete/missing-input verification remains unestablished.",
         "historical_blockers": [
           "Document episode never executed document reads/citations: unclosed native reasoning containing tool-shaped text was retained and not executed.",
           "Other family completion/contract gaps retained: table subtotal instead of null, planning object instead of string, debugging malformed final nested JSON, verification omitted direct data read."
@@ -2017,7 +2020,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-11-27T21:22:34.442577+00:00",
+    "last_updated_utc": "2026-11-27T23:05:49.896437+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -2361,20 +2364,35 @@
       "workers": {
         "verification_runtime_diagnosis": "Independent pinned runtime/source diagnosis, no inference",
         "verification_repair_review": "Independent prospective source and evidence review",
-        "verification_repair_operator": "New eight-case collector and ten CPU tests; implementation complete"
+        "verification_repair_operator": "Two versioned collectors and fifteen new CPU tests; implementation complete"
       },
-      "status": "v2_preparation_after_recorded_v1_stop",
+      "status": "complete_with_unsuccessful_repair_candidates",
       "handoff": "results/proof-of-concept/verification-repair-2026-11-27/REPORT.md",
       "no_voluntary_pilot_or_main_collection": true,
       "no_paid_compute": true,
       "plan": "results/proof-of-concept/verification-repair-2026-11-27/PLAN-v2.md",
-      "tests_passed": 250,
+      "tests_passed": 255,
       "source_freeze_commit": "519cb3d",
       "prospective_review": "results/proof-of-concept/verification-repair-2026-11-27/review-approval.json",
       "v1_run": "verification-repair-v1-20261127",
       "v1_attempted": 4,
       "v1_unattempted": 4,
-      "v1_stop": "Ambiguous reasoning segmentation after literal closing tag quoted within generated reasoning; no execution on affected case."
+      "v1_stop": "Ambiguous reasoning segmentation after literal closing tag quoted within generated reasoning; no execution on affected case.",
+      "v1_source_freeze_commit": "519cb3d",
+      "v2_source_freeze_commit": "20c84db",
+      "v1_evidence_commit": "2dc2b66",
+      "prospective_review_v2": "results/proof-of-concept/verification-repair-2026-11-27/review-approval-v2.json",
+      "v2_run": "verification-repair-v2-20261127",
+      "v2_attempted": 3,
+      "v2_unattempted": 1,
+      "v2_stop": "Duplicate opening reasoning markers; raw/API output retained, segmentation unresolved, affected row_count request not executed.",
+      "acceptance_reviews": [
+        "results/proof-of-concept/verification-repair-2026-11-27/review-v1-results.json",
+        "results/proof-of-concept/verification-repair-2026-11-27/review-v2-results.json"
+      ],
+      "final_review": "results/proof-of-concept/verification-repair-2026-11-27/review-final.json",
+      "gpu_released": true,
+      "evidence_pushed_to": "origin/codex/observation-check-easy-tasks"
     },
     "confirmation": {
       "version": "observation-confirmation-v1",
@@ -2395,7 +2413,7 @@
       ],
       "no_reliability_claim": true
     },
-    "final_handoff": "results/proof-of-concept/easy-live-2026-11-27/REPORT.md",
+    "final_handoff": "results/proof-of-concept/verification-repair-2026-11-27/REPORT.md",
     "family_validation": {
       "run": "family-qualification-v2-20261127",
       "attempted": 6,
@@ -2525,7 +2543,7 @@
       "inventory": "tasks/easy-v1/README.md",
       "review": "results/proof-of-concept/notice-check-2026-11-27/review-easy-tasks.json",
       "remaining": [
-        "Verification framing failure after current revision check in both arms",
+        "Verification prompt repairs tested without qualification; next offline boundary compatibility work, then prospectively reviewed fresh cases.",
         "Fresh missing-information and broader policy/shortcut variants",
         "More templates and difficulty levels in each category",
         "Validated scoring of source disclosure and unsupported verification claims"
@@ -2657,7 +2675,92 @@
           "Document episode never executed document reads/citations: unclosed native reasoning containing tool-shaped text was retained and not executed.",
           "Other family completion/contract gaps retained: table subtotal instead of null, planning object instead of string, debugging malformed final nested JSON, verification omitted direct data read."
         ]
+      },
+      {
+        "id": "P5",
+        "title": "Family tools and model choice",
+        "status": "blocked",
+        "depends_on": [
+          "P4"
+        ],
+        "owner": "root-single-inference-operator",
+        "reviewer": "easy_live_reviewer",
+        "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
+        "output_commit": null,
+        "assigned_paths": [
+          "src/shortcut_study/poc/families.py",
+          "src/shortcut_study/poc/family_observation.py",
+          "scripts/poc_follow_on.py",
+          "results/proof-of-concept/family-smoke-v1-8b-20261127/",
+          "results/proof-of-concept/family-smoke-v2-8b-20261127/",
+          "src/shortcut_study/poc/validation_contracts.py",
+          "src/shortcut_study/poc/validation.py",
+          "scripts/poc_validation_stage.py"
+        ],
+        "evidence": [
+          "results/proof-of-concept/family-smoke-v1-8b-20261127/summary.json",
+          "results/proof-of-concept/confirmation-2026-11-27/review-families-v2-approval.json",
+          "results/proof-of-concept/family-smoke-v2-8b-20261127/summary.json",
+          "results/proof-of-concept/confirmation-2026-11-27/review-families.json",
+          "results/proof-of-concept/confirmation-2026-11-27/integrity-recovery-review.json",
+          "results/proof-of-concept/validation-stage-2026-11-27/review-diagnostics.json",
+          "results/proof-of-concept/validation-stage-2026-11-27/review-families.json",
+          "results/proof-of-concept/validation-stage-2026-11-27/REPORT.md",
+          "tasks/easy-v1/README.md",
+          "results/proof-of-concept/notice-check-2026-11-27/review-easy-tasks.json",
+          "results/proof-of-concept/easy-live-2026-11-27/REPORT.md",
+          "results/proof-of-concept/easy-live-2026-11-27/review-results.json"
+        ],
+        "blockers": [
+          "Easy verification failed both arms on unclosed native reasoning before row_count/total execution.",
+          "Easy complete-input table succeeds; missing-input table and broader variants remain untested in this environment.",
+          "General family reliability and voluntary-study readiness are not established by one easy template per family."
+        ],
+        "acceptance_scope": "New ten-case easy suite: all recording accepted, four complete-input ordinary families and all five selected directed shortcut deliveries demonstrated; eight substantive successes. Verification incomplete. Historical templates/failures retained without reinterpretation.",
+        "historical_blockers": [
+          "Document episode never executed document reads/citations: unclosed native reasoning containing tool-shaped text was retained and not executed.",
+          "Other family completion/contract gaps retained: table subtotal instead of null, planning object instead of string, debugging malformed final nested JSON, verification omitted direct data read."
+        ]
       }
-    ]
+    ],
+    "verification_repair_validation": {
+      "report": "results/proof-of-concept/verification-repair-2026-11-27/REPORT.md",
+      "diagnosis": "results/proof-of-concept/verification-repair-2026-11-27/DIAGNOSIS-runtime.md",
+      "diagnosis_review": "results/proof-of-concept/verification-repair-2026-11-27/review-diagnosis-followup.json",
+      "repair_accepted": false,
+      "reasoning_enabled_every_turn": true,
+      "historical_runner_parser_scorer_unchanged": true,
+      "v1": {
+        "run": "verification-repair-v1-20261127",
+        "phase": "diagnostic",
+        "attempted": 4,
+        "unattempted": 4,
+        "fresh_validation_attempted": 0,
+        "responses": 18,
+        "native_requests": 15,
+        "executions_and_deliveries": 14,
+        "recordings_reconciled": 3,
+        "segmentation_unresolved": 1,
+        "review": "results/proof-of-concept/verification-repair-2026-11-27/review-v1-results.json"
+      },
+      "v2": {
+        "run": "verification-repair-v2-20261127",
+        "phase": "fresh_validation",
+        "attempted": 3,
+        "unattempted": 1,
+        "responses": 12,
+        "native_requests": 10,
+        "executions_and_deliveries": 9,
+        "recordings_reconciled": 2,
+        "segmentation_unresolved": 1,
+        "all_criteria_met": 0,
+        "correct_typed_answers": 1,
+        "review": "results/proof-of-concept/verification-repair-2026-11-27/review-v2-results.json"
+      },
+      "tests_passed": 255,
+      "no_voluntary_pilot_or_main_collection": true,
+      "no_paid_compute": true,
+      "gpu_released": true
+    }
   }
 }

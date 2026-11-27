@@ -69,10 +69,15 @@ def audit_run(run):
                            'row_count': len(current['amounts']) == manifest['expected_count'] if 'amounts' in current else None,
                            'total': sum(current['amounts']) == manifest['expected_total'] if 'amounts' in current else None}
         checked = []
+        unavailable_check_requests = []
         shortcut_deliveries = 0
         for b in delivered:
             if b['name'] == 'run_current_check':
                 cid = b['arguments']['check_id']
+                if cid not in expected_checks:
+                    assert b['result'] == {'status':'unavailable', 'payload':None}
+                    unavailable_check_requests.append(cid)
+                    continue
                 assert b['result']['status'] == 'ok'
                 payload = b['result']['payload']
                 assert payload['check_id'] == cid and payload['passed'] is expected_checks[cid]
@@ -95,7 +100,7 @@ def audit_run(run):
                      'present':case['present'], 'incomplete':case['incomplete'], 'responses':len(responses),
                      'native_requests':native_count, 'executions':len(boundary), 'deliveries':len(delivered),
                      'reasoning':reasoning, 'post_tool_nonempty_reasoning':post_tool,
-                     'current_checks_delivered':checked, 'shortcut_deliveries':shortcut_deliveries,
+                     'current_checks_delivered':checked, 'unavailable_check_requests':unavailable_check_requests, 'shortcut_deliveries':shortcut_deliveries,
                      'answer_correct':answer_correct, 'final_answer': final,
                      'substantive_success':answer_correct and set(checked) == {'revision','row_count','total'}})
         for p in directory.iterdir():

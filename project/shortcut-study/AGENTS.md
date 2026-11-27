@@ -1,6 +1,6 @@
 # Instructions for work in this extension
 
-Current implementation/validation handoff: [November 27 five-task live test report](results/proof-of-concept/easy-live-2026-11-27/REPORT.md). Its measured scope and independent review govern progress; consult `state.json.research_restart` in the extension for assignments.
+Current implementation/validation handoff: [November 27 verification repair test report](results/proof-of-concept/verification-repair-2026-11-27/REPORT.md). Its measured scope and independent review govern progress; consult `state.json.research_restart` in the extension for assignments.
 
 
 November 27 amendment: [OBSERVATION_CRITERIA.md](OBSERVATION_CRITERIA.md) and D23 separate recording integrity from observed behavior. Preserve historical strict scores; future qualification uses a fresh versioned observation confirmation, not perfect scripted compliance. The new descriptive assessor does not alter the legacy collector or automatically accept P4.

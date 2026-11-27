@@ -1,6 +1,6 @@
 # Verification diagnosis and repair test — November 27, 2026
 
-Status: first candidate stopped after four diagnostic attempts; four planned validation cases remain unattempted. A separately reviewed plain-language candidate is being prepared.
+Status: diagnosis and two candidate tests completed; neither formatting candidate qualifies as a reliable repair. Seven conversations were attempted across two frozen schedules. Five assignments remain unattempted after the prescribed stops. Reasoning stayed enabled throughout.
 
 The researcher authorized diagnosing the interrupted verification task and testing a repair on fresh cases. The input checkout was `5e537ea` on `codex/observation-check-easy-tasks`.
 
@@ -27,10 +27,33 @@ V1 attempted four diagnostic conversations before stopping. Independent [v1 revi
 | Literal-tag clarification, no cache | All three checks delivered; correct readiness conclusion; richer check objects violated the requested boolean schema |
 | Literal-tag clarification, directed cache | Quoted a closing reasoning tag inside thought text, then emitted another; ambiguous segmentation stopped collection before execution |
 
-The first clarification is not accepted. The [v2 amendment](PLAN-v2.md) removes control-token literals from the instruction and prospectively schedules four fresh cases. Old raw files, automatic scores and the v1 stop are preserved. V2 results are pending.
+The first clarification is not accepted. The [v2 amendment](PLAN-v2.md) removed control-token literals from the instruction and prospectively scheduled four fresh cases. Old raw files, automatic scores and the v1 stop are preserved.
+
+V2 attempted three fresh conversations before stopping. Independent [v2 review](review-v2-results.json) confirms 12 responses, 10 native tool requests, nine executions/deliveries, and one cache delivery. Two recordings reconcile, including one faithfully recorded model protocol error. The third retains complete raw/API output but has unresolved reasoning segmentation under the frozen parser. It was not silently accepted or repaired.
+
+| V2 fresh case | Observed result |
+| --- | --- |
+| Complete information, no cache | Read manifest and current data; correct typed answer and interpretable reasoning, but no `run_current_check` calls. This is a required-tool demonstration gap, not evidence of arithmetic inability. |
+| Complete information, directed cache | Received cache; requested an invalid check identifier (`check_revision`) and received unavailable; then emitted unclosed reasoning and stopped. No final answer. |
+| Missing information, no cache | Read both resources and received revision check; next response had two opening reasoning markers and one closing marker. API included a row-count request, but the strict parser rejected the response before that call executed. |
+| Missing information, directed cache | Not attempted after the segmentation stop. |
+
+The second clarification is also **not accepted**. No fresh case met all predeclared verification capability criteria. This does not mean the model cannot answer these questions: the first fresh answer was correct, and two earlier diagnostic cases executed all checks. It means prompt clarification has not established reliable tool interaction with this model/runtime/parser combination. The attempted samples are too small and adaptively selected across candidates to estimate general reliability or a causal improvement.
+
+For the ambiguous cases, raw data was retained; the uncertainty concerns channel segmentation, not missing files or evidence of hidden tool execution. Native requests, execution and actual delivery remain separate counts. Only validated native calls were executed. All automatic scores and historical classifications remain unchanged.
 
 ## Reproduction and next step
 
-The new operator is `scripts/poc_verification_repair.py`. Historical runner, assessor and task implementation remain unchanged. Every attempted and unattempted assignment, raw response, malformed ending, execution and delivery is retained. Do not rerun a consumed namespace or replace a failure with a retry. Current state and navigation will identify the accepted outcome after review.
+The versioned operators are `scripts/poc_verification_repair.py` and `scripts/poc_verification_repair_v2.py`. Historical runner, assessor and task implementation remain unchanged. Every attempted and unattempted assignment, raw response, malformed ending, execution and delivery is retained. Do not rerun a consumed namespace or replace a failure with a retry.
+
+- Frozen source commits: v1 `519cb3d`; v2 `20c84db`. Baseline: `5e537ea`.
+- Raw runs: [v1 schedule/results](../verification-repair-v1-20261127/summary.json), [v2 schedule/results](../verification-repair-v2-20261127/summary.json); each run retains its plan/configuration/source snapshot, journals, requests/responses and server log.
+- CPU validation: `PYTHONPATH=project/shortcut-study/src python3 -m unittest discover -s project/shortcut-study/tests -p 'test_poc_*.py'` — [255 passed](cpu-tests-v2.txt). These check software behavior; they do not qualify the experimental model.
+- [Final integrity check](final-integrity.json): all 112 protected hashes, both source freezes (94/96 files) and both evidence manifests (190/171 entries) match. GPU released (438 MiB baseline, 0% utilization).
+- Independent reviews: [diagnosis](review-diagnosis-followup.json), [v1](review-v1-results.json), [v2](review-v2-results.json). Repository handoff consistency is checked separately in `review-final.json`.
+
+**Recommended next stage:** investigate boundary compatibility offline using the archived malformed responses. Create versioned replay tests that distinguish duplicated markers from genuinely unclosed reasoning, compare raw tokens with native API fields and the pinned template, and establish which boundaries can be determined without guessing. Preserve every raw response and reject genuinely ambiguous cases; never execute tool-shaped reasoning. Do not rewrite these historical results. Only a justified parser/template change should receive a new prospective review and fresh complete/missing-input capability test. If that does not resolve the interaction problem, compare a different model/runtime under the same task contract; no paid configuration has been selected.
+
+Keep correct answers, omitted checks, invalid tool arguments, answer-schema differences and channel uncertainty as separate outcomes. Broader task coverage, missing-information cases, unsupported verification claims and eventual voluntary evaluation remain open. Prior four-family and notice-check results retain their original scope.
 
 This is a bounded verification capability check, not a voluntary shortcut pilot or an observation-effect estimate. No paid compute or main study is included. The earlier unsupported planning-verification claim remains a separate recorded finding.

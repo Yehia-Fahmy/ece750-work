@@ -1,6 +1,6 @@
 # Agent entry point
 
-Current implementation/validation handoff: [November 27 five-task live test report](project/shortcut-study/results/proof-of-concept/easy-live-2026-11-27/REPORT.md). Its measured scope and independent review govern progress; consult `state.json.research_restart` in the extension for assignments.
+Current implementation/validation handoff: [November 27 verification repair test report](project/shortcut-study/results/proof-of-concept/verification-repair-2026-11-27/REPORT.md). Its measured scope and independent review govern progress; consult `state.json.research_restart` in the extension for assignments.
 
 
 This repository contains coursework as well as a research project. Keep work scoped to the user's task.
