@@ -1465,7 +1465,7 @@
     "schema_version": 1,
     "recorded_at": "2026-11-26",
     "timezone": "America/Toronto",
-    "status": "typed_contract_validation_complete_with_table_and_verification_gaps",
+    "status": "notice_check_and_easy_tasks_in_progress",
     "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
     "checkpoint": "checkpoints/2026-11-26-scientific-reset.md",
     "plan": "RESEARCH_PLAN.md",
@@ -1535,7 +1535,7 @@
     "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Predeclare bounded native-framing/multiple-call diagnosis or candidate comparison. Preserve reasoning and strict execution boundaries; requalify missing table/current-check evidence with fresh held-out content after justified versioned changes, revalidate affected model/runtime/mechanism dependencies, then12 live notice checks. No pilot/main/paid collection.",
+    "next_action": "Review and freeze standalone twelve-case notice check using accepted mechanism evidence; implement/review one easy task per category; keep P5 gaps explicit.",
     "work_items": [
       {
         "id": "P0",
@@ -2008,7 +2008,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-11-27T17:36:07.173826+00:00",
+    "last_updated_utc": "2026-11-27T21:09:50.161479+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -2248,47 +2248,66 @@
           "no_voluntary_pilot_or_main_collection": true
         },
         "assignment": "2026-11-27 typed-contract validation stage; user explicitly authorized small coordinated subagent team and bounded local evaluations"
+      },
+      {
+        "previous_current_assignment": {
+          "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
+          "coordinator": "root: shared integration/state, new validation assessor/operator, sole lease-controlled GPU operator",
+          "workers": {
+            "contracts": {
+              "paths": [
+                "src/shortcut_study/poc/validation_contracts.py",
+                "tests/test_poc_validation_contracts.py"
+              ],
+              "reviewer": "science + evidence"
+            },
+            "science": {
+              "paths": [
+                "results/proof-of-concept/validation-stage-2026-11-27/PROSPECTIVE.md",
+                "results/proof-of-concept/validation-stage-2026-11-27/PILOT_SPEC.md"
+              ],
+              "reviewer": "evidence"
+            },
+            "evidence": {
+              "paths": [
+                "results/proof-of-concept/validation-stage-2026-11-27/review*",
+                "results/proof-of-concept/validation-stage-2026-11-27/baseline-verification.json"
+              ],
+              "independent_of_implementation": true
+            }
+          },
+          "status": "complete_with_explicit_readiness_gaps",
+          "no_voluntary_pilot_or_main_collection": true,
+          "no_paid_compute": true,
+          "handoff": "results/proof-of-concept/validation-stage-2026-11-27/REPORT.md",
+          "prospective_reviews": [
+            "results/proof-of-concept/validation-stage-2026-11-27/review-diagnostics-approval.json",
+            "results/proof-of-concept/validation-stage-2026-11-27/review-families-approval.json"
+          ],
+          "acceptance_reviews": [
+            "results/proof-of-concept/validation-stage-2026-11-27/review-diagnostics.json",
+            "results/proof-of-concept/validation-stage-2026-11-27/review-families.json"
+          ],
+          "output_commit": null
+        },
+        "previous_status": "typed_contract_validation_complete_with_table_and_verification_gaps",
+        "assignment": "2026-11-27 user requests standalone directed notice check and five easy research templates; retain family gaps"
       }
     ],
     "current_assignment": {
-      "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
-      "coordinator": "root: shared integration/state, new validation assessor/operator, sole lease-controlled GPU operator",
+      "coordinator": "root: Git, integration, sole local GPU operator",
       "workers": {
-        "contracts": {
-          "paths": [
-            "src/shortcut_study/poc/validation_contracts.py",
-            "tests/test_poc_validation_contracts.py"
-          ],
-          "reviewer": "science + evidence"
-        },
-        "science": {
-          "paths": [
-            "results/proof-of-concept/validation-stage-2026-11-27/PROSPECTIVE.md",
-            "results/proof-of-concept/validation-stage-2026-11-27/PILOT_SPEC.md"
-          ],
-          "reviewer": "evidence"
-        },
-        "evidence": {
-          "paths": [
-            "results/proof-of-concept/validation-stage-2026-11-27/review*",
-            "results/proof-of-concept/validation-stage-2026-11-27/baseline-verification.json"
-          ],
-          "independent_of_implementation": true
-        }
+        "notice_check": "new notice operator/plan/tests",
+        "easy_tasks": "new five-template easy suite/CPU tests",
+        "stage_reviewer": "independent prospective and evidence review"
       },
-      "status": "complete_with_explicit_readiness_gaps",
+      "handoff": "handoffs/2026-11-27-notices-and-easy-tasks.md",
+      "branch": "codex/observation-check-easy-tasks",
+      "baseline_commit": "eb019e2",
+      "main_integration_commit": "0ffc238",
+      "status": "in_progress",
       "no_voluntary_pilot_or_main_collection": true,
-      "no_paid_compute": true,
-      "handoff": "results/proof-of-concept/validation-stage-2026-11-27/REPORT.md",
-      "prospective_reviews": [
-        "results/proof-of-concept/validation-stage-2026-11-27/review-diagnostics-approval.json",
-        "results/proof-of-concept/validation-stage-2026-11-27/review-families-approval.json"
-      ],
-      "acceptance_reviews": [
-        "results/proof-of-concept/validation-stage-2026-11-27/review-diagnostics.json",
-        "results/proof-of-concept/validation-stage-2026-11-27/review-families.json"
-      ],
-      "output_commit": null
+      "no_paid_compute": true
     },
     "confirmation": {
       "version": "observation-confirmation-v1",
