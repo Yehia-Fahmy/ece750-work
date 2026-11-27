@@ -2,7 +2,7 @@
 
 Course work for ECE 750T at the University of Waterloo, Fall 2026.
 
-**Research agents:** start with the [November 26 checkpoint](project/shortcut-study/checkpoints/2026-11-26-scientific-reset.md), [current research plan](project/shortcut-study/RESEARCH_PLAN.md), and [assignment state](project/shortcut-study/state.json). Begin with a small proof of tool access and continuous reasoning capture. Scientific validity takes priority; earlier deadline-driven fallback instructions are historical.
+**Research agents:** start with the [November 26 checkpoint](project/shortcut-study/checkpoints/2026-11-26-scientific-reset.md), [current research plan](project/shortcut-study/RESEARCH_PLAN.md), and [assignment state](project/shortcut-study/state.json). The [latest notice check and easy task report](project/shortcut-study/results/proof-of-concept/notice-check-2026-11-27/REPORT.md) records accepted directed observation checks and the remaining live task-validation work. Scientific validity takes priority; earlier deadline-driven fallback instructions are historical.
 
 Instructor: Prof. Elliot Creager. TAs: Chenghao Tan and Ambreesh Parthasarathy.
 

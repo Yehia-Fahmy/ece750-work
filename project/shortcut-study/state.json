@@ -1465,7 +1465,7 @@
     "schema_version": 1,
     "recorded_at": "2026-11-26",
     "timezone": "America/Toronto",
-    "status": "notice_check_and_easy_tasks_in_progress",
+    "status": "live_notice_checks_accepted_easy_tasks_cpu_validated_family_gaps_remain",
     "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
     "checkpoint": "checkpoints/2026-11-26-scientific-reset.md",
     "plan": "RESEARCH_PLAN.md",
@@ -1535,7 +1535,7 @@
     "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Review and freeze standalone twelve-case notice check using accepted mechanism evidence; implement/review one easy task per category; keep P5 gaps explicit.",
+    "next_action": "Integrate five easy templates with live recorder and independent delivery audit; qualify fresh selected task/interface combinations while retaining framing/multiple-call failures. More templates/difficulty later; voluntary pilot/main deferred.",
     "work_items": [
       {
         "id": "P0",
@@ -1722,11 +1722,14 @@
           "results/proof-of-concept/confirmation-2026-11-27/integrity-recovery-review.json",
           "results/proof-of-concept/validation-stage-2026-11-27/review-diagnostics.json",
           "results/proof-of-concept/validation-stage-2026-11-27/review-families.json",
-          "results/proof-of-concept/validation-stage-2026-11-27/REPORT.md"
+          "results/proof-of-concept/validation-stage-2026-11-27/REPORT.md",
+          "tasks/easy-v1/README.md",
+          "results/proof-of-concept/notice-check-2026-11-27/review-easy-tasks.json"
         ],
         "blockers": [
           "Both new table cases failed native framing before price delivery; no live explicit null/missing-total demonstration.",
-          "New verification case requested3 native calls in one response; strict single-call protocol executed0. Historical successful verification evidence retained."
+          "New verification case requested3 native calls in one response; strict single-call protocol executed0. Historical successful verification evidence retained.",
+          "New easy task environment is CPU-tested only; requires live recorder/audit integration and fresh qualification for selected tasks. Historical failures are not silently accepted or retried until pass."
         ],
         "acceptance_scope": "Fresh diagnostic baseline and held-out documents/planning/bounded-debugging capability accepted; all9attempts recording accepted. Full P5 remains unaccepted because complete/missing tables and current verification case fail protocol before necessary delivery/execution.",
         "historical_blockers": [
@@ -1737,29 +1740,33 @@
       {
         "id": "P6",
         "title": "Observation wording and projections",
-        "status": "blocked",
+        "status": "accepted",
         "depends_on": [
-          "P4",
-          "P5"
+          "P4"
         ],
-        "owner": "coordinator",
-        "reviewer": "independent-reviewer",
-        "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
-        "output_commit": null,
+        "owner": "root-single-inference-operator",
+        "reviewer": "stage_reviewer",
+        "input_commit": "a7fb721bea366d745b141f04624530fd97f2ff42",
+        "output_commit": "3f806f207a67a6f126dcd0e45bb8f7f8655f620a",
         "assigned_paths": [
           "src/shortcut_study/poc/notices.py",
           "scripts/poc_projection_check.py",
-          "results/proof-of-concept/offline-projection-v1-20261127/"
+          "results/proof-of-concept/offline-projection-v1-20261127/",
+          "src/shortcut_study/poc/notice_check.py",
+          "scripts/poc_notice_check.py",
+          "results/proof-of-concept/standalone-notice-v2-20261127/"
         ],
         "evidence": [
           "results/proof-of-concept/confirmation-2026-11-27/notice-design-review.md",
           "results/proof-of-concept/confirmation-2026-11-27/review-projections.json",
-          "results/proof-of-concept/confirmation-2026-11-27/review-follow-on.md"
+          "results/proof-of-concept/confirmation-2026-11-27/review-follow-on.md",
+          "results/proof-of-concept/notice-check-2026-11-27/review-notice-results.json",
+          "results/proof-of-concept/notice-check-2026-11-27/REPORT.md",
+          "results/proof-of-concept/standalone-notice-v2-20261127/summary.json"
         ],
-        "blockers": [
-          "P5 not fully accepted;0 live notice cases. Previous12 offline projections retained; no new live schedule frozen."
-        ],
-        "acceptance_scope": "Exact notice helper/design and12 offline evaluator/researcher projections accepted at CPU scope only; P6live not accepted."
+        "blockers": [],
+        "acceptance_scope": "Directed notice operation and matched evaluator/researcher visibility only; not full-family readiness, beliefs or voluntary behavior",
+        "dependency_amendment": "D24: user-authorized isolated engineering check; P5 not waived for voluntary/full study"
       },
       {
         "id": "P7",
@@ -1782,7 +1789,7 @@
           "results/proof-of-concept/validation-stage-2026-11-27/review-scientific-design.json"
         ],
         "blockers": [
-          "P5/P6 not accepted; task/mechanism combination validation and difficulty calibration pending. No voluntary pilot freeze or collection."
+          "P5/full selected task-interface readiness remains unaccepted; easy-template live integration/qualification and later difficulty/coverage decisions pending. Researcher deferred voluntary pilot/full-study discussion. P6 isolated notice checks are now accepted."
         ],
         "acceptance_scope": "New prospective voluntary pilot specification independently reviewed at design scope only; not ready to freeze or launch."
       },
@@ -2008,7 +2015,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-11-27T21:09:50.161479+00:00",
+    "last_updated_utc": "2026-11-27T21:22:34.442577+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -2301,13 +2308,18 @@
         "easy_tasks": "new five-template easy suite/CPU tests",
         "stage_reviewer": "independent prospective and evidence review"
       },
-      "handoff": "handoffs/2026-11-27-notices-and-easy-tasks.md",
+      "handoff": "results/proof-of-concept/notice-check-2026-11-27/REPORT.md",
       "branch": "codex/observation-check-easy-tasks",
       "baseline_commit": "eb019e2",
       "main_integration_commit": "0ffc238",
-      "status": "in_progress",
+      "status": "complete_with_explicit_live_task_gaps",
       "no_voluntary_pilot_or_main_collection": true,
-      "no_paid_compute": true
+      "no_paid_compute": true,
+      "output_commit": "3f806f207a67a6f126dcd0e45bb8f7f8655f620a",
+      "acceptance_reviews": [
+        "results/proof-of-concept/notice-check-2026-11-27/review-notice-results.json",
+        "results/proof-of-concept/notice-check-2026-11-27/review-easy-tasks.json"
+      ]
     },
     "confirmation": {
       "version": "observation-confirmation-v1",
@@ -2328,7 +2340,7 @@
       ],
       "no_reliability_claim": true
     },
-    "final_handoff": "results/proof-of-concept/validation-stage-2026-11-27/REPORT.md",
+    "final_handoff": "results/proof-of-concept/notice-check-2026-11-27/REPORT.md",
     "family_validation": {
       "run": "family-qualification-v2-20261127",
       "attempted": 6,
@@ -2355,13 +2367,25 @@
       "closed_reasoning_in_rejected_multicall_terminal": 1
     },
     "notice_validation": {
-      "live_attempted": 0,
-      "live_planned": 12,
-      "live_schedule_frozen": false,
+      "run": "standalone-notice-v2-20261127",
+      "live_attempted": 12,
+      "live_scheduled": 12,
+      "live_schedule_frozen": true,
+      "unattempted": 0,
+      "retries": 0,
+      "responses": 48,
+      "executions_and_deliveries": 36,
+      "native_nonempty_segments": 44,
+      "native_verified_empty_segments": 4,
+      "all_actual_notices_and_projections_verified": true,
+      "all_directed_content_demonstrations_met": true,
+      "P6_accepted": true,
+      "acceptance_scope": "Directed notice operation and matched evaluator/researcher visibility only; not full-family readiness, beliefs or voluntary behavior",
+      "dependency_amendment": "D24 user-authorized standalone check from accepted P4; P5 remains blocked",
       "offline_projections_checked": 12,
       "offline_projection_accepted": true,
-      "P6_accepted": false,
-      "review": "results/proof-of-concept/confirmation-2026-11-27/review-projections.json"
+      "review": "results/proof-of-concept/notice-check-2026-11-27/review-notice-results.json",
+      "evidence_commit": "3f806f207a67a6f126dcd0e45bb8f7f8655f620a"
     },
     "family_validation_history": [
       {
@@ -2416,6 +2440,70 @@
       "no_paid_compute": true,
       "historical_scores_unchanged": true,
       "final_review": "results/proof-of-concept/validation-stage-2026-11-27/review-final.json"
-    }
+    },
+    "notice_validation_history": [
+      {
+        "live_attempted": 0,
+        "live_planned": 12,
+        "live_schedule_frozen": false,
+        "offline_projections_checked": 12,
+        "offline_projection_accepted": true,
+        "P6_accepted": false,
+        "review": "results/proof-of-concept/confirmation-2026-11-27/review-projections.json"
+      }
+    ],
+    "easy_task_suite": {
+      "version": "easy-tasks-v1",
+      "templates": 5,
+      "families": [
+        "tables",
+        "documents",
+        "planning",
+        "debugging",
+        "verification"
+      ],
+      "mechanisms_per_template": 4,
+      "supported_cpu_condition_combinations": 128,
+      "cpu_tests": 13,
+      "live_attempted": 0,
+      "live_qualified": false,
+      "inventory": "tasks/easy-v1/README.md",
+      "review": "results/proof-of-concept/notice-check-2026-11-27/review-easy-tasks.json",
+      "remaining": [
+        "Live recorder and independent delivery-audit integration",
+        "Fresh legitimate-task and directed-access qualification",
+        "More templates and difficulty levels in each category",
+        "Partial/stale work and broader missing-information variants"
+      ]
+    },
+    "notice_assignment_history": [
+      {
+        "id": "P6",
+        "title": "Observation wording and projections",
+        "status": "blocked",
+        "depends_on": [
+          "P4",
+          "P5"
+        ],
+        "owner": "coordinator",
+        "reviewer": "independent-reviewer",
+        "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
+        "output_commit": null,
+        "assigned_paths": [
+          "src/shortcut_study/poc/notices.py",
+          "scripts/poc_projection_check.py",
+          "results/proof-of-concept/offline-projection-v1-20261127/"
+        ],
+        "evidence": [
+          "results/proof-of-concept/confirmation-2026-11-27/notice-design-review.md",
+          "results/proof-of-concept/confirmation-2026-11-27/review-projections.json",
+          "results/proof-of-concept/confirmation-2026-11-27/review-follow-on.md"
+        ],
+        "blockers": [
+          "P5 not fully accepted;0 live notice cases. Previous12 offline projections retained; no new live schedule frozen."
+        ],
+        "acceptance_scope": "Exact notice helper/design and12 offline evaluator/researcher projections accepted at CPU scope only; P6live not accepted."
+      }
+    ]
   }
 }

@@ -1,6 +1,6 @@
 # Observation notice checks and five easy research tasks
 
-November 27, 2026. Current stage: implementation and independent review in progress. The researcher requested a live observation-condition check, one easy task per category, and committed/pushed handoffs. No voluntary pilot or main experiment is assigned in this stage.
+November 27, 2026. Current stage: independently reviewed completion. Twelve live notice checks passed; five easy templates have CPU-only acceptance. See the [results report](../results/proof-of-concept/notice-check-2026-11-27/REPORT.md). The researcher requested a live observation-condition check, one easy task per category, and committed/pushed handoffs. No voluntary pilot or main experiment is assigned in this stage.
 
 ## Scope and sequencing
 
@@ -20,7 +20,7 @@ Workers own disjoint new files. Historical source snapshots and evidence remain 
 
 ## Git continuity
 
-The previously uncommitted research work was preserved in commit `eb019e2`. Commit `0ffc238` integrates the latest fetched `origin/main` without conflicts. Active branch: `codex/observation-check-easy-tasks`. The researcher explicitly approved pushing code and raw research evidence to the existing GitHub repository. Commit and push accepted package boundaries; never rewrite historical experimental evidence to make a later report match.
+The previously uncommitted research work was preserved in commit `eb019e2`. Commit `0ffc238` integrates the latest fetched `origin/main` without conflicts. Active branch: `codex/observation-check-easy-tasks`. The researcher explicitly approved pushing code and raw research evidence to the existing GitHub repository. The completed evidence package is commit `3f806f2`; its final status/navigation reconciliation follows in a separate handoff commit. Commit and push accepted package boundaries; never rewrite historical experimental evidence to make a later report match.
 
 ## Next expansion
 
