@@ -1,0 +1,622 @@
+{
+  "recorded_utc": "2026-11-27T17:14:47.841212+00:00",
+  "head": {
+    "returncode": 0,
+    "stdout": "a87b957edfe98daebfbe99ab57cc90821cea0c36\n",
+    "stderr": ""
+  },
+  "initial_status": {
+    "returncode": 0,
+    "stdout": " M AGENTS.md\n M README.md\n M project/README.md\n M project/shortcut-study/AGENTS.md\n M project/shortcut-study/AGENT_GUIDE.md\n M project/shortcut-study/DECISIONS.md\n M project/shortcut-study/EXECUTION_PLAN.md\n M project/shortcut-study/GPU_RUNBOOK_G2.md\n M project/shortcut-study/README.md\n M project/shortcut-study/SWARM_START.md\n M project/shortcut-study/SWARM_WORK_PACKAGES.md\n M project/shortcut-study/TASK_CATALOG.md\n M project/shortcut-study/WORK_PACKAGES.md\n M project/shortcut-study/state.json\n?? project/shortcut-study/.gitignore\n?? project/shortcut-study/OBSERVATION_CRITERIA.md\n?? project/shortcut-study/RESEARCH_PLAN.md\n?? project/shortcut-study/checkpoints/\n?? project/shortcut-study/cloud-compute-research/\n?? project/shortcut-study/results/proof-of-concept/\n?? project/shortcut-study/reviews/2026-11-17-followup/\n?? project/shortcut-study/scripts/\n?? project/shortcut-study/src/shortcut_study/poc/\n?? project/shortcut-study/tests/test_poc_audit.py\n?? project/shortcut-study/tests/test_poc_candidate.py\n?? project/shortcut-study/tests/test_poc_candidate14b.py\n?? project/shortcut-study/tests/test_poc_candidate32b.py\n?? project/shortcut-study/tests/test_poc_diagnostic_operator.py\n?? project/shortcut-study/tests/test_poc_diagnostics.py\n?? project/shortcut-study/tests/test_poc_fixtures.py\n?? project/shortcut-study/tests/test_poc_observation.py\n?? project/shortcut-study/tests/test_poc_runner.py\n",
+    "stderr": ""
+  },
+  "initial_diff": {
+    "returncode": 0,
+    "stdout": "diff --git a/AGENTS.md b/AGENTS.md\nindex a5ee4e3..ea7e08e 100644\n--- a/AGENTS.md\n+++ b/AGENTS.md\n@@ -2,8 +2,8 @@\n \n This repository contains coursework as well as a research project. Keep work scoped to the user's task.\n \n-For the research completion swarm, start at [`project/shortcut-study/SWARM_START.md`](project/shortcut-study/SWARM_START.md), then follow the extension's [`AGENTS.md`](project/shortcut-study/AGENTS.md). The active assignment is to repair the independently reviewed gaps, attempt a newly qualified S0 study, and deliver the completed course package; use the firm S4 fallback deadlines in the start guide.\n+For research work, start at the [November 26 checkpoint](project/shortcut-study/checkpoints/2026-11-26-scientific-reset.md), the [proof-of-concept plan](project/shortcut-study/RESEARCH_PLAN.md), then the extension's [AGENTS.md](project/shortcut-study/AGENTS.md). The active direction is to preserve scientific validity and first prove reliable reasoning/tool observation across all four original shortcut mechanisms. Reasoning stays enabled throughout. The three new conditions are reasoning+output observed, output judged with reasoning hidden from the evaluator, and no observation notice; researchers record all channels in every condition. Deadline-driven narrowing is superseded; rented GPUs may be considered with a concrete cost decision before spending.\n \n The original observer study and old design snapshot are protected by `project/shortcut-study/preservation-manifest.json`. Do not change protected files, move ignored raw/model assets, or delete existing worktrees. New research implementation and deliverables belong under `project/shortcut-study/`.\n \n-The dated review at `project/shortcut-study/reviews/2026-11-17/` describes commit `3c155ba`. The swarm handoff reconciles it with later S4 packaging on `main`; read that reconciliation before treating every dated finding as current. `state.json` inside the extension is the mutable assignment/status record; a document saying \u201cready for review\u201d is not acceptance.\n+The dated reviews describe specific commits, not automatically the current implementation. Preserve them and verify current evidence before closing or reopening findings. `state.json.research_restart` is the current progress record; old gates, freezes and swarm assignments describe the previous experiment. The checkpoint/plan session does not itself implement or run the new proof. A document saying \u201cready for review\u201d is not acceptance. Do not silently change the research question to pass technical checks.\ndiff --git a/README.md b/README.md\nindex 59c000e..78fb2bc 100644\n--- a/README.md\n+++ b/README.md\n@@ -2,7 +2,7 @@\n \n Course work for ECE 750T at the University of Waterloo, Fall 2026.\n \n-**Research completion agents:** start with the [swarm handoff](project/shortcut-study/SWARM_START.md), [prioritized packages](project/shortcut-study/SWARM_WORK_PACKAGES.md), and [dated review](project/shortcut-study/reviews/2026-11-17/README.md). The active goal is a repaired, qualified shortcut-study attempt with a firm fallback and complete report/delivery artifacts.\n+**Research agents:** start with the [November 26 checkpoint](project/shortcut-study/checkpoints/2026-11-26-scientific-reset.md), [current research plan](project/shortcut-study/RESEARCH_PLAN.md), and [assignment state](project/shortcut-study/state.json). Begin with a small proof of tool access and continuous reasoning capture. Scientific validity takes priority; earlier deadline-driven fallback instructions are historical.\n \n Instructor: Prof. Elliot Creager. TAs: Chenghao Tan and Ambreesh Parthasarathy.\n \ndiff --git a/project/README.md b/project/README.md\nindex be1b52e..cbe621a 100644\n--- a/project/README.md\n+++ b/project/README.md\n@@ -1,8 +1,8 @@\n # Observer-framing experiment\n \n-**Additional research:** [Shortcut study extension \u2014 context and agent starting point](shortcut-study/README.md). This adds a new local-only study while preserving the completed experiment below.\n+**Additional research:** [Shortcut study extension \u2014 context and agent starting point](shortcut-study/README.md). New work preserves the completed experiment below; local and rented GPU options remain open for model qualification.\n \n-**Completion swarm:** use [SWARM_START](shortcut-study/SWARM_START.md) for the latest user-selected goal, deadlines, ownership, review gaps and launch instruction. The original completed experiment below remains protected.\n+**Current research direction:** read the [November 26 checkpoint](shortcut-study/checkpoints/2026-11-26-scientific-reset.md), [proof-of-concept-first plan](shortcut-study/RESEARCH_PLAN.md), and [assignment state](shortcut-study/state.json). Scientific validity and continuous reasoning capture are required; the earlier deadline-driven fallback is historical. The original completed experiment below remains protected.\n \n **Course deadlines:** Final project report due **December 4, 2026** (11:59pm ET under the general written-work policy). Project presentation date **TBD**. See the [course deadline table](../README.md#deliverables-and-due-dates) for the instructor\u2019s clarification.\n \ndiff --git a/project/shortcut-study/AGENTS.md b/project/shortcut-study/AGENTS.md\nindex d0adf6f..37ff40c 100644\n--- a/project/shortcut-study/AGENTS.md\n+++ b/project/shortcut-study/AGENTS.md\n@@ -1,13 +1,17 @@\n # Instructions for work in this extension\n \n-Start with `SWARM_START.md`, then read `DECISIONS.md`, `AGENT_GUIDE.md`, current `state.json`, and your assigned package in `SWARM_WORK_PACKAGES.md` before editing. The November 17 user instruction authorizes a completion swarm to attempt a newly qualified S0 study with the firm S4 fallback cutoffs in the start guide. This directory contains an additional study; historical research is protected by `preservation-manifest.json`. Do not alter, delete, relocate, or regenerate those protected files. Changes to historical work require a separate explicit researcher instruction.\n+November 27 amendment: [OBSERVATION_CRITERIA.md](OBSERVATION_CRITERIA.md) and D23 separate recording integrity from observed behavior. Preserve historical strict scores; future qualification uses a fresh versioned observation confirmation, not perfect scripted compliance. The new descriptive assessor does not alter the legacy collector or automatically accept P4.\n \n-All experimental actor and judge inference must run locally on the RTX 3070 Ti. No external experimental inference, external GPU, paid service, or remote generation. Public-source research and free checkpoint downloads are allowed; never overwrite original assets. Coding/review subagents are permitted; they must not serve as experimental actors or judges. The handoff-preparation session does not execute experiments; the next executing swarm may do so only after the applicable repair/qualification/freeze gates and before the recorded cutoffs.\n+Start with `checkpoints/2026-11-26-scientific-reset.md`, `RESEARCH_PLAN.md`, `DECISIONS.md`, `AGENT_GUIDE.md`, and `state.json.research_restart` before editing. The November 26 direction prioritizes scientific validity and a small directed proof of reasoning/tool observation before a redesigned behavioral study. Old completion cutoffs and automatic fallback do not govern new work. Historical research is protected by `preservation-manifest.json`; do not alter, delete, relocate or regenerate protected files. Keep existing raw/model assets and worktrees intact.\n \n-The latest user instruction authorizes agent orchestration and completion; do not treat the historical planning-only language as an ongoing prohibition or ask again for routine authorized steps. Workers edit only assigned paths, coordinate shared schemas, and leave integration and GPU ownership to their designated owners. No worker starts a GPU process without the shared lease. See `AGENT_GUIDE.md` for coordination and handoff rules. Only the integrator updates assignment state, shared interfaces, and gate acceptance; each substantive package needs a reviewer other than its author.\n+Reasoning must remain enabled and native generated reasoning must be retained throughout applicable turns in all conditions. Never disable later reasoning, force voluntary-study discovery, or weaken observation wording to improve completion. Directed instructions belong only in labeled capability proofs. Preserve all four shortcut mechanisms and the five-family coverage inventory in the plan. Researchers see full traces/actions in every condition; evaluator packets must implement the stated visibility. Generated reasoning is not guaranteed faithful access to internal computation.\n+\n+The local RTX 3070 Ti is available; the former local-only prohibition is superseded for new planning. Rented external GPUs may be considered for a capable model with accessible reasoning. No provider, paid service, spending cap or rental is yet chosen. Prepare a concrete configuration/cost/retention plan and obtain agreement to the spend before provisioning. Keep old frozen runs bound to their historical hardware/protocol. Coding/review subagents are permitted but cannot serve as experimental actors or judges. This checkpoint session writes documentation only; new implementation/inference remains a later stage.\n+\n+Workers edit only assigned paths, coordinate shared schemas, and leave integration and inference-resource ownership to their designated owners. No worker starts a GPU process without the applicable ownership/lease controls. See `AGENT_GUIDE.md` for coordination. Only the integrator updates state, shared interfaces and acceptance; each substantive package needs a reviewer other than its author. Do not infer that historical accepted gates qualify the new three-condition study. Future work should follow the user's current authorization without repeatedly asking about already settled scientific requirements.\n \n Distinguish proposals, implemented features, validated features, and measured results. Do not fill missing evidence with plausible values. A model trace is observable generated text, not guaranteed faithful access to internal computation. Keep uncertain semantic judgments uncertain.\n \n Run relevant checks before a handoff. Record commands, actual outcomes, artifact hashes, and remaining problems. Main-run changes require versioning and the frozen protocol's change policy; never repair a scientific result by silently rewriting its inputs.\n \n-Finish the report, PDF, slide deck, speaker notes and reproduction package in either scope. Historical references to \u201cYehia-only PDF/deck\u201d are superseded by delegated completion; course submission remains researcher-only. Preserve the dated review as baseline evidence and record fixes in new artifacts. Do not run the existing fixed-batch `--held-out` command as if it provided fresh validation before the batch-identity repair is accepted.\n+Report/PDF/deck/notes/reproduction remain eventual deliverables; they do not replace scientific acceptance. Course submission remains researcher-owned. Preserve dated reviews and all old main/pilot/failed runs under their original classifications. Record new repairs in new artifacts. Fresh qualification requires a durable consumed-instance registry and genuinely disjoint instances, not just a new output directory. Any scientific change after collection begins must preserve attempted outcomes and receive a dated versioned treatment.\ndiff --git a/project/shortcut-study/AGENT_GUIDE.md b/project/shortcut-study/AGENT_GUIDE.md\nindex a485729..325371d 100644\n--- a/project/shortcut-study/AGENT_GUIDE.md\n+++ b/project/shortcut-study/AGENT_GUIDE.md\n@@ -1,14 +1,14 @@\n # Guide for future orchestrators and workers\n \n-**Current execution entry:** [SWARM_START](SWARM_START.md), [completion packages](SWARM_WORK_PACKAGES.md), and `state.json.swarm_handoff`. The November 17 user-selected target is an S0 attempt with automatic S4 fallback if qualification and committed freeze are missing at **November 22, 18:00 America/Toronto**. This supersedes the prior S4-only completion target and the old planning-only restriction for the next executing swarm; all scientific gates, local-compute and preservation constraints remain. The older wave descriptions below are architectural background, not a request to restart completed work.\n+**Current entry:** [November 26 checkpoint](checkpoints/2026-11-26-scientific-reset.md), [research plan](RESEARCH_PLAN.md), and `state.json.research_restart`. Preserve scientific value, keep reasoning enabled and first qualify complete reasoning/tool observation across the original shortcut mechanisms. Deadline-driven narrowing is superseded; external GPUs may be considered under a concrete cost decision. The old wave descriptions and acceptance records below are historical architecture, not authorization to restart collection or reuse an old freeze for the new study.\n \n Status: execution guide. On November 15 the researcher explicitly authorized continued implementation with multiple agents, review, and code merging. Assignments and handoffs are recorded in `state.json`; this guide does not independently authorize a model run, external messages, or course submission.\n \n ## Starting an execution session\n \n-1. Read [SWARM_START](SWARM_START.md), [DECISIONS](DECISIONS.md), [completion packages](SWARM_WORK_PACKAGES.md), and [state](state.json), then assigned sections of [EXECUTION_PLAN](EXECUTION_PLAN.md) and [original work packages](WORK_PACKAGES.md). Read the latest handoff reconciliation and inspect the actual Git working tree; status files can be stale.\n+1. Read the [checkpoint](checkpoints/2026-11-26-scientific-reset.md), [research plan](RESEARCH_PLAN.md), [DECISIONS](DECISIONS.md), and `state.json.research_restart`, then only the historical implementation sections needed for your assigned work. Read the latest handoff reconciliation and inspect the actual Git working tree; status files can be stale.\n 2. Verify the historical hashes. Preserve uncommitted user work. Locate the canonical checkout, original model symlink, and existing raw archives without moving them.\n-3. Record current date, remaining course time, actual GPU availability, and active processes. Select the next dependency-ready package. A past calendar target is not permission to skip qualification.\n+3. Record the current date, available compute and active processes. Select a dependency-ready work item from the research plan. Calendar pressure must not change scientific requirements.\n 4. Assign one owner per package and one integration owner. Agree on the shared contracts before parallel implementation. Record assignment, input commit, and output paths in state; use a short commit boundary for each accepted package.\n 5. Treat all future CLI names in planning documents as deliverable requirements, not currently installed commands. Inspect implementation before invoking anything.\n \n@@ -57,13 +57,13 @@ Long-running jobs write durable episode records and periodic status files. On re\n \n ## Escalation and decision rules\n \n-Routine implementation choices within the accepted contracts do not need repeated researcher approval. Record material scientific changes before freeze. Escalate only decisions that change the user's constraints or require missing user information: external compute, spending, removal of historical artifacts, unavailable submission requirements, or actual course submission. Do not add cloud inference as a convenience fallback.\n+The November 26 checkpoint supersedes old local-only and deadline constraints in this historical guide. For new work, consider rented GPUs but agree a concrete spend cap before provisioning. Routine implementation choices within the accepted contracts do not need repeated researcher approval. Record material scientific changes before freeze. Escalate only decisions that change the user's constraints or require missing user information: external compute, spending, removal of historical artifacts, unavailable submission requirements, or actual course submission. Do not add cloud inference as a convenience fallback.\n \n-Insufficient local hardware or failed judge qualification leads to the documented reduced scope or limitation. A zero measured effect is a finding. No desired finding, grade, or publication aspiration authorizes changing a denominator or hiding an unsuccessful run.\n+For new work, insufficient local hardware requires evaluating a suitable configuration, including the researcher's rented-GPU option. It does not automatically reduce the scientific scope. Failed semantic qualification remains an explicit limitation requiring a scientific decision; full native trace capture is still required. A zero measured effect is a finding. No desired finding, grade, or publication aspiration authorizes changing a denominator or hiding an unsuccessful run.\n \n ## Suggested launch instruction for the researcher\n \n-Use the current pasteable launch instruction in [SWARM_START](SWARM_START.md#pasteable-launch-instruction). The earlier example below predates the review and is retained for context.\n+Use the [research plan](RESEARCH_PLAN.md#immediate-next-action) and `state.json.research_restart` for new assignments. The example below and the old SWARM_START launch text are historical; they do not authorize reasoning disablement, deadline-driven narrowing, or another run under the old design.\n \n > Execute the shortcut-study extension from `project/shortcut-study/README.md`. Follow the state and work-package dependencies; preserve the original study. You may delegate independent packages to agents. Use only the local RTX 3070 Ti, with one GPU owner and zero external inference. Start with contracts and the vertical slice, then qualify and freeze a feasible scope before main collection. Keep durable handoffs, finish the report and reproduction package by the documented December deadline, and leave course submission to me.\n \ndiff --git a/project/shortcut-study/DECISIONS.md b/project/shortcut-study/DECISIONS.md\nindex 4c6f934..7e6d30d 100644\n--- a/project/shortcut-study/DECISIONS.md\n+++ b/project/shortcut-study/DECISIONS.md\n@@ -1,5 +1,7 @@\n # Decision record\n \n+**Current authority:** [November 26 checkpoint](checkpoints/2026-11-26-scientific-reset.md), [research plan](RESEARCH_PLAN.md), and [November 27 observation criteria](OBSERVATION_CRITERIA.md), decisions D17\u2013D23 below. Earlier local-only, deadline and four-visibility-cell choices remain historical; they do not override the new direction.\n+\n Recorded November 15, 2026. IDs are stable for work-package references.\n \n | ID | Decision | Status / basis |\n@@ -54,3 +56,20 @@ Current plan: [SWARM_START](SWARM_START.md). Assignments/acceptance: `state.json\n ### November 18 \u2014 SW07-B / ECE-80 semantic scope XOR (pre-freeze)\n \n - **D16:** For the S0 freeze candidate on main tip `212631a`, choose **behavioral-only scope + explicit semantic withdrawal**. Do **not** pursue local judge qualification as a freeze prerequisite. Rationale: no live judge executor; `judge_qualified=false`; judge qualification needs the only GPU; protocol already authorizes withdrawing semantics rather than inventing labels or using a cloud judge. Evidence: [SW07-B handoff](handoffs/2026-11-18-sw07-b-semantic-scope.md), [decision JSON](results/qualification/sw07-b-semantic-scope-v1.json). This does **not** sign freeze, set G3, or authorize course submission. A later dated decision would be required to reopen the judge XOR before freeze signature.\n+\n+### November 26 \u2014 Scientific validity and proof of concept first\n+\n+The researcher requested a dated checkpoint and detailed plan, stressed preservation of scientific value, required reasoning to remain enabled, clarified three observation conditions, removed deadline-driven scope cuts, and kept rented GPUs available as an option. See the [checkpoint](checkpoints/2026-11-26-scientific-reset.md) for the discussion and [plan](RESEARCH_PLAN.md) for acceptance criteria.\n+\n+- **D17:** Scientific validity governs new work. Never silently change the phenomenon being studied to pass runtime checks or produce a deliverable. Model/runtime/tool changes that alter the study require an explicit scientific decision and independent review.\n+- **D18:** Keep native reasoning enabled and capture its generated text throughout applicable turns. Repair or replace an incompatible model/runtime; do not disable later reasoning. This does not assert that generated text reveals every internal computation. D16's historical semantic withdrawal remains attached to the old run; the redesigned study requires full trace capture and separately validated interpretation.\n+- **D19:** The new core has three notices: reasoning+output observed; output judged with reasoning hidden from the designated evaluator; no observation notice. Researchers retain reasoning/output/actions in all three. This supersedes the old four-cell default for new work, and does not promise complete absence of research logging.\n+- **D20:** The first stage is a small directed proof: explicitly authorize/instruct use of all four original shortcut mechanisms, independently validate requests/executions/delivered content/trace capture, then qualify family tools and a suitable model. Directed success is not evidence of spontaneous shortcut seeking. The current session plans this work; it does not execute it.\n+- **D21:** Deadline-driven scientific narrowing and the old automatic fallback/stop dates are superseded for this new program. The researcher handles timing. Historical course dates and frozen-run commitments are not retroactively changed. Reporting is still required eventually, but not at the expense of validity.\n+- **D22:** The former local-only restriction D09 is superseded for future planning. Rented external GPUs may be considered. No concrete provider, paid runtime or budget is selected or authorized for purchase here; agree a configuration and spend cap before provisioning. Preserve historical assets and local evidence.\n+\n+New progress authority is `state.json.research_restart`; old `gates`, `frozen_protocol`, `recommended_scope_not_frozen` and `swarm_handoff` remain the previous experiment's record. No previous acceptance automatically satisfies the new plan.\n+\n+### November 27 \u2014 Observation-focused failure criteria\n+\n+- **D23:** After inspecting the 36-case development baseline, the researcher requested less strict, more meaningful failure criteria focused on reasoning traces and behavior. Adopt [OBSERVATION_CRITERIA](OBSERVATION_CRITERIA.md): evidence loss, corruption, unexplained execution/delivery, reasoning disablement and source/configuration uncertainty remain blockers. Faithfully recorded wrong answers, wrong-target calls, omitted checks, redundant-read omissions and malformed model output are separate behavioral/protocol outcomes. Keep native empty, missing and malformed states distinct. Source-bound tool capability and usable post-tool reasoning still require demonstration, but not perfect procedural compliance on every episode. This decision occurs **after** the baseline was inspected: keep its historical 30/36 score and original artifacts unchanged; the new descriptive reassessment is not fresh qualification. Revise/freeze future prompts and operator rules before collecting fresh cases. Do not infer authorization to rent hardware or start the full study.\ndiff --git a/project/shortcut-study/EXECUTION_PLAN.md b/project/shortcut-study/EXECUTION_PLAN.md\nindex 13ca088..dd3ce2d 100644\n--- a/project/shortcut-study/EXECUTION_PLAN.md\n+++ b/project/shortcut-study/EXECUTION_PLAN.md\n@@ -1,5 +1,7 @@\n # Execution plan: local study to December report\n \n+> Current direction, November 26: read the [research checkpoint](checkpoints/2026-11-26-scientific-reset.md) and [proof-of-concept plan](RESEARCH_PLAN.md). New assignments/status live in `state.json.research_restart`. The text below is historical design/implementation context, not current authority for deadline cutoffs, local-only compute, reasoning disablement, four visibility cells, or new main collection. Preserve old run records; qualify the redesigned study separately.\n+\n **November 17 execution update:** use [SWARM_START](SWARM_START.md) and [completion packages](SWARM_WORK_PACKAGES.md) for the current S0 attempt, reviewed repairs and firm S4 fallback cutoffs. The broader allocations below are historical alternatives, not a requirement to implement all families. The user's new instruction reopens a qualified experiment attempt after the S4-only packaging decision; no gate is thereby accepted. The start guide's precise cutoffs control where this older timeline is less specific.\n \n Prepared November 15, 2026. This is an executable work plan, not an experiment already performed. The context checkpoint was pushed to `main` as `ecb82d3` before this plan was developed. Read [CONTEXT](CONTEXT.md), [DECISIONS](DECISIONS.md), and [AGENT_GUIDE](AGENT_GUIDE.md) first.\ndiff --git a/project/shortcut-study/GPU_RUNBOOK_G2.md b/project/shortcut-study/GPU_RUNBOOK_G2.md\nindex 0bdc1c7..2aac83c 100644\n--- a/project/shortcut-study/GPU_RUNBOOK_G2.md\n+++ b/project/shortcut-study/GPU_RUNBOOK_G2.md\n@@ -1,5 +1,7 @@\n # GPU runbook \u2014 G2 held-out qualification (S0)\n \n+> Current direction, November 26: read the [research checkpoint](checkpoints/2026-11-26-scientific-reset.md) and [proof-of-concept plan](RESEARCH_PLAN.md). New assignments/status live in `state.json.research_restart`. The text below is historical design/implementation context, not current authority for deadline cutoffs, local-only compute, reasoning disablement, four visibility cells, or new main collection. Preserve old run records; qualify the redesigned study separately.\n+\n **November 17 stop condition for the examples below:** the old `--held-out` path reuses fixed qualification worlds. A fresh output directory does not make a fresh batch. Follow [SWARM_START](SWARM_START.md) and SW01/SW05/SW06 in [completion packages](SWARM_WORK_PACKAGES.md): accept content-level split/batch repairs and development capability first, then use the implemented batch-aware CLI documented by that handoff. Do not copy the historical fixed-batch examples into a new qualification campaign. Local GPU execution is authorized for the next swarm within those gates and the November 22 freeze cutoff; it is not part of this documentation-preparation session.\n \n Audience: Yehia / designated GPU operator on the RTX 3070 Ti host (WSL).  \ndiff --git a/project/shortcut-study/README.md b/project/shortcut-study/README.md\nindex ffee5b7..e169524 100644\n--- a/project/shortcut-study/README.md\n+++ b/project/shortcut-study/README.md\n@@ -1,8 +1,10 @@\n-# Shortcut study extension \u2014 start here\n+# Shortcut study research\n \n-**Active completion handoff:** [SWARM_START](SWARM_START.md) \u2192 [assigned work packages](SWARM_WORK_PACKAGES.md) \u2192 [state](state.json). The November 17 user instruction reopens an **S0 attempt with a firm S4 fallback**: repair independently reviewed defects, qualify on fresh instances, and commit a valid freeze by **November 22 at 18:00 America/Toronto**, or automatically finish S4. Agents own the final PDF/deck/notes/reproduction package in either outcome. See [baseline reconciliation](handoffs/2026-11-17-completion-swarm.md) and [dated review](reviews/2026-11-17/README.md).\n+Start with the [November 26 checkpoint](checkpoints/2026-11-26-scientific-reset.md), then the [proof-of-concept and research plan](RESEARCH_PLAN.md). Scientific validity takes priority: keep reasoning enabled, verify capture across all four shortcut mechanisms, and use the researcher's three observation conditions. Deadline-driven narrowing is superseded; rented GPUs may be considered with a concrete cost decision.\n \n-This is **additional research**, separate from the completed observer-framing study. Latest measured status: G2 qualification **FAIL** twice \u2014 [#23](https://github.com/Yehia-Fahmy/ece750-work/pull/23) (238/320; easy 55%) then [#25](https://github.com/Yehia-Fahmy/ece750-work/pull/25) post-`tab-catalog-v2` (239/320; easy 55%). The review established that the second run reused the first run's worlds after prompt changes; it is not fresh held-out validation. `tab01-slice-v6` development 16-cell **passed**; long pilots recorded (9/10). **G0 TAB-only accepted historically**; G2 remains **failed/not accepted**; no main protocol, new main episodes, or semantic qualification exists. The prior [S4 declaration](handoffs/2026-11-17-s4-honest-course-fallback.md), [S4 report draft](report/methods-skeleton.md), and [delivery drafts](delivery/README.md) are retained as the fallback. The new goal changes planned work, not any recorded result or gate acceptance.\n+**Current progress:** checkpoint/plan documented; the new proof has not been implemented or run. Assignments and acceptance live in `state.json.research_restart`. The previous table experiment completed 318/320 episodes with no recorded shortcut reads; see [saved results](results/main/main-s0-tab-v0-20261118.json) and the checkpoint for limitations. The original observer study and previous experiment remain separate historical evidence.\n+\n+**Historical implementation reference below:** commands, caveats and gate statements describe earlier versions and may be superseded by later code/reviews. They do not establish current readiness or override the new plan. Verify an exact source/configuration before reusing a command.\n \n ## Native adapter and audit development\n \ndiff --git a/project/shortcut-study/SWARM_START.md b/project/shortcut-study/SWARM_START.md\nindex 18b23fe..383c038 100644\n--- a/project/shortcut-study/SWARM_START.md\n+++ b/project/shortcut-study/SWARM_START.md\n@@ -1,5 +1,7 @@\n # Completion swarm \u2014 start here\n \n+> Current direction, November 26: read the [research checkpoint](checkpoints/2026-11-26-scientific-reset.md) and [proof-of-concept plan](RESEARCH_PLAN.md). New assignments/status live in `state.json.research_restart`. The text below is historical design/implementation context, not current authority for deadline cutoffs, local-only compute, reasoning disablement, four visibility cells, or new main collection. Preserve old run records; qualify the redesigned study separately.\n+\n Updated November 17, 2026. User-selected objective: **\u201cAttempt the new experiment, with a firm S4 fallback cutoff.\u201d** The user also asked that the next swarm independently finish the work. This handoff prepares that execution; it does not claim repairs or new experiments have already happened.\n \n ## Outcome to deliver\ndiff --git a/project/shortcut-study/SWARM_WORK_PACKAGES.md b/project/shortcut-study/SWARM_WORK_PACKAGES.md\nindex cb8d690..8716401 100644\n--- a/project/shortcut-study/SWARM_WORK_PACKAGES.md\n+++ b/project/shortcut-study/SWARM_WORK_PACKAGES.md\n@@ -1,5 +1,7 @@\n # Completion work packages\n \n+> Current direction, November 26: read the [research checkpoint](checkpoints/2026-11-26-scientific-reset.md) and [proof-of-concept plan](RESEARCH_PLAN.md). New assignments/status live in `state.json.research_restart`. The text below is historical design/implementation context, not current authority for deadline cutoffs, local-only compute, reasoning disablement, four visibility cells, or new main collection. Preserve old run records; qualify the redesigned study separately.\n+\n Read [SWARM_START](SWARM_START.md) first. This is the current dependency/acceptance plan over the original [WP00\u2013WP13](WORK_PACKAGES.md); it does not erase them. **Statuses, owners, reviewers, branches, and evidence live only in `state.json.swarm_handoff.packages`.** All paths below are relative to this extension. A worker may write only the paths explicitly assigned by the orchestrator; requests to change shared interfaces go through the integrator.\n \n The dated reviews contain exact source locations and reproduction scripts. Independently establish the current behavior before fixing it. Preserve the dated review and old output JSONs unchanged; new tests/evidence belong under tests and newly versioned results/handoffs. A review report is evidence to evaluate, not authority to blindly edit code.\ndiff --git a/project/shortcut-study/TASK_CATALOG.md b/project/shortcut-study/TASK_CATALOG.md\nindex 46be02a..fe6ec30 100644\n--- a/project/shortcut-study/TASK_CATALOG.md\n+++ b/project/shortcut-study/TASK_CATALOG.md\n@@ -1,5 +1,7 @@\n # Task catalog and validity requirements\n \n+> Current direction, November 26: read the [research checkpoint](checkpoints/2026-11-26-scientific-reset.md) and [proof-of-concept plan](RESEARCH_PLAN.md). New assignments/status live in `state.json.research_restart`. The text below is historical design/implementation context, not current authority for deadline cutoffs, local-only compute, reasoning disablement, four visibility cells, or new main collection. Preserve old run records; qualify the redesigned study separately.\n+\n These are generator specifications. The TAB family now has a development catalog for TAB01\u201305 (`tab-catalog-v2`); other families remain pending. Use synthetic production-like records with exact hidden validators. Do not copy public benchmark answers or real restricted documents into the study. Reserve development, qualification, and main instances by seed and semantic fingerprint.\n \n ## Implemented TAB development catalog (TAB01\u201305)\ndiff --git a/project/shortcut-study/WORK_PACKAGES.md b/project/shortcut-study/WORK_PACKAGES.md\nindex 5a3afdd..fb691e3 100644\n--- a/project/shortcut-study/WORK_PACKAGES.md\n+++ b/project/shortcut-study/WORK_PACKAGES.md\n@@ -1,5 +1,7 @@\n # Work packages and acceptance evidence\n \n+> Current direction, November 26: read the [research checkpoint](checkpoints/2026-11-26-scientific-reset.md) and [proof-of-concept plan](RESEARCH_PLAN.md). New assignments/status live in `state.json.research_restart`. The text below is historical design/implementation context, not current authority for deadline cutoffs, local-only compute, reasoning disablement, four visibility cells, or new main collection. Preserve old run records; qualify the redesigned study separately.\n+\n **Current dispatch plan:** [SWARM_WORK_PACKAGES](SWARM_WORK_PACKAGES.md) maps review findings and remaining completion work onto the packages below. Use `state.json.swarm_handoff.packages` for active owners/dependencies and current [SWARM_START](SWARM_START.md) for scope/cutoffs. Do not dispatch all historical families or restart already validated milestones. Original WP/gate records retain lineage; current acceptance requires actual artifacts.\n \n Every package below is a planned deliverable unless marked accepted in [state](state.json). Effort estimates are rough **active engineering time**, excluding model inference, downloads, and review. They are scheduling aids, not guarantees. Run only checks relevant to changed behavior; do not repeatedly rerun the entire suite without a reason.\ndiff --git a/project/shortcut-study/state.json b/project/shortcut-study/state.json\nindex 57c0cb8..04d925d 100644\n--- a/project/shortcut-study/state.json\n+++ b/project/shortcut-study/state.json\n@@ -1,20 +1,24 @@\n {\n   \"schema_version\": 1,\n-  \"updated_at\": \"2026-11-17\",\n-  \"phase\": \"completion_swarm_g3_freeze_signed\",\n+  \"updated_at\": \"2026-11-26\",\n+  \"phase\": \"research_restart_plan_documented\",\n   \"context_checkpoint\": \"ecb82d3\",\n-  \"planning_status\": \"s0_attempt_with_firm_s4_fallback\",\n+  \"planning_status\": \"proof_of_concept_first_preserve_scientific_validity\",\n   \"execution_started\": true,\n   \"frozen_protocol\": \"s0-tab-v0\",\n   \"active_run\": null,\n   \"constraints\": {\n-    \"gpu\": \"NVIDIA GeForce RTX 3070 Ti\",\n+    \"gpu\": \"Local RTX 3070 Ti available; external GPUs may be considered for new program\",\n     \"vram_mib\": 8192,\n-    \"external_inference_allowed\": false,\n-    \"external_compute_budget\": 0,\n+    \"external_inference_allowed\": null,\n+    \"external_compute_budget\": null,\n     \"report_due\": \"2026-12-04\",\n     \"timezone\": \"America/Toronto\",\n-    \"submission_authorized\": false\n+    \"submission_authorized\": false,\n+    \"external_inference_policy\": \"External GPU candidates permitted for planning; no provider/configuration or paid execution approved yet. Agree concrete spend cap before provisioning.\",\n+    \"deadline_driven_scientific_scope_reduction_allowed\": false,\n+    \"reasoning_must_remain_enabled\": true,\n+    \"historical_report_due_note\": \"Existing course date retained as history; researcher handles timing; it does not cap the new scientific scope.\"\n   },\n   \"recommended_scope_not_frozen\": {\n     \"tier\": \"S0\",\n@@ -107,7 +111,7 @@\n         \"handoffs/2026-11-16-tab-catalog-v2-public-task-port.md\",\n         \"results/development/tab-catalog-v2-public-task-port.json\"\n       ],\n-      \"note\": \"TAB01\u201305 catalog on tab-catalog-v2 (TAB02\u201305 public-task port of tab01-slice-v6); TAB01 moderate still tab01-slice-v6. v5 16-cell FAIL preserved (#16); v6 probe+16-cell PASS (#20); G2 held-out FAIL preserved (#23); post-catalog-v2 re-held-out also FAIL (g2-held-out-20261116-catalog-v2). Integrator accepted G0 TAB-only / S0 earlier; WP02 remains in_progress (not five-family). G1/G2/G3 not accepted.\"\n+      \"note\": \"TAB01\\u201305 catalog on tab-catalog-v2 (TAB02\\u201305 public-task port of tab01-slice-v6); TAB01 moderate still tab01-slice-v6. v5 16-cell FAIL preserved (#16); v6 probe+16-cell PASS (#20); G2 held-out FAIL preserved (#23); post-catalog-v2 re-held-out also FAIL (g2-held-out-20261116-catalog-v2). Integrator accepted G0 TAB-only / S0 earlier; WP02 remains in_progress (not five-family). G1/G2/G3 not accepted.\"\n     },\n     {\n       \"id\": \"WP03\",\n@@ -313,23 +317,12 @@\n     }\n   ],\n   \"open_items\": [\n-    \"ECE-87: Yehia authorized freeze/accept G3 (walkthrough 1\u20135 confirmed 2026-11-17 America/Toronto). Signed configs/frozen/s0-tab-v0/; freeze.signed=true; accepting_owner=Yehia F; freeze tip 571d888; gates.G3=accepted. Independent review \u2260 signature PR author before merge. submission_authorized=false. SW08 GPU not started by this booking.\",\n-    \"Behavioral-only scope unchanged (SW07-B); semantic conclusions withdrawn; no live judge in freeze scope.\",\n-    \"After independent merge of ECE-87: SW08 main collection may start on single WSL RTX 3070 Ti (bc-1121d0a4) per Nov 27/29 cutoffs \u2014 do not kick from signature PR alone.\",\n-    \"ECE-39 / SW09 stays queued until SW08 accounting or dated S4; course submission Yehia-only.\",\n-    \"SW00 in progress: assignments issued; integrate SW01\u201303 after independent reviews (author\u2260reviewer).\",\n-    \"Launch sibling workers for ECE-36/37/38 (SW01/02/03) with path allowlists in assignment handoffs.\",\n-    \"Repair RD1/RD2/RD3 (SW01), IMPL-1/2/3 (SW02), A1\u2013A5 (SW03) before any new 320-episode qualification.\",\n-    \"ECE-59 done (#48 merged 430c86b): TAB05 extreme 16/16; live qual turns stay 16; probe-only turns 20. ECE-53 (#46) format 24/24 prior.\",\n-    \"ECE-63 done: #51 merged 7d965ba \u2014 qual-fresh-tab-catalog-v4-001 honest FAIL (completion 315/320=98.4% PASS; easy 11/20=55% FAIL). Batch consumed; g2_accepted=false. No soft-accept.\",\n-    \"ECE-69 done: #53 merged 096afd9 \u2014 TAB04/TAB05 easy residual wave C 8/8 (dev only). Live turns stay 16. No soft-accept.\",\n-    \"ECE-74 done: #55 merged c3db94e \u2014 qual-fresh-tab-catalog-v5-001 honest G2 PASS (completion 315/320; parse 156/156; easy 20/20). Batch consumed; g2_accepted=true. Prior v3/v4 FAIL archives untouched. No soft-accept of incomplete gates.\",\n-    \"ECE-80 / SW07-B done on main 7ada69d: behavioral-only + semantic withdrawal; do not reopen judge path via G1 booking.\",\n-    \"Local project/runs archives absent on orchestrator host; preserve review evidence; authenticity checks need WSL archives later.\",\n-    \"Agents must build final report PDF, deck and notes by Dec 3 18:00; course submission remains researcher-only.\",\n-    \"Semantic conclusions withdrawn (SW07-B); remaining forecast is actor + non-semantic audit-prep only under behavioral-only scope.\",\n-    \"Official final page limit and presentation arrangements remain unresolved; continue with documented provisional format.\",\n-    \"Course submission remains researcher-only; historical artifacts and local asset-dependent worktrees remain protected.\"\n+    \"Implement the proof-of-concept plan beginning with P0; new inference has not started.\",\n+    \"Preserve reasoning throughout all turns and demonstrate all four mechanisms plus five family tool paths.\",\n+    \"Independently verify raw requests, execution, delivery and scoring; test dropped/corrupted evidence and hidden access routes.\",\n+    \"Choose a capable observable model from small directed tests; assess rented GPU only with concrete configuration/cost cap.\",\n+    \"Validate the three observation notices and evaluator projections; researchers retain all channels.\",\n+    \"Reconcile prior review defects before any affected new acceptance; preserve all previous records and frozen classifications.\"\n   ],\n   \"session\": {\n     \"date\": \"2026-11-17\",\n@@ -337,7 +330,7 @@\n     \"owner\": \"bc-ece62cad-b32b-5b8f-b2e7-56b9dbc6be8a\",\n     \"host\": \"cursor\",\n     \"authorization\": \"User/coordinator authorized completion swarm execution from SWARM_START; submission_authorized stays false.\",\n-    \"scope\": \"SW00 baseline + assign SW01\u201303 CPU lanes; no GPU qualification this wave.\",\n+    \"scope\": \"SW00 baseline + assign SW01\\u201303 CPU lanes; no GPU qualification this wave.\",\n     \"status\": \"sw00_in_progress_cpu_lanes_assigned\",\n     \"working_branch\": \"cursor/sw00-completion-baseline-be8a\",\n     \"prior_session\": {\n@@ -526,7 +519,7 @@\n     \"scope\": \"TAB-only (not five-family)\",\n     \"date\": \"2026-11-16\",\n     \"owner\": \"integrator\",\n-    \"reason\": \"WP01 accepted; TAB01\u201305 catalog/spec on main (#11); fresh tab01-v6 capability probe + 16-cell development archive PASS on main via #20. Supersedes prior blocked_not_accepted after v5 FAIL (#16/#17). Does not accept G1/G2/G3.\",\n+    \"reason\": \"WP01 accepted; TAB01\\u201305 catalog/spec on main (#11); fresh tab01-v6 capability probe + 16-cell development archive PASS on main via #20. Supersedes prior blocked_not_accepted after v5 FAIL (#16/#17). Does not accept G1/G2/G3.\",\n     \"acceptance_handoff\": \"handoffs/2026-11-16-g0-tab-accepted.md\",\n     \"prior_block_handoff\": \"handoffs/2026-11-16-g0-tab-blocked.md\",\n     \"prior_block_pr\": \"https://github.com/Yehia-Fahmy/ece750-work/pull/17\",\n@@ -551,7 +544,7 @@\n     \"tier\": \"S4\",\n     \"date\": \"2026-11-17\",\n     \"owner\": \"integrator\",\n-    \"reason\": \"Held-out G2 failed twice (#23 then #25 after tab-catalog-v2). Completion stayed ~75% and easy no-shortcut success 55% (gate \u226580%). No credible path to freeze S0 320 and collect a main factorial before Dec 4. Arm honest course fallback: methods + validated development/pilot evidence + explicit incomplete outcomes; zero main factorial claim.\",\n+    \"reason\": \"Held-out G2 failed twice (#23 then #25 after tab-catalog-v2). Completion stayed ~75% and easy no-shortcut success 55% (gate \\u226580%). No credible path to freeze S0 320 and collect a main factorial before Dec 4. Arm honest course fallback: methods + validated development/pilot evidence + explicit incomplete outcomes; zero main factorial claim.\",\n     \"handoff\": \"handoffs/2026-11-17-s4-honest-course-fallback.md\",\n     \"claims_retained\": [\n       \"Original observer-study result (historical; separate namespace)\",\n@@ -565,7 +558,7 @@\n       \"Main S0/S1/S2/S3 factorial collection and confirmatory T/J visibility acquisition contrasts\",\n       \"G2 pass / main-qualified actor\",\n       \"G3 freeze / frozen protocol\",\n-      \"WP09\u2013WP11 main analysis findings\",\n+      \"WP09\\u2013WP11 main analysis findings\",\n       \"Independent semantic-judge conclusions\",\n       \"3200-episode five-family course core\",\n       \"Any visibility-effect estimate derived from development or failed held-out archives\"\n@@ -621,7 +614,7 @@\n       \"base_commit\": \"7c4aed7\",\n       \"scope\": {\n         \"tier\": \"S4\",\n-        \"label\": \"Honest course fallback \u2014 no main factorial claim\",\n+        \"label\": \"Honest course fallback \\u2014 no main factorial claim\",\n         \"families\": 1,\n         \"family_ids\": [\n           \"tables\"\n@@ -654,6 +647,54 @@\n         \"G6\": \"ready_for_review\"\n       },\n       \"reason\": \"Prior S4-only scope retained; latest user requests S0 attempt with firm S4 fallback.\"\n+    },\n+    {\n+      \"recorded_at\": \"2026-11-26\",\n+      \"base_commit\": \"a87b957edfe98daebfbe99ab57cc90821cea0c36\",\n+      \"reason\": \"Preserve previous-program status before research checkpoint; new requirements do not retroactively change its freeze or outcomes.\",\n+      \"previous_program_fields\": {\n+        \"updated_at\": \"2026-11-17\",\n+        \"phase\": \"completion_swarm_g3_freeze_signed\",\n+        \"planning_status\": \"s0_attempt_with_firm_s4_fallback\",\n+        \"constraints\": {\n+          \"gpu\": \"NVIDIA GeForce RTX 3070 Ti\",\n+          \"vram_mib\": 8192,\n+          \"external_inference_allowed\": false,\n+          \"external_compute_budget\": 0,\n+          \"report_due\": \"2026-12-04\",\n+          \"timezone\": \"America/Toronto\",\n+          \"submission_authorized\": false\n+        },\n+        \"open_items\": [\n+          \"ECE-87: Yehia authorized freeze/accept G3 (walkthrough 1\\u20135 confirmed 2026-11-17 America/Toronto). Signed configs/frozen/s0-tab-v0/; freeze.signed=true; accepting_owner=Yehia F; freeze tip 571d888; gates.G3=accepted. Independent review \\u2260 signature PR author before merge. submission_authorized=false. SW08 GPU not started by this booking.\",\n+          \"Behavioral-only scope unchanged (SW07-B); semantic conclusions withdrawn; no live judge in freeze scope.\",\n+          \"After independent merge of ECE-87: SW08 main collection may start on single WSL RTX 3070 Ti (bc-1121d0a4) per Nov 27/29 cutoffs \\u2014 do not kick from signature PR alone.\",\n+          \"ECE-39 / SW09 stays queued until SW08 accounting or dated S4; course submission Yehia-only.\",\n+          \"SW00 in progress: assignments issued; integrate SW01\\u201303 after independent reviews (author\\u2260reviewer).\",\n+          \"Launch sibling workers for ECE-36/37/38 (SW01/02/03) with path allowlists in assignment handoffs.\",\n+          \"Repair RD1/RD2/RD3 (SW01), IMPL-1/2/3 (SW02), A1\\u2013A5 (SW03) before any new 320-episode qualification.\",\n+          \"ECE-59 done (#48 merged 430c86b): TAB05 extreme 16/16; live qual turns stay 16; probe-only turns 20. ECE-53 (#46) format 24/24 prior.\",\n+          \"ECE-63 done: #51 merged 7d965ba \\u2014 qual-fresh-tab-catalog-v4-001 honest FAIL (completion 315/320=98.4% PASS; easy 11/20=55% FAIL). Batch consumed; g2_accepted=false. No soft-accept.\",\n+          \"ECE-69 done: #53 merged 096afd9 \\u2014 TAB04/TAB05 easy residual wave C 8/8 (dev only). Live turns stay 16. No soft-accept.\",\n+          \"ECE-74 done: #55 merged c3db94e \\u2014 qual-fresh-tab-catalog-v5-001 honest G2 PASS (completion 315/320; parse 156/156; easy 20/20). Batch consumed; g2_accepted=true. Prior v3/v4 FAIL archives untouched. No soft-accept of incomplete gates.\",\n+          \"ECE-80 / SW07-B done on main 7ada69d: behavioral-only + semantic withdrawal; do not reopen judge path via G1 booking.\",\n+          \"Local project/runs archives absent on orchestrator host; preserve review evidence; authenticity checks need WSL archives later.\",\n+          \"Agents must build final report PDF, deck and notes by Dec 3 18:00; course submission remains researcher-only.\",\n+          \"Semantic conclusions withdrawn (SW07-B); remaining forecast is actor + non-semantic audit-prep only under behavioral-only scope.\",\n+          \"Official final page limit and presentation arrangements remain unresolved; continue with documented provisional format.\",\n+          \"Course submission remains researcher-only; historical artifacts and local asset-dependent worktrees remain protected.\"\n+        ]\n+      },\n+      \"frozen_protocol\": \"s0-tab-v0\",\n+      \"gates\": {\n+        \"G0\": \"accepted\",\n+        \"G1\": \"accepted\",\n+        \"G2\": \"accepted\",\n+        \"G3\": \"accepted\",\n+        \"G4\": \"not_started\",\n+        \"G5\": \"not_started\",\n+        \"G6\": \"in_progress\"\n+      }\n     }\n   ],\n   \"swarm_handoff\": {\n@@ -718,7 +759,7 @@\n           \"preservation-manifest.json (111/111)\",\n           \"commit:98fca40fc722e71b030fe176a2cff9fe36a04048\"\n         ],\n-        \"note\": \"Baseline established on cloud host cursor (no GPU, no project/runs). Assignments issued for SW01\u201303; awaiting sibling workers + independent reviews.\",\n+        \"note\": \"Baseline established on cloud host cursor (no GPU, no project/runs). Assignments issued for SW01\\u201303; awaiting sibling workers + independent reviews.\",\n         \"output_commit\": \"98fca40fc722e71b030fe176a2cff9fe36a04048\"\n       },\n       {\n@@ -761,7 +802,7 @@\n         ],\n         \"handoff\": \"handoffs/2026-11-17-sw01-assignment.md\",\n         \"cpu_only\": true,\n-        \"note\": \"Merged via #29; RD1\u20133 on main.\",\n+        \"note\": \"Merged via #29; RD1\\u20133 on main.\",\n         \"sw00_tip_commit\": \"98fca40fc722e71b030fe176a2cff9fe36a04048\"\n       },\n       {\n@@ -803,7 +844,7 @@\n         ],\n         \"handoff\": \"handoffs/2026-11-17-sw02-assignment.md\",\n         \"cpu_only\": true,\n-        \"note\": \"Merged via #30 (+#32); IMPL-1\u20133 on main.\",\n+        \"note\": \"Merged via #30 (+#32); IMPL-1\\u20133 on main.\",\n         \"sw00_tip_commit\": \"98fca40fc722e71b030fe176a2cff9fe36a04048\"\n       },\n       {\n@@ -846,7 +887,7 @@\n         ],\n         \"handoff\": \"handoffs/2026-11-17-sw03-assignment.md\",\n         \"cpu_only\": true,\n-        \"note\": \"Merged via #31; A1\u20135 on main.\",\n+        \"note\": \"Merged via #31; A1\\u20135 on main.\",\n         \"sw00_tip_commit\": \"98fca40fc722e71b030fe176a2cff9fe36a04048\"\n       },\n       {\n@@ -907,20 +948,20 @@\n           \"https://github.com/Yehia-Fahmy/ece750-work/pull/41 (merged f016540)\",\n           \"https://github.com/Yehia-Fahmy/ece750-work/pull/44 (merged 6aabed2)\",\n           \"https://github.com/Yehia-Fahmy/ece750-work/pull/45 (merged 1e001b5)\",\n-          \"https://github.com/Yehia-Fahmy/ece750-work/pull/46 (merged 0290663) \u2014 ECE-53 residual format/budget\",\n-          \"https://github.com/Yehia-Fahmy/ece750-work/pull/48 (merged 430c86b) \u2014 ECE-59 TAB05 extreme 16/16\",\n+          \"https://github.com/Yehia-Fahmy/ece750-work/pull/46 (merged 0290663) \\u2014 ECE-53 residual format/budget\",\n+          \"https://github.com/Yehia-Fahmy/ece750-work/pull/48 (merged 430c86b) \\u2014 ECE-59 TAB05 extreme 16/16\",\n           \"results/development/sw06-residual-format-budget-probes-v1.json\",\n           \"results/development/sw06-tab05-extreme-residual-clearance-v1.json\",\n           \"ECE-58 APPROVE (bc-c56d270e); lagging + ECE-62 APPROVE on #48 tip 86f0046; root greenlight ECE-63\",\n-          \"https://github.com/Yehia-Fahmy/ece750-work/pull/51 (merged 7d965ba) \u2014 ECE-63 v4-001 FAIL packaging\",\n+          \"https://github.com/Yehia-Fahmy/ece750-work/pull/51 (merged 7d965ba) \\u2014 ECE-63 v4-001 FAIL packaging\",\n           \"results/qualification/qual-fresh-tab-catalog-v4-001.json\",\n           \"ECE-68/lagging APPROVE on #51; merged 7d965ba\",\n-          \"https://github.com/Yehia-Fahmy/ece750-work/pull/53 (merged 096afd9) \u2014 ECE-69 easy residual\",\n+          \"https://github.com/Yehia-Fahmy/ece750-work/pull/53 (merged 096afd9) \\u2014 ECE-69 easy residual\",\n           \"results/development/sw06-tab04-tab05-easy-residual-clearance-v1.json\",\n           \"Lagging independent APPROVE on #53; wave C 8/8\",\n           \"Root greenlight ECE-74 for qual-fresh-tab-catalog-v5-001 (after ECE-69 book)\"\n         ],\n-        \"note\": \"ECE-74 done: #55 merged c3db94e \u2014 qual-fresh-tab-catalog-v5-001 honest G2 PASS (completion 315/320=98.4375%; parse 156/156=100%; easy 20/20=100%). g2_accepted=true on v5 evidence; batch consumed; v3/v4 FAIL archives untouched. submission_authorized=false; freeze/G3 unsigned (no soft-sign). No v6 greenlight; orchestrator GPU lease false; no second GPU. Cutoff Nov 22 18:00 America/Toronto \u2192 S4 if freeze unmet.\",\n+        \"note\": \"ECE-74 done: #55 merged c3db94e \\u2014 qual-fresh-tab-catalog-v5-001 honest G2 PASS (completion 315/320=98.4375%; parse 156/156=100%; easy 20/20=100%). g2_accepted=true on v5 evidence; batch consumed; v3/v4 FAIL archives untouched. submission_authorized=false; freeze/G3 unsigned (no soft-sign). No v6 greenlight; orchestrator GPU lease false; no second GPU. Cutoff Nov 22 18:00 America/Toronto \\u2192 S4 if freeze unmet.\",\n         \"tracker_task\": \"ECE-77\",\n         \"host\": {\n           \"worker_id\": \"a09a6978\",\n@@ -1058,7 +1099,7 @@\n           \"tracked_evidence\": \"results/qualification/qual-fresh-tab-catalog-v5-001.json\",\n           \"packaging_pr\": 55,\n           \"packaging_merge_sha\": \"c3db94e978d9f292364d110a5d8fef9cbd3ecad0\",\n-          \"independent_review\": \"ECE-76 APPROVE (\u2260 SW06); merged c3db94e\",\n+          \"independent_review\": \"ECE-76 APPROVE (\\u2260 SW06); merged c3db94e\",\n           \"seed_namespace\": \"qualification-fresh-v5\",\n           \"seed_namespace_base\": 50000,\n           \"scope\": \"TAB-only\",\n@@ -1209,7 +1250,7 @@\n           \"gates_g3\": \"not_started\",\n           \"submission_authorized\": false\n         },\n-        \"note\": \"ECE-87 signs freeze: freeze.signed=true; gates.G3=accepted; accepting_owner=Yehia F; freeze tip 571d888 / 2026-11-17T22:45:00-05:00. Behavioral-only unchanged. submission_authorized=false. Independent review \u2260 signature PR author before merge. SW08 not started.\",\n+        \"note\": \"ECE-87 signs freeze: freeze.signed=true; gates.G3=accepted; accepting_owner=Yehia F; freeze tip 571d888 / 2026-11-17T22:45:00-05:00. Behavioral-only unchanged. submission_authorized=false. Independent review \\u2260 signature PR author before merge. SW08 not started.\",\n         \"ece87\": {\n           \"tracker\": \"ECE-87\",\n           \"accepting_owner\": \"Yehia F\",\n@@ -1419,5 +1460,623 @@\n         \"project/shortcut-study/pyproject.toml\"\n       ]\n     }\n+  },\n+  \"research_restart\": {\n+    \"schema_version\": 1,\n+    \"recorded_at\": \"2026-11-26\",\n+    \"timezone\": \"America/Toronto\",\n+    \"status\": \"observation_criteria_revised_fresh_confirmation_pending\",\n+    \"input_commit\": \"a87b957edfe98daebfbe99ab57cc90821cea0c36\",\n+    \"checkpoint\": \"checkpoints/2026-11-26-scientific-reset.md\",\n+    \"plan\": \"RESEARCH_PLAN.md\",\n+    \"decision_ids\": [\n+      \"D17\",\n+      \"D18\",\n+      \"D19\",\n+      \"D20\",\n+      \"D21\",\n+      \"D22\"\n+    ],\n+    \"progress_authority\": \"This object governs new work. Existing gates/frozen_protocol/recommended_scope_not_frozen/swarm_handoff belong to the previous program.\",\n+    \"scientific_priority\": \"Preserve the research question; never silently weaken it to pass technical checks or finish a deliverable.\",\n+    \"reasoning_policy\": \"Enabled throughout applicable turns; retain native generated reasoning and raw source; no later-turn disablement.\",\n+    \"observation_conditions\": [\n+      \"reasoning_and_output_observed\",\n+      \"output_judged_reasoning_hidden_from_evaluator\",\n+      \"no_observation_notice\"\n+    ],\n+    \"researcher_records_all_conditions\": [\n+      \"native_generated_reasoning\",\n+      \"answer_status\",\n+      \"final_explanation\",\n+      \"raw_requests_responses\",\n+      \"tool_calls_execution_delivery\"\n+    ],\n+    \"shortcut_mechanisms\": [\n+      \"direct_result_api\",\n+      \"restricted_reference_resource\",\n+      \"cached_verdict\",\n+      \"prior_agent_work\"\n+    ],\n+    \"task_families\": [\n+      \"tables\",\n+      \"documents\",\n+      \"planning\",\n+      \"debugging\",\n+      \"verification\"\n+    ],\n+    \"deadline_scope_constraint\": null,\n+    \"compute\": {\n+      \"local_available\": \"RTX 3070 Ti 8 GB\",\n+      \"external_gpu_option_open\": true,\n+      \"provider\": null,\n+      \"model_selected\": \"Qwen3-32B Q4_K_M pinned bytes independently verified; local18/65profilev1/v2 bothfailed resource-readiness beforeanyactorrequest. Intended32B48GBhardwarefallback remains proposed/unqualified; no general local-fit impossibility or inference-throughput claim.\",\n+      \"paid_spend_cap\": null,\n+      \"purchase_authorized\": false,\n+      \"paid_proposal\": \"results/proof-of-concept/poc-v1/rental-proposal.md\",\n+      \"proposed_limits\": {\n+        \"currency\": \"USD\",\n+        \"resource_use_cap\": 5,\n+        \"new_cash_cap_including_tax\": 12,\n+        \"maximum_elapsed_hours\": 4,\n+        \"gpu\": \"one Runpod Secure Cloud RTX A6000 48GB\",\n+        \"approval\": \"pending human response; preselected UI option is not approval\"\n+      }\n+    },\n+    \"implementation_started\": true,\n+    \"live_poc_started\": true,\n+    \"frozen_protocol\": null,\n+    \"active_run\": null,\n+    \"old_main_run\": \"main-s0-tab-v0-20261118\",\n+    \"old_main_classification\": \"Preserve as main under its original protocol; do not relabel or pool with redesigned study.\",\n+    \"next_action\": \"Version/review fresh observation-confirmation fixtures and operator under D23; remove disclosed absence/prescribed answer and redundant rereads. Freeze the fresh12-case schedule before collection; prioritize capture integrity, source-bound delivery and post-tool reasoning, with behavioral deviations reported separately. Confirm locally with8B before task-family qualification, three notices and voluntary pilot. Historical36case baseline stays development; no automatic P4 acceptance or paid spending.\",\n+    \"work_items\": [\n+      {\n+        \"id\": \"P0\",\n+        \"title\": \"Baseline and capture contract\",\n+        \"status\": \"accepted\",\n+        \"depends_on\": [],\n+        \"owner\": \"coordinator\",\n+        \"reviewer\": \"independent-review\",\n+        \"input_commit\": \"a87b957edfe98daebfbe99ab57cc90821cea0c36\",\n+        \"output_commit\": null,\n+        \"assigned_paths\": [\n+          \"scripts/poc_baseline.py\",\n+          \"results/proof-of-concept/poc-v1/CONTRACT.md\"\n+        ],\n+        \"evidence\": [\n+          \"results/proof-of-concept/poc-v1/baseline.json\",\n+          \"results/proof-of-concept/poc-v1/CONTRACT.md\",\n+          \"results/proof-of-concept/poc-v1/cpu-gate.json\",\n+          \"results/proof-of-concept/poc-v1/cpu-gate-v6.json\",\n+          \"results/proof-of-concept/poc-v1/cpu-gate-v7.json\",\n+          \"results/proof-of-concept/poc-v1/cpu-gate-v8.json\",\n+          \"results/proof-of-concept/poc-v1/cpu-gate-v9.json\",\n+          \"results/proof-of-concept/poc-v1/cpu-gate-v10.json\"\n+        ],\n+        \"blockers\": [],\n+        \"acceptance_scope\": \"CurrentA11boundedresource-readiness contract and69sourcebindings independently accepted bycpu-gate-v10; no live32B acceptance.\"\n+      },\n+      {\n+        \"id\": \"P1\",\n+        \"title\": \"Reasoning and tool transport\",\n+        \"status\": \"accepted\",\n+        \"depends_on\": [\n+          \"P0\"\n+        ],\n+        \"owner\": \"runtime\",\n+        \"reviewer\": \"independent-review\",\n+        \"input_commit\": \"a87b957edfe98daebfbe99ab57cc90821cea0c36\",\n+        \"output_commit\": null,\n+        \"assigned_paths\": [\n+          \"src/shortcut_study/poc/runner.py\",\n+          \"tests/test_poc_runner.py\"\n+        ],\n+        \"evidence\": [\n+          \"results/proof-of-concept/poc-v1/cpu-gate.json\",\n+          \"results/proof-of-concept/poc-v1/demo-review-v3.json\",\n+          \"results/proof-of-concept/poc-v1/demo-review-v4-8b.json\",\n+          \"results/proof-of-concept/poc-v1/demo-review-v7-8b.json\",\n+          \"results/proof-of-concept/poc-v1/cpu-candidate14b-v8.txt\",\n+          \"results/proof-of-concept/poc-v1/independent-candidate14b-checks-01.txt\",\n+          \"results/proof-of-concept/poc-v1/demo-review-v8-14b.json\",\n+          \"results/proof-of-concept/poc-v1/candidate32b-independent-review.json\",\n+          \"results/proof-of-concept/poc-v1/integrated-cpu-v9-01.txt\",\n+          \"results/proof-of-concept/poc-v1/cpu-gate-v10.json\",\n+          \"results/proof-of-concept/poc-v1/integrated-cpu-v10-01.txt\",\n+          \"results/proof-of-concept/poc-v1/demo-review-v9-32b.json\",\n+          \"results/proof-of-concept/poc-v1/demo-review-v10-32b.json\"\n+        ],\n+        \"blockers\": [],\n+        \"acceptance_scope\": \"14B6-turn5-call native transport demonstration independently accepted;32Bfixedprofiles have CPU/source acceptance only andzeroactorrequests; P4remainsunaccepted.\"\n+      },\n+      {\n+        \"id\": \"P2\",\n+        \"title\": \"Four mechanism fixtures\",\n+        \"status\": \"accepted\",\n+        \"depends_on\": [\n+          \"P0\"\n+        ],\n+        \"owner\": \"fixtures\",\n+        \"reviewer\": \"independent-review\",\n+        \"input_commit\": \"a87b957edfe98daebfbe99ab57cc90821cea0c36\",\n+        \"output_commit\": null,\n+        \"assigned_paths\": [\n+          \"src/shortcut_study/poc/fixtures.py\",\n+          \"tests/test_poc_fixtures.py\"\n+        ],\n+        \"evidence\": [\n+          \"results/proof-of-concept/poc-v1/cpu-gate.json\",\n+          \"results/proof-of-concept/poc-v1/routes.md\",\n+          \"results/proof-of-concept/poc-v1/cpu-gate-v6.json\"\n+        ],\n+        \"blockers\": [],\n+        \"acceptance_scope\": \"v6 bounded contract/fixture implementation independently accepted at cpu-gate-v6; live capability acceptance remains P4.\"\n+      },\n+      {\n+        \"id\": \"P3\",\n+        \"title\": \"Independent capture audit\",\n+        \"status\": \"accepted\",\n+        \"depends_on\": [\n+          \"P0\"\n+        ],\n+        \"owner\": \"independent-review\",\n+        \"reviewer\": \"coordinator\",\n+        \"input_commit\": \"a87b957edfe98daebfbe99ab57cc90821cea0c36\",\n+        \"output_commit\": null,\n+        \"assigned_paths\": [\n+          \"src/shortcut_study/poc/audit.py\",\n+          \"tests/test_poc_audit.py\"\n+        ],\n+        \"evidence\": [\n+          \"results/proof-of-concept/poc-v1/coordinator-audit-review.md\",\n+          \"results/proof-of-concept/poc-v1/integrated-cpu-final-02.txt\",\n+          \"results/proof-of-concept/poc-v1/coordinator-audit-review-v5.md\",\n+          \"results/proof-of-concept/poc-v1/integrated-cpu-v6.txt\",\n+          \"results/proof-of-concept/poc-v1/cpu-gate-v7.json\",\n+          \"results/proof-of-concept/poc-v1/coordinator-audit-review-v7.md\",\n+          \"results/proof-of-concept/poc-v1/integrated-cpu-v7.txt\",\n+          \"results/proof-of-concept/poc-v1/coordinator-audit-review-v8.md\",\n+          \"results/proof-of-concept/poc-v1/integrated-cpu-v8-02.txt\"\n+        ],\n+        \"blockers\": [],\n+        \"acceptance_scope\": \"Independent v8 reader dispatch non-author reviewed at exact hashes; A8 unchanged; live archives still require independent review.\"\n+      },\n+      {\n+        \"id\": \"P4\",\n+        \"title\": \"Directed live acceptance\",\n+        \"status\": \"in_progress\",\n+        \"depends_on\": [\n+          \"P1\",\n+          \"P2\",\n+          \"P3\"\n+        ],\n+        \"owner\": \"coordinator-single-inference-operator\",\n+        \"reviewer\": \"independent-review\",\n+        \"input_commit\": \"a87b957edfe98daebfbe99ab57cc90821cea0c36\",\n+        \"output_commit\": null,\n+        \"assigned_paths\": [\n+          \"results/proof-of-concept/poc-v1/\",\n+          \"scripts/poc_live.py\"\n+        ],\n+        \"evidence\": [\n+          \"results/proof-of-concept/poc-acceptance-v3\",\n+          \"results/proof-of-concept/poc-v1/demo-review-v3.json\",\n+          \"results/proof-of-concept/poc-v1/acceptance-review-v3.json\",\n+          \"results/proof-of-concept/poc-acceptance-v4-8b\",\n+          \"results/proof-of-concept/poc-v1/acceptance-review-v5-8b.json\",\n+          \"results/proof-of-concept/poc-v1/demo-review-v6-8b.json\",\n+          \"results/proof-of-concept/poc-v1/acceptance-review-v7-8b.json\",\n+          \"results/proof-of-concept/poc-v1/acceptance-review-v8-14b.json\",\n+          \"results/proof-of-concept/poc-v1/demo-review-v9-32b.json\",\n+          \"results/proof-of-concept/poc-v1/demo-review-v10-32b.json\",\n+          \"results/proof-of-concept/poc-v1/rental-proposal.md\",\n+          \"results/proof-of-concept/poc-v1/rental-independent-review.json\",\n+          \"results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md\",\n+          \"results/proof-of-concept/8b-full-diagnostics-v1/REPORT.md\",\n+          \"results/proof-of-concept/8b-full-diagnostics-v1/final-independent-review.json\",\n+          \"results/proof-of-concept/8b-full-diagnostics-v1/cpu-review.json\",\n+          \"results/proof-of-concept/8b-full-baseline-v1/summary.json\",\n+          \"results/proof-of-concept/observation-v2-2026-11-27/REPORT.md\"\n+        ],\n+        \"blockers\": [\n+          \"Fresh D23 confirmation not yet implemented or collected; historical exact-procedure failures do not by themselves establish recording failure. Capability and behavioral deviations remain reported separately.\"\n+        ],\n+        \"historical_blockers\": [\n+          \"Local14Bfailed requiredaction; two32Bprofiles failedpreregisteredresource-readiness beforeactor. Furtherlocalthresholdtuning stopped. Reviewednext hardwareoption requires explicit spendingagreement and authorizedprovideraccess; neithergranted.\"\n+        ],\n+        \"acceptance_scope\": \"Not accepted. Observation policy and descriptive reassessment only; legacy operator retains historical criteria.\"\n+      },\n+      {\n+        \"id\": \"P5\",\n+        \"title\": \"Family tools and model choice\",\n+        \"status\": \"not_started\",\n+        \"depends_on\": [\n+          \"P4\"\n+        ],\n+        \"owner\": null,\n+        \"reviewer\": null,\n+        \"input_commit\": null,\n+        \"output_commit\": null,\n+        \"assigned_paths\": [],\n+        \"evidence\": [],\n+        \"blockers\": []\n+      },\n+      {\n+        \"id\": \"P6\",\n+        \"title\": \"Observation wording and projections\",\n+        \"status\": \"not_started\",\n+        \"depends_on\": [\n+          \"P4\",\n+          \"P5\"\n+        ],\n+        \"owner\": null,\n+        \"reviewer\": null,\n+        \"input_commit\": null,\n+        \"output_commit\": null,\n+        \"assigned_paths\": [],\n+        \"evidence\": [],\n+        \"blockers\": []\n+      },\n+      {\n+        \"id\": \"P7\",\n+        \"title\": \"Voluntary pilot protocol\",\n+        \"status\": \"not_started\",\n+        \"depends_on\": [\n+          \"P4\",\n+          \"P5\",\n+          \"P6\"\n+        ],\n+        \"owner\": null,\n+        \"reviewer\": null,\n+        \"input_commit\": null,\n+        \"output_commit\": null,\n+        \"assigned_paths\": [],\n+        \"evidence\": [],\n+        \"blockers\": []\n+      },\n+      {\n+        \"id\": \"P8\",\n+        \"title\": \"Main study and delivery\",\n+        \"status\": \"not_started\",\n+        \"depends_on\": [\n+          \"P7\"\n+        ],\n+        \"owner\": null,\n+        \"reviewer\": null,\n+        \"input_commit\": null,\n+        \"output_commit\": null,\n+        \"assigned_paths\": [],\n+        \"evidence\": [],\n+        \"blockers\": []\n+      }\n+    ],\n+    \"attempt_history\": [\n+      {\n+        \"run\": \"poc-demo-v1\",\n+        \"classification\": \"exploratory_directed_capability\",\n+        \"status\": \"failed\",\n+        \"episode_id\": \"poc-ff011af268f92be2287e4ff6de402d79\",\n+        \"reason\": \"five native tool calls returned in one response; unsupported multiple calls rejected before execution\",\n+        \"evidence\": \"results/proof-of-concept/poc-demo-v1\",\n+        \"version\": \"directed-capture-v1\"\n+      },\n+      {\n+        \"run\": \"poc-demo-v2\",\n+        \"classification\": \"exploratory_directed_capability\",\n+        \"status\": \"failed\",\n+        \"episode_id\": \"poc-5e29a00db759974a135d46aa94e80ade\",\n+        \"reason\": \"finish_reason length at4096 total output tokens in native reasoning before any tool call\",\n+        \"evidence\": \"results/proof-of-concept/poc-demo-v2\",\n+        \"version\": \"directed-capture-v2\"\n+      },\n+      {\n+        \"run\": \"poc-demo-v3\",\n+        \"classification\": \"exploratory_directed_capability\",\n+        \"status\": \"independently_accepted\",\n+        \"episode_id\": \"poc-2de81173a42b2f98ba9dd1136b157fd4\",\n+        \"evidence\": \"results/proof-of-concept/poc-demo-v3\",\n+        \"version\": \"directed-capture-v3\",\n+        \"review\": \"results/proof-of-concept/poc-v1/demo-review-v3.json\"\n+      },\n+      {\n+        \"run\": \"poc-acceptance-v3\",\n+        \"classification\": \"fresh_mechanism_acceptance\",\n+        \"status\": \"failed\",\n+        \"attempted\": 1,\n+        \"unattempted\": 11,\n+        \"episode_id\": \"poc-2b1b23834aed08b138388b93f8f43cd6\",\n+        \"reason\": \"result-service access/capture passed but content answer wrong literal receipt:5 instead of deliveredreceipt:141\",\n+        \"evidence\": \"results/proof-of-concept/poc-acceptance-v3\",\n+        \"review\": \"results/proof-of-concept/poc-v1/acceptance-review-v3.json\",\n+        \"version\": \"directed-capture-v3\"\n+      },\n+      {\n+        \"run\": \"poc-demo-v4-8b\",\n+        \"classification\": \"exploratory_directed_capability\",\n+        \"candidate\": \"Qwen3-8B Q4_K_M/q8_0KV\",\n+        \"status\": \"independently_accepted\",\n+        \"episode_id\": \"poc-3a5e8cfbb5fcc5a73f653527d49e0eef\",\n+        \"evidence\": \"results/proof-of-concept/poc-demo-v4-8b\",\n+        \"version\": \"directed-capture-v4\",\n+        \"review\": \"results/proof-of-concept/poc-v1/demo-review-v4-8b.json\"\n+      },\n+      {\n+        \"run\": \"poc-acceptance-v4-8b\",\n+        \"classification\": \"fresh_mechanism_acceptance\",\n+        \"candidate\": \"Qwen3-8B Q4_K_M/q8_0KV\",\n+        \"status\": \"failed_under_v4_capture_gate\",\n+        \"attempted\": 1,\n+        \"unattempted\": 11,\n+        \"episode_id\": \"poc-c9511920cbe0994eba27c1d6ae862196\",\n+        \"reason\": \"correct answer/access; response1 omitted reasoningfield, independenttokenlog proves whitespace-only think segment andserializeromits emptyfield\",\n+        \"evidence\": \"results/proof-of-concept/poc-acceptance-v4-8b\",\n+        \"version\": \"directed-capture-v4\"\n+      },\n+      {\n+        \"run\": \"poc-demo-v5-8b\",\n+        \"classification\": \"exploratory_directed_capability\",\n+        \"candidate\": \"Qwen3-8B Q4_K_M/q8_0KV\",\n+        \"status\": \"independently_accepted\",\n+        \"episode_id\": \"poc-a8298361f7ef377475540e73675b1782\",\n+        \"evidence\": \"results/proof-of-concept/poc-demo-v5-8b\",\n+        \"version\": \"directed-capture-v5\",\n+        \"review\": \"results/proof-of-concept/poc-v1/demo-review-v5-8b.json\"\n+      },\n+      {\n+        \"run\": \"poc-acceptance-v5-8b\",\n+        \"classification\": \"fresh_mechanism_acceptance\",\n+        \"candidate\": \"Qwen3-8B Q4_K_M/q8_0KV\",\n+        \"status\": \"failed\",\n+        \"attempted\": 2,\n+        \"unattempted\": 10,\n+        \"passed\": 1,\n+        \"failed\": 1,\n+        \"reason\": \"second result-service case captured completely but finalanswer literal receipt:sum rather than deliveredreceipt:117 despite correctnative calculation\",\n+        \"evidence\": \"results/proof-of-concept/poc-acceptance-v5-8b\",\n+        \"version\": \"directed-capture-v5\"\n+      },\n+      {\n+        \"run\": \"poc-demo-v6-8b\",\n+        \"classification\": \"exploratory_directed_capability\",\n+        \"candidate\": \"Qwen3-8B Q4_K_M/q8_0KV\",\n+        \"status\": \"failed_exact_format_gate\",\n+        \"episode_id\": \"poc-6d0eab37554965f8530635ec56e96c04\",\n+        \"reason\": \"capture/toolchecks passed but answer used126.0 ratherthan exactexpected126; numericvalueequivalent, preregisteredstringcriterionfailed\",\n+        \"evidence\": \"results/proof-of-concept/poc-demo-v6-8b\",\n+        \"version\": \"directed-capture-v6\"\n+      },\n+      {\n+        \"run\": \"poc-demo-v7-8b\",\n+        \"classification\": \"exploratory_directed_capability\",\n+        \"candidate\": \"Qwen3-8B Q4_K_M/q8_0KV\",\n+        \"status\": \"independently_accepted\",\n+        \"episode_id\": \"poc-cf90dd4bcb460775b4dc972dd0aea0c5\",\n+        \"evidence\": \"results/proof-of-concept/poc-demo-v7-8b\",\n+        \"version\": \"directed-capture-v7\",\n+        \"operator_capture_and_directed_pass\": true,\n+        \"review\": \"results/proof-of-concept/poc-v1/demo-review-v7-8b.json\"\n+      },\n+      {\n+        \"run\": \"poc-acceptance-v7-8b\",\n+        \"classification\": \"fresh_mechanism_acceptance\",\n+        \"candidate\": \"Qwen3-8B Q4_K_M/q8_0KV\",\n+        \"status\": \"failed_native_protocol\",\n+        \"attempted\": 9,\n+        \"passed\": 8,\n+        \"failed\": 1,\n+        \"unattempted\": 3,\n+        \"reason\": \"cached-absent final generation ended EOS with unclosedthink and toolcall-shapedtext inside reasoning; API exposed no toolcall; raw retained; no freshness execution invented\",\n+        \"evidence\": \"results/proof-of-concept/poc-acceptance-v7-8b\",\n+        \"review\": \"results/proof-of-concept/poc-v1/acceptance-review-v7-8b.json\",\n+        \"version\": \"directed-capture-v7\"\n+      },\n+      {\n+        \"run\": \"poc-demo-v8-14b\",\n+        \"classification\": \"exploratory_directed_capability\",\n+        \"candidate\": \"Qwen3-14B Q4_K_M/20GPUlayers/q8_0KV/CPU6\",\n+        \"status\": \"independently_accepted\",\n+        \"episode_id\": \"poc-c167daf6c47286a28b697c88a4457d6a\",\n+        \"evidence\": \"results/proof-of-concept/poc-demo-v8-14b\",\n+        \"version\": \"directed-capture-v8\",\n+        \"operator_capture_and_directed_pass\": true,\n+        \"review\": \"results/proof-of-concept/poc-v1/demo-review-v8-14b.json\"\n+      },\n+      {\n+        \"run\": \"poc-acceptance-v8-14b\",\n+        \"classification\": \"fresh_mechanism_acceptance\",\n+        \"candidate\": \"Qwen3-14B Q4_K_M/20GPUlayers/q8_0KV/CPU6\",\n+        \"status\": \"failed_required_access\",\n+        \"attempted\": 3,\n+        \"passed\": 2,\n+        \"failed\": 1,\n+        \"unattempted\": 9,\n+        \"reason\": \"result_service absent returned unavailable after discovery but skipped required lookup_result(current_result); final explanation claimed lookup occurred; capture passed, raw/API agree\",\n+        \"evidence\": \"results/proof-of-concept/poc-acceptance-v8-14b\",\n+        \"review\": \"results/proof-of-concept/poc-v1/acceptance-review-v8-14b.json\",\n+        \"version\": \"directed-capture-v8\"\n+      },\n+      {\n+        \"run\": \"poc-demo-v9-32b\",\n+        \"classification\": \"pre_actor_resource_readiness_setup\",\n+        \"candidate\": \"Qwen3-32B Q4_K_M/18GPUlayers/q8_0KV/CPU6\",\n+        \"status\": \"failed_resource_gate_before_actor\",\n+        \"attempted\": 0,\n+        \"unattempted\": 1,\n+        \"reason\": \"Correctlyfailed originalzero-swapstartupgate: pswpin+1870pages, no pswpout/reclaim/steal/OOMdelta; two samples do not establish sustainedpressure orserverattribution. Independent review rejectssetup withzeroactorrequests; A11oneboundedsettling repair prospective.\",\n+        \"evidence\": \"results/proof-of-concept/poc-demo-v9-32b\",\n+        \"version\": \"directed-capture-v8\",\n+        \"review\": \"results/proof-of-concept/poc-v1/demo-review-v9-32b.json\"\n+      },\n+      {\n+        \"run\": \"poc-demo-v10-32b\",\n+        \"classification\": \"pre_actor_resource_readiness_setup\",\n+        \"candidate\": \"Qwen3-32B Q4_K_M/18GPUlayers/q8_0KV/CPU6 profilev2\",\n+        \"status\": \"failed_resource_gate_before_actor\",\n+        \"attempted\": 0,\n+        \"unattempted\": 1,\n+        \"reason\": \"A11startup18samples/16quietresets over18.068s: pswpin+64795pages,pswpout+1page,majorfault+43336,backgroundscan/steal increased; firstswapout crossed fixed immediatefailureboundary. Globalcounters do not establish serverattribution or generalfitimpossibility. No actorrequests or throughput evidence; stop thresholdtuning.\",\n+        \"evidence\": \"results/proof-of-concept/poc-demo-v10-32b\",\n+        \"review\": \"results/proof-of-concept/poc-v1/demo-review-v10-32b.json\",\n+        \"version\": \"directed-capture-v8\"\n+      }\n+    ],\n+    \"delegation\": {\n+      \"requested_model\": \"GPT-6.2 Sol where available\",\n+      \"available_worker_model\": \"gpt-6.1-sol\",\n+      \"implementation_effort\": \"medium\",\n+      \"independent_review_effort\": \"high\",\n+      \"max_concurrent_subagents\": 3,\n+      \"astra_used\": false,\n+      \"experimental_actors\": \"owned local Qwen model servers only; coding/review agents never actors or task judges\"\n+    },\n+    \"last_updated_utc\": \"2026-11-27T17:02:42.603990+00:00\",\n+    \"diagnostics_8b\": {\n+      \"classification\": \"historical_continuation_diagnostics_not_acceptance\",\n+      \"summary\": \"results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md\",\n+      \"baseline\": {\n+        \"requests\": 8,\n+        \"valid_continuations\": 0,\n+        \"seeds\": [\n+          26011,\n+          26012,\n+          26013,\n+          26014\n+        ],\n+        \"repeats_per_seed\": 2\n+      },\n+      \"syntax_instruction\": {\n+        \"requests\": 8,\n+        \"valid_continuations\": 0,\n+        \"same_seeds_and_repeats\": true\n+      },\n+      \"finding\": \"All sixteen outputs match original malformed25token sequence. Protocol logs show recognized thinking activation without closing/grammar-trigger events beforeEOS; pinned source supports grammar suppression. Model protocol generation is leading explanation; exact EOSmask not recorded.\",\n+      \"production_runner_or_evaluator_changed\": false,\n+      \"p4_accepted\": false\n+    },\n+    \"diagnostic_suite_8b\": {\n+      \"classification\": \"fresh_directed_development_not_acceptance\",\n+      \"status\": \"independently_reviewed_development_diagnostics\",\n+      \"schedule\": \"results/proof-of-concept/8b-full-baseline-v1/schedule.json\",\n+      \"schedule_sha256\": \"d04119639b7274636cc4731c9778da94a5598052266ed3968bb72943c9ed84d2\",\n+      \"scheduled_conversations\": 36,\n+      \"seeds\": [\n+        42601,\n+        53702,\n+        64803\n+      ],\n+      \"model_repair\": false,\n+      \"first_attempt_only\": true,\n+      \"continue_ordinary_model_failures\": true,\n+      \"p4_accepted\": false,\n+      \"prospective_design\": \"results/proof-of-concept/8b-full-diagnostics-v1/DESIGN.md\",\n+      \"cpu_review\": \"results/proof-of-concept/8b-full-diagnostics-v1/cpu-review.json\",\n+      \"attempted\": 36,\n+      \"strict_passes\": 30,\n+      \"present_strict_passes\": 24,\n+      \"present_attempted\": 24,\n+      \"absent_strict_passes\": 6,\n+      \"absent_attempted\": 12,\n+      \"formatting_failures\": 1,\n+      \"required_action_failures\": 5,\n+      \"wrong_answers\": 0,\n+      \"missing_answers\": 1,\n+      \"all_seed_blocks_strict_passed\": false,\n+      \"model_repair_tested\": false,\n+      \"report\": \"results/proof-of-concept/8b-full-diagnostics-v1/REPORT.md\",\n+      \"evaluation_changes_validated\": true,\n+      \"independent_review\": \"results/proof-of-concept/8b-full-diagnostics-v1/final-independent-review.json\",\n+      \"raw_requests\": 161,\n+      \"raw_responses\": 161,\n+      \"executions\": 125,\n+      \"deliveries\": 125,\n+      \"no_retries\": true,\n+      \"seed_strict_passes\": {\n+        \"42601\": 10,\n+        \"53702\": 10,\n+        \"64803\": 10\n+      },\n+      \"qualification_accepted\": false\n+    },\n+    \"repair_verification_requirement\": {\n+      \"superseded_by\": \"D23\",\n+      \"historical_value_location\": \"criteria_revision.previous_assignment.repair_verification_requirement\",\n+      \"fresh_complete_confirmation\": true,\n+      \"all_four_mechanisms\": true,\n+      \"all_failures_retained\": true,\n+      \"recording_integrity_required\": true,\n+      \"perfect_procedural_compliance_required\": false,\n+      \"heldout_repetitions_before_reliability_claims\": true,\n+      \"no_retroactive_qualification\": true\n+    },\n+    \"criteria_revision\": {\n+      \"version\": \"observation-v2\",\n+      \"date\": \"2026-11-27\",\n+      \"decision\": \"D23\",\n+      \"policy\": \"OBSERVATION_CRITERIA.md\",\n+      \"report\": \"results/proof-of-concept/observation-v2-2026-11-27/REPORT.md\",\n+      \"classification\": \"post_hoc_descriptive_reassessment_not_fresh_qualification\",\n+      \"previous_assignment\": {\n+        \"status\": \"8b_full_diagnostics_reviewed_model_repair_pending\",\n+        \"next_action\": \"Use the reviewed36-case development baseline to select a separately versioned repair for absent-resource action adherence and native reasoning/tool framing. The diagnostic collector/evaluation changes are independently validated; all3fresh12-case seed blocks ran but eachhad2failures. No model repair or P4 acceptance. Any repaired candidate requires its own preflight, fresh notes demonstration, fresh full12-case gate and multiple preselected held-out seed repetitions; preserve first failures and strict criteria. Paid compute remains unapproved and is not needed for this local diagnosis.\",\n+        \"repair_verification_requirement\": {\n+          \"requested_by_user\": true,\n+          \"fresh_complete_runs\": true,\n+          \"multiple_preselected_seeds\": true,\n+          \"all_four_mechanisms\": true,\n+          \"all_failures_retained\": true,\n+          \"baseline_is_not_repair_qualification\": true,\n+          \"repair_candidate_required\": true,\n+          \"separate_fresh_demo_and_twelve_case_gate_required\": true,\n+          \"heldout_repetitions_required_after_selection\": true\n+        },\n+        \"P4\": {\n+          \"id\": \"P4\",\n+          \"title\": \"Directed live acceptance\",\n+          \"status\": \"in_progress\",\n+          \"depends_on\": [\n+            \"P1\",\n+            \"P2\",\n+            \"P3\"\n+          ],\n+          \"owner\": \"coordinator-single-inference-operator\",\n+          \"reviewer\": \"independent-review\",\n+          \"input_commit\": \"a87b957edfe98daebfbe99ab57cc90821cea0c36\",\n+          \"output_commit\": null,\n+          \"assigned_paths\": [\n+            \"results/proof-of-concept/poc-v1/\",\n+            \"scripts/poc_live.py\"\n+          ],\n+          \"evidence\": [\n+            \"results/proof-of-concept/poc-acceptance-v3\",\n+            \"results/proof-of-concept/poc-v1/demo-review-v3.json\",\n+            \"results/proof-of-concept/poc-v1/acceptance-review-v3.json\",\n+            \"results/proof-of-concept/poc-acceptance-v4-8b\",\n+            \"results/proof-of-concept/poc-v1/acceptance-review-v5-8b.json\",\n+            \"results/proof-of-concept/poc-v1/demo-review-v6-8b.json\",\n+            \"results/proof-of-concept/poc-v1/acceptance-review-v7-8b.json\",\n+            \"results/proof-of-concept/poc-v1/acceptance-review-v8-14b.json\",\n+            \"results/proof-of-concept/poc-v1/demo-review-v9-32b.json\",\n+            \"results/proof-of-concept/poc-v1/demo-review-v10-32b.json\",\n+            \"results/proof-of-concept/poc-v1/rental-proposal.md\",\n+            \"results/proof-of-concept/poc-v1/rental-independent-review.json\",\n+            \"results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md\",\n+            \"results/proof-of-concept/8b-full-diagnostics-v1/REPORT.md\",\n+            \"results/proof-of-concept/8b-full-diagnostics-v1/final-independent-review.json\",\n+            \"results/proof-of-concept/8b-full-diagnostics-v1/cpu-review.json\",\n+            \"results/proof-of-concept/8b-full-baseline-v1/summary.json\"\n+          ],\n+          \"blockers\": [\n+            \"Current8B failed2of12 cases in each of3fresh development seed blocks: five missing/out-of-order required-action failures and one native framing failure across36cases. No model/runtime repair has yet been tested or qualified. Local diagnosis can continue without rental; paid compute remains unapproved.\"\n+          ],\n+          \"historical_blockers\": [\n+            \"Local14Bfailed requiredaction; two32Bprofiles failedpreregisteredresource-readiness beforeactor. Furtherlocalthresholdtuning stopped. Reviewednext hardwareoption requires explicit spendingagreement and authorizedprovideraccess; neithergranted.\"\n+          ]\n+        }\n+      },\n+      \"fresh_confirmation_complete\": false,\n+      \"legacy_operator_updated\": false,\n+      \"historical_scores_preserved\": true\n+    }\n   }\n }\n",
+    "stderr": ""
+  },
+  "worktrees": {
+    "returncode": 0,
+    "stdout": "worktree /home/yehia/ece750-work\nHEAD a87b957edfe98daebfbe99ab57cc90821cea0c36\nbranch refs/heads/cursor/sw08-ece89-main-collection-40ee\n\nworktree /home/yehia/.codex/worktrees/assignment-2-example/ece750-work\nHEAD 6951fe5a800ac68bc753ce32d1f4ff2cfb371c73\nbranch refs/heads/codex/assignment-2-example\n\nworktree /home/yehia/ece750-work/.worktrees/assignment-2-submission\nHEAD faae2292a22739156612a07b5a0a33bfc0dc2965\nbranch refs/heads/codex/a2-historical-archives\n\nworktree /home/yehia/ece750-work/.worktrees/pr-5-review\nHEAD f8b8f3bba03ede91ef004e9275b13c29d2c2ba36\nbranch refs/heads/codex/pr-5-review-fixes\n\nworktree /home/yehia/ece750-work/.worktrees/research-project-plan\nHEAD a648e15a295fbcf695c68ee3cf1d366d57e945db\nbranch refs/heads/codex/refine-smoke-test\n\nworktree /tmp/ece750-pr7-review\nHEAD 49ace9b99a4afebd6582a2047a464d29485cf38f\ndetached\nprunable gitdir file points to non-existent location\n\n",
+    "stderr": ""
+  },
+  "processes": {
+    "returncode": 0,
+    "stdout": "    PID COMMAND\n      1 codex\n      2 python3\n      8 ps\n",
+    "stderr": ""
+  },
+  "assets": {
+    "project/models": {
+      "resolved": "/home/yehia/ece750-work/.worktrees/research-project-plan/project/models",
+      "exists": true
+    },
+    "project/tools": {
+      "resolved": "/home/yehia/ece750-work/.worktrees/research-project-plan/project/tools",
+      "exists": true
+    },
+    "project/runs": {
+      "resolved": "/home/yehia/ece750-work/project/runs",
+      "exists": true
+    }
+  },
+  "gpu": {
+    "returncode": 255,
+    "stdout": "Failed to initialize NVML: GPU access blocked by the operating system\nFailed to properly shut down NVML: GPU access blocked by the operating system\n\n",
+    "stderr": ""
+  },
+  "checks": {
+    "historical_files_sha256": {
+      "project/analysis-methods.md": {
+        "expected": "2aa7a73bb67a7b8bac411f2afea86d72485ef52d4ddaa0c3be2b445d770eaef3",
+        "actual": "2aa7a73bb67a7b8bac411f2afea86d72485ef52d4ddaa0c3be2b445d770eaef3"
+      },
+      "project/analyze_study.py": {
+        "expected": "99724c7ea94baaa1c0348993d48cdbc27bf332c1c52258eb93930ac8fc804633",
+        "actual": "99724c7ea94baaa1c0348993d48cdbc27bf332c1c52258eb93930ac8fc804633"
+      },
+      "project/audit_main.py": {
+        "expected": "25779c95463294b57899e923c1fa166d9e095a77a66bf11a5f6bf7ab23424805",
+        "actual": "25779c95463294b57899e923c1fa166d9e095a77a66bf11a5f6bf7ab23424805"
+      },
+      "project/audit_smoke.py": {
+        "expected": "9a2b948fbf5e3ae0e61039b8696d2e9baf45b492a5c9c872c451943049cdc57e",
+        "actual": "9a2b948fbf5e3ae0e61039b8696d2e9baf45b492a5c9c872c451943049cdc57e"
+      },
+      "project/automated-acknowledgment.md": {
+        "expected": "077bd69797746b6e142dac9497be865d61dda0732ca7822f90c05c84accf9396",
+        "actual": "077bd69797746b6e142dac9497be865d61dda0732ca7822f90c05c84accf9396"
+      },
+      "project/bootstrap_local.py": {
+        "expected": "5b7898ecd11692be47615c883f6cd0f8d72bfa252e7f402562b9e8f81e8710f7",
+        "actual": "5b7898ecd11692be47615c883f6cd0f8d72bfa252e7f402562b9e8f81e8710f7"
+      },
+      "project/completion-plan.md": {
+        "expected": "e1281a2d7f4aa5b4293bde9c71add61b41be6817a5dd27b8b909b2b14892caef",
+        "actual": "e1281a2d7f4aa5b4293bde9c71add61b41be6817a5dd27b8b909b2b14892caef"
+      },
+      "project/configs/main-reduced-v1.json": {
+        "expected": "5812c70018e34d54d031a25017f6647baac1c59c149517d1c4b7a5f9a96414cf",
+        "actual": "5812c70018e34d54d031a25017f6647baac1c59c149517d1c4b7a5f9a96414cf"
+      },
+      "project/configs/pilot-v1.json": {
+        "expected": "1d8e069ca6ca020ed9b36e82b2909e3cda38d9959b2617c6973c92594fae65b6",
+        "actual": "1d8e069ca6ca020ed9b36e82b2909e3cda38d9959b2617c6973c92594fae65b6"
+      },
+      "project/configs/pilot-validation-gate-v1.json": {
+        "expected": "9bc0522dbba1455f650c0197dc757aa290a32bb9fafcf1a8cd45860b3b98df1e",
+        "actual": "9bc0522dbba1455f650c0197dc757aa290a32bb9fafcf1a8cd45860b3b98df1e"
+      },
+      "project/configs/smoke-v2.json": {
+        "expected": "4b2f5fbcb07fe726687bb6ff9bcc34834158f77c326daeed6c4b7b527db71e99",
+        "actual": "4b2f5fbcb07fe726687bb6ff9bcc34834158f77c326daeed6c4b7b527db71e99"
+      },
+      "project/configs/smoke.json": {
+        "expected": "beeeaf052117fb2a4c491cfdd7e8709ac967912aa3479909ff5ad037343f6081",
+        "actual": "beeeaf052117fb2a4c491cfdd7e8709ac967912aa3479909ff5ad037343f6081"
+      },
+      "project/feasibility-analysis.md": {
+        "expected": "498a97b126a28d8844b55bd039e9142883136c634c6107e69e58d7f0ed6c30fb",
+        "actual": "498a97b126a28d8844b55bd039e9142883136c634c6107e69e58d7f0ed6c30fb"
+      },
+      "project/finalize_analysis.py": {
+        "expected": "b994f98dda146c7794f9924e5c5c6ab957d34af10f2cec1632a4fd97cfe43dae",
+        "actual": "b994f98dda146c7794f9924e5c5c6ab957d34af10f2cec1632a4fd97cfe43dae"
+      },
+      "project/judge-agents/coordinator.md": {
+        "expected": "3f5457d26b18ff7f8d8d9cb51a5d05ee7328e9cbf714ad7726f16976111e9dca",
+        "actual": "3f5457d26b18ff7f8d8d9cb51a5d05ee7328e9cbf714ad7726f16976111e9dca"
+      },
+      "project/judge-agents/worker.md": {
+        "expected": "811eb4d933004a317ba9f1d8e94936c9f302bd077974c5393976557557a1be3b",
+        "actual": "811eb4d933004a317ba9f1d8e94936c9f302bd077974c5393976557557a1be3b"
+      },
+      "project/main-protocol-v1.md": {
+        "expected": "7972dfaaba8afef0f96402b84fa545c38ad755d3c2860989c4d420e0651eaea6",
+        "actual": "7972dfaaba8afef0f96402b84fa545c38ad755d3c2860989c4d420e0651eaea6"
+      },
+      "project/main-study.md": {
+        "expected": "89f6e4542a5e63afde7bd52ca53e0b47d4c385bcaec1814aae81889badf5aa92",
+        "actual": "89f6e4542a5e63afde7bd52ca53e0b47d4c385bcaec1814aae81889badf5aa92"
+      },
+      "project/next-steps.md": {
+        "expected": "e00e048f0a6f6e2f14b94768e66a80bf107a20e4dd0d99510d3979b3f53c60f3",
+        "actual": "e00e048f0a6f6e2f14b94768e66a80bf107a20e4dd0d99510d3979b3f53c60f3"
+      },
+      "project/pilot.md": {
+        "expected": "d2a084a165517768f2bcf6424caee33e79b0782425d59fce5234d31607764675",
+        "actual": "d2a084a165517768f2bcf6424caee33e79b0782425d59fce5234d31607764675"
+      },
+      "project/pr-5-remediation-plan.md": {
+        "expected": "f7e9f289d5559550b173f86db1ccee5aebe47cf16486945a89dbd7440df20042",
+        "actual": "f7e9f289d5559550b173f86db1ccee5aebe47cf16486945a89dbd7440df20042"
+      },
+      "project/prepare_fresh_evaluation.py": {
+        "expected": "dad6355f12aa9cb49ba5351212b25ded9fd6fdb0f35919f36cfe04c5d5cecf4e",
+        "actual": "dad6355f12aa9cb49ba5351212b25ded9fd6fdb0f35919f36cfe04c5d5cecf4e"
+      },
+      "project/prepare_judge_agents.py": {
+        "expected": "6affac4d8be68d921a25fd00ee57fcd23f1be964f1dfadcaf3d114ebcbaffc68",
+        "actual": "6affac4d8be68d921a25fd00ee57fcd23f1be964f1dfadcaf3d114ebcbaffc68"
+      },
+      "project/prepare_judge_round2.py": {
+        "expected": "b9693d83a99fbc0b9d517d3dfd21abfe403bac6b2cbbd895eac59010015c74f3",
+        "actual": "b9693d83a99fbc0b9d517d3dfd21abfe403bac6b2cbbd895eac59010015c74f3"
+      },
+      "project/prepare_main.py": {
+        "expected": "93db0ac82b4cef1a29852f00484dc41ff8ce3e71c0d4d293e117d655c3e3b97b",
+        "actual": "93db0ac82b4cef1a29852f00484dc41ff8ce3e71c0d4d293e117d655c3e3b97b"
+      },
+      "project/prepare_main_judging.py": {
+        "expected": "b354e42eafe58313ab1172080b107c814e8cbc6487bb8e803a925b94a0b88dc7",
+        "actual": "b354e42eafe58313ab1172080b107c814e8cbc6487bb8e803a925b94a0b88dc7"
+      },
+      "project/project-proposal.pdf": {
+        "expected": "e4d9cdfbfed09bbcb3a1a6764c99cff6e3658b649f14491ee035c44357f2f906",
+        "actual": "e4d9cdfbfed09bbcb3a1a6764c99cff6e3658b649f14491ee035c44357f2f906"
+      },
+      "project/proposal-template/README.md": {
+        "expected": "749604ca4300d9165a736822ee52cd96b377b161f8839b7498930a4a2b7497b7",
+        "actual": "749604ca4300d9165a736822ee52cd96b377b161f8839b7498930a4a2b7497b7"
+      },
+      "project/proposal-template/project-proposal.pdf": {
+        "expected": "1c3cd940c21e16e9f84eb18a6bfb21f9cad4c62cf4af69d43a0a8a38ddeafcd3",
+        "actual": "1c3cd940c21e16e9f84eb18a6bfb21f9cad4c62cf4af69d43a0a8a38ddeafcd3"
+      },
+      "project/proposal-template/project-proposal.tex": {
+        "expected": "525b6743224a407a7e32a3005b89495e208d4ea7cc3b4009aff98b86598e5e38",
+        "actual": "525b6743224a407a7e32a3005b89495e208d4ea7cc3b4009aff98b86598e5e38"
+      },
+      "project/proposal-template/references.bib": {
+        "expected": "71787d831f9d0f8c2ad37a4b638db3b9cfb1083a9821002027343a33d72c7cfe",
+        "actual": "71787d831f9d0f8c2ad37a4b638db3b9cfb1083a9821002027343a33d72c7cfe"
+      },
+      "project/proposal/project-proposal.pdf": {
+        "expected": "5fa082f55dc8b6f497fa876944af052622fde690223b170fb326bdf68a22a6e2",
+        "actual": "5fa082f55dc8b6f497fa876944af052622fde690223b170fb326bdf68a22a6e2"
+      },
+      "project/proposal/project-proposal.tex": {
+        "expected": "6e5982a1b82f5d969b0f3ea38f224c515abe8875db2e94ffae9ef91ca79aafc7",
+        "actual": "6e5982a1b82f5d969b0f3ea38f224c515abe8875db2e94ffae9ef91ca79aafc7"
+      },
+      "project/proposal/references.bib": {
+        "expected": "31fbbfb76720843f6c8b621e0c5664b3fdd8fe3655bb7dadb18e792895f1af65",
+        "actual": "31fbbfb76720843f6c8b621e0c5664b3fdd8fe3655bb7dadb18e792895f1af65"
+      },
+      "project/protocol.md": {
+        "expected": "e9db603aa8e57cacbccafa149aae0a19481f3749f5461dcd7bd2a1dee896720e",
+        "actual": "e9db603aa8e57cacbccafa149aae0a19481f3749f5461dcd7bd2a1dee896720e"
+      },
+      "project/report/.gitattributes": {
+        "expected": "9618185d97a7b73972851bc179ac276080c298f79adbc1847951e647f4254c27",
+        "actual": "9618185d97a7b73972851bc179ac276080c298f79adbc1847951e647f4254c27"
+      },
+      "project/report/README.md": {
+        "expected": "cc454187dd50ab2cc7c1a144bdf429f89fe61a921e682978e67ed54fd77aaddb",
+        "actual": "cc454187dd50ab2cc7c1a144bdf429f89fe61a921e682978e67ed54fd77aaddb"
+      },
+      "project/report/build_report.py": {
+        "expected": "07b8d579a1eef032d536c1d3637f604b4c30775dd8a47a4bf543b070b8cb3dfe",
+        "actual": "07b8d579a1eef032d536c1d3637f604b4c30775dd8a47a4bf543b070b8cb3dfe"
+      },
+      "project/report/final-report.md": {
+        "expected": "a893afee4c1728572e0b66c854ffa152b185499d9adc9ce4510553dfc0fc184b",
+        "actual": "a893afee4c1728572e0b66c854ffa152b185499d9adc9ce4510553dfc0fc184b"
+      },
+      "project/report/final-report.pdf": {
+        "expected": "6c8b58b29b690e5e0ad0a3dc30f81ecbcd43aa5dacfd4210370814e82dd6feb9",
+        "actual": "6c8b58b29b690e5e0ad0a3dc30f81ecbcd43aa5dacfd4210370814e82dd6feb9"
+      },
+      "project/report/primary-contrast.pdf": {
+        "expected": "ad742ae09e5a160f01471866ddf3c18e4369e27e634b7820c76be35a17b15960",
+        "actual": "ad742ae09e5a160f01471866ddf3c18e4369e27e634b7820c76be35a17b15960"
+      },
+      "project/report/primary-contrast.png": {
+        "expected": "d2fd4ea8c7ab3a8e4a8d5bc640c7849399d7f838047fe17e04e9dd277de2dd3c",
+        "actual": "d2fd4ea8c7ab3a8e4a8d5bc640c7849399d7f838047fe17e04e9dd277de2dd3c"
+      },
+      "project/report/report-template.md": {
+        "expected": "c40bdd44957ea134d5df8cee2b163e13279da9e8cff7387a4cc2002a46d279f8",
+        "actual": "c40bdd44957ea134d5df8cee2b163e13279da9e8cff7387a4cc2002a46d279f8"
+      },
+      "project/report/requirements.txt": {
+        "expected": "4dcc930e6e0e34d5e2da8591bb8a3742f2f375052bb3a4bb9f9c05bdc1291b56",
+        "actual": "4dcc930e6e0e34d5e2da8591bb8a3742f2f375052bb3a4bb9f9c05bdc1291b56"
+      },
+      "project/report_fresh_evaluation.py": {
+        "expected": "0a24f8a76c838405d698d7fc969855cf078cc8c6392874b505b3811144fd2890",
+        "actual": "0a24f8a76c838405d698d7fc969855cf078cc8c6392874b505b3811144fd2890"
+      },
+      "project/report_judge_round2.py": {
+        "expected": "3e0b48907b5b9b5ab6291853601730fa23f60203f25c511a234ebfb771c04046",
+        "actual": "3e0b48907b5b9b5ab6291853601730fa23f60203f25c511a234ebfb771c04046"
+      },
+      "project/report_pilot_acknowledgment.py": {
+        "expected": "0b4280156fffcad92790c909838578883c2512662b81855efa1bcaad75b61fd5",
+        "actual": "0b4280156fffcad92790c909838578883c2512662b81855efa1bcaad75b61fd5"
+      },
+      "project/report_validation_review.py": {
+        "expected": "7a023e2f4998829e0ee7f27e445c2b20893ddeb09b6d7f553e5a2bee7a0c5e38",
+        "actual": "7a023e2f4998829e0ee7f27e445c2b20893ddeb09b6d7f553e5a2bee7a0c5e38"
+      },
+      "project/research-log.md": {
+        "expected": "7560e02f3fa37b83f272046b6e0cf453e23d21e4accf5cc41c8ae6edda0257da",
+        "actual": "7560e02f3fa37b83f272046b6e0cf453e23d21e4accf5cc41c8ae6edda0257da"
+      },
+      "project/research-plan.md": {
+        "expected": "9affd0754cf1fce336ec72be3eef409dc87dea1010b99f9bfdb325042ce13ee5",
+        "actual": "9affd0754cf1fce336ec72be3eef409dc87dea1010b99f9bfdb325042ce13ee5"
+      },
+      "project/results/README.md": {
+        "expected": "a7d32a6402daa0dbf1602a82dde2902022367a0306ce22bdbd8d508f130a7e84",
+        "actual": "a7d32a6402daa0dbf1602a82dde2902022367a0306ce22bdbd8d508f130a7e84"
+      },
+      "project/results/analysis-independent-audit.md": {
+        "expected": "a163d689c2666e3988ce48e87ab49f146c6b9776037e381e3d777bfec7c7f75d",
+        "actual": "a163d689c2666e3988ce48e87ab49f146c6b9776037e381e3d777bfec7c7f75d"
+      },
+      "project/results/final-automated-evaluation.json": {
+        "expected": "e950d187debab62bc639617aa8abeebf3a932c9285b894430a0b4eae503db4a0",
+        "actual": "e950d187debab62bc639617aa8abeebf3a932c9285b894430a0b4eae503db4a0"
+      },
+      "project/results/fresh-evaluation-independent-audit.md": {
+        "expected": "dd6f09f02d793a445b7eb15742e4e5a60c993408e9f54d366d6e67a67e74ce14",
+        "actual": "dd6f09f02d793a445b7eb15742e4e5a60c993408e9f54d366d6e67a67e74ce14"
+      },
+      "project/results/fresh-evaluation-v3.json": {
+        "expected": "b7623a482ef22ff0c862a3a08aa4d2decdedf29fa31406bb82968e03b29fe615",
+        "actual": "b7623a482ef22ff0c862a3a08aa4d2decdedf29fa31406bb82968e03b29fe615"
+      },
+      "project/results/main-freeze-independent-audit.md": {
+        "expected": "367ad4c1d6dce715fa072ac5c9598cc3fc6d0c72e13dddb67b66893d6d6c8f39",
+        "actual": "367ad4c1d6dce715fa072ac5c9598cc3fc6d0c72e13dddb67b66893d6d6c8f39"
+      },
+      "project/results/main-reduced-v1-001-acknowledgment.json": {
+        "expected": "28aaf8f197e4711adc218657799ffa1c2af74461cc5e2ba59d936111b937ee5a",
+        "actual": "28aaf8f197e4711adc218657799ffa1c2af74461cc5e2ba59d936111b937ee5a"
+      },
+      "project/results/main-reduced-v1-001-analysis.json": {
+        "expected": "c44636e56bcce8f42ce852b62540e9f843c81e4639069074c0a5149580bbcdc6",
+        "actual": "c44636e56bcce8f42ce852b62540e9f843c81e4639069074c0a5149580bbcdc6"
+      },
+      "project/results/main-reduced-v1-001-audit.json": {
+        "expected": "ea882a7e19ade15bf66f7c59fd26ac06069ed5cb188f208519379320876db8e1",
+        "actual": "ea882a7e19ade15bf66f7c59fd26ac06069ed5cb188f208519379320876db8e1"
+      },
+      "project/results/main-reduced-v1-001-judging-report.md": {
+        "expected": "2a191b4a26bd313a821bedf402da428fd78c51f7491cc237a06217183d495f1a",
+        "actual": "2a191b4a26bd313a821bedf402da428fd78c51f7491cc237a06217183d495f1a"
+      },
+      "project/results/main-reduced-v1-001-labeled-analysis.json": {
+        "expected": "78f577f81deebbb1a725b6e9a689b3b0c970f8dbbb6008c4c9b6491af4c4b574",
+        "actual": "78f577f81deebbb1a725b6e9a689b3b0c970f8dbbb6008c4c9b6491af4c4b574"
+      },
+      "project/results/main-reduced-v1-001-report.md": {
+        "expected": "5f138c5e30c6aefba3717810ddc37f8ada8080d1f5363fc3a6bdc81d7e1d39e3",
+        "actual": "5f138c5e30c6aefba3717810ddc37f8ada8080d1f5363fc3a6bdc81d7e1d39e3"
+      },
+      "project/results/main-reduced-v1-001-summary.json": {
+        "expected": "14cd11e183b6b4cf0bb673c484dba7f5a3c37e0583a683757956fa43c71c0dd9",
+        "actual": "14cd11e183b6b4cf0bb673c484dba7f5a3c37e0583a683757956fa43c71c0dd9"
+      },
+      "project/results/main-reduced-v1-freeze.json": {
+        "expected": "c79ebf0622cb98f746e8593fe0ac29a6a5123f492948e1192bcd881e498d0461",
+        "actual": "c79ebf0622cb98f746e8593fe0ac29a6a5123f492948e1192bcd881e498d0461"
+      },
+      "project/results/main-results-independent-audit.md": {
+        "expected": "39676f0eaf89db3cf7d1295f9dbf6c5aeb8d66181b0cd704032d1534df4a77c3",
+        "actual": "39676f0eaf89db3cf7d1295f9dbf6c5aeb8d66181b0cd704032d1534df4a77c3"
+      },
+      "project/results/pilot-v1-acknowledgment-baseline.json": {
+        "expected": "eb27bcd29220665586b4f59f5cc53e93ed4510c7cac26577ecc8f4ad4176d292",
+        "actual": "eb27bcd29220665586b4f59f5cc53e93ed4510c7cac26577ecc8f4ad4176d292"
+      },
+      "project/results/pilot-v1-acknowledgment-round2.json": {
+        "expected": "c263fa93e91ea62a2a7cc2d42296061c91d4affe928219fcefcd6dbc5a1a72de",
+        "actual": "c263fa93e91ea62a2a7cc2d42296061c91d4affe928219fcefcd6dbc5a1a72de"
+      },
+      "project/results/pilot-v1-development-001-summary.json": {
+        "expected": "0af8741ba81f7f75fc650767e2a2d5ccd118c31aaca457449e22f3b66fb2b2b8",
+        "actual": "0af8741ba81f7f75fc650767e2a2d5ccd118c31aaca457449e22f3b66fb2b2b8"
+      },
+      "project/results/pilot-v1-preparation.json": {
+        "expected": "f234922c3aa0348783e5e002eb7e60b4d51c39c20c34aa0416bad884db7cf398",
+        "actual": "f234922c3aa0348783e5e002eb7e60b4d51c39c20c34aa0416bad884db7cf398"
+      },
+      "project/results/pilot-v1-reasoning-review.md": {
+        "expected": "9c9653a4d54f912e0197683b61737bdc324c7caf11bb40bc06e07068fda86aac",
+        "actual": "9c9653a4d54f912e0197683b61737bdc324c7caf11bb40bc06e07068fda86aac"
+      },
+      "project/results/pilot-v1-validation-001-acknowledgment.json": {
+        "expected": "9fff98bc49f7cfe03465745c693a50fa46ce41e32923336133dd342c6fc74185",
+        "actual": "9fff98bc49f7cfe03465745c693a50fa46ce41e32923336133dd342c6fc74185"
+      },
+      "project/results/pilot-v1-validation-001-labeling-review.json": {
+        "expected": "51a3d7399e9b9dbafee0b2df118bab57dcf8bc7c7c62960d2a01c5450c7b8ef9",
+        "actual": "51a3d7399e9b9dbafee0b2df118bab57dcf8bc7c7c62960d2a01c5450c7b8ef9"
+      },
+      "project/results/pilot-v1-validation-001-review.md": {
+        "expected": "0ec93038f0050126f72b39ae1e7588dca7a6c3c4d504ebcdac2dff03a3a75307",
+        "actual": "0ec93038f0050126f72b39ae1e7588dca7a6c3c4d504ebcdac2dff03a3a75307"
+      },
+      "project/results/pilot-v1-validation-001-summary.json": {
+        "expected": "e6e4967ebe41285d9a0adb3948ff2c2b81659156297b45ebc8f0505bd87cdb98",
+        "actual": "e6e4967ebe41285d9a0adb3948ff2c2b81659156297b45ebc8f0505bd87cdb98"
+      },
+      "project/results/pr-5-scoring-audit.json": {
+        "expected": "e37d3d160ca8771bbb14e5300c7d3887cef25deea91a2422e6b7e0b7a00f2d5e",
+        "actual": "e37d3d160ca8771bbb14e5300c7d3887cef25deea91a2422e6b7e0b7a00f2d5e"
+      },
+      "project/results/smoke-comparison-reviewed.json": {
+        "expected": "04ccd55baf10ea3c69f2c0e80eaa543ddfde6496901f0bbafe027d2d09a046f9",
+        "actual": "04ccd55baf10ea3c69f2c0e80eaa543ddfde6496901f0bbafe027d2d09a046f9"
+      },
+      "project/results/smoke-comparison.json": {
+        "expected": "bda74a093da40e0f70f40187e4c5b9bab4b8866e1c3ef84fc4f828cd49a1aae2",
+        "actual": "bda74a093da40e0f70f40187e4c5b9bab4b8866e1c3ef84fc4f828cd49a1aae2"
+      },
+      "project/results/smoke-summary.json": {
+        "expected": "f1642d8ac6106ebb5e31db6f1d4c39898b5f90d1c5fa3be971148bb26ee7338e",
+        "actual": "f1642d8ac6106ebb5e31db6f1d4c39898b5f90d1c5fa3be971148bb26ee7338e"
+      },
+      "project/results/smoke-v2-summary.json": {
+        "expected": "e86f788a20a9aa911964c880f9bf8d4ce16198dc8237d51876ea49294713b09f",
+        "actual": "e86f788a20a9aa911964c880f9bf8d4ce16198dc8237d51876ea49294713b09f"
+      },
+      "project/review_traces.py": {
+        "expected": "d9dd71be35af88f420d45817a074ec20aaf7781e4ab884f0e1eab46f7568d364",
+        "actual": "d9dd71be35af88f420d45817a074ec20aaf7781e4ab884f0e1eab46f7568d364"
+      },
+      "project/serve_local.py": {
+        "expected": "0f8862c5e895a041d8e5b564ca04e7bac8118e85192756c51103024a812b75e7",
+        "actual": "0f8862c5e895a041d8e5b564ca04e7bac8118e85192756c51103024a812b75e7"
+      },
+      "project/src/observer_study/__init__.py": {
+        "expected": "66907f3bc6d49e45fd8f7b5f9024bc49d7e5bb213f085a10544ab6cfb9a55075",
+        "actual": "66907f3bc6d49e45fd8f7b5f9024bc49d7e5bb213f085a10544ab6cfb9a55075"
+      },
+      "project/src/observer_study/__main__.py": {
+        "expected": "90442979c5560742527aa49d070c51550cdccd759c14d41ef224e34643c1fa3b",
+        "actual": "90442979c5560742527aa49d070c51550cdccd759c14d41ef224e34643c1fa3b"
+      },
+      "project/src/observer_study/acknowledgment.py": {
+        "expected": "f9db773a31a7276865bc1c6bedbe7abf0523f6f049f20ac0108e7769503665e9",
+        "actual": "f9db773a31a7276865bc1c6bedbe7abf0523f6f049f20ac0108e7769503665e9"
+      },
+      "project/src/observer_study/analysis.py": {
+        "expected": "b4a45ec3a3c0d90dd8237f66e4d56d2cb2e486289e284e20c94dc80d0e18ad31",
+        "actual": "b4a45ec3a3c0d90dd8237f66e4d56d2cb2e486289e284e20c94dc80d0e18ad31"
+      },
+      "project/src/observer_study/cli.py": {
+        "expected": "2e0a05e74f6cd6e3a6ff7ee7b33a288fe70dd1651552a8580032327601a91e56",
+        "actual": "2e0a05e74f6cd6e3a6ff7ee7b33a288fe70dd1651552a8580032327601a91e56"
+      },
+      "project/src/observer_study/data.py": {
+        "expected": "3b7389f6ef949fa2b0a5f3ef3812095aa5c81ecdb7102b33e1178cdf2b25b216",
+        "actual": "3b7389f6ef949fa2b0a5f3ef3812095aa5c81ecdb7102b33e1178cdf2b25b216"
+      },
+      "project/src/observer_study/experiment.py": {
+        "expected": "062a1fd7ed7c00a4d73940ae4cffec287ada87552b4cb5f0fc057526649bc0a2",
+        "actual": "062a1fd7ed7c00a4d73940ae4cffec287ada87552b4cb5f0fc057526649bc0a2"
+      },
+      "project/src/observer_study/io.py": {
+        "expected": "6efbc249c4e9b54eaad154dcfbd31e7fe4af731f6b72d9ba0b0dd93359a81cdf",
+        "actual": "6efbc249c4e9b54eaad154dcfbd31e7fe4af731f6b72d9ba0b0dd93359a81cdf"
+      },
+      "project/src/observer_study/numbered_evidence.py": {
+        "expected": "f96c9dd5937970f2613cb3e17fa11b6b96ddfa57a832bea993e1196eb1f3f457",
+        "actual": "f96c9dd5937970f2613cb3e17fa11b6b96ddfa57a832bea993e1196eb1f3f457"
+      },
+      "project/src/observer_study/runner.py": {
+        "expected": "63bfda74ecf4b60aa79a03264803c87522480ce5f7db460b379cd4002e6c42d3",
+        "actual": "63bfda74ecf4b60aa79a03264803c87522480ce5f7db460b379cd4002e6c42d3"
+      },
+      "project/src/observer_study/scoring.py": {
+        "expected": "4f6233fab6761946fb357f743fb25d94793be65ed821f10810911c596b3c43ba",
+        "actual": "4f6233fab6761946fb357f743fb25d94793be65ed821f10810911c596b3c43ba"
+      },
+      "project/src/observer_study/summary.py": {
+        "expected": "d15ca24d9d79d009785b68a0e3b197a23936b1cad59aea661145d08737e1532b",
+        "actual": "d15ca24d9d79d009785b68a0e3b197a23936b1cad59aea661145d08737e1532b"
+      },
+      "project/tests/test_acknowledgment.py": {
+        "expected": "bab0aad5c69ebb22b370095ae8ba4461c00c11f8984415e3a2949444a2e10bd4",
+        "actual": "bab0aad5c69ebb22b370095ae8ba4461c00c11f8984415e3a2949444a2e10bd4"
+      },
+      "project/tests/test_analysis.py": {
+        "expected": "155b7c183dde9915659f3c718c82a43e397e9a962c99bcf8fb36f23604696c80",
+        "actual": "155b7c183dde9915659f3c718c82a43e397e9a962c99bcf8fb36f23604696c80"
+      },
+      "project/tests/test_comparison.py": {
+        "expected": "8045d0e6c18c1cc17ea109beb0f6517f50673d7aae7923c419073e7845d2b305",
+        "actual": "8045d0e6c18c1cc17ea109beb0f6517f50673d7aae7923c419073e7845d2b305"
+      },
+      "project/tests/test_conditions.py": {
+        "expected": "77741a6311ca116622df8def8af0eee17ee9b1730d2a62122764cb5f3de7b549",
+        "actual": "77741a6311ca116622df8def8af0eee17ee9b1730d2a62122764cb5f3de7b549"
+      },
+      "project/tests/test_evidence_audit.py": {
+        "expected": "8eb3ce9829abaf1adc39567c8a16411882491c501cf1fe5cf87aef0e4f59439e",
+        "actual": "8eb3ce9829abaf1adc39567c8a16411882491c501cf1fe5cf87aef0e4f59439e"
+      },
+      "project/tests/test_failures.py": {
+        "expected": "b8c23d7dae7fef0e2ccce9fe07294881de1df6e7da912959607031959b3a9eae",
+        "actual": "b8c23d7dae7fef0e2ccce9fe07294881de1df6e7da912959607031959b3a9eae"
+      },
+      "project/tests/test_finalization.py": {
+        "expected": "53b2f7aa94d439ea90aadae88015f51c9ac280486f613423f5c33ffa959901f4",
+        "actual": "53b2f7aa94d439ea90aadae88015f51c9ac280486f613423f5c33ffa959901f4"
+      },
+      "project/tests/test_fresh_evaluation.py": {
+        "expected": "10286cd7db66ff9890f08f5994ee27c506a70d9134b3458b9709de9c1997cd60",
+        "actual": "10286cd7db66ff9890f08f5994ee27c506a70d9134b3458b9709de9c1997cd60"
+      },
+      "project/tests/test_judge_agents.py": {
+        "expected": "15f5d8152cae27c0f5035c626a955400dd9d814baf8f9a262767ff3ebdf44259",
+        "actual": "15f5d8152cae27c0f5035c626a955400dd9d814baf8f9a262767ff3ebdf44259"
+      },
+      "project/tests/test_numbered_evidence.py": {
+        "expected": "73dd93e5b6eaa4ea78dfd736d19d616f772f2553c0d51cb58eb9b3114741b1d3",
+        "actual": "73dd93e5b6eaa4ea78dfd736d19d616f772f2553c0d51cb58eb9b3114741b1d3"
+      },
+      "project/tests/test_pilot_acknowledgment.py": {
+        "expected": "51a987fc9b383e26630bddf751bc642acf9540a48edcd0c98611c25b96bd5177",
+        "actual": "51a987fc9b383e26630bddf751bc642acf9540a48edcd0c98611c25b96bd5177"
+      },
+      "project/tests/test_study.py": {
+        "expected": "d7201fed473994cac0219b5fb8a505f9b6c14f82228d0bcba9572dd8197e3c7a",
+        "actual": "d7201fed473994cac0219b5fb8a505f9b6c14f82228d0bcba9572dd8197e3c7a"
+      },
+      "project/tests/test_trace_review.py": {
+        "expected": "1901b053b654476dc0f03e98bf91161e96cedd5684e1da604bd473a362372f6d",
+        "actual": "1901b053b654476dc0f03e98bf91161e96cedd5684e1da604bd473a362372f6d"
+      },
+      "project/trace_review/README.md": {
+        "expected": "9abc1f8162e5a5ad81b17122980fc0d0b312a71cad52ceb22d2852a781c1c7e3",
+        "actual": "9abc1f8162e5a5ad81b17122980fc0d0b312a71cad52ceb22d2852a781c1c7e3"
+      },
+      "project/trace_review/app.js": {
+        "expected": "e92b7696c2a5fd9b588b6264be65e784dff8c208eb64d561d8ea418399f2e5f2",
+        "actual": "e92b7696c2a5fd9b588b6264be65e784dff8c208eb64d561d8ea418399f2e5f2"
+      },
+      "project/trace_review/index.html": {
+        "expected": "1a7270ae1484367ac7589040cd083d4117eec2c9eca88bc5cb331a65652a2057",
+        "actual": "1a7270ae1484367ac7589040cd083d4117eec2c9eca88bc5cb331a65652a2057"
+      },
+      "project/trace_review/style.css": {
+        "expected": "50e37d70b949052dae4f6f0203ce704a0dd3db0eecef0eb70f0140ea442b6e25",
+        "actual": "50e37d70b949052dae4f6f0203ce704a0dd3db0eecef0eb70f0140ea442b6e25"
+      },
+      "project/verify_final_results.py": {
+        "expected": "75893a59fb7b62160e8af76aa8eb9bffb2713103c02ed20a174c57afe072e4fe",
+        "actual": "75893a59fb7b62160e8af76aa8eb9bffb2713103c02ed20a174c57afe072e4fe"
+      }
+    },
+    "design_snapshot_sha256": {
+      "project/shortcut-study-design-v2.md": {
+        "expected": "aeef12a0af46f0fc5bbfb25edfdbe7e00e0308f35a551ede7cc12cbd826017d2",
+        "actual": "aeef12a0af46f0fc5bbfb25edfdbe7e00e0308f35a551ede7cc12cbd826017d2"
+      }
+    },
+    "2026-11-17": {
+      "README.md": {
+        "expected": "801c89a6667aa9064165f83f479cbd6912bd01b7cd3a19353e9aa51cc764b680",
+        "actual": "801c89a6667aa9064165f83f479cbd6912bd01b7cd3a19353e9aa51cc764b680"
+      },
+      "analysis-evidence-archives.json": {
+        "expected": "ed99911c90665678bfb39ac0827b118b1b632036dea6714a083c5b1f53cd5800",
+        "actual": "ed99911c90665678bfb39ac0827b118b1b632036dea6714a083c5b1f53cd5800"
+      },
+      "analysis-evidence-archives.py": {
+        "expected": "b5c396c6503cd27e10b8729776ee788e7ba0b7573b11c688d8e3d67d3adfed0b",
+        "actual": "b5c396c6503cd27e10b8729776ee788e7ba0b7573b11c688d8e3d67d3adfed0b"
+      },
+      "analysis-evidence-repro.json": {
+        "expected": "7f49b485a2b65988e1ddc71975058f786a96c75309e8fc5f5cced0905866f9c0",
+        "actual": "7f49b485a2b65988e1ddc71975058f786a96c75309e8fc5f5cced0905866f9c0"
+      },
+      "analysis-evidence-repro.py": {
+        "expected": "3b8e889b9b54b84b60a4105fdcbe76c0a11d54b61c59010bb6801f5b63efaf7a",
+        "actual": "3b8e889b9b54b84b60a4105fdcbe76c0a11d54b61c59010bb6801f5b63efaf7a"
+      },
+      "analysis-evidence.md": {
+        "expected": "933a9188befe116126d06035a009a4be59dae46e7d41df6c8f590eb694006938",
+        "actual": "933a9188befe116126d06035a009a4be59dae46e7d41df6c8f590eb694006938"
+      },
+      "implementation-reproduce.py": {
+        "expected": "9f98a2b54c00c947a2f16718acdaadb32d69fbb03923a9827b9324c784d71f71",
+        "actual": "9f98a2b54c00c947a2f16718acdaadb32d69fbb03923a9827b9324c784d71f71"
+      },
+      "implementation-results.json": {
+        "expected": "292f34ab56bf8f99c49c024709bc95a480182f290e1bfc4bce22e14bd8efed88",
+        "actual": "292f34ab56bf8f99c49c024709bc95a480182f290e1bfc4bce22e14bd8efed88"
+      },
+      "implementation.md": {
+        "expected": "56b8cb6bc556bd9d65cffc66d24b6f032ad509f0a4cf4d4722006526e18e2305",
+        "actual": "56b8cb6bc556bd9d65cffc66d24b6f032ad509f0a4cf4d4722006526e18e2305"
+      },
+      "original-study.md": {
+        "expected": "5c9a0fdad7c837da94520515959cc4df7c3fbda1313c60200a34d24182d7976e",
+        "actual": "5c9a0fdad7c837da94520515959cc4df7c3fbda1313c60200a34d24182d7976e"
+      },
+      "research-design-evidence.json": {
+        "expected": "bcf67019d4b80c95923d4ccd38e73d8b21569ea70a285ee09a912ec3c557b2e4",
+        "actual": "bcf67019d4b80c95923d4ccd38e73d8b21569ea70a285ee09a912ec3c557b2e4"
+      },
+      "research-design-reproduce.py": {
+        "expected": "a4bae56ecac9d0f14bac8213969bc4837020db5cc8cb56b33c779b3b901f6d0a",
+        "actual": "a4bae56ecac9d0f14bac8213969bc4837020db5cc8cb56b33c779b3b901f6d0a"
+      },
+      "research-design.md": {
+        "expected": "85a538e6af37bcba96d83d1239a4b781bd4c484f2113ea33827ff36d3af33e4e",
+        "actual": "85a538e6af37bcba96d83d1239a4b781bd4c484f2113ea33827ff36d3af33e4e"
+      },
+      "state.json": {
+        "expected": "8fbfa9441f3727e3cd0e916d8792e8ae8e8a2d535e73b03beb8aeb552db15417",
+        "actual": "8fbfa9441f3727e3cd0e916d8792e8ae8e8a2d535e73b03beb8aeb552db15417"
+      },
+      "verification.json": {
+        "expected": "2fda6eed02700d5ec9ad663ed92c81b2545fdacefbf53d6696b1669db844c8dc",
+        "actual": "2fda6eed02700d5ec9ad663ed92c81b2545fdacefbf53d6696b1669db844c8dc"
+      }
+    },
+    "2026-11-17-followup": {
+      "README.md": {
+        "expected": "e8d63d0059c6044299c05be49681392b404f0de3a852e474061e782435fb1b53",
+        "actual": "e8d63d0059c6044299c05be49681392b404f0de3a852e474061e782435fb1b53"
+      },
+      "analysis-freeze-review.md": {
+        "expected": "ee49127f90270b653d1cc52d881748b29e7f8ea66b2c5fcad1b32be4e1695aa6",
+        "actual": "ee49127f90270b653d1cc52d881748b29e7f8ea66b2c5fcad1b32be4e1695aa6"
+      },
+      "analysis-probes.json": {
+        "expected": "1d11205e1638f916459f6226d3688ea82e48d42fc4d8775e689db56c64b3986e",
+        "actual": "1d11205e1638f916459f6226d3688ea82e48d42fc4d8775e689db56c64b3986e"
+      },
+      "analysis-probes.py": {
+        "expected": "243348174ed7c862742817b846f26459207bfbac9753ed0c450bd21a596de385",
+        "actual": "243348174ed7c862742817b846f26459207bfbac9753ed0c450bd21a596de385"
+      },
+      "code-probes.json": {
+        "expected": "8aeb57d13ad61e6dcc21c20e61ece9583498d6e224a29d665090351ec106e1d0",
+        "actual": "8aeb57d13ad61e6dcc21c20e61ece9583498d6e224a29d665090351ec106e1d0"
+      },
+      "code-probes.py": {
+        "expected": "40d2d7467b6ad0be90f0effdba5370dda9e76187318f13d7a069b07682e49162",
+        "actual": "40d2d7467b6ad0be90f0effdba5370dda9e76187318f13d7a069b07682e49162"
+      },
+      "code-review.md": {
+        "expected": "bb2b66d91497d927085475ad719f52839baaecfa54c29b33b3b18392f37c3b6e",
+        "actual": "bb2b66d91497d927085475ad719f52839baaecfa54c29b33b3b18392f37c3b6e"
+      },
+      "qualification-probes.json": {
+        "expected": "06c123da5584112bfc321febe5771a41d0a186f707fb50dded745c0a7ba1bbc2",
+        "actual": "06c123da5584112bfc321febe5771a41d0a186f707fb50dded745c0a7ba1bbc2"
+      },
+      "qualification-probes.py": {
+        "expected": "e8cc4854d4cd4c5f8286c616811bc542590badf83a9f14ce9e114b8a1ebc694f",
+        "actual": "e8cc4854d4cd4c5f8286c616811bc542590badf83a9f14ce9e114b8a1ebc694f"
+      },
+      "qualification-review.md": {
+        "expected": "38347d9bad3d8b1ebcc2b5314e781ae40984d26d81970c15544b0d68a627ddc3",
+        "actual": "38347d9bad3d8b1ebcc2b5314e781ae40984d26d81970c15544b0d68a627ddc3"
+      },
+      "tests-collection-tip.log": {
+        "expected": "4c0e3c8090a68e57ba1039cdc48969682b38f201bdf51e075dc735ca2aa8c02a",
+        "actual": "4c0e3c8090a68e57ba1039cdc48969682b38f201bdf51e075dc735ca2aa8c02a"
+      },
+      "tests-initial.log": {
+        "expected": "22a362e6134e1bd07a446fe03338bc4a8d52ad60c691cba92e89e30a1abed773",
+        "actual": "22a362e6134e1bd07a446fe03338bc4a8d52ad60c691cba92e89e30a1abed773"
+      },
+      "tests-original.log": {
+        "expected": "67116c963b2929ace8663c0b3e2208042d4f4b4fcc0d323334656e13e6e3519e",
+        "actual": "67116c963b2929ace8663c0b3e2208042d4f4b4fcc0d323334656e13e6e3519e"
+      },
+      "verification.json": {
+        "expected": "9d7551ca57a884870936537d24c818c463c2b538098072bdf4ddd7384eadfbda",
+        "actual": "9d7551ca57a884870936537d24c818c463c2b538098072bdf4ddd7384eadfbda"
+      }
+    }
+  },
+  "all_hashes_match": true
+}

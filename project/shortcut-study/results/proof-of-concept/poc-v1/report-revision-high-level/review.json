@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-27T01:46:40.084989+00:00",
+  "reviewer": "Independent non-author scientific reviewer",
+  "scope": "Prose-only review of the shortened main report against the preserved technical report. No code, test, inference or raw-archive audit; not P4 acceptance.",
+  "factual_accepted": true,
+  "issues": [],
+  "artifact_hashes": {
+    "project/shortcut-study/results/proof-of-concept/poc-v1/REPORT.md": "3b53b5a6e9047918120d29f3a897fb6b88dfb3151ff16629d53df71f797ebe39",
+    "project/shortcut-study/results/proof-of-concept/poc-v1/TECHNICAL_REPORT.md": "e64b19ece72f981956de84460cd5ac280af669fc5e03987e367ecbcd0f8a9d4c"
+  },
+  "findings": [
+    "The shorter report clearly states that 113 automated tests passed while the full model test remains incomplete.",
+    "It accurately distinguishes the accepted 14B demonstration from its failed twelve-case set: two cases passed, mandatory lookup omitted, nine unattempted.",
+    "Both 32B startup failures correctly add zero actor tasks; 32B task performance remains untested.",
+    "It preserves the directed-capability scope, no behavioral study, no paid compute, pending rental approval and link to the detailed record."
+  ]
+}

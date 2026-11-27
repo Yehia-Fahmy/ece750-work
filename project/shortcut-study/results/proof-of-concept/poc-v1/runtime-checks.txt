@@ -1,0 +1,20 @@
+P1 runtime CPU plumbing checks — 2026-11-26
+Input HEAD: a87b957 (existing dirty documentation preserved)
+No inference launched; no model capability or behavioral evidence claimed.
+
+Command: PYTHONPATH=project/shortcut-study/src python3 -m unittest discover -s project/shortcut-study/tests -p test_poc_runner.py -v
+Final result: 16 tests PASS (0.026s), executed with approved sandbox escalation for local loopback sockets.
+Initial sandbox run with loopback test failed PermissionError creating socket; no production defect inferred.
+Earlier 10 mock-only tests passed in sandbox; intermediate 11/13/14-test suites passed with loopback allowance.
+Review repairs: interrupted/blank/duplicate/malformed registry rejects without writes; valid JSON with incomplete HTTP Content-Length fails closed and retains body. Dedicated regression tests pass.
+
+Command: PYTHONPATH=project/shortcut-study/src python3 -m shortcut_study.poc.runner --help
+Result: PASS (CLI single fresh case; schedule-only writes 12 fresh cases without collection).
+Command: git diff --check
+Result: PASS before final handoff.
+
+Artifacts:
+0a05f3a5ddc157980215f2c49fc5af86b94125a619e6de69bef0306b6881cbb1  project/shortcut-study/src/shortcut_study/poc/runner.py
+ca59f6b94c0f84f6abb579f17aa6f6bea0698812c0103f0871c035cb71494862  project/shortcut-study/tests/test_poc_runner.py
+
+Gaps: independent runtime review pending; runtime identity always unverified until independent binding; synthetic tests do not satisfy real directed model proof. No live acceptance or behavioral-study claims.

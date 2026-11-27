@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-26T22:47:42.704601+00:00",
+  "classification": "single_hardware_point_not_peak_or_stress_qualification",
+  "owned_pid": 19795,
+  "gpu": {
+    "argv": [
+      "/usr/lib/wsl/lib/nvidia-smi",
+      "--query-gpu=name,memory.total,memory.used,driver_version",
+      "--format=csv,noheader,nounits"
+    ],
+    "returncode": 0,
+    "stdout": "NVIDIA GeForce RTX 3070 Ti, 8192, 5842, 591.86\n",
+    "stderr": ""
+  },
+  "process": {
+    "argv": [
+      "ps",
+      "-o",
+      "pid,pcpu,rss,comm",
+      "-p",
+      "19795"
+    ],
+    "returncode": 0,
+    "stdout": "    PID %CPU   RSS COMMAND\n  19795  434 5737024 llama-server\n",
+    "stderr": ""
+  },
+  "meminfo": {
+    "MemTotal": "20441864 kB",
+    "MemAvailable": "17134736 kB",
+    "SwapTotal": "5242880 kB",
+    "SwapFree": "5242832 kB"
+  }
+}

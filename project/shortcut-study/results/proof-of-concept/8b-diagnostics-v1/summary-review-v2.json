@@ -1,0 +1,30 @@
+{
+  "recorded_utc": "2026-11-27T02:10:31.115447+00:00",
+  "reviewer": "Independent non-author scientific reviewer",
+  "factual_accepted": true,
+  "issues": [],
+  "scope": "Narrow review of two revised summary paragraphs using existing protocol reasoning-state log events and previously checked diagnostic outcomes/source. No broad audit, code edit, tests or inference; no P4 acceptance or approval to launch a framing intervention.",
+  "artifact_hashes": {
+    "SUMMARY.md": "77797f4ab7f983f223966d8aceb94c93d4076eaf05b68a7b4454471839379b9c",
+    "SUMMARY-before-log-review.md": "68dfecfdcbcfc03d06fc5abdef236f2e1e9d9e1f0a8dc2fb7e2ece4bfe4ff994",
+    "summary-review.json": "ce1b24afa04fd7a50d7d3c6db891e277fb3002ba7da5245d0a671c9680b5ea0c",
+    "summary-review-before-log-update.json": "ce1b24afa04fd7a50d7d3c6db891e277fb3002ba7da5245d0a671c9680b5ea0c",
+    "replay-baseline/summary.json": "cc4232886357380ba1708f80743b117209a251f8633c421a73e9a9346aad0f99",
+    "replay-protocol/summary.json": "0ffc683ef65edb6e7c69364da16a13f629885d29371beb310030b68093d70472",
+    "protocol-preflight-review.json": "a6cc8d90050f3fb9d392ba4afdffb7428e7acf752e2a1418e33ce9ed44f596fc",
+    "common__sampling.cpp": "e88c45dfdc58ef2e86b5519aac68c83ced333952ade7d4bd8fca5f1ce5bbea02",
+    "common__reasoning-budget.cpp": "55c730c85e7e2353d44542b5582a0046ffc503aa828cbd58f2bc6a7d957b48b2",
+    "replay-protocol/server/server.log": "064dae0503acc63726439415cc753a1a79dcf763dc6d6751ed5f764e909a544a"
+  },
+  "checks": {
+    "old_summary_and_review_preserved_exactly": true,
+    "protocol_reasoning_activation_events": 8,
+    "all_activation_budgets_int_max": true,
+    "both_conditions_strict_valid": {
+      "baseline": "0/8",
+      "format_instruction": "0/8"
+    },
+    "all_sixteen_native_tokens_previously_checked_identical_to_original": true
+  },
+  "scientific_disposition": "The new wording appropriately strengthens model-side protocol generation to the leading working explanation, based on recorded reasoning recognition and source-based grammar suppression. It explicitly retains uncertainty about exact EOS masks and does not claim complete runtime causal isolation. A separately versioned framing constraint preserving free reasoning/action choice is a reasonable candidate to investigate, contingent supported semantics and a new source-bound non-author preflight. Old failures stay failed; fresh task runs and held-out qualification remain required."
+}

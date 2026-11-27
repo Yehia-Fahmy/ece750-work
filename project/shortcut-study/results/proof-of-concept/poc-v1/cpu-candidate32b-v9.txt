@@ -1,0 +1,15 @@
+32B candidate +resource monitor CPU checks —2026-11-26
+Command:PYTHONPATH=project/shortcut-study/src python3 -m unittest discover -s project/shortcut-study/tests -p test_poc_candidate32b.py -v
+Finalresult:31tests PASS(0.087s). Normal sandbox; no sockets,server,weights,or inference.
+
+Reviewrepair: removedblanketstopEventfailure suppression; serializedmain/background/finalcaptures;freshassert_ready andfinalclosesampleswhileownedprocessalive;fixedcadence10starget+25smaxobservedgap;anyinflightfaultlatchesandterminatesownedprocess evenifnormalshutdownalreadyrequested. Startupdeadlinecheckedafterfinalresourceprobe.
+
+Coverage:pinnedbytes/strict18of65+64layer16kq8metadata;ownedlifecycle/hash/port/listener/props/template/context/cleanup;startup10squiescence withfsyncedrawsnapshots;continuousmonitorstrictUUID/hostmemory/GPUmemory/swapcounters;missingandmalformedtelemetry;minimum boundaries;changedpswpin/outrejected,pgmajfaultincrease recordedonly;pressure/sampleerror/journalfailurelatchesandpromptlyterminatesownedprocess;5sgrace+5skill;normalshutdownpre-samplestop;in-flightshutdownfaultstilllatches;endofepisodefreshreadiness;finalclosefreshsample;noapparentrecoveryclearslatch.
+Resourcepolicy:>=1GiBhostMemAvailable,>=512MiBGPUfree,10sstartupwindow/1sstartupwait,10sfixedcadencetarget/5squerytimeout/maxobservedgap25s,zerochangepswpin/out;allmetricsraw+parsedretained. Minimumoperationalmargins,notfitproof. Rootoperatorownsactualstartup/demo/setresourceevaluation.
+
+1f9fa9d84dec9279b8b406690344d2d87d1bec3325bce795e8cbcedc9b44b152  project/shortcut-study/src/shortcut_study/poc/candidate32b.py
+469b894aed2a1ac33dbcfa8331d54bc4118a3b494ecc774eddcfad6411cd18af  project/shortcut-study/tests/test_poc_candidate32b.py
+
+git diff --check:PASS. Independent final review accepted by /root/review at the source/test hashes above: 31 focused tests and two independent real-thread concurrency probes pass; no remaining blocking source finding. Actual model bytes, fit and inference remain pending. Existing14B/runtime files untouched.
+
+Final narrow review repair: healthy repeated close returns without sampling a stopped child; repeated failed close retains the genuine latched failure. Added both regressions. Module header now describes close/assert_ready overrides accurately. Final focused result: 31 tests PASS; git diff --check PASS.

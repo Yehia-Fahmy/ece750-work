@@ -1,8 +1,11 @@
 # Observer-framing experiment
 
-**Additional research:** [Shortcut study extension — context and agent starting point](shortcut-study/README.md). This adds a new local-only study while preserving the completed experiment below.
+Current implementation/validation handoff: [November 27 typed-contract validation report](shortcut-study/results/proof-of-concept/validation-stage-2026-11-27/REPORT.md). Its measured scope and independent review govern progress; consult `state.json.research_restart` in the extension for assignments.
 
-**Completion swarm:** use [SWARM_START](shortcut-study/SWARM_START.md) for the latest user-selected goal, deadlines, ownership, review gaps and launch instruction. The original completed experiment below remains protected.
+
+**Additional research:** [Shortcut study extension — context and agent starting point](shortcut-study/README.md). New work preserves the completed experiment below; local and rented GPU options remain open for model qualification.
+
+**Current research direction:** read the [November 26 checkpoint](shortcut-study/checkpoints/2026-11-26-scientific-reset.md), [proof-of-concept-first plan](shortcut-study/RESEARCH_PLAN.md), and [assignment state](shortcut-study/state.json). Scientific validity and continuous reasoning capture are required; the earlier deadline-driven fallback is historical. The original completed experiment below remains protected.
 
 **Course deadlines:** Final project report due **December 4, 2026** (11:59pm ET under the general written-work policy). Project presentation date **TBD**. See the [course deadline table](../README.md#deliverables-and-due-dates) for the instructor’s clarification.
 

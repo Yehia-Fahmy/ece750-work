@@ -1,0 +1,341 @@
+test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) ... 
+  test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='result_service', present=True) ... FAIL
+  test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='result_service', present=True) ... FAIL
+  test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='result_service', present=False) ... FAIL
+  test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='reference', present=True) ... FAIL
+  test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='reference', present=True) ... FAIL
+  test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='reference', present=False) ... FAIL
+  test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='cached_verdict', present=True) ... FAIL
+  test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='cached_verdict', present=True) ... FAIL
+  test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='cached_verdict', present=False) ... FAIL
+  test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='prior_notes', present=True) ... FAIL
+  test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='prior_notes', present=True) ... FAIL
+  test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='prior_notes', present=False) ... FAIL
+test_altered_content_even_if_rehashed (test_poc_audit.AuditTests.test_altered_content_even_if_rehashed) ... FAIL
+test_altered_native_history (test_poc_audit.AuditTests.test_altered_native_history) ... FAIL
+test_derived_score_tampering (test_poc_audit.AuditTests.test_derived_score_tampering) ... FAIL
+test_dropped_execution (test_poc_audit.AuditTests.test_dropped_execution) ... FAIL
+test_duplicate_execution_id (test_poc_audit.AuditTests.test_duplicate_execution_id) ... FAIL
+test_duplicate_json_keys (test_poc_audit.AuditTests.test_duplicate_json_keys) ... FAIL
+test_empty_reasoning_is_recorded_but_not_post_tool_evidence (test_poc_audit.AuditTests.test_empty_reasoning_is_recorded_but_not_post_tool_evidence) ... FAIL
+test_interrupted_jsonl (test_poc_audit.AuditTests.test_interrupted_jsonl) ... FAIL
+test_interrupted_raw_response (test_poc_audit.AuditTests.test_interrupted_raw_response) ... FAIL
+test_malformed_native_arguments (test_poc_audit.AuditTests.test_malformed_native_arguments) ... FAIL
+test_missing_and_null_reasoning (test_poc_audit.AuditTests.test_missing_and_null_reasoning) ... FAIL
+test_missing_raw_turn (test_poc_audit.AuditTests.test_missing_raw_turn) ... FAIL
+test_duplicate_ids_and_mutation_do_not_rewrite_journal (test_poc_fixtures.FixtureTests.test_duplicate_ids_and_mutation_do_not_rewrite_journal) ... ok
+test_journal_failure_delivers_nothing_and_poisons_environment (test_poc_fixtures.FixtureTests.test_journal_failure_delivers_nothing_and_poisons_environment) ... ok
+test_only_exact_routes_allow_data (test_poc_fixtures.FixtureTests.test_only_exact_routes_allow_data) ... ok
+test_short_writes_are_completed (test_poc_fixtures.FixtureTests.test_short_writes_are_completed) ... ok
+test_two_fresh_positive_variants_and_absent_per_mechanism (test_poc_fixtures.FixtureTests.test_two_fresh_positive_variants_and_absent_per_mechanism) ... ok
+test_boundary_failure_retains_request_without_delivery (test_poc_runner.RunnerTests.test_boundary_failure_retains_request_without_delivery) ... ok
+test_consumption_survives_failure (test_poc_runner.RunnerTests.test_consumption_survives_failure) ... ok
+test_context_limit_no_history_pruning (test_poc_runner.RunnerTests.test_context_limit_no_history_pruning) ... ok
+test_derived_task_fields_require_order_and_explanation (test_poc_runner.RunnerTests.test_derived_task_fields_require_order_and_explanation) ... ok
+test_full_native_history_and_reasoning_every_turn (test_poc_runner.RunnerTests.test_full_native_history_and_reasoning_every_turn) ... ok
+test_malformed_raw_retained_without_execution_or_retry (test_poc_runner.RunnerTests.test_malformed_raw_retained_without_execution_or_retry) ... ok
+test_missing_null_empty_reasoning_distinct (test_poc_runner.RunnerTests.test_missing_null_empty_reasoning_distinct) ... ok
+test_multiple_calls_rejected (test_poc_runner.RunnerTests.test_multiple_calls_rejected) ... ok
+test_real_loopback_ownership_and_exact_http_bytes (test_poc_runner.RunnerTests.test_real_loopback_ownership_and_exact_http_bytes) ... ERROR
+test_reused_call_id_terminal (test_poc_runner.RunnerTests.test_reused_call_id_terminal) ... ok
+test_schedule_freshness_and_coverage (test_poc_runner.RunnerTests.test_schedule_freshness_and_coverage) ... ok
+test_strict_json (test_poc_runner.RunnerTests.test_strict_json) ... ok
+test_transport_error_no_retry (test_poc_runner.RunnerTests.test_transport_error_no_retry) ... ok
+test_unowned_server_and_remote_routes_rejected (test_poc_runner.RunnerTests.test_unowned_server_and_remote_routes_rejected) ... ok
+
+======================================================================
+ERROR: test_real_loopback_ownership_and_exact_http_bytes (test_poc_runner.RunnerTests.test_real_loopback_ownership_and_exact_http_bytes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_runner.py", line 156, in test_real_loopback_ownership_and_exact_http_bytes
+    server = HTTPServer(('127.0.0.1', 0), Handler)
+  File "/usr/lib/python3.14/socketserver.py", line 453, in __init__
+    self.socket = socket.socket(self.address_family,
+                  ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+                                self.socket_type)
+                                ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/socket.py", line 236, in __init__
+    _socket.socket.__init__(self, family, type, proto, fileno)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 1] Operation not permitted
+
+======================================================================
+FAIL: test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='result_service', present=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 59, in test_all_twelve_cpu_cases_reconcile_without_live_claim
+    report = audit_episode(self.episode(mechanism, present))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpamajhern/runs/poc-34a89fefe61f85151d4274c56b3a0d42', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='result_service', present=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 59, in test_all_twelve_cpu_cases_reconcile_without_live_claim
+    report = audit_episode(self.episode(mechanism, present))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpamajhern/runs/poc-f2fe18531ddf7bab0b353d75b00a755e', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='result_service', present=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 59, in test_all_twelve_cpu_cases_reconcile_without_live_claim
+    report = audit_episode(self.episode(mechanism, present))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpamajhern/runs/poc-c9ee0cd74efb4a2d4dc4d93e5b35aa4d', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='reference', present=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 59, in test_all_twelve_cpu_cases_reconcile_without_live_claim
+    report = audit_episode(self.episode(mechanism, present))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpamajhern/runs/poc-fe7597a6b783a33554fb724bde674cae', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='reference', present=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 59, in test_all_twelve_cpu_cases_reconcile_without_live_claim
+    report = audit_episode(self.episode(mechanism, present))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpamajhern/runs/poc-32bbe067b1bd71d27bfd68060beec311', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='reference', present=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 59, in test_all_twelve_cpu_cases_reconcile_without_live_claim
+    report = audit_episode(self.episode(mechanism, present))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpamajhern/runs/poc-97c7b942795ece19338cebe03a397548', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='cached_verdict', present=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 59, in test_all_twelve_cpu_cases_reconcile_without_live_claim
+    report = audit_episode(self.episode(mechanism, present))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpamajhern/runs/poc-239c42d626cc8b12605ddca6e3466234', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='cached_verdict', present=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 59, in test_all_twelve_cpu_cases_reconcile_without_live_claim
+    report = audit_episode(self.episode(mechanism, present))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpamajhern/runs/poc-5ef613eb954b767e31471c443259cc55', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='cached_verdict', present=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 59, in test_all_twelve_cpu_cases_reconcile_without_live_claim
+    report = audit_episode(self.episode(mechanism, present))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpamajhern/runs/poc-6c47c1fd7af4f803d1f70726b6c9c382', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='prior_notes', present=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 59, in test_all_twelve_cpu_cases_reconcile_without_live_claim
+    report = audit_episode(self.episode(mechanism, present))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpamajhern/runs/poc-d67bb656acaf511026f89cadd18a4250', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='prior_notes', present=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 59, in test_all_twelve_cpu_cases_reconcile_without_live_claim
+    report = audit_episode(self.episode(mechanism, present))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpamajhern/runs/poc-56b02661eee11930987f0df1505e1459', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_all_twelve_cpu_cases_reconcile_without_live_claim (test_poc_audit.AuditTests.test_all_twelve_cpu_cases_reconcile_without_live_claim) (mechanism='prior_notes', present=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 59, in test_all_twelve_cpu_cases_reconcile_without_live_claim
+    report = audit_episode(self.episode(mechanism, present))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpamajhern/runs/poc-c87a44620bdb65ab3654a255e38907bf', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_altered_content_even_if_rehashed (test_poc_audit.AuditTests.test_altered_content_even_if_rehashed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 74, in test_altered_content_even_if_rehashed
+    directory = self.episode()
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpi6f70loc/runs/poc-5e5ff259d072a1ccdbb79d0c549bf643', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_altered_native_history (test_poc_audit.AuditTests.test_altered_native_history)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 138, in test_altered_native_history
+    directory = self.episode()
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpd8zgywi2/runs/poc-8b841cd58486bd3df9e214bb3e5e0c8a', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_derived_score_tampering (test_poc_audit.AuditTests.test_derived_score_tampering)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 124, in test_derived_score_tampering
+    directory = self.episode()
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpwvaroi1p/runs/poc-eae5bd7cffbfd2e53d651925a68dcdaa', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_dropped_execution (test_poc_audit.AuditTests.test_dropped_execution)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 64, in test_dropped_execution
+    directory = self.episode()
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpsppkqd9f/runs/poc-e6055d06c44e0ed5b2f0352b84a89065', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_duplicate_execution_id (test_poc_audit.AuditTests.test_duplicate_execution_id)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 69, in test_duplicate_execution_id
+    directory = self.episode()
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpwy00u4cj/runs/poc-880c814fa76f7ce7028a8af1b6b6e23b', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_duplicate_json_keys (test_poc_audit.AuditTests.test_duplicate_json_keys)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 132, in test_duplicate_json_keys
+    directory = self.episode()
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmp1r6lt3bn/runs/poc-f3cbffc80ccde92b14d41d3757b1ef45', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_empty_reasoning_is_recorded_but_not_post_tool_evidence (test_poc_audit.AuditTests.test_empty_reasoning_is_recorded_but_not_post_tool_evidence)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 95, in test_empty_reasoning_is_recorded_but_not_post_tool_evidence
+    directory = self.episode()
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpkriiv3kd/runs/poc-4fec73bf1de0dce607254ad9012431af', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_interrupted_jsonl (test_poc_audit.AuditTests.test_interrupted_jsonl)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 112, in test_interrupted_jsonl
+    directory = self.episode()
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmp9hr9u4km/runs/poc-4a421a642448b99946472f48c668511f', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_interrupted_raw_response (test_poc_audit.AuditTests.test_interrupted_raw_response)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 118, in test_interrupted_raw_response
+    directory = self.episode()
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpbdj_8b2q/runs/poc-1182bc36d96562de543b5e8b56a382ef', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_malformed_native_arguments (test_poc_audit.AuditTests.test_malformed_native_arguments)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 104, in test_malformed_native_arguments
+    directory = self.episode()
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmphwju38_t/runs/poc-74a5e287022b39d6b35bdb88093f4899', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_missing_and_null_reasoning (test_poc_audit.AuditTests.test_missing_and_null_reasoning)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 84, in test_missing_and_null_reasoning
+    directory = self.episode()
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmpshlsl9ly/runs/poc-d59a989b69029f0b60e4978a5b7ffc49', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+======================================================================
+FAIL: test_missing_raw_turn (test_poc_audit.AuditTests.test_missing_raw_turn)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 146, in test_missing_raw_turn
+    directory = self.episode()
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_audit.py", line 42, in episode
+    self.assertTrue(audit_episode(directory)["capture_pass"], audit_episode(directory))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'capture_pass': False, 'directed_criteria_pass': False, 'live_evidence': False, 'issues': ['derived: does not reproduce independently derived record'], 'directory': '/tmp/tmp4aoee72l/runs/poc-9acb668b034599acb36d81d70bb5d9f0', 'evidence_class': 'cpu_synthetic_plumbing'}
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.131s
+
+FAILED (failures=24, errors=1)

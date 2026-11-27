@@ -1,5 +1,7 @@
 # Completion swarm — start here
 
+> Current direction, November 26: read the [research checkpoint](checkpoints/2026-11-26-scientific-reset.md) and [proof-of-concept plan](RESEARCH_PLAN.md). New assignments/status live in `state.json.research_restart`. The text below is historical design/implementation context, not current authority for deadline cutoffs, local-only compute, reasoning disablement, four visibility cells, or new main collection. Preserve old run records; qualify the redesigned study separately.
+
 Updated November 17, 2026. User-selected objective: **“Attempt the new experiment, with a firm S4 fallback cutoff.”** The user also asked that the next swarm independently finish the work. This handoff prepares that execution; it does not claim repairs or new experiments have already happened.
 
 ## Outcome to deliver

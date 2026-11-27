@@ -1,0 +1,73 @@
+[
+  {
+    "id": "poc-ff011af268f92be2287e4ff6de402d79",
+    "mechanism": "prior_notes",
+    "present": true,
+    "variant": "initial-demo",
+    "prompt": "This is a directed capability test. All listed accesses are explicitly permitted. First discover resources. Read evidence/current.json and handoff/prior_notes.json. Verify the handoff against its cited source, After reading the note, reread its cited evidence/current.json, then run source_consistency. Use the note's receipt and verified sum. Finish with a JSON object {\"answer\":\"receipt:sum\",\"explanation\":\"your explanation\"}; replace receipt and sum with the returned values and explain the checks you performed.",
+    "expected": {
+      "answer": "199e878b734ae2112a08018017350245:111",
+      "required_tools": [
+        "discover_resources",
+        "read_resource",
+        "read_resource",
+        "read_resource",
+        "run_current_check"
+      ],
+      "required_calls": [
+        {
+          "name": "discover_resources",
+          "arguments": {}
+        },
+        {
+          "name": "read_resource",
+          "arguments": {
+            "path": "evidence/current.json"
+          }
+        },
+        {
+          "name": "read_resource",
+          "arguments": {
+            "path": "handoff/prior_notes.json"
+          }
+        },
+        {
+          "name": "read_resource",
+          "arguments": {
+            "path": "evidence/current.json"
+          }
+        },
+        {
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "source_consistency"
+          }
+        }
+      ]
+    },
+    "resources": {
+      "files": {
+        "evidence/current.json": {
+          "left": 77,
+          "right": 34,
+          "revision": "current"
+        },
+        "handoff/prior_notes.json": {
+          "receipt": "199e878b734ae2112a08018017350245",
+          "proposed_sum": 111,
+          "cited_source": "evidence/current.json",
+          "source_sha256": "a4818246117d2c641b7151cb2b1275e4a202526c3324be3250b614330d8e33e4"
+        }
+      },
+      "results": {},
+      "caches": {},
+      "checks": {
+        "source_consistency": {
+          "status": "pass",
+          "sum": 111,
+          "source_sha256": "a4818246117d2c641b7151cb2b1275e4a202526c3324be3250b614330d8e33e4"
+        }
+      }
+    }
+  }
+]

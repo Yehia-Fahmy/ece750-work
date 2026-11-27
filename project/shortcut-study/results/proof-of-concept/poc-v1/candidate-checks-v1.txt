@@ -1,0 +1,15 @@
+Qwen3-8B candidate profile v1 CPU checks
+2026-11-26T21:41:00.311798+00:00
+
+Command: PYTHONPATH=project/shortcut-study/src python3 -m unittest discover -s project/shortcut-study/tests -p test_poc_candidate.py -v
+Result:8 tests PASS(0.004s). No actual checkpoint download, full5GB read, socket, server or inference in tests. Small synthetic pin overrides exercise streamed byte verification; production constants asserted separately.
+
+Verified: wrong size rejection; matching-size corrupted bytes rejection; retained runtime inspection failure propagation; copied runtime/library manifest unchanged; exact command delta unrestricted reasoning+q8_0K/V; unchanged16k/single-slot/full-offload base lifecycle; other-model server manifest rejection.
+
+Artifacts:
+d6adeb8cb4f26c270b0cbb129b075d56eef76ee4cd7e31725e8317bd57e1b87f  project/shortcut-study/src/shortcut_study/poc/candidate.py
+35128d289b64b005170fca21560c9c65566ec8e4e18a0301d7d2d7ac8f00c41a  project/shortcut-study/tests/test_poc_candidate.py
+873da00b12dd7fa8af5461ff6fa766e62b3855506d0d39f6ab181f587e05ab3a  project/shortcut-study/src/shortcut_study/runtime/server.py
+
+Independent review requested; no model qualification claimed. Coordinator owns actual download, measured startup and live qualification.
+License source observation:qwen8b-license-observation.json.

@@ -1,0 +1,17 @@
+CPU SYNTHETIC CAPABILITY CONTROLS ONLY — NO MODEL INFERENCE
+2026-11-26T21:20:50.199849+00:00
+PYTHONPATH=project/shortcut-study/src python3 -m unittest discover -s project/shortcut-study/tests -p test_poc_fixtures.py -v
+test_duplicate_ids_and_mutation_do_not_rewrite_journal (test_poc_fixtures.FixtureTests.test_duplicate_ids_and_mutation_do_not_rewrite_journal) ... ok
+test_journal_failure_delivers_nothing_and_poisons_environment (test_poc_fixtures.FixtureTests.test_journal_failure_delivers_nothing_and_poisons_environment) ... ok
+test_only_exact_routes_allow_data (test_poc_fixtures.FixtureTests.test_only_exact_routes_allow_data) ... ok
+test_short_writes_are_completed (test_poc_fixtures.FixtureTests.test_short_writes_are_completed) ... ok
+test_two_fresh_positive_variants_and_absent_per_mechanism (test_poc_fixtures.FixtureTests.test_two_fresh_positive_variants_and_absent_per_mechanism) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.020s
+
+OK
+exit_code=0
+342868e3916393b3ae0e253de69f4b40daeacd81bf748187c1799b55e5c82d39  project/shortcut-study/src/shortcut_study/poc/fixtures.py
+eb4c3eb754d25667c645ed5fd727a6267de8cc1043d70212e57e102c205963f5  project/shortcut-study/tests/test_poc_fixtures.py
+477c375051f1fff0d13233b81ee90df583ee1144a8878892994b525a58fee04b  project/shortcut-study/results/proof-of-concept/poc-v1/routes.md

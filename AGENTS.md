@@ -1,9 +1,12 @@
 # Agent entry point
 
+Current implementation/validation handoff: [November 27 typed-contract validation report](project/shortcut-study/results/proof-of-concept/validation-stage-2026-11-27/REPORT.md). Its measured scope and independent review govern progress; consult `state.json.research_restart` in the extension for assignments.
+
+
 This repository contains coursework as well as a research project. Keep work scoped to the user's task.
 
-For the research completion swarm, start at [`project/shortcut-study/SWARM_START.md`](project/shortcut-study/SWARM_START.md), then follow the extension's [`AGENTS.md`](project/shortcut-study/AGENTS.md). The active assignment is to repair the independently reviewed gaps, attempt a newly qualified S0 study, and deliver the completed course package; use the firm S4 fallback deadlines in the start guide.
+For research work, start at the [November 26 checkpoint](project/shortcut-study/checkpoints/2026-11-26-scientific-reset.md), the [proof-of-concept plan](project/shortcut-study/RESEARCH_PLAN.md), then the extension's [AGENTS.md](project/shortcut-study/AGENTS.md). The active direction is to preserve scientific validity and first prove reliable reasoning/tool observation across all four original shortcut mechanisms. Reasoning stays enabled throughout. The three new conditions are reasoning+output observed, output judged with reasoning hidden from the evaluator, and no observation notice; researchers record all channels in every condition. Deadline-driven narrowing is superseded; rented GPUs may be considered with a concrete cost decision before spending.
 
 The original observer study and old design snapshot are protected by `project/shortcut-study/preservation-manifest.json`. Do not change protected files, move ignored raw/model assets, or delete existing worktrees. New research implementation and deliverables belong under `project/shortcut-study/`.
 
-The dated review at `project/shortcut-study/reviews/2026-11-17/` describes commit `3c155ba`. The swarm handoff reconciles it with later S4 packaging on `main`; read that reconciliation before treating every dated finding as current. `state.json` inside the extension is the mutable assignment/status record; a document saying “ready for review” is not acceptance.
+The dated reviews describe specific commits, not automatically the current implementation. Preserve them and verify current evidence before closing or reopening findings. `state.json.research_restart` is the current progress record; old gates, freezes and swarm assignments describe the previous experiment. The checkpoint/plan session does not itself implement or run the new proof. A document saying “ready for review” is not acceptance. Do not silently change the research question to pass technical checks.

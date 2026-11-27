@@ -1,0 +1,103 @@
+{
+  "recorded_at_utc": "2026-11-26T21:36:55.400527+00:00",
+  "classification": "planning_only_unqualified_candidate_no_download_no_inference",
+  "candidate": {
+    "repository": "Qwen/Qwen3-8B-GGUF",
+    "revision": "86e51c53be47cd9d82e0acb3ca6b4faedb51171d",
+    "filename": "Qwen3-8B-Q4_K_M.gguf",
+    "quantization": "Q4_K_M",
+    "size_bytes": 5027783488,
+    "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+    "license": "Apache-2.0",
+    "license_binding": "license file inspected in pinned GGUF repository"
+  },
+  "sources": {
+    "gguf_pointer": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/raw/86e51c53be47cd9d82e0acb3ca6b4faedb51171d/Qwen3-8B-Q4_K_M.gguf",
+    "gguf_file": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/blob/86e51c53be47cd9d82e0acb3ca6b4faedb51171d/Qwen3-8B-Q4_K_M.gguf",
+    "download": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/resolve/86e51c53be47cd9d82e0acb3ca6b4faedb51171d/Qwen3-8B-Q4_K_M.gguf",
+    "license": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/blob/86e51c53be47cd9d82e0acb3ca6b4faedb51171d/LICENSE",
+    "model_card": "https://huggingface.co/Qwen/Qwen3-8B-GGUF",
+    "architecture_config": "https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json",
+    "qwen_llama_docs": "https://qwen.readthedocs.io/en/latest/run_locally/llama.cpp.html",
+    "runtime_docs": "https://raw.githubusercontent.com/ggml-org/llama.cpp/8bb3cf0d2/tools/server/README.md"
+  },
+  "availability": {
+    "public_file_page_and_raw_pointer_observed": true,
+    "weight_transfer_tested": false,
+    "head_probe": {
+      "command": "curl --head --location --max-time 20 --silent --show-error 'https://huggingface.co/Qwen/Qwen3-8B-GGUF/resolve/86e51c53be47cd9d82e0acb3ca6b4faedb51171d/Qwen3-8B-Q4_K_M.gguf'",
+      "exit_code": 6,
+      "output": "curl: (6) Could not resolve host: huggingface.co"
+    },
+    "weight_downloaded": false
+  },
+  "architecture_config_observed": {
+    "source_mutability": "main; corroborates official card, not a frozen conversion input",
+    "num_hidden_layers": 36,
+    "num_key_value_heads": 8,
+    "head_dim": 128
+  },
+  "memory_estimates": {
+    "measured": false,
+    "gpu_capacity_assumption_bytes": 8589934592,
+    "context_tokens": 16384,
+    "sequences": 1,
+    "kv_elements_per_token": 73728,
+    "formula": "tokens * layers * kv_heads * head_dim * 2(K,V) * bytes_per_element; q8_0 block 34 bytes per32 elements",
+    "gguf_disk_bytes_used_as_weight_proxy": 5027783488,
+    "f16_kv_bytes": 2415919104,
+    "q8_0_kv_bytes": 1283457024,
+    "excludes": [
+      "CUDA/driver/display usage",
+      "compute buffers",
+      "tensor allocation/padding differences",
+      "host RAM",
+      "additional runtime caches"
+    ]
+  },
+  "proposed_profile": {
+    "status": "decision_required_not_implemented",
+    "runtime_revision": "b11574-8bb3cf0d2",
+    "context_tokens": 16384,
+    "gpu_layers": 999,
+    "parallel": 1,
+    "flash_attention": "on",
+    "cache_type_k": "q8_0",
+    "cache_type_v": "q8_0",
+    "fit": "off",
+    "reasoning": "on",
+    "reasoning_budget": -1,
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    },
+    "reasoning_format": "deepseek",
+    "max_output_tokens": 8192,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0,
+    "presence_penalty": 0.0,
+    "presence_penalty_note": "retain current prerecord; official card recommends1.5 for quantized checkpoints, any change separate scientific decision",
+    "context_shift": false
+  },
+  "inspected_local_sources_sha256": {
+    "project/shortcut-study/src/shortcut_study/runtime/server.py": "873da00b12dd7fa8af5461ff6fa766e62b3855506d0d39f6ab181f587e05ab3a",
+    "project/shortcut-study/scripts/poc_live.py": "535bb013797430f31dcb14465f3ed0224960125dd4749709d0aca165a3e8f9b9",
+    "project/shortcut-study/src/shortcut_study/poc/runner.py": "ca5acaf9bc36d1fedf32f141bea524bff2eeb2c9d86dd73c073a19ea7b0861bc"
+  },
+  "next_decision": "Finish strict checksum-bound download, independent CPU/source gate, and fresh8B notes demo; only then decide fresh12-case collection.",
+  "coordinator_disposition": {
+    "status": "selected_for_free_local_setup_after_4b_content_failure",
+    "paid_spend": 0,
+    "download_complete": false,
+    "weight_sha256_verified": false,
+    "live_8b_inference_started": false
+  },
+  "prior_coordinator_disposition": {
+    "reported_date": "2026-11-26",
+    "reported_4b_v3_status": "completed6turns5serialcalls_correct_final_posttool_reasoning_independent_review_pending",
+    "8b_download_selected": false,
+    "8b_qualification_selected": false,
+    "evidence_scope": "coordinator communication; this worker did not inspect demo raw evidence"
+  }
+}

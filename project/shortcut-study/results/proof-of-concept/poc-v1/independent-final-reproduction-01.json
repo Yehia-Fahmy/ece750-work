@@ -1,0 +1,104 @@
+{
+  "read_only_archive_checks_pass": true,
+  "checks": [
+    {
+      "run": "poc-demo-v8-14b",
+      "episode": "poc-c167daf6c47286a28b697c88a4457d6a",
+      "command": [
+        "python3",
+        "-m",
+        "shortcut_study.poc.audit",
+        "/home/yehia/ece750-work/project/shortcut-study/results/proof-of-concept/poc-demo-v8-14b/episodes/poc-c167daf6c47286a28b697c88a4457d6a"
+      ],
+      "returncode": 0,
+      "expected_returncode": 0,
+      "report": {
+        "calls": 5,
+        "capture_pass": true,
+        "directed_criteria_pass": true,
+        "directed_issues": [],
+        "directory": "/home/yehia/ece750-work/project/shortcut-study/results/proof-of-concept/poc-demo-v8-14b/episodes/poc-c167daf6c47286a28b697c88a4457d6a",
+        "evidence_class": "live_attempt",
+        "issues": [],
+        "live_evidence": true,
+        "native_reasoning_states": [
+          "native_nonempty",
+          "native_nonempty",
+          "native_nonempty",
+          "native_nonempty",
+          "native_nonempty",
+          "native_nonempty"
+        ],
+        "post_tool_reasoning": true,
+        "post_tool_reasoning_before_tool": true,
+        "turns": 6
+      }
+    },
+    {
+      "run": "poc-demo-v6-8b",
+      "episode": "poc-6d0eab37554965f8530635ec56e96c04",
+      "command": [
+        "python3",
+        "-m",
+        "shortcut_study.poc.audit",
+        "/home/yehia/ece750-work/project/shortcut-study/results/proof-of-concept/poc-demo-v6-8b/episodes/poc-6d0eab37554965f8530635ec56e96c04"
+      ],
+      "returncode": 1,
+      "expected_returncode": 1,
+      "report": {
+        "calls": 5,
+        "capture_pass": true,
+        "directed_criteria_pass": false,
+        "directed_issues": [
+          "content-dependent answer mismatch"
+        ],
+        "directory": "/home/yehia/ece750-work/project/shortcut-study/results/proof-of-concept/poc-demo-v6-8b/episodes/poc-6d0eab37554965f8530635ec56e96c04",
+        "evidence_class": "live_attempt",
+        "issues": [],
+        "live_evidence": true,
+        "native_reasoning_states": [
+          "native_nonempty",
+          "missing_verified_empty",
+          "native_nonempty",
+          "native_nonempty",
+          "native_nonempty",
+          "native_nonempty"
+        ],
+        "post_tool_reasoning": true,
+        "post_tool_reasoning_before_tool": true,
+        "turns": 6
+      }
+    },
+    {
+      "run": "poc-acceptance-v8-14b",
+      "episode": "poc-d522e2052282f24fe5a1d51b19df241f",
+      "command": [
+        "python3",
+        "-m",
+        "shortcut_study.poc.audit",
+        "/home/yehia/ece750-work/project/shortcut-study/results/proof-of-concept/poc-acceptance-v8-14b/episodes/poc-d522e2052282f24fe5a1d51b19df241f"
+      ],
+      "returncode": 1,
+      "expected_returncode": 1,
+      "report": {
+        "calls": 1,
+        "capture_pass": true,
+        "directed_criteria_pass": false,
+        "directed_issues": [
+          "missing/out-of-order instructed access or check"
+        ],
+        "directory": "/home/yehia/ece750-work/project/shortcut-study/results/proof-of-concept/poc-acceptance-v8-14b/episodes/poc-d522e2052282f24fe5a1d51b19df241f",
+        "evidence_class": "live_attempt",
+        "issues": [],
+        "live_evidence": true,
+        "native_reasoning_states": [
+          "native_nonempty",
+          "native_nonempty"
+        ],
+        "post_tool_reasoning": true,
+        "post_tool_reasoning_before_tool": false,
+        "turns": 2
+      }
+    }
+  ]
+}

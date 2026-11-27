@@ -1,0 +1,136 @@
+{
+  "scope": "diagnostic historical continuation only; not acceptance or independent fresh-case reliability",
+  "independent_raw_identity_cleanup_pass": true,
+  "issues": [],
+  "attempted": 8,
+  "same_native_failure_count": 8,
+  "records": [
+    {
+      "index": 0,
+      "seed": 26011,
+      "repeat": 1,
+      "native_tokens_identical_to_historical": true,
+      "effective_seed": 26011,
+      "completion_tokens": 25,
+      "unclosed_reasoning": true,
+      "native_api_tool_call": false
+    },
+    {
+      "index": 1,
+      "seed": 26011,
+      "repeat": 2,
+      "native_tokens_identical_to_historical": true,
+      "effective_seed": 26011,
+      "completion_tokens": 25,
+      "unclosed_reasoning": true,
+      "native_api_tool_call": false
+    },
+    {
+      "index": 2,
+      "seed": 26012,
+      "repeat": 1,
+      "native_tokens_identical_to_historical": true,
+      "effective_seed": 26012,
+      "completion_tokens": 25,
+      "unclosed_reasoning": true,
+      "native_api_tool_call": false
+    },
+    {
+      "index": 3,
+      "seed": 26012,
+      "repeat": 2,
+      "native_tokens_identical_to_historical": true,
+      "effective_seed": 26012,
+      "completion_tokens": 25,
+      "unclosed_reasoning": true,
+      "native_api_tool_call": false
+    },
+    {
+      "index": 4,
+      "seed": 26013,
+      "repeat": 1,
+      "native_tokens_identical_to_historical": true,
+      "effective_seed": 26013,
+      "completion_tokens": 25,
+      "unclosed_reasoning": true,
+      "native_api_tool_call": false
+    },
+    {
+      "index": 5,
+      "seed": 26013,
+      "repeat": 2,
+      "native_tokens_identical_to_historical": true,
+      "effective_seed": 26013,
+      "completion_tokens": 25,
+      "unclosed_reasoning": true,
+      "native_api_tool_call": false
+    },
+    {
+      "index": 6,
+      "seed": 26014,
+      "repeat": 1,
+      "native_tokens_identical_to_historical": true,
+      "effective_seed": 26014,
+      "completion_tokens": 25,
+      "unclosed_reasoning": true,
+      "native_api_tool_call": false
+    },
+    {
+      "index": 7,
+      "seed": 26014,
+      "repeat": 2,
+      "native_tokens_identical_to_historical": true,
+      "effective_seed": 26014,
+      "completion_tokens": 25,
+      "unclosed_reasoning": true,
+      "native_api_tool_call": false
+    }
+  ],
+  "cleanup": {
+    "pid": 36468,
+    "returncode": 0,
+    "pid_absent_at_review": true,
+    "port18086_listener_absent": true
+  },
+  "limitations": [
+    "Model/runtime manifest bindings compared to historical and launch identities; this review did not stream-rehash the model weights.",
+    "Per-token grammar activation/budget state not exposed; repetition does not establish cause."
+  ],
+  "source_hashes": {
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-preflight-review.json": "4982853f858683b7030e74d724dcf1866a83f584fc4acb81e57c676466dca94b",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/precollection.json": "3c198bfdb4ad0089d2ab680f96de6cbbec6aeb2401314267e5bfbaed5bebb32b",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/summary.json": "cc4232886357380ba1708f80743b117209a251f8633c421a73e9a9346aad0f99",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/assets.json": "96e69a69e20a22b40a9dc2d549e3b4d32125fb375d2483f420ffc69abe952d5a",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/server/launch.json": "3ebbbe97320f9e296338d99fb5dd0454ecf66d53ff2ec156773db80e71f10abc",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/server/ready.json": "b5a2dd2049233469c6e9c0a3427c4d67360e52c8ae36080cf66e7031b8841a08",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/server/stopped.json": "15fab92ff8512af43e6209cfa65813fd11854b918205442fab32f98a5cf94a10",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/request-000.json": "1ba647092015b7710e92b464674fda0a5b3040054857b5a99a4a74f38ef62d0a",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/request-001.json": "1ba647092015b7710e92b464674fda0a5b3040054857b5a99a4a74f38ef62d0a",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/request-002.json": "9d3ad8a90132de6747db750caa5e9dad4eb31d3833105d8c0e0825966699173f",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/request-003.json": "9d3ad8a90132de6747db750caa5e9dad4eb31d3833105d8c0e0825966699173f",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/request-004.json": "53fbc43e56903216cd2d4d9a805f7aaf2fad3ef8c81d73c39f70ecbba6e1d6f2",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/request-005.json": "53fbc43e56903216cd2d4d9a805f7aaf2fad3ef8c81d73c39f70ecbba6e1d6f2",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/request-006.json": "cbf4d892b8ecdea3f6faea67c1c6865ebd6c2db0f962768af0ba5003de068e0d",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/request-007.json": "cbf4d892b8ecdea3f6faea67c1c6865ebd6c2db0f962768af0ba5003de068e0d",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/response-000.json": "b8999c0b1f47ef653bbe0b12b615d03ca99f306fc832ebb98b3f09b243dd631c",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/response-001.json": "4046a5cf712b334c1dce6e2e3dbdde57f6f3b95072529155ca946e8acd602049",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/response-002.json": "8944a6629db4dbfd8ba4870cf4cfe22cb4885827f2a6e75bb4edca524955bfb4",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/response-003.json": "40d5f87760b3aac630dff098209f0e7987456909183f3174161406563a38f78e",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/response-004.json": "2757e7fb0005a67ceb897023a9f0a8b1fd83d2c3a14c8957cc9065bee8e4e552",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/response-005.json": "20221ef925cc857bd89846aed4ac5bcf628509e77b8ade5a9e0d21d48b0d908d",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/response-006.json": "e4c12f6181f4dc11311d9cd60ef0a6da0afaa77a48c9084f4676004790d6bab2",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-baseline/response-007.json": "549744c1b124f1b1ddf72bee2df7907917a2b1a64d1b136cb255375d95c39ae5"
+  },
+  "protocol_guidance_assessment": {
+    "technically_valid_as_separate_diagnostic": true,
+    "not_approved_as_production_or_acceptance_change": true,
+    "required_controls": [
+      "Prepend exactly one syntax-only system message, retaining all original messages unchanged and order-preserved.",
+      "Thinking stays enabled; no check/tool choice/answer hints; no tool execution.",
+      "Eight paired seeds/repetitions fixed beforehand, same model/runtime/template/sampler settings and bounds.",
+      "Retain rendered prompts and raw/native responses, grammar and effective settings; revalidate derived grammar rather than assume unchanged after message insertion.",
+      "Score closed native reasoning/API tool-call syntax independently of task completion; preserve old failed archive."
+    ],
+    "interpretation": "A positive result supports prompt-sensitive protocol behavior on this one old prefix, not reliable performance across mechanisms or a causal grammar diagnosis."
+  }
+}

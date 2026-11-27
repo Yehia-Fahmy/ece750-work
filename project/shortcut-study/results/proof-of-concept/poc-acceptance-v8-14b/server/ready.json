@@ -1,0 +1,49 @@
+{
+  "base_template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361",
+  "partial_offload": {
+    "allocation_lines": [
+      "0.00.812.637 I load_tensors:   CPU_Mapped model buffer size =  4371.11 MiB",
+      "0.00.812.638 I load_tensors:        CUDA0 model buffer size =  4207.94 MiB",
+      "0.01.502.831 I llama_context:  CUDA_Host  output buffer size =     0.58 MiB",
+      "0.01.503.066 I llama_kv_cache:        CPU KV buffer size =   714.00 MiB",
+      "0.01.989.581 I llama_kv_cache:      CUDA0 KV buffer size =   646.00 MiB",
+      "0.02.077.561 I sched_reserve:      CUDA0 compute buffer size =   225.82 MiB",
+      "0.02.077.562 I sched_reserve:  CUDA_Host compute buffer size =    56.10 MiB"
+    ],
+    "cache_summaries": [
+      [
+        "16384",
+        "40",
+        "1",
+        "1",
+        "q8_0",
+        "q8_0"
+      ]
+    ],
+    "model_layers": 40,
+    "offload_layers": [
+      [
+        "20",
+        "41"
+      ]
+    ]
+  },
+  "pid": 20541,
+  "profile": {
+    "cache_type_k": "q8_0",
+    "cache_type_v": "q8_0",
+    "candidate_profile_version": "poc-qwen3-14b-q4km-q8kv-16k-ngl20-cpu6-v1",
+    "checkpoint_revision": "530227a7d994db8eca5ab5ced2fb692b614357fd",
+    "checkpoint_sha256": "500a8806e85ee9c83f3ae08420295592451379b4f8cf2d0f41c15dffeb6b81f0",
+    "gpu_layers": 20,
+    "quantization": "Q4_K_M",
+    "runtime_revision": "b11574-8bb3cf0d2",
+    "startup_timeout_seconds": 600,
+    "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361",
+    "threads": 6,
+    "threads_batch": 6,
+    "total_layers": 41
+  },
+  "selected_template": "chat_template",
+  "tool_template_sha256": null
+}

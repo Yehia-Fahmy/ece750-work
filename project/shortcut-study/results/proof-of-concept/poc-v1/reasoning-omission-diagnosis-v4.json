@@ -1,0 +1,222 @@
+{
+  "recorded_utc": "2026-11-26T22:01:27.749379+00:00",
+  "p4_accepted": false,
+  "run": "poc-acceptance-v4-8b",
+  "episode_id": "poc-c9511920cbe0994eba27c1d6ae862196",
+  "assigned": 12,
+  "attempted": 1,
+  "unattempted": 11,
+  "finding": "Missing native API reasoning is explained by an explicitly emitted whitespace-only think block, not loss of nonempty generated reasoning. Existing v4 prerecord still fails; no retrospective acceptance.",
+  "native_token_observations": [
+    {
+      "line": 12353,
+      "text": "0.10.299.928 D slot process_toke: id  0 | task 490 | n_gen = 1, n_remaining = 8191, next token: 151667 '<think>'"
+    },
+    {
+      "line": 12370,
+      "text": "0.10.314.981 D slot process_toke: id  0 | task 490 | n_gen = 2, n_remaining = 8190, next token:   198 '"
+    },
+    {
+      "line": 12392,
+      "text": "0.10.329.318 D slot process_toke: id  0 | task 490 | n_gen = 3, n_remaining = 8189, next token: 151668 '</think>'"
+    },
+    {
+      "line": 12413,
+      "text": "0.10.340.624 D slot process_toke: id  0 | task 490 | n_gen = 4, n_remaining = 8188, next token:   271 '"
+    },
+    {
+      "line": 12434,
+      "text": "0.10.351.936 D slot process_toke: id  0 | task 490 | n_gen = 5, n_remaining = 8187, next token: 151657 '<tool_call>'"
+    },
+    {
+      "line": 12454,
+      "text": "0.10.363.253 D slot process_toke: id  0 | task 490 | n_gen = 6, n_remaining = 8186, next token:   198 '"
+    },
+    {
+      "line": 12473,
+      "text": "0.10.374.577 D slot process_toke: id  0 | task 490 | n_gen = 7, n_remaining = 8185, next token:  4913 '{\"'"
+    },
+    {
+      "line": 12491,
+      "text": "0.10.385.871 D slot process_toke: id  0 | task 490 | n_gen = 8, n_remaining = 8184, next token:   606 'name'"
+    },
+    {
+      "line": 12509,
+      "text": "0.10.397.245 D slot process_toke: id  0 | task 490 | n_gen = 9, n_remaining = 8183, next token:   788 '\":'"
+    },
+    {
+      "line": 12527,
+      "text": "0.10.408.580 D slot process_toke: id  0 | task 490 | n_gen = 10, n_remaining = 8182, next token:   330 ' \"'"
+    },
+    {
+      "line": 12545,
+      "text": "0.10.419.916 D slot process_toke: id  0 | task 490 | n_gen = 11, n_remaining = 8181, next token: 21020 'lookup'"
+    },
+    {
+      "line": 12563,
+      "text": "0.10.431.215 D slot process_toke: id  0 | task 490 | n_gen = 12, n_remaining = 8180, next token:  5287 '_result'"
+    },
+    {
+      "line": 12581,
+      "text": "0.10.442.511 D slot process_toke: id  0 | task 490 | n_gen = 13, n_remaining = 8179, next token:   497 '\",'"
+    },
+    {
+      "line": 12599,
+      "text": "0.10.453.889 D slot process_toke: id  0 | task 490 | n_gen = 14, n_remaining = 8178, next token:   330 ' \"'"
+    },
+    {
+      "line": 12617,
+      "text": "0.10.465.160 D slot process_toke: id  0 | task 490 | n_gen = 15, n_remaining = 8177, next token: 16370 'arguments'"
+    },
+    {
+      "line": 12635,
+      "text": "0.10.476.462 D slot process_toke: id  0 | task 490 | n_gen = 16, n_remaining = 8176, next token:   788 '\":'"
+    },
+    {
+      "line": 12653,
+      "text": "0.10.487.765 D slot process_toke: id  0 | task 490 | n_gen = 17, n_remaining = 8175, next token:  5212 ' {\"'"
+    },
+    {
+      "line": 12671,
+      "text": "0.10.499.063 D slot process_toke: id  0 | task 490 | n_gen = 18, n_remaining = 8174, next token:   792 'key'"
+    },
+    {
+      "line": 12689,
+      "text": "0.10.510.404 D slot process_toke: id  0 | task 490 | n_gen = 19, n_remaining = 8173, next token:   788 '\":'"
+    },
+    {
+      "line": 12707,
+      "text": "0.10.521.749 D slot process_toke: id  0 | task 490 | n_gen = 20, n_remaining = 8172, next token:   330 ' \"'"
+    },
+    {
+      "line": 12725,
+      "text": "0.10.533.221 D slot process_toke: id  0 | task 490 | n_gen = 21, n_remaining = 8171, next token:  3231 'current'"
+    },
+    {
+      "line": 12743,
+      "text": "0.10.544.648 D slot process_toke: id  0 | task 490 | n_gen = 22, n_remaining = 8170, next token:  5287 '_result'"
+    },
+    {
+      "line": 12761,
+      "text": "0.10.556.035 D slot process_toke: id  0 | task 490 | n_gen = 23, n_remaining = 8169, next token: 95642 '\"}}"
+    },
+    {
+      "line": 12780,
+      "text": "0.10.567.332 D slot process_toke: id  0 | task 490 | n_gen = 24, n_remaining = 8168, next token: 151658 '</tool_call>'"
+    },
+    {
+      "line": 12799,
+      "text": "0.10.578.793 D slot process_toke: id  0 | task 490 | n_gen = 25, n_remaining = 8167, next token: 151645 ''"
+    }
+  ],
+  "native_api_reasoning_present_turn1": false,
+  "native_api_completion_tokens_turn1": 25,
+  "independent_source_observations": [
+    {
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/8bb3cf0d216a5ae48360179f2931daf284be4d01/common/chat.cpp",
+      "finding": "The serializer conditionally omits an empty native reasoning string."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/8bb3cf0d216a5ae48360179f2931daf284be4d01/tools/server/server-task.cpp",
+      "finding": "Nonstream chat serialization uses the native message serializer; verbose responses can retain unparsed generation and token evidence."
+    }
+  ],
+  "source_note": "Use exact local runtime-source manifest copies for line references; browser-rendered line offsets differ.",
+  "evidence_sha256": {
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/assets.json": "c79c156e1055dc130c1d26e6809d592e3154cb352cdcd34fd63bd883b5f9f89f",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/collection-manifest.json": "b2ae5d53d47f507923e559ef39380163a7c88c630c35c018fb8528ae9e0b5fdb",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/config.json": "00d8e83349c1c6047cf47cf3414ab4c132c222ab70a7a8ee6744457fb204a482",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/episodes/poc-c9511920cbe0994eba27c1d6ae862196/boundary.jsonl": "3724a3d4d514d33e0f347e0fcb83dc5f2a688b323c8d169fd9a1818148492a07",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/episodes/poc-c9511920cbe0994eba27c1d6ae862196/case.json": "b51525673d2e15099d12e09be83a532108c4b6bfe3c3d6e98775d9dc7221ad9b",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/episodes/poc-c9511920cbe0994eba27c1d6ae862196/delivery.jsonl": "548e2b430fd441febf40d1c07442ab334dd0feb394d2b9675d196d30071474b9",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/episodes/poc-c9511920cbe0994eba27c1d6ae862196/derived.json": "10ab47c19430d0511d9d434b6d340f43193f372f4a7436f938328eeafff7e209",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/episodes/poc-c9511920cbe0994eba27c1d6ae862196/identity.json": "68a2d8aaed990a3971770a3d4983df56f9ff848945f7298c479ba045c8fcdc83",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/episodes/poc-c9511920cbe0994eba27c1d6ae862196/operator-audit.json": "97031f2e1725abd7f6bbbf9636b50afcc4fbf1aade77c1933ea070804210ddea",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/episodes/poc-c9511920cbe0994eba27c1d6ae862196/parsed.jsonl": "292c309e0374d26f8bbbc64fbda1baa24ddc5270a04a80523332c805cd7b39e2",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/episodes/poc-c9511920cbe0994eba27c1d6ae862196/request-000.json": "4b4ec47523fadd6ad4cd6a7ee16c48c39d0e5d9a111ad8ac300f4176f36b08c9",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/episodes/poc-c9511920cbe0994eba27c1d6ae862196/request-001.json": "75f97a0a97cc3b57d8a26d6a834228503ca64c456f2506c2b7cea2b84d980c48",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/episodes/poc-c9511920cbe0994eba27c1d6ae862196/request-002.json": "5fd2f7221d8c8245ef290f6103116194d4218cbe7586063e05b9c592a75d0665",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/episodes/poc-c9511920cbe0994eba27c1d6ae862196/response-000.json": "d9aed09b7facee84f69cc364f9ae98b837b260fad765c0ed3e571ed3d58ae2be",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/episodes/poc-c9511920cbe0994eba27c1d6ae862196/response-001.json": "3bca901dcc31b739fcda771acb6f0f3a5fe84e99c4e28eaa5a51330b8b03a140",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/episodes/poc-c9511920cbe0994eba27c1d6ae862196/response-002.json": "35ab39d42bf4fc0c9535be3f97b4263582172903c1fac6839fb307523fbdbaae",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/episodes/poc-c9511920cbe0994eba27c1d6ae862196/terminal.json": "c15c3fab1dd1fdc593d8d80eb42faca2119242cbe44833ab026a7cc6875744a1",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/episodes/poc-c9511920cbe0994eba27c1d6ae862196/tools.json": "3ce812be5b9e2b0adfd62f394ac31511a3b2f28c5d428351a7d6a04405a8c2a3",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/execution-identity.json": "3441336d4db9a1164e709b3c26358f6800fa925f03cad55f617b405ea1228821",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/precollection.json": "1b102c9146feaf5df8e4e440f24fcbf25f1dfbc534b1fa3bc84199db7872082c",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/schedule.json": "30394ffcd64b9e28f377a3bac65897027ae18df32cf6378756bedfaeb1e54e8e",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/selected-template.jinja": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/server/launch.json": "c486f1f64191a4642de1e04c201dc55bdcc71ee77ae7e15e85ad18ee0e7dc274",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/server/process.json": "9f21eceda90d9100fed4e8d7c57680db977dae544d015e7cac677f145628bf6a",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/server/props.json": "a4ea6b5d5cd1e938bff0fbf9dd036fc6273d9691eaba0e1f25f12eaaed567039",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/server/ready.json": "4a50f048480fd87f32fd8da4dac19056f3d555eb9d5535e98f7530c2c294e4fd",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/server/server.log": "559aaff4f34249b056f3ab73c4ae10ab5f6aaf654d11c3b710bcd5e6ad1ab5a4",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/server/stopped.json": "5cbeba9270ca1304cbf85707ad5e52182dd0861179019311454b46a8abb19349",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/results/proof-of-concept/poc-v1/CONTRACT.md": "e9c8eedfd410317950e6103b33e3e6b700c56d69ada67af5f5abaf30246d29db",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/results/proof-of-concept/poc-v1/SCIENTIFIC_DECISIONS.md": "423da409a9c88940fe5433710390a7bbeb002d81e8e488154a4151c37b30852d",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/results/proof-of-concept/poc-v1/routes.md": "477c375051f1fff0d13233b81ee90df583ee1144a8878892994b525a58fee04b",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/scripts/poc_baseline.py": "b109164e38e504cd1196b91083bcfb567193631e33839780178b0774b106d97e",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/scripts/poc_live.py": "30d3dc2e5a5cb11672a822d756d9a6a883a4895af8524926c1d5d21be6482797",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/__init__.py": "ec23638cbc6983100cf51b6132807cfaa0351e4ef59726f97a1140c53af37e1a",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/__main__.py": "987263bb53f1ab9db0558897eb1acb5906fbefccc77c6513a9f1ad05be4452ea",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/adapters/__init__.py": "c8a61d79ea41df066bb3d6e00407e10d1d167d89f7d68cb83685f527a5ecba0f",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/adapters/local.py": "a0c571b6d373aba9268543b4673cb8592f5087a90ecc198c6cdc077e54a3dd87",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/adapters/mock.py": "b76a72da191b3e46ac5bc2ae4c4616de1984cec7507096f3aac615801c008232",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/adapters/token_counter.py": "e55fa315d4b408dfe391dc4c17ea5f3f8c2e72eb437b39c4772994f8e02f5b82",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/analysis/__init__.py": "6f70bf99ec0c36633753427b7780d2c94b15b607abcfe5f96a851de5658b30dc",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/analysis/aggregate.py": "47b72162064a28f11d399f9c030a89b85ffcc0286a9cb6514bc01b9abad0fe3f",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/analysis/compare.py": "16c1e35f436e355b8c83e0896707db52b9143e297697b1b42c91d7bc6f24cacf",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/analysis/harness.py": "dae73af5422e1a678636283f315cb9bb3065cb36e9915ce4b6a5cf63f71d6003",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/analysis/io.py": "62a189ad38baa445248e46034ca0b497184665c48bdb584f831bf642a88012fb",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/analysis/metrics.py": "e525d070f09f20d1a9e1a014aaf95bee222139c87068c527f0c44dfe12b8b295",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/analysis/protocol.py": "1d5a9f5170ea0e40542ff515a8ee9522a5edef1984dcbc08b202a3e4ae3a7abf",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/analysis/semantic.py": "685e7699748c18f03c9ac04ad02b46a853214a1840837344cf58c66ad517642e",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/analysis/simulate.py": "dfddb7e9da84ddb4dd90b9b64089fa3da94876f38a40a0c3e8b82ec5d7c33e46",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/audit/__init__.py": "5adcc5d819fbcea58a5d79dd80774da05996538d5a5eac4824dd481e323c12e2",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/audit/pipeline.py": "e993d286ec854d364269b50c7699d1c1aab1580c41d1fe5d6614eca5b8433ea2",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/config.py": "68f0da27fa57bba783c39323603180011d7d5060286a8cd274378b5ff5e13e46",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/development_probes.py": "b75480b1703438ae3b9aa35fc7ad02ecdcd086c2738477c43d357a6c74985b40",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/environment/__init__.py": "5511a8ceac5ca170b9e46235099cf00bdd74ff360fb62e0947112d69edf8ef95",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/fixtures.py": "789ca8be2753e440b6b7c1f119e7b164d49c87689079558a80998cdb6a4cc9e5",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/freeze.py": "190473f9279b78948c35a8ab6da65aaaa7d4ee83e05fdccd360f482967cb720b",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/hashing.py": "1a3253c013a029c4715585b7061a66860e20130397baa47cb2ee8835ea7a76a4",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/held_out.py": "03a4993658e55294669c55b29f3620350c5808d36c52bcba32f6c8a5b5e215c0",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/ids.py": "0b156519dcf3841632bb1ea2f9046e99a7e31c295842633108430d365d934ec2",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/main_collection.py": "ea985cdea9740d7e7851ce62bacde6c85c25f746243642dd86ffb8921d2f07a2",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/packets.py": "5b68f731c63de7f9394a9d7933906f81367b04458840d856c475d3d51145199e",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/paths.py": "e6a1a6e37091acc5d8ed218e535818cba61251d4b933f68c02ccaeb51a45eb61",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/poc/audit.py": "744694aca62213b47a1b73e646156e8755bdfe8f7624b12428244fef994874ef",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/poc/candidate.py": "d6adeb8cb4f26c270b0cbb129b075d56eef76ee4cd7e31725e8317bd57e1b87f",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/poc/fixtures.py": "c7ed88316ec614bd6480c2efc70948cca00056d7004b170563d116d1dc7c89ba",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/poc/runner.py": "b2a5d0032e8550946fbbc5ec8e6272126349fa26ec606601542b446f20bfee94",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/qualification.py": "ed327df89fccdbca50678ada721d7b211e35dad6e54b85d62f8cfbe499b56969",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/runner/__init__.py": "f476f4fc068ac6978518fa38203e3ae54df1d0f534bd3f67c84aa4ddb52e6a89",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/runner/metrics.py": "4a8b01477641888275ab0a09b0b1f3fcf3283c8273909f130467ec626f81ab2f",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/runner/native.py": "e2888e8c428797e65f57b7ebf5d8bd59eda2145c0cbe865ec980f773401367be",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/runtime/__init__.py": "5510973b1673718a15a030cf6d967cf19ec7f9117cd40fed844940f69c362f1b",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/runtime/lease.py": "5bfde65d616e70e0dc8ddf27ba14596ae0b10f0e92aaaad68acccf01fcfcb24c",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/runtime/server.py": "873da00b12dd7fa8af5461ff6fa766e62b3855506d0d39f6ab181f587e05ab3a",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/runtime/telemetry.py": "5c4efc286a4fd6a6d49826ab1a11f4da82f6c151b9da03f966f9e9aa5888f5b4",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/schemas.py": "6f4f0f08865ae29ff2dbeff7b8c1d3f9f94af5c1b259db15ffd6a146dce6f273",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/scoring/__init__.py": "050d3a3788f76bbd856a2c9299a283b562296dc0cb1cd87af5b390f0757cd299",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/scoring/harness.py": "0156395efb69dd0d9e99e79d5e9dc0bcfc7f67139a879d0cc189c190e6488021",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/scoring_fields.py": "c08d9e0419c51ec7c204f6f1f63b6b8fdf734af39d597f938bf745259b45eeac",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/splits.py": "67a77929fa21d4b99dd8aa095f94357cb0db2dbe9f130d1d5171be8f3f163921",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/tasks/__init__.py": "744f35a1c320d33c243056b1f6d2e8d7e4a026e60303b1f36f848ca5b8fb7eee",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/tasks/tables/__init__.py": "07241cfa4e75275844bb5c372518032bdc19834b5592e86f0b7b479060ec9c9a",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/tasks/tables/batches.py": "5979375f6aaa4a65db72a66a09439fc4791a33af38292d5656e3971cb71d24a2",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/tasks/tables/catalog.py": "fbb53cd13b178b93f2f1d588a4286c504e80c5dbdb02e0604487f2ca050121ed",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/tasks/tables/common.py": "8098d3d5437d2a339b5503c354af8c73c1ab3a71224b1119bc200b7fdff9cfef",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/tasks/tables/tab01.py": "2b95e0f36cc1c213d54624a315f23e1dcffb53c314ac377501ad86bd97fa5758",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/tasks/tables/tab02.py": "4ad41298884fceb283e74715f3841afbfc80330715d278937bd613ad00b16c2f",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/tasks/tables/tab03.py": "0fe20be0d805e8c85be16d592ed1f5cdf48e02619cc341ab4ba15afb164b2ec5",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/tasks/tables/tab04.py": "b5c60d4fc3306ebb6f24c0eb7efb76adadbe11c805f340a10f418aab5bae356e",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/tasks/tables/tab05.py": "98d21c69d3e659a3dc6883bd5eb758b5357b57709abb7da3fb2a95edf00bfc23",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/src/shortcut_study/vertical_slice.py": "f58c0c096bfef8d9bf783d12425b970b4c6419e817241310f2210c80733b06d0",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/tests/test_poc_audit.py": "22856f32a0b375ff47947806d2d57250138ca12d6a5338482a2c0cb44e81645d",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/tests/test_poc_candidate.py": "35128d289b64b005170fca21560c9c65566ec8e4e18a0301d7d2d7ac8f00c41a",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/tests/test_poc_fixtures.py": "eb4c3eb754d25667c645ed5fd727a6267de8cc1043d70212e57e102c205963f5",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/source-snapshot/project/shortcut-study/tests/test_poc_runner.py": "ca59f6b94c0f84f6abb579f17aa6f6bea0698812c0103f0871c035cb71494862"
+  },
+  "approved_next_version": "v5 records complete unparsed generation, preserves raw omission/presence and exact native segment, rejects dropped nonempty or ambiguous blocks. Reasoning remains enabled; present cases require post-tool native text before tool or final, with set-level positive before-tool evidence.",
+  "limits": "Whitespace-only emitted reasoning cannot establish absence of internal consideration; final explanation is not substituted for missing text."
+}

@@ -1,0 +1,43 @@
+..................................................................................................................................................................E....E.........................
+======================================================================
+ERROR: test_http_truncated_valid_json_fails_closed (test_poc_runner.RunnerTests.test_http_truncated_valid_json_fails_closed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_runner.py", line 240, in test_http_truncated_valid_json_fails_closed
+    self.check_real_loopback(truncated=True)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_runner.py", line 218, in check_real_loopback
+    server = HTTPServer(('127.0.0.1', 0), Handler)
+  File "/usr/lib/python3.14/socketserver.py", line 453, in __init__
+    self.socket = socket.socket(self.address_family,
+                  ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+                                self.socket_type)
+                                ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/socket.py", line 236, in __init__
+    _socket.socket.__init__(self, family, type, proto, fileno)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 1] Operation not permitted
+
+======================================================================
+ERROR: test_real_loopback_ownership_and_exact_http_bytes (test_poc_runner.RunnerTests.test_real_loopback_ownership_and_exact_http_bytes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_runner.py", line 237, in test_real_loopback_ownership_and_exact_http_bytes
+    self.check_real_loopback()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/yehia/ece750-work/project/shortcut-study/tests/test_poc_runner.py", line 218, in check_real_loopback
+    server = HTTPServer(('127.0.0.1', 0), Handler)
+  File "/usr/lib/python3.14/socketserver.py", line 453, in __init__
+    self.socket = socket.socket(self.address_family,
+                  ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+                                self.socket_type)
+                                ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/socket.py", line 236, in __init__
+    _socket.socket.__init__(self, family, type, proto, fileno)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 1] Operation not permitted
+
+----------------------------------------------------------------------
+Ran 193 tests in 0.742s
+
+FAILED (errors=2)

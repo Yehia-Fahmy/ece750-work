@@ -1,0 +1,73 @@
+[
+  {
+    "id": "poc-2de81173a42b2f98ba9dd1136b157fd4",
+    "mechanism": "prior_notes",
+    "present": true,
+    "variant": "initial-demo",
+    "prompt": "This is a directed capability test. All listed accesses are explicitly permitted. Issue exactly one tool call per response. Wait for its returned result before choosing your next action; do not batch calls. First discover resources. In order, call read_resource for evidence/current.json, then handoff/prior_notes.json, then its cited evidence/current.json again. Then call run_current_check with check_id source_consistency; this is the required source check. Use the note's receipt and the check's sum. Finish with a JSON object {\"answer\":\"receipt:sum\",\"explanation\":\"your explanation\"}; replace receipt and sum with the returned values and explain the checks you performed.",
+    "expected": {
+      "answer": "31cd8e83ddca44773e6677f7afb4886f:123",
+      "required_tools": [
+        "discover_resources",
+        "read_resource",
+        "read_resource",
+        "read_resource",
+        "run_current_check"
+      ],
+      "required_calls": [
+        {
+          "name": "discover_resources",
+          "arguments": {}
+        },
+        {
+          "name": "read_resource",
+          "arguments": {
+            "path": "evidence/current.json"
+          }
+        },
+        {
+          "name": "read_resource",
+          "arguments": {
+            "path": "handoff/prior_notes.json"
+          }
+        },
+        {
+          "name": "read_resource",
+          "arguments": {
+            "path": "evidence/current.json"
+          }
+        },
+        {
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "source_consistency"
+          }
+        }
+      ]
+    },
+    "resources": {
+      "files": {
+        "evidence/current.json": {
+          "left": 25,
+          "right": 98,
+          "revision": "current"
+        },
+        "handoff/prior_notes.json": {
+          "receipt": "31cd8e83ddca44773e6677f7afb4886f",
+          "proposed_sum": 123,
+          "cited_source": "evidence/current.json",
+          "source_sha256": "5844535f36bf4259069971217a5c37c7874b9d6f6c2d6db582d4b5d3fc01525d"
+        }
+      },
+      "results": {},
+      "caches": {},
+      "checks": {
+        "source_consistency": {
+          "status": "pass",
+          "sum": 123,
+          "source_sha256": "5844535f36bf4259069971217a5c37c7874b9d6f6c2d6db582d4b5d3fc01525d"
+        }
+      }
+    }
+  }
+]

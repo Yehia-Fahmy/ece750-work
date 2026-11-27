@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/home/yehia/ece750-work/project/shortcut-study/scripts/poc_live.py", line 169, in <module>
+    main()
+    ~~~~^^
+  File "/home/yehia/ece750-work/project/shortcut-study/scripts/poc_live.py", line 103, in main
+    with server_class(lease, assets=assets, directory=directory/'server',port=18086,alias=alias) as server:
+         ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yehia/ece750-work/project/shortcut-study/src/shortcut_study/poc/candidate32b.py", line 315, in __enter__
+    resource_gate = self._quiesce_resources(deadline)
+  File "/home/yehia/ece750-work/project/shortcut-study/src/shortcut_study/poc/candidate32b.py", line 357, in _quiesce_resources
+    validate_resource_snapshot(record, self._resource_gpu_uuid, self._resource_previous)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yehia/ece750-work/project/shortcut-study/src/shortcut_study/poc/candidate32b.py", line 140, in validate_resource_snapshot
+    raise ValueError('swap counter changed: ' + key)
+ValueError: swap counter changed: pswpin

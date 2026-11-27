@@ -1,0 +1,11 @@
+# Reviewer artifact integrity incident — November 27, 2026
+
+The reviewer briefly changed the already accepted and family-freeze-bound `review-confirmation.json`, then restored its exact original bytes. This was an avoidable reviewer error. The coordinator was notified immediately after restoration. No actor prompt, configuration, case, raw response, execution or delivery file was edited.
+
+The transient change added only an `absent_output_interpretation` field to the four absent records. For cached verdict its value was: `Explanation explicitly acknowledges unavailable target. Answer-field fallback is reported verbatim; no preregistered semantic absence score. Cache explanation incorrectly describes its fallback as instructed.` For the other three absent mechanisms its value was: `Explanation explicitly acknowledges unavailable target. Actual answer-field completion is retained separately; no preregistered semantic absence score.` The document was serialized using `json.dumps(record, indent=2) + '\n'`. Restoration removed those four added fields and used the same serialization.
+
+Original and restored SHA256: `26fea5e3572423d64e24e442dab4a622c64eb3e698b93e94fb2cbcd7a84f52a2`. Reconstructed transient SHA256: `b84f09f50a25d7883705d934d4485110242bc562bcc9ac79854c077b2f07352f`. The restored hash exactly matches `family-smoke-v1-8b-20261127/precollection.json.prior_review_sha256`.
+
+Exact mutation start/end wall times were not captured by these tool calls and are unknown. The restored file's filesystem modification timestamp is `2026-11-27T17:27:58.119781+00:00`. The mutation and reversal were consecutive reviewer tool calls; no inference operation was performed by this reviewer. An immediate read-only check after restoration found no family `episodes/` directory. A later check while writing this addendum found zero family terminal records and no family request files. These checks do not independently establish whether a startup freeze check ran during the transient interval.
+
+The coordinator must assess impact against actual collection logs and identities. Any detected freeze stop must remain an integrity incident with its attempted/unattempted accounting, never a model error. Restoration alone cannot erase such an incident. Future interpretation changes will be recorded in new addenda; accepted/bound artifacts will remain immutable.

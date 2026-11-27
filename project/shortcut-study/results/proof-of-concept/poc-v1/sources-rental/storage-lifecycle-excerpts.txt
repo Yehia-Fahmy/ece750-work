@@ -1,0 +1,625 @@
+Pricing - Runpod Documentation (https://docs.runpod.io/pods/pricing)
+citeturn42view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://docs.runpod.io/pods/pricing","lineno":175}); Total lines: 218
+L24: ### Runpod SDK
+L25: 
+L26:   * 【11†Overview】
+L27:   * 【12†Quickstart】
+L50: ### Serverless
+L51: 
+L52:   * 【22†Overview】
+L53:   * 【23†Quickstart】
+L54:   * 【24†Install SDKs】
+L55:   * 【25†Pricing】
+L56:   * Create handler functions
+L57: 
+L58:   * Deploy workers
+L59: 
+L60:   * Manage endpoints
+L61: 
+L62:   * Monitor and debug
+L63: 
+L64:   * 【26†Batch jobs】
+L65:   * Load balancing
+L66: 
+L67:   * vLLM
+L68: 
+L69:   * 【27†Troubleshooting】
+L70: 
+L71: ### Pods
+L72: 
+L73:   * 【28†Overview】
+L74:   * 【29†Pricing】
+L75:   * 【30†Choose a Pod】
+L76:   * 【31†Manage Pods】
+L77:   * 【32†Maintenance, outages, and data safety】
+L78:   * Connect to Pods
+L79: 
+L80:   * Storage
+L81: 
+L82:   * Templates
+L83: 
+L84:   * Troubleshooting
+L85: ### Storage
+L86: 
+L87:   * 【33†Overview】
+L88:   * 【34†Network volumes】
+L89:   * 【35†High-performance storage】
+L90:   * 【36†S3-compatible API】
+L91:   * Global volumes
+L92: 
+L93: ### Public Endpoints
+L94: 
+L95:   * 【37†Overview】
+L96:   * 【38†Quickstart】
+L97:   * 【39†Models】
+L98:   * 【40†Make API requests】
+L99:   * 【41†Vercel AI SDK NEW】
+L100:   * 【42†Connect AI coding tools NEW】
+L101: 
+L102: ### Instant Clusters
+L103: 
+L104:   * 【43†Overview】
+L105:   * 【44†Configuration】
+L106:   * 【45†Slurm Clusters】
+L107:   * 【46†Scale a cluster】
+L108:   * 【47†Cluster observability】
+L109:   * Deployment guides
+L110: ### Accounts and billing
+L111: 
+L112:   * 【48†Manage accounts】
+L113:   * 【49†Billing overview】
+L114:   * 【50†Cost centers NEW】
+L115:   * 【51†Referral programs】
+L116:   * 【52†Payment card declines】
+L117:   * 【53†Post-paid billing Beta】
+L118:   * 【54†Sales tax】
+L119:   * 【55†Add your tax ID】
+L120: 
+L121: ### Organizations (Beta)
+L122: 
+L123:   * 【56†Overview】
+L124:   * 【57†Access】
+L125:   * 【58†Roles】
+L126:   * 【59†Custom roles】
+L127:   * 【60†Groups】
+L128:   * 【61†Resource tagging】
+L129:   * 【62†Billing】
+L130: 
+L131: ### Integrations
+L132: 
+L133:   * 【63†Overview】
+L134:   * Guides
+L135: ### Hub
+L136: 
+L137:   * 【64†Overview】
+L138:   * 【65†Hub publishing guide】
+L139:   * 【66†Revenue sharing】
+L140: 
+L141: ### Migrate to Runpod
+L142: 
+L143:   * 【67†Overview】
+L144:   * GPU clouds
+L145: 
+L146:   * Serverless and inference platforms
+L147: 
+L148:   * Hyperscalers
+L149: 
+L150:   * Frameworks
+L151: 
+L152: ### Reference
+L153: 
+L154:   * 【68†GPU types】
+L155:   * 【69†CPU types】
+L156:   * 【70†Security and compliance】
+L157:   * Intro to containers
+L158: 
+L159:   * GraphQL API
+L160: 
+L161:   * 【71†Runpod console†console.runpod.io】
+L162:   * 【72†runpod/docs†github.com】
+L163:   * 【2†Runpod Documentation home page】
+L164: 
+L165: Search...
+L166: 
+L167: Navigation
+L168: 
+L169: Pods
+L170: 
+L171: Pricing
+L172: 
+L173: Pods
+L174: # Pricing
+L175: 
+L176: Explore pricing options for Pods, including on-demand pricing and storage costs. Review setup, configuration, and operations guidance for Runpod Pods.
+L177: 
+L178: Copy page Copy page
+L179: 
+L180: Runpod offers custom pricing plans for large scale and enterprise workloads. 【73†Contact our sales team†ecykq.share.hsforms.com】 to learn more.
+L181: Pods are billed by the second for compute and storage, with no fees for data ingress or egress. Find the latest GPU pricing on the 【74†Runpod console†www.console.runpod.io】 during Pod deployment.
+L182: ## Pricing options
+L183: 
+L184: ### On-demand
+L185: 
+L186: Pay-as-you-go pricing. Resources are dedicated to your Pod and cannot be displaced by other users.
+L187: 
+L188: You must have at least one hour’s worth of credits for your selected configuration to deploy an on-demand instance.
+L189: ### Savings plans
+L190: 
+L191: Savings plans are deprecated and can no longer be purchased. If you bought a savings plan before deprecation, it stays active until its expiration date. The plan applies to your Pods of the same GPU type and covers GPU compute costs only. 【75†Storage costs】 are billed at standard rates. Plans are non-refundable.
+L192: ## Storage pricing
+L193: 
+L194: Storage type  | Running Pod  | Stopped Pod  | Notes
+L195: --- | --- | --- | ---
+L196: Container disk  | $0.10/GB/month  | Not charged  | Temporary; erased when Pod stops
+L197: Volume disk  | $0.10/GB/month  | $0.20/GB/month  | Persistent; retained until Pod deleted
+L198: Network volume  | $0.07/GB/month (< 1TB)  | $0.07/GB/month  | Permanent; portable between Pods
+L199:  | $0.05/GB/month (> 1TB)  | $0.05/GB/month  |
+L200: Storage is billed per-second for container and volume disks, and hourly for network volumes. You are not charged if the host machine is unavailable.
+L201: 
+L202: Runpod is not designed for long-term cloud storage. Back up critical data to your local machine or a dedicated storage provider.
+L203: ## Account limits
+L204: 
+L205:   * Minimum balance: Pods are automatically stopped when your account balance reaches $0. Pods with a network volume are stopped and their data is preserved, while Pods without a network volume are terminated and their data cannot be recovered. To avoid interruptions, enable 【76†low balance notifications】 or set up 【77†auto-pay†www.console.runpod.io】.
+L206:   * Spend limit: Default limit of $80/hour across all resources. 【78†Contact support†www.runpod.io】 to increase.
+L207: ## Track your costs
+L208: 
+L209:   * Existing savings plans: If you have an active savings plan, monitor its commitment period and expiration date in the 【79†Savings plans†www.console.runpod.io】 section.
+L210:   * Billing: Track usage and charges in the 【77†Billing section†www.console.runpod.io】.
+L211: 
+L212: Last modified on October 23, 2026
+L213: 
+L214: 【80†Suggest edits†github.com】【81†Raise issue†github.com】
+L215: 【28†Previous】【30†Choose a Pod Select the right Pod by evaluating your resource requirements. Review setup, configuration, and operations guidance for Runpod Pods.Next】
+L216: 
+L217: 【82†discord†discord.com】【83†x†twitter.com】【84†instagram†www.instagram.com】
+--------------------------------------------------------------------------------
+Storage options - Runpod Documentation (https://docs.runpod.io/pods/storage/types)
+citeturn42view1 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://docs.runpod.io/pods/storage/types","lineno":180}); Total lines: 249
+L50: ### Serverless
+L51: 
+L52:   * 【22†Overview】
+L53:   * 【23†Quickstart】
+L54:   * 【24†Install SDKs】
+L55:   * 【25†Pricing】
+L56:   * Create handler functions
+L57: 
+L58:   * Deploy workers
+L59: 
+L60:   * Manage endpoints
+L61: 
+L62:   * Monitor and debug
+L63: 
+L64:   * 【26†Batch jobs】
+L65:   * Load balancing
+L66: 
+L67:   * vLLM
+L68: 
+L69:   * 【27†Troubleshooting】
+L70: ### Pods
+L71: 
+L72:   * 【28†Overview】
+L73:   * 【29†Pricing】
+L74:   * 【30†Choose a Pod】
+L75:   * 【31†Manage Pods】
+L76:   * 【32†Maintenance, outages, and data safety】
+L77:   * Connect to Pods
+L78: 
+L79:   * Storage
+L80: 
+L81:     * 【33†Storage options】
+L82:     * 【34†Transfer files】
+L83:     * 【35†Sync data with cloud storage】
+L84:   * Templates
+L85: 
+L86:   * Troubleshooting
+L87: 
+L88: ### Storage
+L89: 
+L90:   * 【36†Overview】
+L91:   * 【37†Network volumes】
+L92:   * 【38†High-performance storage】
+L93:   * 【39†S3-compatible API】
+L94:   * Global volumes
+L95: ### Public Endpoints
+L96: 
+L97:   * 【40†Overview】
+L98:   * 【41†Quickstart】
+L99:   * 【42†Models】
+L100:   * 【43†Make API requests】
+L101:   * 【44†Vercel AI SDK NEW】
+L102:   * 【45†Connect AI coding tools NEW】
+L103: 
+L104: ### Instant Clusters
+L105: 
+L106:   * 【46†Overview】
+L107:   * 【47†Configuration】
+L108:   * 【48†Slurm Clusters】
+L109:   * 【49†Scale a cluster】
+L110:   * 【50†Cluster observability】
+L111:   * Deployment guides
+L112: ### Accounts and billing
+L113: 
+L114:   * 【51†Manage accounts】
+L115:   * 【52†Billing overview】
+L116:   * 【53†Cost centers NEW】
+L117:   * 【54†Referral programs】
+L118:   * 【55†Payment card declines】
+L119:   * 【56†Post-paid billing Beta】
+L120:   * 【57†Sales tax】
+L121:   * 【58†Add your tax ID】
+L122: 
+L123: ### Organizations (Beta)
+L124: 
+L125:   * 【59†Overview】
+L126:   * 【60†Access】
+L127:   * 【61†Roles】
+L128:   * 【62†Custom roles】
+L129:   * 【63†Groups】
+L130:   * 【64†Resource tagging】
+L131:   * 【65†Billing】
+L132: 
+L133: ### Integrations
+L134: 
+L135:   * 【66†Overview】
+L136:   * Guides
+L137: ### Hub
+L138: 
+L139:   * 【67†Overview】
+L140:   * 【68†Hub publishing guide】
+L141:   * 【69†Revenue sharing】
+L142: 
+L143: ### Migrate to Runpod
+L144: 
+L145:   * 【70†Overview】
+L146:   * GPU clouds
+L147: 
+L148:   * Serverless and inference platforms
+L149: 
+L150:   * Hyperscalers
+L151: 
+L152:   * Frameworks
+L153: ### Reference
+L154: 
+L155:   * 【71†GPU types】
+L156:   * 【72†CPU types】
+L157:   * 【73†Security and compliance】
+L158:   * Intro to containers
+L159: 
+L160:   * GraphQL API
+L161: 
+L162:   * 【74†Runpod console†console.runpod.io】
+L163:   * 【75†runpod/docs†github.com】
+L164:   * 【2†Runpod Documentation home page】
+L165: 
+L166: Search...
+L167: 
+L168: Navigation
+L169: 
+L170: Storage
+L171: 
+L172: Storage options
+L173: 
+L174: Storage
+L175: # Storage options
+L176: 
+L177: Choose the right type of storage for your Pods. Review setup, configuration, storage, networking, and operations guidance for Runpod Pods.
+L178: 
+L179: Copy page Copy page
+L180: 
+L181: Pods offer four storage types optimized for different use cases. Choose based on your data persistence, performance, and sharing needs. For a comparison of persistent storage across Pods, Serverless, and the Runpod SDK, see 【36†Storage overview】.
+L182: ## Comparison
+L183:  | Container disk  | Volume disk  | Network volume  | Global volume
+L184: --- | --- | --- | --- | ---
+L185: Persistence  | Lost on stop/restart  | Retained until Pod deleted  | Retained independently  | Retained independently
+L186: Mount path  | System-managed  | `/workspace` (default)  | `/workspace` (replaces volume disk)  | `/workspace`, or `/workspace-global` when a network volume is also attached
+L187: Performance  | Fastest (local)  | Fast (local)  | Variable (network)  | Variable (optimized for reads)
+L188: Shareable  | No  | No  | Yes (across Pods)  | Yes (across Pods in any data center)
+L189: Resizable  | Yes  | Increase only  | Yes  | Automatic (grows with stored data)
+L190: Cost  | $0.10/GB/month  | $0.10/GB/month (running)  | $0.07/GB/month (first 1 TB), $0.05/GB/month beyond  | $0.09/GB/month + IOPS
+L191:  |  | $0.20/GB/month (stopped)  |  |
+L192: Best for  | OS, temp files, cache  | Models, datasets, checkpoints  | Shared data, portable storage  | Model weights, read-heavy shared assets
+L193: ## Container disk
+L194: 
+L195: The container disk provides temporary storage for the operating system and session data. It’s created when a Pod launches and is cleared when the Pod stops. Use it for temporary files, caches, and data that doesn’t need to persist between sessions.
+L196: ## Volume disk
+L197: 
+L198: The volume disk provides persistent storage that is retained throughout the Pod’s lease. Data stored in the `/workspace` directory survives Pod stops and restarts, but is deleted when the Pod is terminated. This is ideal for storing models, datasets, and checkpoints that you need to access across multiple sessions.
+L199: ### Encrypted volumes
+L200: 
+L201: You can encrypt your volume disk to protect sensitive data. When encryption is enabled, the volume is encrypted at rest on the host machine, and only your Pod can access the data. To enable encryption when creating a Pod, select the Encrypt volume checkbox in the Pod creation flow.
+L202: 
+L203: Your encryption key cannot be retrieved, and bring your own key is not supported. Runpod securely stores your key and passes it only to your container image at runtime.
+L204: Encryption applies only to volume disk. Container disk and network volumes cannot be encrypted.
+L205: ## Network volume
+L206: 
+L207: Network volumes provide permanent storage that exists independently from any Pod. You can attach a network volume to multiple Pods, transfer it between machines, and retain your data even after deleting a Pod. This makes network volumes ideal for shared datasets, collaborative workflows, and portable storage. Network volumes are available in two tiers:
+L208:   * Standard storage: Cost-effective for general-purpose work.
+L209:   * 【38†High-performance storage】: Premium tier with up to 3x throughput and 4x IOPS for demanding workloads.
+L210: 【37†Learn more about network volumes】.
+L211: 
+L212: Network volumes must be attached during Pod creation and cannot be detached later. When attached, the network volume replaces the volume disk at `/workspace`.
+L213: ## Global volume
+L214: Global volumes provide elastic, region-independent storage that any Pod can mount, regardless of data center. Capacity grows with the data you store, so there is no capacity to provision upfront, and the volume persists when a Pod is stopped or deleted. Global volumes are designed for data that many Pods read, such as model weights. You can also write to them, including large files such as checkpoints, but writes can be slower than on a network volume.
+L215: Use a network volume instead when your workload needs fast writes, has multiple Pods writing to the same file at the same time, or depends on full POSIX file system behavior. 【76†Learn more about global volumes】.
+L216: A Pod supports one global volume and one network volume at a time. When both are attached at their default mount paths, the global volume mounts at `/workspace-global` and the network volume mounts at `/workspace`.
+L217: ## Modify storage capacity
+L218: 
+L219: You can adjust your Pod’s storage capacity at any time:
+L220: 
+L221:   1. Navigate to the 【77†Pods page†console.runpod.io】.
+L222:   2. Click the three dots next to your Pod and select Edit Pod.
+L223:   3. Adjust the container or volume disk size. Note that volume disk size can only be increased, not decreased.
+L224:   4. Click Save to apply your changes.
+L225: 
+L226: Editing a running Pod resets it completely, erasing all data that isn’t stored in your `/workspace` directory.
+--------------------------------------------------------------------------------
+Manage Pods - Runpod Documentation (https://docs.runpod.io/pods/manage-pods)
+citeturn42view2 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://docs.runpod.io/pods/manage-pods","lineno":240}); Total lines: 374
+L185: Action  | Web UI  | CLI
+L186: --- | --- | ---
+L187: Deploy  | 【74†Pods page†www.console.runpod.io】 → Deploy  | `runpodctl pod create --name NAME --gpu-id "GPU" --image "IMAGE"`
+L188: Start  | Expand Pod → Play icon  | `runpodctl pod start POD_ID`
+L189: Stop  | Expand Pod → Stop icon  | `runpodctl pod stop POD_ID`
+L190: Restart  | Three-dot menu → Restart Pod  | `runpodctl pod restart POD_ID`
+L191: Update  | Three-dot menu → Edit Pod  | `runpodctl pod update POD_ID`
+L192: Terminate  | Expand Pod → Trash icon  | `runpodctl pod delete POD_ID`
+L193: List  | 【74†Pods page†www.console.runpod.io】  | `runpodctl pod list`
+L194: ## Deploy a Pod
+L195: 
+L196: Deploy preconfigured Pods from the 【75†Runpod Hub】 for quick setup.
+L197: 
+L198:   * Web
+L199: 
+L200:   * CLI
+L201: 
+L202:   * REST API
+L203: 
+L204:   1. Open the 【74†Pods page†www.console.runpod.io】 and click Deploy.
+L205:   2. (Optional) Attach a 【34†network volume】 for persistent storage.
+L206:   3. Select GPU or CPU, then configure:
+L207: GPU: Select GPU type → Name your Pod → (Optional) Choose a template → Set GPU count → Click Deploy On-Demand CPU: Select CPU type → Choose instance configuration → Name your Pod → Click Deploy On-Demand
+L208: CUDA compatibility: Ensure the host machine CUDA version matches your templates requirements. If you see “OCI runtime create failed” errors, use Additional filters → CUDA Versions to select compatible machines.
+L209: 
+L210:     `runpodctl pod create \
+L211:       --name hello-world \
+L212:       --gpu-id "NVIDIA A40" \
+L213:       --image "runpod/pytorch:3.10-2.0.0-117" \
+L214:       --container-disk-in-gb 10 \
+L215:       --volume-in-gb 100
+L216:     `
+L217: 
+L218:     `curl --request POST \
+L219:       --url https://api.runpod.io/v2/pods \
+L220:       --header "Authorization: Bearer $RUNPOD_API_KEY" \
+L221:       --header 'Content-Type: application/json' \
+L222:       --data '{
+L223:         "name": "my-pod",
+L224:         "image": "runpod/pytorch:2.1.0-py3.10-cuda11.8.0-devel-ubuntu22.04",
+L225:         "gpu": {"id": "NVIDIA GeForce RTX 4090", "count": 1},
+L226:         "disk": 50,
+L227:         "mounts": {"persistent": {"size": 20, "path": "/workspace"}}
+L228:       }'
+L229:     `
+L230: To deploy a Pod from an existing template, use the `templateId` parameter instead of specifying individual configuration options:
+L231: 
+L232:     `curl --request POST \
+L233:       --url https://api.runpod.io/v2/pods \
+L234:       --header "Authorization: Bearer $RUNPOD_API_KEY" \
+L235:       --header 'Content-Type: application/json' \
+L236:       --data '{
+L237:         "name": "my-pod-from-template",
+L238:         "templateId": "YOUR_TEMPLATE_ID",
+L239:         "gpu": {"id": "NVIDIA GeForce RTX 4090", "count": 1}
+L240:       }'
+L241:     `
+L242: See the 【76†Create a Pod reference】 for all parameters.
+L243: ## Stop a Pod
+L244: 
+L245: Stopping a Pod releases the GPU and preserves data in `/workspace` (volume disk). Container disk data is cleared.
+L246: 
+L247: You’ll still be charged for 【77†volume disk storage】 while stopped. Terminate the Pod if you don’t need to retain your environment.
+L248: 
+L249: When using a 【34†network volume】, your `/workspace` data is preserved whether you stop or terminate the Pod.
+L250: 
+L251:   * Web
+L252: 
+L253:   * CLI
+L254: 
+L255:   * REST API
+L256:   1. Open the 【74†Pods page†www.console.runpod.io】 and expand your Pod.
+L257:   2. Click the Stop button (square icon) and confirm.
+L258: 
+L259:     `runpodctl pod stop $RUNPOD_POD_ID
+L260:     `
+L261: Schedule a stop (e.g., after 2 hours):
+L262: 
+L263:     `sleep 2h; runpodctl pod stop $RUNPOD_POD_ID &
+L264:     `
+L265: 
+L266:     `curl --request POST \
+L267:       --url "https://api.runpod.io/v2/pods/$RUNPOD_POD_ID/action" \
+L268:       --header "Authorization: Bearer $RUNPOD_API_KEY" \
+L269:       --header 'Content-Type: application/json' \
+L270:       --data '{"action":"stop"}'
+L271:     `
+L272: ## Start a Pod
+L273: 
+L274: Resume a stopped Pod. Note: You may be allocated 【78†zero GPUs】 if capacity has changed.
+L275: 
+L276:   * Web
+L277: 
+L278:   * CLI
+L279: 
+L280:   * REST API
+L281: 
+L282:   1. Open the 【74†Pods page†www.console.runpod.io】 and expand your Pod.
+L283:   2. Click the Start button (play icon).
+L284: 
+L285:     `curl --request POST \
+L286:       --url "https://api.runpod.io/v2/pods/$RUNPOD_POD_ID/action" \
+L287:       --header "Authorization: Bearer $RUNPOD_API_KEY" \
+L288:       --header 'Content-Type: application/json' \
+L289:       --data '{"action":"start"}'
+L290:     `
+L291: Unlike the console, the REST `start` action does not offer a zero-GPU start. If the GPUs on the Pod’s host machine are no longer free, the request fails with `400` and a message saying there are not enough free GPUs on the host.
+L292: ## Restart a Pod
+L293: 
+L294: Restarting reboots a running Pod’s container on the same machine. The Pod keeps its GPU, so it’s a safe way to reload a process, such as one running as PID 1. Unlike stopping and starting, restarting can’t leave you with 【78†zero GPUs】.
+L295: 
+L296:   * Web
+L297: 
+L298:   * CLI
+L299: 
+L300:   * REST API
+L301:   1. Open the 【74†Pods page†www.console.runpod.io】.
+L302:   2. Open the Pod’s three-dot menu and click Restart Pod.
+L303: 
+L304:     `curl --request POST \
+L305:       --url "https://api.runpod.io/v2/pods/$RUNPOD_POD_ID/action" \
+L306:       --header 'Authorization: Bearer RUNPOD_API_KEY' \
+L307:       --header 'Content-Type: application/json' \
+L308:       --data '{"action": "restart"}'
+L309:     `
+L310: ## Update a Pod
+L311: 
+L312: Modify an existing Pod’s configuration, such as storage size, image, ports, or environment variables.
+L313: 
+L314: Editing a running Pod resets it completely, erasing all data not stored in `/workspace` or a network volume.
+L315: 
+L316:   * Web
+L317: 
+L318:   * REST API
+L319:   1. Open the 【74†Pods page†www.console.runpod.io】.
+L320:   2. Click the three-dot menu next to the Pod you want to update.
+L321:   3. Click Edit Pod and modify your configuration.
+L322:   4. Click Save to apply changes.
+L323: 
+L324:     `curl --request PATCH \
+L325:       --url "https://api.runpod.io/v2/pods/$RUNPOD_POD_ID" \
+L326:       --header "Authorization: Bearer $RUNPOD_API_KEY" \
+L327:       --header 'Content-Type: application/json' \
+L328:       --data '{
+L329:         "disk": 100,
+L330:         "mounts": {"persistent": {"size": 200, "path": "/workspace"}}
+L331:       }'
+L332:     `
+L333: See the 【79†Update a Pod reference】 for all editable fields.
+L334: ## Terminate a Pod
+L335: 
+L336: Terminating permanently deletes all data not stored in a 【34†network volume】. Export important data first.
+L337: 
+L338:   * Web
+L339: 
+L340:   * CLI
+L341: 
+L342:   * REST API
+L343: 
+L344:   1. Open the 【74†Pods page†www.console.runpod.io】 and expand your Pod.
+L345:   2. Stop the Pod if running, then click Terminate (trash icon) and confirm.
+L346: 
+L347:     `curl --request DELETE \
+L348:       --url "https://api.runpod.io/v2/pods/$RUNPOD_POD_ID" \
+L349:       --header "Authorization: Bearer $RUNPOD_API_KEY"
+L350:     `
+L351: ## View logs
+L352: 
+L353: Pods provide two log types:
+L354: 
+L355:   * Container logs: Application output (stdout)
+L356:   * System logs: Pod lifecycle events (startup, shutdown, errors)
+L357: Access logs from the 【74†Pods page†www.console.runpod.io】 by expanding your Pod and clicking Logs.
+L358: ## Troubleshooting
+L359: 
+L360: Issue  | Solution
+L361: --- | ---
+L362: Zero GPUs on restart  | See 【78†Zero GPU Pods】
+L363: Pod stuck initializing  | Check logs for command errors; ensure you have an idle job (e.g., `sleep infinity`) if using SSH
+L364: Docker Compose not working  | Not supported. Use a 【80†custom template】 with your dependencies baked in.
+L365: 
+L366: Need help? 【81†Contact support†www.runpod.io】.
+L367: 
+L368: Last modified on October 30, 2026
+L369: 
+L370: 【82†Suggest edits†github.com】【83†Raise issue†github.com】
+--------------------------------------------------------------------------------
+Choose a Pod - Runpod Documentation (https://docs.runpod.io/pods/choose-a-pod)
+citeturn42view3 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://docs.runpod.io/pods/choose-a-pod","lineno":220}); Total lines: 262
+L184: Workload  | Recommended GPU tier  | Minimum VRAM  | Notes
+L185: --- | --- | --- | ---
+L186: LLM inference (7B–13B params)  | Mid-range (RTX 4090, L4, PRO 6000 MIG 24GB)  | 24 GB  | Sufficient for most quantized models
+L187: LLM inference (30B–70B params)  | High-end (A100, H100, PRO 6000 MIG 48GB)  | 48–80 GB  | May require multi-GPU setup
+L188: LLM training/fine-tuning  | High-end (A100, H100)  | 40–80 GB  | Memory bandwidth critical
+L189: Image generation (SDXL, Flux)  | Mid-range (RTX 4090, L4, PRO 6000 MIG 24GB)  | 16–24 GB  | Benefits from fast inference
+L190: Computer vision  | Entry to mid-range  | 8–16 GB  | Depends on model and batch size
+L191: 3D rendering  | Mid-range with RT cores  | 16–24 GB  | RT cores accelerate ray tracing
+L192: Data processing  | CPU-focused or entry GPU  | 8 GB+  | Prioritize CPU cores and RAM
+L193: For a full list of available GPUs and their specifications, see 【68†GPU types】.
+L194: 
+L195: RTX PRO 6000 Multi-Instance GPU (MIG) slices are partitioned GPU instances with dedicated memory and compute. Available on Secure Cloud only. All MIG slices use Blackwell architecture. Verify your CUDA version and framework versions support Blackwell before deploying.
+L196: ## Estimate VRAM requirements
+L197: 
+L198: VRAM is the most common bottleneck. Use these guidelines: For LLMs: Allocate approximately 2 GB of VRAM per billion parameters. For example:
+L199: 
+L200:   * 7B model → ~14 GB VRAM
+L201:   * 13B model → ~26 GB VRAM
+L202:   * 70B model → ~140 GB VRAM (requires multi-GPU)
+L203: 
+L204: Quantization reduces VRAM requirements significantly. A 4-bit quantized 70B model can run on ~35 GB VRAM.
+L205: 
+L206: For image models: SDXL requires ~8 GB minimum, but 16–24 GB provides headroom for larger batch sizes and LoRA training.
+L207: ### Resource calculators
+L208: 
+L209: Use these tools to estimate your specific requirements:
+L210: 
+L211:   * 【73†Hugging Face Model Memory Calculator†huggingface.co】: Memory estimates for transformer models
+L212:   * 【74†Can it run LLM?†huggingface.co】: Check if hardware can run specific language models
+L213:   * 【75†VRAM Estimator†vram.asmirnov.xyz】: GPU memory requirement approximations
+L214: ## Storage configuration
+L215: 
+L216: Choose storage based on your data persistence needs:
+L217: 
+L218: Storage type  | Persists after stop?  | Persists after delete?  | Best for
+L219: --- | --- | --- | ---
+L220: Container disk  | No  | No  | OS, temporary files
+L221: Volume disk  | Yes  | No  | Working files, checkpoints
+L222: Network volume  | Yes  | Yes  | Datasets, model weights, long-term storage
+L223: 
+L224: For data-intensive workloads, ensure sufficient volume disk or network volume capacity for your datasets, model weights, and output files.
+L225: ## Optimize for cost
+L226: 
+L227: Right-size your resources. Start with the minimum viable configuration, then scale up based on actual usage. Development and testing often need less power than production.
+L228: ## Secure Cloud vs Community Cloud
+L229: 
+L230:  | Secure Cloud  | Community Cloud
+L231: --- | --- | ---
+L232: Infrastructure  | T3/T4 data centers  | Peer-to-peer providers
+L233: Reliability  | High redundancy  | Variable
+L234: Best for  | Production, sensitive data  | Cost-sensitive workloads
+L235: Pricing  | Standard  | Competitive
+L236: 
+L237: Runpod is no longer accepting new hosts for Community Cloud. Existing Community Cloud resources remain available.
+L238: 
+L239: ## Next steps
+L240: 
+L241: ## Deploy a Pod
+L242: 
+L243: Create your first Pod with your chosen configuration.
+L244: ## GPU types reference
+L245: 
+L246: Compare all available GPUs and specifications.
+L247: 
+L248: ## Storage options
+L249: 
+L250: Learn more about storage types and pricing.
+L251: ## Manage Pods
+L252: 
+L253: Learn how to create, start, stop, and delete Pods.
+L254: 
+L255: Last modified on October 23, 2026
+L256: 
+L257: 【76†Suggest edits†github.com】【77†Raise issue†github.com】
+L258: 
+L259: 【29†Previous】【31†Manage Pods Create, start, stop, restart, and terminate Pods using the Runpod console or CLI. Review setup, configuration, and operations guidance for Runpod Pods.Next】
+L260: 
+L261: 【78†discord†discord.com】【79†x†twitter.com】【80†instagram†www.instagram.com】
+

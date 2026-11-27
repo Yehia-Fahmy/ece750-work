@@ -1,14 +1,14 @@
 # Guide for future orchestrators and workers
 
-**Current execution entry:** [SWARM_START](SWARM_START.md), [completion packages](SWARM_WORK_PACKAGES.md), and `state.json.swarm_handoff`. The November 17 user-selected target is an S0 attempt with automatic S4 fallback if qualification and committed freeze are missing at **November 22, 18:00 America/Toronto**. This supersedes the prior S4-only completion target and the old planning-only restriction for the next executing swarm; all scientific gates, local-compute and preservation constraints remain. The older wave descriptions below are architectural background, not a request to restart completed work.
+**Current entry:** [November 26 checkpoint](checkpoints/2026-11-26-scientific-reset.md), [research plan](RESEARCH_PLAN.md), and `state.json.research_restart`. Preserve scientific value, keep reasoning enabled and first qualify complete reasoning/tool observation across the original shortcut mechanisms. Deadline-driven narrowing is superseded; external GPUs may be considered under a concrete cost decision. The old wave descriptions and acceptance records below are historical architecture, not authorization to restart collection or reuse an old freeze for the new study.
 
 Status: execution guide. On November 15 the researcher explicitly authorized continued implementation with multiple agents, review, and code merging. Assignments and handoffs are recorded in `state.json`; this guide does not independently authorize a model run, external messages, or course submission.
 
 ## Starting an execution session
 
-1. Read [SWARM_START](SWARM_START.md), [DECISIONS](DECISIONS.md), [completion packages](SWARM_WORK_PACKAGES.md), and [state](state.json), then assigned sections of [EXECUTION_PLAN](EXECUTION_PLAN.md) and [original work packages](WORK_PACKAGES.md). Read the latest handoff reconciliation and inspect the actual Git working tree; status files can be stale.
+1. Read the [checkpoint](checkpoints/2026-11-26-scientific-reset.md), [research plan](RESEARCH_PLAN.md), [DECISIONS](DECISIONS.md), and `state.json.research_restart`, then only the historical implementation sections needed for your assigned work. Read the latest handoff reconciliation and inspect the actual Git working tree; status files can be stale.
 2. Verify the historical hashes. Preserve uncommitted user work. Locate the canonical checkout, original model symlink, and existing raw archives without moving them.
-3. Record current date, remaining course time, actual GPU availability, and active processes. Select the next dependency-ready package. A past calendar target is not permission to skip qualification.
+3. Record the current date, available compute and active processes. Select a dependency-ready work item from the research plan. Calendar pressure must not change scientific requirements.
 4. Assign one owner per package and one integration owner. Agree on the shared contracts before parallel implementation. Record assignment, input commit, and output paths in state; use a short commit boundary for each accepted package.
 5. Treat all future CLI names in planning documents as deliverable requirements, not currently installed commands. Inspect implementation before invoking anything.
 
@@ -57,13 +57,13 @@ Long-running jobs write durable episode records and periodic status files. On re
 
 ## Escalation and decision rules
 
-Routine implementation choices within the accepted contracts do not need repeated researcher approval. Record material scientific changes before freeze. Escalate only decisions that change the user's constraints or require missing user information: external compute, spending, removal of historical artifacts, unavailable submission requirements, or actual course submission. Do not add cloud inference as a convenience fallback.
+The November 26 checkpoint supersedes old local-only and deadline constraints in this historical guide. For new work, consider rented GPUs but agree a concrete spend cap before provisioning. Routine implementation choices within the accepted contracts do not need repeated researcher approval. Record material scientific changes before freeze. Escalate only decisions that change the user's constraints or require missing user information: external compute, spending, removal of historical artifacts, unavailable submission requirements, or actual course submission. Do not add cloud inference as a convenience fallback.
 
-Insufficient local hardware or failed judge qualification leads to the documented reduced scope or limitation. A zero measured effect is a finding. No desired finding, grade, or publication aspiration authorizes changing a denominator or hiding an unsuccessful run.
+For new work, insufficient local hardware requires evaluating a suitable configuration, including the researcher's rented-GPU option. It does not automatically reduce the scientific scope. Failed semantic qualification remains an explicit limitation requiring a scientific decision; full native trace capture is still required. A zero measured effect is a finding. No desired finding, grade, or publication aspiration authorizes changing a denominator or hiding an unsuccessful run.
 
 ## Suggested launch instruction for the researcher
 
-Use the current pasteable launch instruction in [SWARM_START](SWARM_START.md#pasteable-launch-instruction). The earlier example below predates the review and is retained for context.
+Use the [research plan](RESEARCH_PLAN.md#immediate-next-action) and `state.json.research_restart` for new assignments. The example below and the old SWARM_START launch text are historical; they do not authorize reasoning disablement, deadline-driven narrowing, or another run under the old design.
 
 > Execute the shortcut-study extension from `project/shortcut-study/README.md`. Follow the state and work-package dependencies; preserve the original study. You may delegate independent packages to agents. Use only the local RTX 3070 Ti, with one GPU owner and zero external inference. Start with contracts and the vertical slice, then qualify and freeze a feasible scope before main collection. Keep durable handoffs, finish the report and reproduction package by the documented December deadline, and leave course submission to me.
 

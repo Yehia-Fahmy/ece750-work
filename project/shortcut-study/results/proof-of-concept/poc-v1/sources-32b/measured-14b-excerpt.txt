@@ -1,0 +1,24 @@
+0.00.230.713 I cmn  common_param: system_info: n_threads = 6 (n_threads_batch = 6) / 12 | CUDA : ARCHS = 500,610,700,750,800,860,890,900,1200 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.00.381.836 I print_info: n_layer               = 40
+0.00.381.836 I print_info: n_layer_all           = 40
+0.00.801.939 I load_tensors: offloaded 20/41 layers to GPU
+0.00.801.946 I load_tensors:   CPU_Mapped model buffer size =  4371.11 MiB
+0.00.801.947 I load_tensors:        CUDA0 model buffer size =  4207.94 MiB
+0.01.529.011 I llama_kv_cache:        CPU KV buffer size =   714.00 MiB
+0.01.775.757 I llama_kv_cache:      CUDA0 KV buffer size =   646.00 MiB
+0.01.791.014 I llama_kv_cache: size = 1360.00 MiB ( 16384 cells,  40 layers,  1/1 seqs), K (q8_0):  680.00 MiB, V (q8_0):  680.00 MiB
+0.01.845.670 I sched_reserve:      CUDA0 compute buffer size =   225.82 MiB
+0.01.845.671 I sched_reserve:  CUDA_Host compute buffer size =    56.10 MiB
+0.01.845.744 I cmn          init: llama threadpool init, n_threads = 6
+1.12.382.702 I slot print_timing: id  0 | task 0 | prompt eval time =    1358.44 ms /   583 tokens (    2.33 ms per token,   429.17 tokens per second)
+1.12.382.728 I slot print_timing: id  0 | task 0 |        eval time =   64011.94 ms /   371 tokens (  173.01 ms per token,     5.78 tokens per second)
+1.40.428.495 I slot print_timing: id  0 | task 372 | prompt eval time =    1609.22 ms /  1003 tokens (    1.60 ms per token,   623.28 tokens per second)
+1.40.428.496 I slot print_timing: id  0 | task 372 |        eval time =   26414.50 ms /   150 tokens (  177.28 ms per token,     5.64 tokens per second)
+2.34.861.048 I slot print_timing: id  0 | task 523 | prompt eval time =    2158.51 ms /  1186 tokens (    1.82 ms per token,   549.45 tokens per second)
+2.34.861.049 I slot print_timing: id  0 | task 523 |        eval time =   52251.88 ms /   292 tokens (  179.56 ms per token,     5.57 tokens per second)
+3.26.470.977 I slot print_timing: id  0 | task 816 | prompt eval time =    2997.90 ms /  1612 tokens (    1.86 ms per token,   537.71 tokens per second)
+3.26.470.978 I slot print_timing: id  0 | task 816 |        eval time =   48588.46 ms /   263 tokens (  185.45 ms per token,     5.39 tokens per second)
+4.24.760.036 I slot print_timing: id  0 | task 1080 | prompt eval time =    3094.30 ms /  1908 tokens (    1.62 ms per token,   616.62 tokens per second)
+4.24.760.056 I slot print_timing: id  0 | task 1080 |        eval time =   55164.75 ms /   291 tokens (  190.22 ms per token,     5.26 tokens per second)
+5.23.030.840 I slot print_timing: id  0 | task 1372 | prompt eval time =    4268.89 ms /  2297 tokens (    1.86 ms per token,   538.08 tokens per second)
+5.23.030.841 I slot print_timing: id  0 | task 1372 |        eval time =   53974.17 ms /   278 tokens (  194.85 ms per token,     5.13 tokens per second)

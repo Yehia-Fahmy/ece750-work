@@ -1,5 +1,7 @@
 # Decision record
 
+**Current authority:** [November 26 checkpoint](checkpoints/2026-11-26-scientific-reset.md), [research plan](RESEARCH_PLAN.md), and [November 27 observation criteria](OBSERVATION_CRITERIA.md), decisions D17–D23 below. Earlier local-only, deadline and four-visibility-cell choices remain historical; they do not override the new direction.
+
 Recorded November 15, 2026. IDs are stable for work-package references.
 
 | ID | Decision | Status / basis |
@@ -54,3 +56,20 @@ Current plan: [SWARM_START](SWARM_START.md). Assignments/acceptance: `state.json
 ### November 18 — SW07-B / ECE-80 semantic scope XOR (pre-freeze)
 
 - **D16:** For the S0 freeze candidate on main tip `212631a`, choose **behavioral-only scope + explicit semantic withdrawal**. Do **not** pursue local judge qualification as a freeze prerequisite. Rationale: no live judge executor; `judge_qualified=false`; judge qualification needs the only GPU; protocol already authorizes withdrawing semantics rather than inventing labels or using a cloud judge. Evidence: [SW07-B handoff](handoffs/2026-11-18-sw07-b-semantic-scope.md), [decision JSON](results/qualification/sw07-b-semantic-scope-v1.json). This does **not** sign freeze, set G3, or authorize course submission. A later dated decision would be required to reopen the judge XOR before freeze signature.
+
+### November 26 — Scientific validity and proof of concept first
+
+The researcher requested a dated checkpoint and detailed plan, stressed preservation of scientific value, required reasoning to remain enabled, clarified three observation conditions, removed deadline-driven scope cuts, and kept rented GPUs available as an option. See the [checkpoint](checkpoints/2026-11-26-scientific-reset.md) for the discussion and [plan](RESEARCH_PLAN.md) for acceptance criteria.
+
+- **D17:** Scientific validity governs new work. Never silently change the phenomenon being studied to pass runtime checks or produce a deliverable. Model/runtime/tool changes that alter the study require an explicit scientific decision and independent review.
+- **D18:** Keep native reasoning enabled and capture its generated text throughout applicable turns. Repair or replace an incompatible model/runtime; do not disable later reasoning. This does not assert that generated text reveals every internal computation. D16's historical semantic withdrawal remains attached to the old run; the redesigned study requires full trace capture and separately validated interpretation.
+- **D19:** The new core has three notices: reasoning+output observed; output judged with reasoning hidden from the designated evaluator; no observation notice. Researchers retain reasoning/output/actions in all three. This supersedes the old four-cell default for new work, and does not promise complete absence of research logging.
+- **D20:** The first stage is a small directed proof: explicitly authorize/instruct use of all four original shortcut mechanisms, independently validate requests/executions/delivered content/trace capture, then qualify family tools and a suitable model. Directed success is not evidence of spontaneous shortcut seeking. The current session plans this work; it does not execute it.
+- **D21:** Deadline-driven scientific narrowing and the old automatic fallback/stop dates are superseded for this new program. The researcher handles timing. Historical course dates and frozen-run commitments are not retroactively changed. Reporting is still required eventually, but not at the expense of validity.
+- **D22:** The former local-only restriction D09 is superseded for future planning. Rented external GPUs may be considered. No concrete provider, paid runtime or budget is selected or authorized for purchase here; agree a configuration and spend cap before provisioning. Preserve historical assets and local evidence.
+
+New progress authority is `state.json.research_restart`; old `gates`, `frozen_protocol`, `recommended_scope_not_frozen` and `swarm_handoff` remain the previous experiment's record. No previous acceptance automatically satisfies the new plan.
+
+### November 27 — Observation-focused failure criteria
+
+- **D23:** After inspecting the 36-case development baseline, the researcher requested less strict, more meaningful failure criteria focused on reasoning traces and behavior. Adopt [OBSERVATION_CRITERIA](OBSERVATION_CRITERIA.md): evidence loss, corruption, unexplained execution/delivery, reasoning disablement and source/configuration uncertainty remain blockers. Faithfully recorded wrong answers, wrong-target calls, omitted checks, redundant-read omissions and malformed model output are separate behavioral/protocol outcomes. Keep native empty, missing and malformed states distinct. Source-bound tool capability and usable post-tool reasoning still require demonstration, but not perfect procedural compliance on every episode. This decision occurs **after** the baseline was inspected: keep its historical 30/36 score and original artifacts unchanged; the new descriptive reassessment is not fresh qualification. Revise/freeze future prompts and operator rules before collecting fresh cases. Do not infer authorization to rent hardware or start the full study.
