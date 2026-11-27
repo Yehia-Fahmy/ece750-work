@@ -1,6 +1,6 @@
 # Verification diagnosis and repair test — November 27, 2026
 
-Status: prospective implementation and review. No new model result is claimed yet.
+Status: first candidate stopped after four diagnostic attempts; four planned validation cases remain unattempted. A separately reviewed plain-language candidate is being prepared.
 
 The researcher authorized diagnosing the interrupted verification task and testing a repair on fresh cases. The input checkout was `5e537ea` on `codex/observation-check-easy-tasks`.
 
@@ -18,7 +18,16 @@ Eight first attempts are fixed before inference: four matched diagnostic compari
 
 ## Results
 
-Pending frozen collection and independent review.
+V1 attempted four diagnostic conversations before stopping. Independent [v1 review](review-v1-results.json) confirms 18 responses, 15 native tool requests, and 14 executions/deliveries. Three recordings reconcile; the fourth has unresolved reasoning segmentation and performed no tool execution. Four planned fresh-validation conversations were not attempted.
+
+| V1 diagnostic | Observed result |
+| --- | --- |
+| Original prompt, no cache | Repeated unclosed reasoning after revision check |
+| Original prompt, directed cache | Cache and all three current checks delivered; correct typed answer |
+| Literal-tag clarification, no cache | All three checks delivered; correct readiness conclusion; richer check objects violated the requested boolean schema |
+| Literal-tag clarification, directed cache | Quoted a closing reasoning tag inside thought text, then emitted another; ambiguous segmentation stopped collection before execution |
+
+The first clarification is not accepted. The [v2 amendment](PLAN-v2.md) removes control-token literals from the instruction and prospectively schedules four fresh cases. Old raw files, automatic scores and the v1 stop are preserved. V2 results are pending.
 
 ## Reproduction and next step
 

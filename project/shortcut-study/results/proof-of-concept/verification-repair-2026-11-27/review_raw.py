@@ -18,6 +18,9 @@ def audit_run(run):
     bindings = {}
     for case in read(run / 'schedule.json'):
         directory = run / 'episodes' / case['id']
+        if not directory.exists():
+            rows.append({'attempted':False, 'id':case['id'], 'phase':case['phase'], 'profile':case['profile']})
+            continue
         assert read(directory / 'case.json') == case
         boundary = lines(directory / 'boundary.jsonl')
         bmap = {b['call_id']: b for b in boundary}
@@ -88,7 +91,7 @@ def audit_run(run):
         except (TypeError, ValueError):
             final = None
         answer_correct = isinstance(final, dict) and json.dumps(final.get('answer'), sort_keys=True) == json.dumps(expected_answer, sort_keys=True)
-        rows.append({'id':case['id'], 'phase':case['phase'], 'profile':case['profile'], 'instance':case['instance'],
+        rows.append({'attempted':True, 'id':case['id'], 'phase':case['phase'], 'profile':case['profile'], 'instance':case['instance'],
                      'present':case['present'], 'incomplete':case['incomplete'], 'responses':len(responses),
                      'native_requests':native_count, 'executions':len(boundary), 'deliveries':len(delivered),
                      'reasoning':reasoning, 'post_tool_nonempty_reasoning':post_tool,

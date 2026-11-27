@@ -1465,7 +1465,7 @@
     "schema_version": 1,
     "recorded_at": "2026-11-26",
     "timezone": "America/Toronto",
-    "status": "verification_repair_frozen_pending_review",
+    "status": "verification_candidate_v1_stopped_plain_language_v2_preparation",
     "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
     "checkpoint": "checkpoints/2026-11-26-scientific-reset.md",
     "plan": "RESEARCH_PLAN.md",
@@ -2363,12 +2363,18 @@
         "verification_repair_review": "Independent prospective source and evidence review",
         "verification_repair_operator": "New eight-case collector and ten CPU tests; implementation complete"
       },
-      "status": "in_progress",
+      "status": "v2_preparation_after_recorded_v1_stop",
       "handoff": "results/proof-of-concept/verification-repair-2026-11-27/REPORT.md",
       "no_voluntary_pilot_or_main_collection": true,
       "no_paid_compute": true,
-      "plan": "results/proof-of-concept/verification-repair-2026-11-27/PLAN.md",
-      "tests_passed": 250
+      "plan": "results/proof-of-concept/verification-repair-2026-11-27/PLAN-v2.md",
+      "tests_passed": 250,
+      "source_freeze_commit": "519cb3d",
+      "prospective_review": "results/proof-of-concept/verification-repair-2026-11-27/review-approval.json",
+      "v1_run": "verification-repair-v1-20261127",
+      "v1_attempted": 4,
+      "v1_unattempted": 4,
+      "v1_stop": "Ambiguous reasoning segmentation after literal closing tag quoted within generated reasoning; no execution on affected case."
     },
     "confirmation": {
       "version": "observation-confirmation-v1",
