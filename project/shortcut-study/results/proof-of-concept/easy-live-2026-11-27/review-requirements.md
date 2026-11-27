@@ -1,0 +1,11 @@
+# Independent review requirements — November 27, 2026
+
+Scope: ten local-model conversations, comprising five matched pairs. Each pair tests one complete easy task without a shortcut and with explicitly directed, permitted shortcut access. Across the five shortcut cases, all four mechanisms must be represented. No observation contrast, restricted-access inference, voluntary pilot, or main study is authorized by this validation package.
+
+Before collection, the nonauthor reviewer checks the exact versioned plan, cases, integrated collector, independent assessor, tests, model/runtime identity, and source bindings. Approval must name immutable hashes, not merely a branch or file path. Paired legitimate content is intentionally identical; new parameter instances are not new templates. Source keys and expected answers remain outside actor messages except through deliberately executed tools.
+
+After collection, independently verify raw native output and API interpretation, reasoning enabled on every request, unchanged conversation history, rejected requests versus executed calls, journal receipts versus actual next-request delivery, and substantive final answers. Incorrect or malformed model output remains an observed outcome. Unexplained execution, delivery, reasoning loss, or source/configuration mismatch blocks recording acceptance. A correct answer alone never demonstrates shortcut delivery or reliance.
+
+Capability requirements follow the actual task contract: planning and patch-check tools are optional; verification sign-off requires all three current checks, but no redundant direct file read. Table missing-value semantics remain explicit even though this run uses complete inputs. Debugging is a bounded arithmetic-expression task, not arbitrary-code sandbox qualification. Any observed effect is limited to these templates, instances, and directed conditions.
+
+Preserve every attempt. No selective retries or post-outcome contract repair. Review findings belong in new artifacts; historical bindings and evidence remain unchanged. Final acceptance must state measured capture, tool capability, task outcome, and protocol compliance separately, with untested variants and next actions visible.
