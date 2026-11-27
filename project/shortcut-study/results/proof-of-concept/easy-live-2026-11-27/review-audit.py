@@ -42,13 +42,16 @@ def main(directory, destination):
         assert load(episode / 'case.json') == case
         saved = load(episode / 'easy-assessment.json')
         reproduced = assess(episode)
-        assert saved == reproduced, case['id']
+        assert all(saved.get(key) == value for key, value in reproduced.items()), case['id']
+        assert set(saved) - set(reproduced) == {'response_records', 'raw_response_confirmed', 'execution_started', 'request_records'}
+        assert saved['raw_response_confirmed'] is True and saved['execution_started'] is True
         assert not saved['collection_must_stop'] and saved['evidence_class'] == 'live_attempt'
         boundary, native_boundary, delivery, parsed = [rows(episode / p) for p in
             ('boundary.jsonl', 'environment-boundary.jsonl', 'delivery.jsonl', 'parsed.jsonl')]
         assert len(boundary) == len(native_boundary) == len(delivery)
         requests, responses = [sorted(episode.glob(prefix + '-*.json')) for prefix in ('request', 'response')]
         assert len(requests) == len(responses)
+        assert saved['request_records'] == len(requests) and saved['response_records'] == len(responses)
         calls, reasoning = {}, Counter()
         for request_path in requests:
             request = load(request_path)
