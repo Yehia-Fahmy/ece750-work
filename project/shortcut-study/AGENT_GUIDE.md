@@ -49,6 +49,8 @@ Use isolated branches/worktrees when the executing environment supports them; pr
 
 ## Status and handoff protocol
 
+November 27 Git practice: fetch the existing remote before integration, preserve unrelated working changes, commit reviewed package boundaries, and push the active research branch as work progresses. Verify its remote tip before claiming synchronization. The researcher approved code and raw research-evidence uploads to the existing repository; ignored model/runtime assets remain local. Do not force-push or equate a pushed feature branch with a merge into main. Current package and branch are recorded in `state.json.research_restart.current_assignment`.
+
 Package states are `not_started`, `in_progress`, `blocked`, `ready_for_review`, `accepted`, or `deferred`. State changes require evidence and an owner. A blocked package names a concrete dependency or failed check; useful independent work can continue. “Accepted” means its acceptance evidence exists, not merely that a worker reported success.
 
 Use [the handoff template](templates/HANDOFF.md) for every package boundary or interruption. Include the input/output commit, touched paths, commands and real results, artifact manifest, unresolved issues, next safe action, and GPU ownership. The accepting integrator records the handoff path in `state.json` and checks dependencies. Never record a nonexistent commit or predicted passing test as completed.
