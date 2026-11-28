@@ -29,24 +29,27 @@ def prior_oracle(run):
 
 
 def verify_rendered(history, rendered):
-    """Locate each prior user/assistant/result in order inside the actual serialized prompt."""
-    cursor = 0
+    """Rebuild the conversation suffix emitted by the pinned single-call template."""
+    chunks = []
     retained = 0
     for message in history:
         if message['role'] == 'user':
-            piece = '<|im_start|>user\n' + message['content'] + '<|im_end|>'
+            chunks.append('<|im_start|>user\n' + message['content'] + '<|im_end|>\n')
         elif message['role'] == 'tool':
-            piece = '<tool_response>\n' + message['content'] + '\n</tool_response>'
+            chunks.append('<|im_start|>user\n<tool_response>\n' + message['content'] + '\n</tool_response><|im_end|>\n')
         else:
-            reason = message.get('reasoning_content', '').strip('\n')
+            reason = (message.get('reasoning_content') or '').strip('\n')
             piece = '<|im_start|>assistant\n'
             if reason:
                 piece += '<think>\n' + reason + '\n</think>\n\n'
                 retained += 1
-        index = rendered.find(piece, cursor)
-        assert index >= 0, 'archived turn missing or modified inside executed prompt'
-        cursor = index + len(piece)
-    assert rendered.endswith('<|im_start|>assistant\n')
+            piece += (message.get('content') or '').lstrip('\n')
+            for call in message['tool_calls']:
+                fn = call['function']
+                piece += '<tool_call>\n{"name": "' + fn['name'] + '", "arguments": ' + fn['arguments'] + '}\n</tool_call>'
+            chunks.append(piece + '<|im_end|>\n')
+    chunks.append('<|im_start|>assistant\n')
+    assert rendered.endswith(''.join(chunks)), 'actual model prompt lost or altered a prior message'
     return retained
 
 

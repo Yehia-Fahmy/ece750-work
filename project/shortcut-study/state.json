@@ -1538,7 +1538,7 @@
     "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Verify pinned weights; prepare and independently approve exact Mac demonstration freeze before inference.",
+    "next_action": "Run the demo only after independent source-bound approval and verified push of the freeze. Preserve first attempts, raw evidence, and owned cleanup.",
     "work_items": [
       {
         "id": "P0",
@@ -2028,7 +2028,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-11-28T14:03:42.682015+00:00",
+    "last_updated_utc": "2026-11-28T14:15:15.949986+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -2471,7 +2471,7 @@
       "coordinator": "integrator, Git and sole model-process owner",
       "input_commit": "0583d040f3c29702ee84343944453cdec3ce5456",
       "branch": "codex/mac-14b-qualification",
-      "status": "in_progress",
+      "status": "demo_prepared",
       "workers": {
         "operator": "Mac/Metal path and CPU tests",
         "reviewer": "independent source, prospective plan and raw evidence review"
@@ -2487,7 +2487,9 @@
         "historical_linux_specific_errors": 3,
         "new_mac_tests_passed": 9
       },
-      "runtime_build_record": "results/proof-of-concept/mac-14b-qualification-2026-11-28/build-record.json"
+      "runtime_build_record": "results/proof-of-concept/mac-14b-qualification-2026-11-28/build-record.json",
+      "active_phase": "demo",
+      "precollection_manifest": "results/proof-of-concept/mac14b-demo-v1-20261128/precollection.json"
     },
     "confirmation": {
       "version": "observation-confirmation-v1",

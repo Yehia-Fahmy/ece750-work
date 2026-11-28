@@ -12,4 +12,6 @@ Full regression on this Mac: 597 tests ran, 594 passed and three historical Linu
 
 ## Collection status
 
-The pinned model download is in progress. No model process has launched and no assignment has been attempted. Next verify size and SHA-256, prepare the demonstration, obtain source-bound approval of the exact freeze, push that freeze, then launch the single owned process. The four-cell grid depends on an independent audit of the demo. [Assignment state](../../../state.json) · [previous desktop results](../interface-comparison-2026-11-28/REPORT.md)
+The pinned model matched 9,001,752,960 bytes and SHA-256 `500a8806e85ee9c83f3ae08420295592451379b4f8cf2d0f41c15dffeb6b81f0`. The initial demo schedule is one directed complete-input verification case (instance 20). No assignment has been attempted. [Exact schedule](../mac14b-demo-v1-20261128/schedule.json) · [Precollection manifest](../mac14b-demo-v1-20261128/precollection.json) · [Independent reviews](reviews)
+
+Run from repository root via the Mac CLI with the exact reviewed model/server paths in planned-config.json. The operator must bind a phase-specific approval to the manifest digest and verify the freeze on the remote branch before collecting. Inference and all progress records belong to the sole integrator. [Assignment state](../../../state.json)
