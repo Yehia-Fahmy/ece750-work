@@ -103,3 +103,5 @@ New progress authority is `state.json.research_restart`; old `gates`, `frozen_pr
 ### November 28 — Mac qualification of the 14B candidate
 
 - **D32:** Use the existing 14B GGUF and a separately identified Metal build of the pinned upstream revision. Freeze a native single-call directed demonstration with resource telemetry. Only after its capture gate passes, freeze the four fresh verification assignments and audit all outcomes. [Mac qualification plan](results/proof-of-concept/mac-14b-qualification-2026-11-28/PLAN.md).
+
+- **D32 outcome:** The independently audited Mac demo established full Metal offload and capture. The four-case grid delivered all executed results, retained three single-call-limit interruptions, and produced one final answer with a substantive unknown-readiness error. Keep these outcomes intact; the next proposed engineering check is offline native multi-call replay. [Current Mac handoff](results/proof-of-concept/mac-14b-qualification-2026-11-28/HANDOFF.md).
