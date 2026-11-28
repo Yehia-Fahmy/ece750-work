@@ -99,3 +99,7 @@ New progress authority is `state.json.research_restart`; old `gates`, `frozen_pr
 ### November 28 — Bounded supported-interface comparison
 
 - **D31:** The researcher authorized the recommendation to compare a supported alternative tool interface with the current setup before broadening the study. Compare eight fresh matched verification conversations (complete/missing × absent/directed cache × native baseline/Nous text protocol) on the same local8B checkpoint. Keep reasoning and all evidence, use no automatic retries or reasoning-text execution, and separate recording, interruption, tool capability and correctness. The Nous alternative is a pinned, audited preprocessing adaptation; multiple-call handling and native grammar differ, so conclusions concern a protocol bundle. Freeze and independently review before collection; no voluntary/main run or paid compute. See [plan](results/proof-of-concept/interface-comparison-2026-11-28/PLAN.md).
+
+### November 28 — Mac qualification of the 14B candidate
+
+- **D32:** Use the existing 14B GGUF and a separately identified Metal build of the pinned upstream revision. Freeze a native single-call directed demonstration with resource telemetry. Only after its capture gate passes, freeze the four fresh verification assignments and audit all outcomes. [Mac qualification plan](results/proof-of-concept/mac-14b-qualification-2026-11-28/PLAN.md).

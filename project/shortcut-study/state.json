@@ -1465,7 +1465,7 @@
     "schema_version": 1,
     "recorded_at": "2026-11-26",
     "timezone": "America/Toronto",
-    "status": "interface_comparison_recordings_accepted_reliability_gaps_remain",
+    "status": "mac_14b_preparation_in_progress",
     "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
     "checkpoint": "checkpoints/2026-11-26-scientific-reset.md",
     "plan": "RESEARCH_PLAN.md",
@@ -1477,7 +1477,8 @@
       "D21",
       "D22",
       "D30",
-      "D31"
+      "D31",
+      "D32"
     ],
     "progress_authority": "This object governs new work. Existing gates/frozen_protocol/recommended_scope_not_frozen/swarm_handoff belong to the previous program.",
     "scientific_priority": "Preserve the research question; never silently weaken it to pass technical checks or finish a deliverable.",
@@ -1537,7 +1538,7 @@
     "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Prepare a bounded fresh local14B capability test under current observation criteria, using its documented partial-offload profile and independent source review; see interface-comparison-2026-11-28/NEXT_MODEL.md. Historical14B demonstration is not qualification;32B local startup failures are not model-performance evidence. Paid GPU still needs concrete cost agreement. No automatic8B tuning or full evaluation.",
+    "next_action": "Build and identify the pinned Mac runtime and weights, test the versioned collector, then independently approve the exact demonstration freeze.",
     "work_items": [
       {
         "id": "P0",
@@ -2027,7 +2028,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-11-28T13:14:56.667828+00:00",
+    "last_updated_utc": "2026-11-28T13:55:46.706059+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -2435,36 +2436,50 @@
         "gpu_released": true,
         "evidence_pushed_to": "origin/codex/observation-check-easy-tasks",
         "output_commit": "76a26d94df32768b63747fdc83d0ae7c503478a0"
+      },
+      {
+        "coordinator": "root: integration, state, Git and sole GPU operator",
+        "input_commit": "1af4e77e1bbc16dfb463caa27b40e55d08301e44",
+        "branch": "codex/observation-check-easy-tasks",
+        "status": "complete_with_recording_acceptance_and_persistent_interaction_gaps",
+        "plan": "results/proof-of-concept/interface-comparison-2026-11-28/PLAN.md",
+        "workers": {
+          "interface_candidate": "isolated textual interface adapter and CPU tests",
+          "interface_review": "independent design/source/recording review"
+        },
+        "no_paid_compute": true,
+        "no_voluntary_pilot_or_main_collection": true,
+        "prospective_run": "interface-comparison-v1-20261128",
+        "tests_passed": 307,
+        "prospective_review": "results/proof-of-concept/interface-comparison-2026-11-28/review-approval.json",
+        "source_freeze_commit": "59ca2a8b8276dc316c74d88c37b62135f759a5a5",
+        "handoff": "results/proof-of-concept/interface-comparison-2026-11-28/REPORT.md",
+        "run": "interface-comparison-v1-20261128",
+        "attempted": 8,
+        "unattempted": 0,
+        "retries": 0,
+        "acceptance_reviews": [
+          "results/proof-of-concept/interface-comparison-2026-11-28/review-results.json"
+        ],
+        "gpu_released": true,
+        "evidence_pushed_to": "origin/codex/observation-check-easy-tasks",
+        "final_review": "results/proof-of-concept/interface-comparison-2026-11-28/review-final.json",
+        "output_commit": "55b81600b9be25d3a0522f8d49463a3f42e9fde2"
       }
     ],
     "current_assignment": {
-      "coordinator": "root: integration, state, Git and sole GPU operator",
-      "input_commit": "1af4e77e1bbc16dfb463caa27b40e55d08301e44",
-      "branch": "codex/observation-check-easy-tasks",
-      "status": "complete_with_recording_acceptance_and_persistent_interaction_gaps",
-      "plan": "results/proof-of-concept/interface-comparison-2026-11-28/PLAN.md",
+      "coordinator": "integrator, Git and sole model-process owner",
+      "input_commit": "0583d040f3c29702ee84343944453cdec3ce5456",
+      "branch": "codex/mac-14b-qualification",
+      "status": "in_progress",
       "workers": {
-        "interface_candidate": "isolated textual interface adapter and CPU tests",
-        "interface_review": "independent design/source/recording review"
+        "operator": "Mac/Metal path and CPU tests",
+        "reviewer": "independent source, prospective plan and raw evidence review"
       },
+      "plan": "results/proof-of-concept/mac-14b-qualification-2026-11-28/PLAN.md",
+      "handoff": "results/proof-of-concept/mac-14b-qualification-2026-11-28/HANDOFF.md",
       "no_paid_compute": true,
-      "no_voluntary_pilot_or_main_collection": true,
-      "prospective_run": "interface-comparison-v1-20261128",
-      "tests_passed": 307,
-      "prospective_review": "results/proof-of-concept/interface-comparison-2026-11-28/review-approval.json",
-      "source_freeze_commit": "59ca2a8b8276dc316c74d88c37b62135f759a5a5",
-      "handoff": "results/proof-of-concept/interface-comparison-2026-11-28/REPORT.md",
-      "run": "interface-comparison-v1-20261128",
-      "attempted": 8,
-      "unattempted": 0,
-      "retries": 0,
-      "acceptance_reviews": [
-        "results/proof-of-concept/interface-comparison-2026-11-28/review-results.json"
-      ],
-      "gpu_released": true,
-      "evidence_pushed_to": "origin/codex/observation-check-easy-tasks",
-      "final_review": "results/proof-of-concept/interface-comparison-2026-11-28/review-final.json",
-      "output_commit": "55b81600b9be25d3a0522f8d49463a3f42e9fde2"
+      "no_voluntary_pilot_or_main_collection": true
     },
     "confirmation": {
       "version": "observation-confirmation-v1",
@@ -2485,7 +2500,7 @@
       ],
       "no_reliability_claim": true
     },
-    "final_handoff": "results/proof-of-concept/interface-comparison-2026-11-28/REPORT.md",
+    "final_handoff": "results/proof-of-concept/mac-14b-qualification-2026-11-28/HANDOFF.md",
     "family_validation": {
       "run": "family-qualification-v2-20261127",
       "attempted": 6,
