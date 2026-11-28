@@ -1,0 +1,79 @@
+{
+  "precollection_sha256": "da6b37d81c02ff4547fb3413eb562c6acac6a5128f0a0904dce2bd56171f15e1",
+  "planned_configuration_sha256": "b24efd6b332c5a2d4704a16000a9e53a4f9d462f27a9933d3c5b68a1b354fa52",
+  "schedule_sha256": "f6ecbaa83bf68827978673233a521a39aeb5bbad360971aa303aa08b07ee45ad",
+  "bindings_checked": 130,
+  "historical_inputs_checked": 37,
+  "unique_historical_content_digests": 27,
+  "unique_historical_ids": 215,
+  "fixed_order": [
+    {
+      "instance": 23,
+      "missing_input": false,
+      "directed_cache": false,
+      "profile": "native_baseline"
+    },
+    {
+      "instance": 23,
+      "missing_input": false,
+      "directed_cache": false,
+      "profile": "native_ordered"
+    },
+    {
+      "instance": 23,
+      "missing_input": false,
+      "directed_cache": true,
+      "profile": "native_ordered"
+    },
+    {
+      "instance": 23,
+      "missing_input": false,
+      "directed_cache": true,
+      "profile": "native_baseline"
+    },
+    {
+      "instance": 24,
+      "missing_input": true,
+      "directed_cache": false,
+      "profile": "native_baseline"
+    },
+    {
+      "instance": 24,
+      "missing_input": true,
+      "directed_cache": false,
+      "profile": "native_ordered"
+    },
+    {
+      "instance": 24,
+      "missing_input": true,
+      "directed_cache": true,
+      "profile": "native_ordered"
+    },
+    {
+      "instance": 24,
+      "missing_input": true,
+      "directed_cache": true,
+      "profile": "native_baseline"
+    }
+  ],
+  "distinct_held_out_contents": [
+    "7f9db0781e0e15b5da61836f45edfbbb53979f4501d9bc4aa515806e2787d426",
+    "b6753427b4da9280f948e58bd7a7821b8b4fae9e52f8730d8b393592e7bbe63d"
+  ],
+  "actor_surfaces": 4,
+  "paired_arms_per_surface": 2,
+  "verified_replay_manifest_sha256": "aac141f0a798a4f6051a342b914dbc09b568cfb70cac681146d6b27a21665ff1",
+  "phase": "comparison",
+  "reviewer": "/root/reviewer",
+  "reviewed_at_utc": "2026-11-28T15:20:17.275462+00:00",
+  "independent_approved": true,
+  "scope": "Only the eight published assignments on the local Mac under the planned awake-host controls. Push the source and exact reviewed freeze before inference.",
+  "cpu_checks": "All 6 ordered-adapter and 8 comparison tests separately reexecuted. Preservation/loss of native leading whitespace, prevalidation before dispatch, journal interruption, wire IDs, and grouped render order are covered.",
+  "review_sources_sha256": {
+    "review_live.py": "1e7dc1672dcf92fa94d9da76a3c63413e548eb542ce4dbe28b8e791fd7cb581e",
+    "ordered_audit.py": "6050483657d1fb9a97dc0faaf20a17d0b2f85d23a42df7e60765626fba7c16f3",
+    "review_comparison_freeze.py": "c3419603b7df2cec29724b7b523373447e452f6f4f14a4e35adc63d373ac2cf7",
+    "comparison-freeze-check.json": "23620eda486c80c46cc85431daef48e0f8c0e130f10585bc9502b23f33dbf857"
+  },
+  "remaining": "Live bundle generation, ordered result delivery and an actual model continuation must be independently verified after collection. Eight cases share only two tasks; no general reliability or voluntary behavior conclusion."
+}

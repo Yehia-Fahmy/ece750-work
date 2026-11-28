@@ -22,6 +22,14 @@ def case_audit(run,case,config,oracle):
     assert 0<len(requests)==len(responses)<=config['max_turns']
     history=[dict(role='user',content=case['prompt'])]
     tools=load(ep/'tools.json')
+    base=run.parent/'mac14b-grid-v1-20261128'
+    reference=next((base/'episodes').glob('*/response-000.json'))
+    template_raw=load(reference)['__verbose']['prompt']
+    reference_request=load(reference.with_name('request-000.json'))
+    same(tools,reference_request['tools'])
+    template_suffix=model_suffix(reference_request['messages'])
+    assert template_raw.endswith(template_suffix)
+    system_prefix=template_raw[:-len(template_suffix)]
     seen=set();calls=[];pindex=0;counts=Counter();bundles=[];final=None;valid_checks=[]
     is_baseline=case['profile']=='native_baseline'
     for turn,(qp,rp) in enumerate(zip(requests,responses)):
@@ -34,7 +42,7 @@ def case_audit(run,case,config,oracle):
         same(q,expected)
         debug=r['__verbose'];usage=r['usage'];timing=r['timings'];settings=debug['generation_settings']
         assert r['model']==debug['model']==config['model'] and r['system_fingerprint']=='b11574-8bb3cf0d2'
-        assert debug['prompt'].endswith(model_suffix(history))
+        assert debug['prompt']==system_prefix+model_suffix(history)
         assert timing['cache_n']==0 and timing['predicted_n']==usage['completion_tokens']
         for k,expected_setting in {'seed':q['seed'],'temperature':q['temperature'],'top_p':q['top_p'],'top_k':20,'min_p':0.0,
                                    'max_tokens':8192,'presence_penalty':0.,'frequency_penalty':0.,'repeat_penalty':1.}.items():
