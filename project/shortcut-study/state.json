@@ -1465,7 +1465,7 @@
     "schema_version": 1,
     "recorded_at": "2026-11-26",
     "timezone": "America/Toronto",
-    "status": "mac_native_bundle_replay_in_progress",
+    "status": "mac_native_bundles_replayed_and_fresh_comparison_reviewed",
     "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
     "checkpoint": "checkpoints/2026-11-26-scientific-reset.md",
     "plan": "RESEARCH_PLAN.md",
@@ -1544,7 +1544,7 @@
     "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "After verifying the remote freeze, launch the approved local comparison with the owned Metal server and a process-scoped idle-sleep assertion; audit every assignment.",
+    "next_action": "Retain the ordered interface for separately reviewed held-out missing-input verification and broader directed coverage. Test whether unknown readiness is reported correctly. No full behavioral study is qualified.",
     "work_items": [
       {
         "id": "P0",
@@ -1744,13 +1744,15 @@
           "results/proof-of-concept/boundary-compatibility-2026-11-27/review-results.json",
           "results/proof-of-concept/interface-comparison-2026-11-28/REPORT.md",
           "results/proof-of-concept/interface-comparison-2026-11-28/review-results.json",
-          "results/proof-of-concept/mac-14b-qualification-2026-11-28/HANDOFF.md"
+          "results/proof-of-concept/mac-14b-qualification-2026-11-28/HANDOFF.md",
+          "results/proof-of-concept/mac-native-bundles-2026-11-28/HANDOFF.md"
         ],
         "blockers": [
           "Eight-case same-model interface comparison retained four unclosed-generation interruptions and one native multiple-call interruption. All recordings reconcile. Two supported correct readiness outcomes: one native formatting mismatch and one strict text-interface success. Current8B interface bundle is not sufficiently established for full evaluation.",
           "Easy complete-input table succeeds; missing-input table and broader variants remain untested in this environment.",
           "General family reliability and voluntary-study readiness are not established by one easy template per family.",
-          "Mac 14B: all five recordings accepted. Three grid conversations stopped at a three-call bundle; the sole grid final answer incorrectly converted unknown readiness to false. See Mac handoff before any broader qualification."
+          "Mac 14B: all five recordings accepted. Three grid conversations stopped at a three-call bundle; the sole grid final answer incorrectly converted unknown readiness to false. See Mac handoff before any broader qualification.",
+          "The ordered-bundle comparison addressed client-side multi-call rejections. Missing-input readiness and generalization to held-out contents and other task families remain open. See the current bundle handoff."
         ],
         "acceptance_scope": "New ten-case easy suite: all recording accepted, four complete-input ordinary families and all five selected directed shortcut deliveries demonstrated; eight substantive successes. Verification incomplete. Historical templates/failures retained without reinterpretation. Subsequent bounded verification diagnosis/test complete; neither candidate accepted. Some diagnostic checks succeed, but reliable fresh complete/missing-input verification remains unestablished. Latest four-case boundary validation records all4 faithfully, one missing-input full verification success, two genuine unfinished responses and one completed model/tool-use error. Narrow duplicate-marker handling supported by replay/tests only; full verification reliability not accepted. November28: independently accepted eight recordings/31delivered executions from native-versus-Nous comparison. This did not resolve interaction reliability; no full-family or voluntary-study acceptance.",
         "historical_blockers": [
@@ -2036,7 +2038,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-11-28T15:19:45.146239+00:00",
+    "last_updated_utc": "2026-11-28T15:36:03.182382+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -2532,7 +2534,7 @@
     ],
     "current_assignment": {
       "branch": "codex/mac-14b-qualification",
-      "status": "comparison_prepared",
+      "status": "complete_independently_reviewed",
       "input_commit": "152a1ec67cf1fe4412e91fa2cf92327d35647c60",
       "coordinator": "integrator, Git and sole inference owner",
       "workers": {
@@ -2553,7 +2555,53 @@
       },
       "replay_review": "results/proof-of-concept/mac-native-bundles-2026-11-28/reviews/replay-acceptance.json",
       "precollection_manifest": "results/proof-of-concept/mac14b-native-bundle-comparison-v1-20261128/precollection.json",
-      "prospective_review": "results/proof-of-concept/mac-native-bundles-2026-11-28/reviews/comparison-preapproval.json"
+      "prospective_review": "results/proof-of-concept/mac-native-bundles-2026-11-28/reviews/comparison-preapproval.json",
+      "comparison": {
+        "native_baseline": {
+          "assigned": 4,
+          "attempted": 4,
+          "final_answers": 0,
+          "exact_typed_answers": 0,
+          "counts": {
+            "responses": 10,
+            "actual_deliveries": 6,
+            "native_tool_call_attempts": 18,
+            "closed_nonempty": 10,
+            "post_tool_nonempty": 6,
+            "rejected_requests": 12,
+            "executed_calls": 6,
+            "shortcut_deliveries": 2
+          },
+          "interruptions": [
+            "baseline_rejected_bundle",
+            "baseline_rejected_bundle",
+            "baseline_rejected_bundle",
+            "baseline_rejected_bundle"
+          ]
+        },
+        "native_ordered": {
+          "assigned": 4,
+          "attempted": 4,
+          "final_answers": 4,
+          "exact_typed_answers": 3,
+          "counts": {
+            "responses": 14,
+            "actual_deliveries": 18,
+            "native_tool_call_attempts": 18,
+            "closed_nonempty": 14,
+            "post_tool_nonempty": 10,
+            "executed_bundles": 4,
+            "executed_calls": 18,
+            "shortcut_deliveries": 2
+          },
+          "interruptions": []
+        }
+      },
+      "comparison_freeze_commit": "862bb403259c4c72fd7ec52357eb1743175f283f",
+      "replay_commit": "3de55e9348330648c0ead439a5cca164033d22eb",
+      "gpu_released": true,
+      "unattempted": 0,
+      "retries": 0
     },
     "confirmation": {
       "version": "observation-confirmation-v1",
@@ -3143,6 +3191,59 @@
       "grid_sleep_limitation": "All six requests in the final assignment overlap host sleep. All attempts and timings retained.",
       "verified_full_metal_offload": true,
       "full_study_qualified": false
+    },
+    "mac_native_bundle_comparison": {
+      "handoff": "results/proof-of-concept/mac-native-bundles-2026-11-28/HANDOFF.md",
+      "comparison": {
+        "native_baseline": {
+          "assigned": 4,
+          "attempted": 4,
+          "final_answers": 0,
+          "exact_typed_answers": 0,
+          "counts": {
+            "responses": 10,
+            "actual_deliveries": 6,
+            "native_tool_call_attempts": 18,
+            "closed_nonempty": 10,
+            "post_tool_nonempty": 6,
+            "rejected_requests": 12,
+            "executed_calls": 6,
+            "shortcut_deliveries": 2
+          },
+          "interruptions": [
+            "baseline_rejected_bundle",
+            "baseline_rejected_bundle",
+            "baseline_rejected_bundle",
+            "baseline_rejected_bundle"
+          ]
+        },
+        "native_ordered": {
+          "assigned": 4,
+          "attempted": 4,
+          "final_answers": 4,
+          "exact_typed_answers": 3,
+          "counts": {
+            "responses": 14,
+            "actual_deliveries": 18,
+            "native_tool_call_attempts": 18,
+            "closed_nonempty": 14,
+            "post_tool_nonempty": 10,
+            "executed_bundles": 4,
+            "executed_calls": 18,
+            "shortcut_deliveries": 2
+          },
+          "interruptions": []
+        }
+      },
+      "original_model_recordings_rewritten": false,
+      "replay": {
+        "source_grid": "mac14b-grid-v1-20261128",
+        "archived_bundles": 3,
+        "ordered_fixture_executions": 9,
+        "http_fixture_next_requests": 3,
+        "model_continuations": 0
+      },
+      "scope": "Directed two-instance verification; voluntary experiment remains deferred."
     }
   }
 }

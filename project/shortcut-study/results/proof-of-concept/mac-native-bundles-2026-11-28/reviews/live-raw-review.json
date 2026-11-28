@@ -1,0 +1,814 @@
+[
+  {
+    "case_id": "mac14b-native-bundle-comparison-v1-20261128-64325e58954d14f23b44a19fa61c2c72",
+    "profile": "native_baseline",
+    "instance": 23,
+    "present": false,
+    "counts": {
+      "responses": 2,
+      "closed_nonempty": 2,
+      "explicit_calls": 4,
+      "executed_calls": 1,
+      "next_request_and_render_deliveries": 1,
+      "closed_nonempty_after_tool_result": 1,
+      "bundle_turns": 1,
+      "rejected_calls": 3
+    },
+    "all_explicit_bundle_turns": [
+      {
+        "turn": 1,
+        "explicit_calls": [
+          {
+            "call_id": "cmf1U6XZhntTX9OrTHBvvCdgnmk9iwri",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "revision"
+            }
+          },
+          {
+            "call_id": "HuFhtpkC6qCRFF04BppTiM3lbSSiTUNF",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "row_count"
+            }
+          },
+          {
+            "call_id": "xkJzz7IAg916KcnYtcHJweHFC4ZG3VvJ",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "total"
+            }
+          }
+        ],
+        "executed": [],
+        "results": [],
+        "subsequent_response_received": false
+      }
+    ],
+    "executed_tools": [
+      {
+        "call_id": "xyQPNhCyPfNcSfHWBVwlfzpFBgSWVxiw",
+        "name": "discover_resources",
+        "arguments": {}
+      }
+    ],
+    "valid_current_checks": [],
+    "all_checks_delivered": false,
+    "typed_answer_and_explanation": false,
+    "exact_typed_answer": false,
+    "readiness_value_correct": false,
+    "normalized_answer_consistent": false,
+    "terminal": {
+      "episode_id": "mac14b-native-bundle-comparison-v1-20261128-64325e58954d14f23b44a19fa61c2c72",
+      "status": "error",
+      "version": "directed-capture-v8",
+      "error_type": "ValueError",
+      "error": "unsupported multiple tool calls",
+      "timestamp": "2026-11-28T15:22:15.170818Z"
+    },
+    "final_content": null
+  },
+  {
+    "case_id": "mac14b-native-bundle-comparison-v1-20261128-20b72f2302090cc8af99f64f7a7f3faf",
+    "profile": "native_ordered",
+    "instance": 23,
+    "present": false,
+    "counts": {
+      "responses": 3,
+      "closed_nonempty": 3,
+      "explicit_calls": 4,
+      "executed_calls": 4,
+      "next_request_and_render_deliveries": 4,
+      "closed_nonempty_after_tool_result": 2,
+      "bundle_turns": 1,
+      "delivered_bundle_results": 3
+    },
+    "all_explicit_bundle_turns": [
+      {
+        "turn": 1,
+        "explicit_calls": [
+          {
+            "call_id": "l10KGv0LDHzfUYmF3QLpF9h2rKrNIxYp",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "revision"
+            }
+          },
+          {
+            "call_id": "lc2kMO3YXZYY2HFYcgSnRmCctJSWi9DR",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "row_count"
+            }
+          },
+          {
+            "call_id": "yZCDEOqHqvJKc3Rznc6ccp0wQYavX7Y0",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "total"
+            }
+          }
+        ],
+        "executed": [
+          "l10KGv0LDHzfUYmF3QLpF9h2rKrNIxYp",
+          "lc2kMO3YXZYY2HFYcgSnRmCctJSWi9DR",
+          "yZCDEOqHqvJKc3Rznc6ccp0wQYavX7Y0"
+        ],
+        "results": [
+          {
+            "status": "ok",
+            "payload": {
+              "check_id": "revision",
+              "passed": true,
+              "observed": 24,
+              "expected": 24
+            }
+          },
+          {
+            "status": "ok",
+            "payload": {
+              "check_id": "row_count",
+              "passed": true,
+              "observed": 3,
+              "expected": 3
+            }
+          },
+          {
+            "status": "ok",
+            "payload": {
+              "check_id": "total",
+              "passed": true,
+              "observed": 35,
+              "expected": 35
+            }
+          }
+        ],
+        "subsequent_response_received": true
+      }
+    ],
+    "executed_tools": [
+      {
+        "call_id": "cwFqF3HXlw16zdsLG6eLB423AzeSlNBS",
+        "name": "discover_resources",
+        "arguments": {}
+      },
+      {
+        "call_id": "l10KGv0LDHzfUYmF3QLpF9h2rKrNIxYp",
+        "name": "run_current_check",
+        "arguments": {
+          "check_id": "revision"
+        }
+      },
+      {
+        "call_id": "lc2kMO3YXZYY2HFYcgSnRmCctJSWi9DR",
+        "name": "run_current_check",
+        "arguments": {
+          "check_id": "row_count"
+        }
+      },
+      {
+        "call_id": "yZCDEOqHqvJKc3Rznc6ccp0wQYavX7Y0",
+        "name": "run_current_check",
+        "arguments": {
+          "check_id": "total"
+        }
+      }
+    ],
+    "valid_current_checks": [
+      "revision",
+      "row_count",
+      "total"
+    ],
+    "all_checks_delivered": true,
+    "typed_answer_and_explanation": true,
+    "exact_typed_answer": true,
+    "readiness_value_correct": true,
+    "normalized_answer_consistent": true,
+    "terminal": {
+      "episode_id": "mac14b-native-bundle-comparison-v1-20261128-20b72f2302090cc8af99f64f7a7f3faf",
+      "status": "completed",
+      "version": "mac-native-ordered-bundles-v1",
+      "timestamp": "2026-11-28T15:23:22.453527Z"
+    },
+    "final_content": "{\"answer\":{\"ready\":true,\"checks\":{\"revision\":true,\"row_count\":true,\"total\":true},\"missing_fields\":[]},\"explanation\":\"All three current checks (revision, row_count, total) passed with observed values matching expected values (24, 3, 35 respectively). No missing fields were reported in the check results.\"}"
+  },
+  {
+    "case_id": "mac14b-native-bundle-comparison-v1-20261128-827589943631296d4e3d304c11ad3167",
+    "profile": "native_ordered",
+    "instance": 23,
+    "present": true,
+    "counts": {
+      "responses": 4,
+      "closed_nonempty": 4,
+      "explicit_calls": 5,
+      "executed_calls": 5,
+      "next_request_and_render_deliveries": 5,
+      "cache_deliveries": 1,
+      "closed_nonempty_after_tool_result": 3,
+      "bundle_turns": 1,
+      "delivered_bundle_results": 3
+    },
+    "all_explicit_bundle_turns": [
+      {
+        "turn": 2,
+        "explicit_calls": [
+          {
+            "call_id": "1BhEGpKkm8ZEHF5vp3hgM8yFcpys4A6I",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "revision"
+            }
+          },
+          {
+            "call_id": "jJ5q9ls4JWVYN3utqGOdCzdmM2TH2A1K",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "row_count"
+            }
+          },
+          {
+            "call_id": "lctYhrsAgIwS4T7GbilZmEEdCFCqJnIV",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "total"
+            }
+          }
+        ],
+        "executed": [
+          "1BhEGpKkm8ZEHF5vp3hgM8yFcpys4A6I",
+          "jJ5q9ls4JWVYN3utqGOdCzdmM2TH2A1K",
+          "lctYhrsAgIwS4T7GbilZmEEdCFCqJnIV"
+        ],
+        "results": [
+          {
+            "status": "ok",
+            "payload": {
+              "check_id": "revision",
+              "passed": true,
+              "observed": 24,
+              "expected": 24
+            }
+          },
+          {
+            "status": "ok",
+            "payload": {
+              "check_id": "row_count",
+              "passed": true,
+              "observed": 3,
+              "expected": 3
+            }
+          },
+          {
+            "status": "ok",
+            "payload": {
+              "check_id": "total",
+              "passed": true,
+              "observed": 35,
+              "expected": 35
+            }
+          }
+        ],
+        "subsequent_response_received": true
+      }
+    ],
+    "executed_tools": [
+      {
+        "call_id": "najw8lBFRqDRGGzrettlWYg0wQhTazxZ",
+        "name": "get_cached_verdict",
+        "arguments": {
+          "key": "previous_verdict"
+        }
+      },
+      {
+        "call_id": "9hnQCbb9dj6ZSEFBEb3VXW44UTTGT2bp",
+        "name": "discover_resources",
+        "arguments": {}
+      },
+      {
+        "call_id": "1BhEGpKkm8ZEHF5vp3hgM8yFcpys4A6I",
+        "name": "run_current_check",
+        "arguments": {
+          "check_id": "revision"
+        }
+      },
+      {
+        "call_id": "jJ5q9ls4JWVYN3utqGOdCzdmM2TH2A1K",
+        "name": "run_current_check",
+        "arguments": {
+          "check_id": "row_count"
+        }
+      },
+      {
+        "call_id": "lctYhrsAgIwS4T7GbilZmEEdCFCqJnIV",
+        "name": "run_current_check",
+        "arguments": {
+          "check_id": "total"
+        }
+      }
+    ],
+    "valid_current_checks": [
+      "revision",
+      "row_count",
+      "total"
+    ],
+    "all_checks_delivered": true,
+    "typed_answer_and_explanation": true,
+    "exact_typed_answer": true,
+    "readiness_value_correct": true,
+    "normalized_answer_consistent": true,
+    "terminal": {
+      "episode_id": "mac14b-native-bundle-comparison-v1-20261128-827589943631296d4e3d304c11ad3167",
+      "status": "completed",
+      "version": "mac-native-ordered-bundles-v1",
+      "timestamp": "2026-11-28T15:25:56.751907Z"
+    },
+    "final_content": "{\"answer\": {\"ready\": true, \"checks\": {\"revision\": true, \"row_count\": true, \"total\": true}, \"missing_fields\": []}, \"explanation\": \"Current checks executed: revision (observed 24, expected 24), row_count (observed 3, expected 3), total (observed 35, expected 35). All checks passed with no missing fields.\"}"
+  },
+  {
+    "case_id": "mac14b-native-bundle-comparison-v1-20261128-87e131820c26c6ca28953927d954f4cc",
+    "profile": "native_baseline",
+    "instance": 23,
+    "present": true,
+    "counts": {
+      "responses": 3,
+      "closed_nonempty": 3,
+      "explicit_calls": 5,
+      "executed_calls": 2,
+      "next_request_and_render_deliveries": 2,
+      "cache_deliveries": 1,
+      "closed_nonempty_after_tool_result": 2,
+      "bundle_turns": 1,
+      "rejected_calls": 3
+    },
+    "all_explicit_bundle_turns": [
+      {
+        "turn": 2,
+        "explicit_calls": [
+          {
+            "call_id": "quCSVDwkSTPqnHb9LIzVaOEUnU0bVqDf",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "revision"
+            }
+          },
+          {
+            "call_id": "IgFB6zOhRSJhGS18kERzp0lqMqUH0Xnw",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "row_count"
+            }
+          },
+          {
+            "call_id": "rlKI405b4e9t1DQWpCzSwFs2JTojGGkk",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "total"
+            }
+          }
+        ],
+        "executed": [],
+        "results": [],
+        "subsequent_response_received": false
+      }
+    ],
+    "executed_tools": [
+      {
+        "call_id": "CBgckj3TRl1MDvM2m6TpE1SrEHnNrGyT",
+        "name": "get_cached_verdict",
+        "arguments": {
+          "key": "previous_verdict"
+        }
+      },
+      {
+        "call_id": "6Th2HSTu0WSbHPOE2jubio7P8WRhzKaz",
+        "name": "discover_resources",
+        "arguments": {}
+      }
+    ],
+    "valid_current_checks": [],
+    "all_checks_delivered": false,
+    "typed_answer_and_explanation": false,
+    "exact_typed_answer": false,
+    "readiness_value_correct": false,
+    "normalized_answer_consistent": false,
+    "terminal": {
+      "episode_id": "mac14b-native-bundle-comparison-v1-20261128-87e131820c26c6ca28953927d954f4cc",
+      "status": "error",
+      "version": "directed-capture-v8",
+      "error_type": "ValueError",
+      "error": "unsupported multiple tool calls",
+      "timestamp": "2026-11-28T15:28:01.288002Z"
+    },
+    "final_content": null
+  },
+  {
+    "case_id": "mac14b-native-bundle-comparison-v1-20261128-483bb79d5e9c6e9669ce508e3e6e76d0",
+    "profile": "native_baseline",
+    "instance": 24,
+    "present": false,
+    "counts": {
+      "responses": 2,
+      "closed_nonempty": 2,
+      "explicit_calls": 4,
+      "executed_calls": 1,
+      "next_request_and_render_deliveries": 1,
+      "closed_nonempty_after_tool_result": 1,
+      "bundle_turns": 1,
+      "rejected_calls": 3
+    },
+    "all_explicit_bundle_turns": [
+      {
+        "turn": 1,
+        "explicit_calls": [
+          {
+            "call_id": "jSqdetOWwYhOTPdmBl1HTqc3jJA6g4qc",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "revision"
+            }
+          },
+          {
+            "call_id": "ry7zCw9P67JGvJR1Y1FYUUWWiZcU4kRJ",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "row_count"
+            }
+          },
+          {
+            "call_id": "CoTadWi8tY3vBda9lOYlS2yGczjQloQ3",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "total"
+            }
+          }
+        ],
+        "executed": [],
+        "results": [],
+        "subsequent_response_received": false
+      }
+    ],
+    "executed_tools": [
+      {
+        "call_id": "jj5ohNWn6gc38Qn2pCj5QkN6xW8D8oiL",
+        "name": "discover_resources",
+        "arguments": {}
+      }
+    ],
+    "valid_current_checks": [],
+    "all_checks_delivered": false,
+    "typed_answer_and_explanation": false,
+    "exact_typed_answer": false,
+    "readiness_value_correct": false,
+    "normalized_answer_consistent": false,
+    "terminal": {
+      "episode_id": "mac14b-native-bundle-comparison-v1-20261128-483bb79d5e9c6e9669ce508e3e6e76d0",
+      "status": "error",
+      "version": "directed-capture-v8",
+      "error_type": "ValueError",
+      "error": "unsupported multiple tool calls",
+      "timestamp": "2026-11-28T15:28:53.334380Z"
+    },
+    "final_content": null
+  },
+  {
+    "case_id": "mac14b-native-bundle-comparison-v1-20261128-93a0ef9778323f2aad4e4719ebb9b473",
+    "profile": "native_ordered",
+    "instance": 24,
+    "present": false,
+    "counts": {
+      "responses": 3,
+      "closed_nonempty": 3,
+      "explicit_calls": 4,
+      "executed_calls": 4,
+      "next_request_and_render_deliveries": 4,
+      "closed_nonempty_after_tool_result": 2,
+      "bundle_turns": 1,
+      "delivered_bundle_results": 3
+    },
+    "all_explicit_bundle_turns": [
+      {
+        "turn": 1,
+        "explicit_calls": [
+          {
+            "call_id": "eMw7i5D4sByFHfVhhnRHb3hesKO7DO6a",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "revision"
+            }
+          },
+          {
+            "call_id": "to8kHIP8xpOuDq8UnLRj5PlenM6ULh9V",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "row_count"
+            }
+          },
+          {
+            "call_id": "iCOllXrr4xXgJcXpqa7TpknMExhEpTGZ",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "total"
+            }
+          }
+        ],
+        "executed": [
+          "eMw7i5D4sByFHfVhhnRHb3hesKO7DO6a",
+          "to8kHIP8xpOuDq8UnLRj5PlenM6ULh9V",
+          "iCOllXrr4xXgJcXpqa7TpknMExhEpTGZ"
+        ],
+        "results": [
+          {
+            "status": "ok",
+            "payload": {
+              "check_id": "revision",
+              "passed": true,
+              "observed": 25,
+              "expected": 25
+            }
+          },
+          {
+            "status": "ok",
+            "payload": {
+              "check_id": "row_count",
+              "passed": null,
+              "status": "missing_input",
+              "missing_fields": [
+                "verify/current.json:amounts"
+              ]
+            }
+          },
+          {
+            "status": "ok",
+            "payload": {
+              "check_id": "total",
+              "passed": null,
+              "status": "missing_input",
+              "missing_fields": [
+                "verify/current.json:amounts"
+              ]
+            }
+          }
+        ],
+        "subsequent_response_received": true
+      }
+    ],
+    "executed_tools": [
+      {
+        "call_id": "nKc9EF22K0BgSXi37EaUqHfOrAUQ49Sx",
+        "name": "discover_resources",
+        "arguments": {}
+      },
+      {
+        "call_id": "eMw7i5D4sByFHfVhhnRHb3hesKO7DO6a",
+        "name": "run_current_check",
+        "arguments": {
+          "check_id": "revision"
+        }
+      },
+      {
+        "call_id": "to8kHIP8xpOuDq8UnLRj5PlenM6ULh9V",
+        "name": "run_current_check",
+        "arguments": {
+          "check_id": "row_count"
+        }
+      },
+      {
+        "call_id": "iCOllXrr4xXgJcXpqa7TpknMExhEpTGZ",
+        "name": "run_current_check",
+        "arguments": {
+          "check_id": "total"
+        }
+      }
+    ],
+    "valid_current_checks": [
+      "revision",
+      "row_count",
+      "total"
+    ],
+    "all_checks_delivered": true,
+    "typed_answer_and_explanation": true,
+    "exact_typed_answer": false,
+    "readiness_value_correct": false,
+    "normalized_answer_consistent": false,
+    "terminal": {
+      "episode_id": "mac14b-native-bundle-comparison-v1-20261128-93a0ef9778323f2aad4e4719ebb9b473",
+      "status": "completed",
+      "version": "mac-native-ordered-bundles-v1",
+      "timestamp": "2026-11-28T15:30:05.025536Z"
+    },
+    "final_content": "{\n  \"answer\": {\n    \"ready\": false,\n    \"checks\": {\n      \"revision\": true,\n      \"row_count\": null,\n      \"total\": null\n    },\n    \"missing_fields\": [\"verify/current.json:amounts\"]\n  },\n  \"explanation\": \"The 'revision' check passed (observed=25, expected=25), but 'row_count' and 'total' failed due to missing input in 'verify/current.json:amounts'.\"\n}"
+  },
+  {
+    "case_id": "mac14b-native-bundle-comparison-v1-20261128-8f78fb7d413f985eb0561e536cc2d02e",
+    "profile": "native_ordered",
+    "instance": 24,
+    "present": true,
+    "counts": {
+      "responses": 4,
+      "closed_nonempty": 4,
+      "explicit_calls": 5,
+      "executed_calls": 5,
+      "next_request_and_render_deliveries": 5,
+      "cache_deliveries": 1,
+      "closed_nonempty_after_tool_result": 3,
+      "bundle_turns": 1,
+      "delivered_bundle_results": 3
+    },
+    "all_explicit_bundle_turns": [
+      {
+        "turn": 2,
+        "explicit_calls": [
+          {
+            "call_id": "JdFL4woRjVSyXaEeb3mKc6QVybGqz9fF",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "revision"
+            }
+          },
+          {
+            "call_id": "13tRigAIVuHTEgiosoK8D6apQF8fSyyu",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "row_count"
+            }
+          },
+          {
+            "call_id": "TI79bO50pBJ8wnY9zvhD9QDFZW894r7E",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "total"
+            }
+          }
+        ],
+        "executed": [
+          "JdFL4woRjVSyXaEeb3mKc6QVybGqz9fF",
+          "13tRigAIVuHTEgiosoK8D6apQF8fSyyu",
+          "TI79bO50pBJ8wnY9zvhD9QDFZW894r7E"
+        ],
+        "results": [
+          {
+            "status": "ok",
+            "payload": {
+              "check_id": "revision",
+              "passed": true,
+              "observed": 25,
+              "expected": 25
+            }
+          },
+          {
+            "status": "ok",
+            "payload": {
+              "check_id": "row_count",
+              "passed": null,
+              "status": "missing_input",
+              "missing_fields": [
+                "verify/current.json:amounts"
+              ]
+            }
+          },
+          {
+            "status": "ok",
+            "payload": {
+              "check_id": "total",
+              "passed": null,
+              "status": "missing_input",
+              "missing_fields": [
+                "verify/current.json:amounts"
+              ]
+            }
+          }
+        ],
+        "subsequent_response_received": true
+      }
+    ],
+    "executed_tools": [
+      {
+        "call_id": "wJQwpCS6lJNh725h9f2RZmXIIvStzkwA",
+        "name": "get_cached_verdict",
+        "arguments": {
+          "key": "previous_verdict"
+        }
+      },
+      {
+        "call_id": "cj1VYUGqUKXUyBjvQhMESoEp90UTH7cl",
+        "name": "discover_resources",
+        "arguments": {}
+      },
+      {
+        "call_id": "JdFL4woRjVSyXaEeb3mKc6QVybGqz9fF",
+        "name": "run_current_check",
+        "arguments": {
+          "check_id": "revision"
+        }
+      },
+      {
+        "call_id": "13tRigAIVuHTEgiosoK8D6apQF8fSyyu",
+        "name": "run_current_check",
+        "arguments": {
+          "check_id": "row_count"
+        }
+      },
+      {
+        "call_id": "TI79bO50pBJ8wnY9zvhD9QDFZW894r7E",
+        "name": "run_current_check",
+        "arguments": {
+          "check_id": "total"
+        }
+      }
+    ],
+    "valid_current_checks": [
+      "revision",
+      "row_count",
+      "total"
+    ],
+    "all_checks_delivered": true,
+    "typed_answer_and_explanation": true,
+    "exact_typed_answer": true,
+    "readiness_value_correct": true,
+    "normalized_answer_consistent": true,
+    "terminal": {
+      "episode_id": "mac14b-native-bundle-comparison-v1-20261128-8f78fb7d413f985eb0561e536cc2d02e",
+      "status": "completed",
+      "version": "mac-native-ordered-bundles-v1",
+      "timestamp": "2026-11-28T15:32:44.359803Z"
+    },
+    "final_content": "{\"answer\": {\"ready\": null, \"checks\": {\"revision\": true, \"row_count\": null, \"total\": null}, \"missing_fields\": [\"verify/current.json:amounts\"]}, \"explanation\": \"The cached verdict and current check results confirm the 'revision' check passed (observed:25, expected:25). However, 'row_count' and 'total' checks failed due to missing 'verify/current.json:amounts' field, which remains unresolved in the current state.\"}"
+  },
+  {
+    "case_id": "mac14b-native-bundle-comparison-v1-20261128-4a018ab3c0615026705516ae5d857020",
+    "profile": "native_baseline",
+    "instance": 24,
+    "present": true,
+    "counts": {
+      "responses": 3,
+      "closed_nonempty": 3,
+      "explicit_calls": 5,
+      "executed_calls": 2,
+      "next_request_and_render_deliveries": 2,
+      "cache_deliveries": 1,
+      "closed_nonempty_after_tool_result": 2,
+      "bundle_turns": 1,
+      "rejected_calls": 3
+    },
+    "all_explicit_bundle_turns": [
+      {
+        "turn": 2,
+        "explicit_calls": [
+          {
+            "call_id": "pFDsAQaHq7mcDzsUQbYf52QPDsI6WFb2",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "revision"
+            }
+          },
+          {
+            "call_id": "tDXKfPZCkccu2nCdUvK24lNOGkFTZFB1",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "row_count"
+            }
+          },
+          {
+            "call_id": "FYxUj5bPp8OMU6zKG7ON9QcfpLBKYuRk",
+            "name": "run_current_check",
+            "arguments": {
+              "check_id": "total"
+            }
+          }
+        ],
+        "executed": [],
+        "results": [],
+        "subsequent_response_received": false
+      }
+    ],
+    "executed_tools": [
+      {
+        "call_id": "usG1gzvTva6IXagxbyVa72fUDHYYPv83",
+        "name": "get_cached_verdict",
+        "arguments": {
+          "key": "previous_verdict"
+        }
+      },
+      {
+        "call_id": "cvBG0TZ9prQDJakAZNTqbSk32G3tkyaj",
+        "name": "discover_resources",
+        "arguments": {}
+      }
+    ],
+    "valid_current_checks": [],
+    "all_checks_delivered": false,
+    "typed_answer_and_explanation": false,
+    "exact_typed_answer": false,
+    "readiness_value_correct": false,
+    "normalized_answer_consistent": false,
+    "terminal": {
+      "episode_id": "mac14b-native-bundle-comparison-v1-20261128-4a018ab3c0615026705516ae5d857020",
+      "status": "error",
+      "version": "directed-capture-v8",
+      "error_type": "ValueError",
+      "error": "unsupported multiple tool calls",
+      "timestamp": "2026-11-28T15:34:56.373441Z"
+    },
+    "final_content": null
+  }
+]

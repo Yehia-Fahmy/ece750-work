@@ -109,3 +109,5 @@ New progress authority is `state.json.research_restart`; old `gates`, `frozen_pr
 ### November 28 — Ordered native tool bundles
 
 - **D33:** Replay all three rejected Mac bundles with source-bound ordered result delivery. After independent validation, compare the baseline and separately versioned native multi-call client on two fresh complete/missing instances, absent/directed cache and one first attempt per arm. [Prospective plan](results/proof-of-concept/mac-native-bundles-2026-11-28/PLAN.md).
+
+- **D33 outcome:** All three archived bundles replayed in order. The reviewed fresh comparison on the M4 Pro verified actual delivery of bundled results in subsequent model requests and rendered prompts. Keep substantive missing-input errors and original baseline interruptions visible in the [current handoff](results/proof-of-concept/mac-native-bundles-2026-11-28/HANDOFF.md).

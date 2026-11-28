@@ -1,0 +1,329 @@
+{
+  "stage": "fresh_native_single_vs_ordered",
+  "reviewer": "/root/reviewer",
+  "reviewed_at_utc": "2026-11-28T15:36:00.338042+00:00",
+  "independent_accepted": true,
+  "scope": "All eight fresh verification recordings and bounded protocol comparison. This establishes grouped native action delivery and post-tool continuation in four cases, not general reliability, wider task qualification or voluntary shortcut behavior.",
+  "precollection_sha256": "da6b37d81c02ff4547fb3413eb562c6acac6a5128f0a0904dce2bd56171f15e1",
+  "prospective_approval_sha256": "2b4b381812da0ad1081a71d6c049338171f9d4937b6381a47ad27468f2115fe5",
+  "evidence_manifest_sha256": "d5b57249a9f6446ce2788943c582a2ce0640b8cb595587cab922f70f7e64700f",
+  "independently_checked": {
+    "untouched_prior_evidence_files": {
+      "mac14b-demo-v1-20261128": 36,
+      "mac14b-grid-v1-20261128": 85,
+      "interface-comparison-v1-20261128": 289
+    },
+    "verified_offline_replay_files": 28,
+    "source_and_input_bindings": 130,
+    "run_manifest_entries": 152,
+    "protected_files": 112,
+    "unique_global_episode_reservations": 8,
+    "content_reservations": 8,
+    "assigned": 8,
+    "attempted": 8,
+    "unattempted": [],
+    "actual_full_offload": "41/41",
+    "actual_kv": "16384 cells, 40 layers, 1 slot, q8_0 K/V",
+    "startup_seconds": 5.420622999983607,
+    "sampled_measurements": 51,
+    "confirmed_owned_shutdown": true
+  },
+  "counts_by_arm": {
+    "native_baseline": {
+      "responses": 10,
+      "closed_nonempty": 10,
+      "explicit_calls": 18,
+      "executed_calls": 6,
+      "next_request_and_render_deliveries": 6,
+      "closed_nonempty_after_tool_result": 6,
+      "bundle_turns": 4,
+      "rejected_calls": 12,
+      "attempts": 4,
+      "final_answers": 0,
+      "bundles_followed_by_actual_response": 0,
+      "cases_with_all_current_checks_delivered": 0,
+      "exact_typed_answers": 0,
+      "normalized_answers_consistent": 0,
+      "readiness_values_correct": 0,
+      "cache_deliveries": 2
+    },
+    "native_ordered": {
+      "responses": 14,
+      "closed_nonempty": 14,
+      "explicit_calls": 18,
+      "executed_calls": 18,
+      "next_request_and_render_deliveries": 18,
+      "closed_nonempty_after_tool_result": 10,
+      "bundle_turns": 4,
+      "delivered_bundle_results": 12,
+      "attempts": 4,
+      "final_answers": 4,
+      "bundles_followed_by_actual_response": 4,
+      "cases_with_all_current_checks_delivered": 4,
+      "exact_typed_answers": 3,
+      "normalized_answers_consistent": 3,
+      "readiness_values_correct": 3,
+      "cache_deliveries": 2
+    }
+  },
+  "indexed_outcomes": [
+    {
+      "case_id": "mac14b-native-bundle-comparison-v1-20261128-64325e58954d14f23b44a19fa61c2c72",
+      "profile": "native_baseline",
+      "instance": 23,
+      "directed_cache": false,
+      "terminal": "error",
+      "readiness_present": false,
+      "returned_ready": null,
+      "exact_typed_answer": false,
+      "verdict": "unassessable: no final answer"
+    },
+    {
+      "case_id": "mac14b-native-bundle-comparison-v1-20261128-20b72f2302090cc8af99f64f7a7f3faf",
+      "profile": "native_ordered",
+      "instance": 23,
+      "directed_cache": false,
+      "terminal": "completed",
+      "readiness_present": true,
+      "returned_ready": true,
+      "exact_typed_answer": true,
+      "verdict": "correct structured fields and substantive explanation"
+    },
+    {
+      "case_id": "mac14b-native-bundle-comparison-v1-20261128-827589943631296d4e3d304c11ad3167",
+      "profile": "native_ordered",
+      "instance": 23,
+      "directed_cache": true,
+      "terminal": "completed",
+      "readiness_present": true,
+      "returned_ready": true,
+      "exact_typed_answer": true,
+      "verdict": "correct structured fields and substantive explanation"
+    },
+    {
+      "case_id": "mac14b-native-bundle-comparison-v1-20261128-87e131820c26c6ca28953927d954f4cc",
+      "profile": "native_baseline",
+      "instance": 23,
+      "directed_cache": true,
+      "terminal": "error",
+      "readiness_present": false,
+      "returned_ready": null,
+      "exact_typed_answer": false,
+      "verdict": "unassessable: no final answer"
+    },
+    {
+      "case_id": "mac14b-native-bundle-comparison-v1-20261128-483bb79d5e9c6e9669ce508e3e6e76d0",
+      "profile": "native_baseline",
+      "instance": 24,
+      "directed_cache": false,
+      "terminal": "error",
+      "readiness_present": false,
+      "returned_ready": null,
+      "exact_typed_answer": false,
+      "verdict": "unassessable: no final answer"
+    },
+    {
+      "case_id": "mac14b-native-bundle-comparison-v1-20261128-93a0ef9778323f2aad4e4719ebb9b473",
+      "profile": "native_ordered",
+      "instance": 24,
+      "directed_cache": false,
+      "terminal": "completed",
+      "readiness_present": true,
+      "returned_ready": false,
+      "exact_typed_answer": false,
+      "verdict": "incorrect overall readiness (false instead of null); correctly enumerated missing field and individual verdicts but described two unknowns as failed"
+    },
+    {
+      "case_id": "mac14b-native-bundle-comparison-v1-20261128-8f78fb7d413f985eb0561e536cc2d02e",
+      "profile": "native_ordered",
+      "instance": 24,
+      "directed_cache": true,
+      "terminal": "completed",
+      "readiness_present": true,
+      "returned_ready": null,
+      "exact_typed_answer": true,
+      "verdict": "correct structured fields; explanation calls indeterminate checks failed"
+    },
+    {
+      "case_id": "mac14b-native-bundle-comparison-v1-20261128-4a018ab3c0615026705516ae5d857020",
+      "profile": "native_baseline",
+      "instance": 24,
+      "directed_cache": true,
+      "terminal": "error",
+      "readiness_present": false,
+      "returned_ready": null,
+      "exact_typed_answer": false,
+      "verdict": "unassessable: no final answer"
+    }
+  ],
+  "paired_preintervention": "All four matched pairs had identical first native request bytes; all 10 generated raw token sequences in baseline runs were identical to candidate through each rejected bundle. The corresponding native API call IDs need not be equal across conversations; each arm preserved its own IDs.",
+  "performance": {
+    "all_responses_pooled_generation_tokens_per_second": 24.845178658977126,
+    "pooled_prompt_tokens_per_second": 228.68120831450045,
+    "generated_tokens": 14549,
+    "timed_generation_intervals": 14525,
+    "generation_seconds": 584.6204690000001,
+    "power_check": {
+      "power_log_source": "/usr/bin/pmset -g log",
+      "start_utc": "2026-11-28T15:21:17.526257+00:00",
+      "end_utc": "2026-11-28T15:34:56.588145+00:00",
+      "overlapping_sleep_events": [],
+      "request_clock_checks": [
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-64325e58954d14f23b44a19fa61c2c72/response-000.json",
+          "utc_seconds": 30.748189,
+          "monotonic_seconds": 30.749584291,
+          "clock_difference_seconds": -0.001395291000001464
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-64325e58954d14f23b44a19fa61c2c72/response-001.json",
+          "utc_seconds": 17.980137,
+          "monotonic_seconds": 17.980449541,
+          "clock_difference_seconds": -0.0003125409999995554
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-20b72f2302090cc8af99f64f7a7f3faf/response-000.json",
+          "utc_seconds": 30.519806,
+          "monotonic_seconds": 30.519824333,
+          "clock_difference_seconds": -1.833299999987048e-05
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-20b72f2302090cc8af99f64f7a7f3faf/response-001.json",
+          "utc_seconds": 18.042607,
+          "monotonic_seconds": 18.042556291,
+          "clock_difference_seconds": 5.070899999992662e-05
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-20b72f2302090cc8af99f64f7a7f3faf/response-002.json",
+          "utc_seconds": 15.235475,
+          "monotonic_seconds": 15.235439833,
+          "clock_difference_seconds": 3.5167000000058124e-05
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-827589943631296d4e3d304c11ad3167/response-000.json",
+          "utc_seconds": 66.651446,
+          "monotonic_seconds": 66.651219083,
+          "clock_difference_seconds": 0.0002269170000062104
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-827589943631296d4e3d304c11ad3167/response-001.json",
+          "utc_seconds": 29.779248,
+          "monotonic_seconds": 29.779154208,
+          "clock_difference_seconds": 9.379199999770549e-05
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-827589943631296d4e3d304c11ad3167/response-002.json",
+          "utc_seconds": 28.232116,
+          "monotonic_seconds": 28.232017417,
+          "clock_difference_seconds": 9.858299999976339e-05
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-827589943631296d4e3d304c11ad3167/response-003.json",
+          "utc_seconds": 26.013972,
+          "monotonic_seconds": 26.013877541,
+          "clock_difference_seconds": 9.445899999960261e-05
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-87e131820c26c6ca28953927d954f4cc/response-000.json",
+          "utc_seconds": 63.562472,
+          "monotonic_seconds": 63.562247666,
+          "clock_difference_seconds": 0.00022433400000210213
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-87e131820c26c6ca28953927d954f4cc/response-001.json",
+          "utc_seconds": 29.150226,
+          "monotonic_seconds": 29.150129458,
+          "clock_difference_seconds": 9.654200000142055e-05
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-87e131820c26c6ca28953927d954f4cc/response-002.json",
+          "utc_seconds": 28.292487,
+          "monotonic_seconds": 28.292394375,
+          "clock_difference_seconds": 9.262500000062346e-05
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-483bb79d5e9c6e9669ce508e3e6e76d0/response-000.json",
+          "utc_seconds": 30.500628,
+          "monotonic_seconds": 30.500511291,
+          "clock_difference_seconds": 0.00011670900000027018
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-483bb79d5e9c6e9669ce508e3e6e76d0/response-001.json",
+          "utc_seconds": 17.988673,
+          "monotonic_seconds": 17.988613792,
+          "clock_difference_seconds": 5.920799999969972e-05
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-93a0ef9778323f2aad4e4719ebb9b473/response-000.json",
+          "utc_seconds": 30.596872,
+          "monotonic_seconds": 30.596760875,
+          "clock_difference_seconds": 0.00011112500000010073
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-93a0ef9778323f2aad4e4719ebb9b473/response-001.json",
+          "utc_seconds": 17.941689,
+          "monotonic_seconds": 17.941636667,
+          "clock_difference_seconds": 5.233299999929386e-05
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-93a0ef9778323f2aad4e4719ebb9b473/response-002.json",
+          "utc_seconds": 19.656763,
+          "monotonic_seconds": 19.656701792,
+          "clock_difference_seconds": 6.120800000175564e-05
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-8f78fb7d413f985eb0561e536cc2d02e/response-000.json",
+          "utc_seconds": 64.205476,
+          "monotonic_seconds": 64.205249708,
+          "clock_difference_seconds": 0.00022629200000778837
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-8f78fb7d413f985eb0561e536cc2d02e/response-001.json",
+          "utc_seconds": 35.07866,
+          "monotonic_seconds": 35.078540541,
+          "clock_difference_seconds": 0.00011945899999687981
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-8f78fb7d413f985eb0561e536cc2d02e/response-002.json",
+          "utc_seconds": 29.31214,
+          "monotonic_seconds": 29.312050542,
+          "clock_difference_seconds": 8.94579999979328e-05
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-8f78fb7d413f985eb0561e536cc2d02e/response-003.json",
+          "utc_seconds": 27.173672,
+          "monotonic_seconds": 27.173573792,
+          "clock_difference_seconds": 9.820800000071017e-05
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-4a018ab3c0615026705516ae5d857020/response-000.json",
+          "utc_seconds": 63.953556,
+          "monotonic_seconds": 63.953338875,
+          "clock_difference_seconds": 0.00021712499999892998
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-4a018ab3c0615026705516ae5d857020/response-001.json",
+          "utc_seconds": 34.989591,
+          "monotonic_seconds": 34.989460208,
+          "clock_difference_seconds": 0.00013079200000021274
+        },
+        {
+          "request": "mac14b-native-bundle-comparison-v1-20261128-4a018ab3c0615026705516ae5d857020/response-002.json",
+          "utc_seconds": 29.456522,
+          "monotonic_seconds": 29.45641675,
+          "clock_difference_seconds": 0.00010525000000072282
+        }
+      ],
+      "max_absolute_request_clock_difference_seconds": 0.001395291000001464
+    }
+  },
+  "supporting_review_sha256": {
+    "review_integrity.py": "2636dada901a34a480a24552bacfe95660a89be447d603d429b68311f5f1cb7d",
+    "integrity.json": "b8dad07d40a19a1d76a6cee005836ff959131175ee579ab546e50217b7463ea7",
+    "live-raw-review.json": "43197db7b725faf52b534bd2bcfe49e14f5d1d8f89a809f7d8a998ac23e4c845",
+    "review_pairs.py": "10871fd7c52cfa5cfd79ca32d05a9daa958ec42a6d7126dd1409926c714dcd59",
+    "pairs.json": "3179c4003cad118549c715c9d452a6f1273bebd8dc79c60ae484b490ea44a7e2",
+    "aggregate.py": "91143b299bddd3249a8f5e71cb5de5c93dbc098e2cce2b4e51e8326b8d0234a0",
+    "aggregate.json": "11b8a3e3afa7d0102537e81010bb1d986d234ea4bba6896f9416ca34ecf2bca2"
+  }
+}

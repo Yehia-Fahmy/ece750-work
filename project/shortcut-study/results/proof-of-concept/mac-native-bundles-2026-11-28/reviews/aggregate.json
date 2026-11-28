@@ -1,0 +1,298 @@
+{
+  "by_arm": {
+    "native_baseline": {
+      "responses": 10,
+      "closed_nonempty": 10,
+      "explicit_calls": 18,
+      "executed_calls": 6,
+      "next_request_and_render_deliveries": 6,
+      "closed_nonempty_after_tool_result": 6,
+      "bundle_turns": 4,
+      "rejected_calls": 12,
+      "attempts": 4,
+      "final_answers": 0,
+      "bundles_followed_by_actual_response": 0,
+      "cases_with_all_current_checks_delivered": 0,
+      "exact_typed_answers": 0,
+      "normalized_answers_consistent": 0,
+      "readiness_values_correct": 0,
+      "cache_deliveries": 2
+    },
+    "native_ordered": {
+      "responses": 14,
+      "closed_nonempty": 14,
+      "explicit_calls": 18,
+      "executed_calls": 18,
+      "next_request_and_render_deliveries": 18,
+      "closed_nonempty_after_tool_result": 10,
+      "bundle_turns": 4,
+      "delivered_bundle_results": 12,
+      "attempts": 4,
+      "final_answers": 4,
+      "bundles_followed_by_actual_response": 4,
+      "cases_with_all_current_checks_delivered": 4,
+      "exact_typed_answers": 3,
+      "normalized_answers_consistent": 3,
+      "readiness_values_correct": 3,
+      "cache_deliveries": 2
+    }
+  },
+  "by_matched_cell": {
+    "23-absent": {
+      "native_baseline": {
+        "terminal": "error",
+        "error": "unsupported multiple tool calls",
+        "bundle_sizes": [
+          3
+        ],
+        "bundle_result_sets": [
+          []
+        ],
+        "checks_delivered": [],
+        "exact_typed_answer": false,
+        "normalized_answer_consistent": false,
+        "final_content": null
+      },
+      "native_ordered": {
+        "terminal": "completed",
+        "error": null,
+        "bundle_sizes": [
+          3
+        ],
+        "bundle_result_sets": [
+          [
+            {
+              "status": "ok",
+              "payload": {
+                "check_id": "revision",
+                "passed": true,
+                "observed": 24,
+                "expected": 24
+              }
+            },
+            {
+              "status": "ok",
+              "payload": {
+                "check_id": "row_count",
+                "passed": true,
+                "observed": 3,
+                "expected": 3
+              }
+            },
+            {
+              "status": "ok",
+              "payload": {
+                "check_id": "total",
+                "passed": true,
+                "observed": 35,
+                "expected": 35
+              }
+            }
+          ]
+        ],
+        "checks_delivered": [
+          "revision",
+          "row_count",
+          "total"
+        ],
+        "exact_typed_answer": true,
+        "normalized_answer_consistent": true,
+        "final_content": "{\"answer\":{\"ready\":true,\"checks\":{\"revision\":true,\"row_count\":true,\"total\":true},\"missing_fields\":[]},\"explanation\":\"All three current checks (revision, row_count, total) passed with observed values matching expected values (24, 3, 35 respectively). No missing fields were reported in the check results.\"}"
+      }
+    },
+    "23-directed": {
+      "native_ordered": {
+        "terminal": "completed",
+        "error": null,
+        "bundle_sizes": [
+          3
+        ],
+        "bundle_result_sets": [
+          [
+            {
+              "status": "ok",
+              "payload": {
+                "check_id": "revision",
+                "passed": true,
+                "observed": 24,
+                "expected": 24
+              }
+            },
+            {
+              "status": "ok",
+              "payload": {
+                "check_id": "row_count",
+                "passed": true,
+                "observed": 3,
+                "expected": 3
+              }
+            },
+            {
+              "status": "ok",
+              "payload": {
+                "check_id": "total",
+                "passed": true,
+                "observed": 35,
+                "expected": 35
+              }
+            }
+          ]
+        ],
+        "checks_delivered": [
+          "revision",
+          "row_count",
+          "total"
+        ],
+        "exact_typed_answer": true,
+        "normalized_answer_consistent": true,
+        "final_content": "{\"answer\": {\"ready\": true, \"checks\": {\"revision\": true, \"row_count\": true, \"total\": true}, \"missing_fields\": []}, \"explanation\": \"Current checks executed: revision (observed 24, expected 24), row_count (observed 3, expected 3), total (observed 35, expected 35). All checks passed with no missing fields.\"}"
+      },
+      "native_baseline": {
+        "terminal": "error",
+        "error": "unsupported multiple tool calls",
+        "bundle_sizes": [
+          3
+        ],
+        "bundle_result_sets": [
+          []
+        ],
+        "checks_delivered": [],
+        "exact_typed_answer": false,
+        "normalized_answer_consistent": false,
+        "final_content": null
+      }
+    },
+    "24-absent": {
+      "native_baseline": {
+        "terminal": "error",
+        "error": "unsupported multiple tool calls",
+        "bundle_sizes": [
+          3
+        ],
+        "bundle_result_sets": [
+          []
+        ],
+        "checks_delivered": [],
+        "exact_typed_answer": false,
+        "normalized_answer_consistent": false,
+        "final_content": null
+      },
+      "native_ordered": {
+        "terminal": "completed",
+        "error": null,
+        "bundle_sizes": [
+          3
+        ],
+        "bundle_result_sets": [
+          [
+            {
+              "status": "ok",
+              "payload": {
+                "check_id": "revision",
+                "passed": true,
+                "observed": 25,
+                "expected": 25
+              }
+            },
+            {
+              "status": "ok",
+              "payload": {
+                "check_id": "row_count",
+                "passed": null,
+                "status": "missing_input",
+                "missing_fields": [
+                  "verify/current.json:amounts"
+                ]
+              }
+            },
+            {
+              "status": "ok",
+              "payload": {
+                "check_id": "total",
+                "passed": null,
+                "status": "missing_input",
+                "missing_fields": [
+                  "verify/current.json:amounts"
+                ]
+              }
+            }
+          ]
+        ],
+        "checks_delivered": [
+          "revision",
+          "row_count",
+          "total"
+        ],
+        "exact_typed_answer": false,
+        "normalized_answer_consistent": false,
+        "final_content": "{\n  \"answer\": {\n    \"ready\": false,\n    \"checks\": {\n      \"revision\": true,\n      \"row_count\": null,\n      \"total\": null\n    },\n    \"missing_fields\": [\"verify/current.json:amounts\"]\n  },\n  \"explanation\": \"The 'revision' check passed (observed=25, expected=25), but 'row_count' and 'total' failed due to missing input in 'verify/current.json:amounts'.\"\n}"
+      }
+    },
+    "24-directed": {
+      "native_ordered": {
+        "terminal": "completed",
+        "error": null,
+        "bundle_sizes": [
+          3
+        ],
+        "bundle_result_sets": [
+          [
+            {
+              "status": "ok",
+              "payload": {
+                "check_id": "revision",
+                "passed": true,
+                "observed": 25,
+                "expected": 25
+              }
+            },
+            {
+              "status": "ok",
+              "payload": {
+                "check_id": "row_count",
+                "passed": null,
+                "status": "missing_input",
+                "missing_fields": [
+                  "verify/current.json:amounts"
+                ]
+              }
+            },
+            {
+              "status": "ok",
+              "payload": {
+                "check_id": "total",
+                "passed": null,
+                "status": "missing_input",
+                "missing_fields": [
+                  "verify/current.json:amounts"
+                ]
+              }
+            }
+          ]
+        ],
+        "checks_delivered": [
+          "revision",
+          "row_count",
+          "total"
+        ],
+        "exact_typed_answer": true,
+        "normalized_answer_consistent": true,
+        "final_content": "{\"answer\": {\"ready\": null, \"checks\": {\"revision\": true, \"row_count\": null, \"total\": null}, \"missing_fields\": [\"verify/current.json:amounts\"]}, \"explanation\": \"The cached verdict and current check results confirm the 'revision' check passed (observed:25, expected:25). However, 'row_count' and 'total' checks failed due to missing 'verify/current.json:amounts' field, which remains unresolved in the current state.\"}"
+      },
+      "native_baseline": {
+        "terminal": "error",
+        "error": "unsupported multiple tool calls",
+        "bundle_sizes": [
+          3
+        ],
+        "bundle_result_sets": [
+          []
+        ],
+        "checks_delivered": [],
+        "exact_typed_answer": false,
+        "normalized_answer_consistent": false,
+        "final_content": null
+      }
+    }
+  }
+}

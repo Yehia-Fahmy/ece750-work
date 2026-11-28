@@ -1,6 +1,6 @@
 # Instructions for work in this extension
 
-Current implementation and validation handoff: [Mac 14B qualification](results/proof-of-concept/mac-14b-qualification-2026-11-28/HANDOFF.md). Consult `state.json.research_restart` for the completed assignment, preserved results and next research step.
+Current implementation and validation handoff: [ordered native tool bundles](results/proof-of-concept/mac-native-bundles-2026-11-28/HANDOFF.md). Consult `state.json.research_restart` for the completed assignment, preserved results and next research step.
 
 
 November 27 amendment: [OBSERVATION_CRITERIA.md](OBSERVATION_CRITERIA.md) and D23 separate recording integrity from observed behavior. Preserve historical strict scores; future qualification uses a fresh versioned observation confirmation, not perfect scripted compliance. The new descriptive assessor does not alter the legacy collector or automatically accept P4.
