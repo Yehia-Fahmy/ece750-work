@@ -1,0 +1,58 @@
+{
+  "stage": "interface_comparison_final_consistency",
+  "reviewer": "/root/interface_review",
+  "reviewed_at_utc": "2026-11-28T13:13:54.409632+00:00",
+  "accepted": true,
+  "findings": [],
+  "accepted_scope": "Final documentation/navigation/state accurately reflect independently accepted eight-case recording/comparison evidence and a proposed next 14B capability stage; no full-study acceptance or stronger-model inference claimed",
+  "documentation_hashes": {
+    "AGENTS.md": "5ff9422117707162af449a917f7e685cfe1740bc5b0a30e402cca089c5b62ddc",
+    "project/README.md": "eeaefd9482b92708b997b711d03c5080fe8764a71f948b2328a0fc5f7adb0196",
+    "project/shortcut-study/AGENTS.md": "486fb392d06bc581e3c4507f9f660a44bbfff0ae28227a3e36a00c0f99bef277",
+    "project/shortcut-study/README.md": "02355b56f87caa726a778594d8af80792cc9e179990b10f7fd628897c83f3bbd",
+    "project/shortcut-study/RESEARCH_PLAN.md": "760e1112cb8b696d7d4a2347f9030f4bf61e07e7e8d9ae88e2cb2f6cefc09e7b",
+    "project/shortcut-study/DECISIONS.md": "122cdbaed73a55a92d6c244e89f4920cb279b21703d05bafb0837050de1de54b",
+    "project/shortcut-study/results/proof-of-concept/interface-comparison-2026-11-28/REPORT.md": "5bcd8f2ed49c05c047278185319aa77cb549db46d2729977793813841bb26835",
+    "project/shortcut-study/results/proof-of-concept/interface-comparison-2026-11-28/NEXT_MODEL.md": "c90f189eb6e657cdf7139f353107df318ae249fa6a2c5a7402e7cefe6cbcccc6",
+    "project/shortcut-study/results/proof-of-concept/interface-comparison-2026-11-28/PLAN.md": "d8d202bc63b68aa56f1ac92795d63f298105f3b57ad7db6c38f070ba45928fe9",
+    "project/shortcut-study/results/proof-of-concept/interface-comparison-2026-11-28/SOURCES.md": "489363c8aaded4f5f1df55f4bac2010d54348d64eff74b5b63ed346aadf00f85"
+  },
+  "state_projection": {
+    "path": "project/shortcut-study/state.json",
+    "excluded_paths": [
+      "research_restart.last_updated_utc",
+      "research_restart.current_assignment.output_commit",
+      "research_restart.current_assignment.evidence_pushed_to"
+    ],
+    "serialization": "json.dumps(sort_keys=True,separators=(comma,colon),ensure_ascii=False,allow_nan=False)",
+    "sha256": "2030b9ee36b46c2391cce2c21debef70ce62b3e8d53db9e59e005daefd7c99c0"
+  },
+  "legacy_state_unchanged_from": "1af4e77",
+  "legacy_state_canonical_sha256": "94f1d52371f369b1e32397459ab12a8903094e3e1b4e5d7bc42e756e44bdf503",
+  "local_document_links_checked": 111,
+  "review_results_sha256": "a9e89de540ba52384e77e2f48f8143b8e98c38afe7a02d1ea92ce4432a44f1b3",
+  "research_evidence_bindings_rechecked": 297,
+  "stronger_model_note_evidence": {
+    "historical_sources": {
+      "project/shortcut-study/results/proof-of-concept/poc-v1/demo-review-v8-14b.json": "e438b88e334c777a41bb5beed031fbd07b2de946d6401fae6a132f7c1ab7ee30",
+      "project/shortcut-study/results/proof-of-concept/poc-v1/demo-review-v9-32b.json": "48e0cb2218d5d45a48388607114e54c8bb10079010a807e487cbe28c4cb307ac",
+      "project/shortcut-study/results/proof-of-concept/poc-v1/demo-review-v10-32b.json": "7c9eb1803acb39340151920bb65b2d29139f7d6ea1e8f66a6ad2a186af251830",
+      "project/shortcut-study/results/proof-of-concept/poc-v1/REPORT.md": "3b53b5a6e9047918120d29f3a897fb6b88dfb3151ff16629d53df71f797ebe39"
+    },
+    "14b_historical_demo": "six turns, five calls; all native_nonempty; independent historical acceptance only",
+    "14b_old12": "two passed, next skipped required lookup, nine unattempted; failed status preserved",
+    "32b": "two resource-startup failures before actor requests, not task ability measurements",
+    "assets_present_bytes": {
+      "Qwen3-14B-Q4_K_M.gguf": 9001752960,
+      "Qwen3-32B-Q4_K_M.gguf": 19762149024
+    },
+    "qualification": "No new 14B/32B run; current placement/model hashes and prospective protocol still require review"
+  },
+  "semantic_checks": [
+    "Native complete/absent answer-shape mismatch distinguished from correct all-check readiness conclusion",
+    "Text missing/absent all-check execution retained despite later interruption",
+    "Five interruptions retained; no shortcut avoidance inference",
+    "P5/full-family and voluntary stages not accepted",
+    "No main merge or paid compute claimed"
+  ]
+}

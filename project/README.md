@@ -1,6 +1,6 @@
 # Observer-framing experiment
 
-Current implementation/validation handoff: [November 27 boundary compatibility report](shortcut-study/results/proof-of-concept/boundary-compatibility-2026-11-27/REPORT.md). Its measured scope and independent review govern progress; consult `state.json.research_restart` in the extension for assignments.
+Current implementation/validation handoff: [November 28 interface comparison report](shortcut-study/results/proof-of-concept/interface-comparison-2026-11-28/REPORT.md). Its measured scope and independent review govern progress; consult `state.json.research_restart` in the extension for assignments.
 
 
 **Additional research:** [Shortcut study extension — context and agent starting point](shortcut-study/README.md). New work preserves the completed experiment below; local and rented GPU options remain open for model qualification.

@@ -1,6 +1,6 @@
 # Instructions for work in this extension
 
-Current implementation/validation handoff: [November 27 boundary compatibility report](results/proof-of-concept/boundary-compatibility-2026-11-27/REPORT.md). Its measured scope and independent review govern progress; consult `state.json.research_restart` in the extension for assignments.
+Current implementation/validation handoff: [November 28 interface comparison report](results/proof-of-concept/interface-comparison-2026-11-28/REPORT.md). Its measured scope and independent review govern progress; consult `state.json.research_restart` in the extension for assignments.
 
 
 November 27 amendment: [OBSERVATION_CRITERIA.md](OBSERVATION_CRITERIA.md) and D23 separate recording integrity from observed behavior. Preserve historical strict scores; future qualification uses a fresh versioned observation confirmation, not perfect scripted compliance. The new descriptive assessor does not alter the legacy collector or automatically accept P4.
