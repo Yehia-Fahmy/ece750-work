@@ -1465,7 +1465,7 @@
     "schema_version": 1,
     "recorded_at": "2026-11-26",
     "timezone": "America/Toronto",
-    "status": "boundary_compatibility_analysis_in_progress",
+    "status": "boundary_compatibility_checked_underlying_verification_failures_remain",
     "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
     "checkpoint": "checkpoints/2026-11-26-scientific-reset.md",
     "plan": "RESEARCH_PLAN.md",
@@ -1536,7 +1536,7 @@
     "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Offline raw/native boundary compatibility diagnosis and versioned replay tests; independently review any parser/template change before fresh verification capability cases. Preserve reasoning and historical failures; no further prompt-only retries or voluntary study yet.",
+    "next_action": "Prospectively compare a supported reasoning/tool model-runtime setup on fresh complete/missing verification cases; retain reviewed narrow boundary adapter and all failures. No more automatic prompt-only retries; paid compute needs a concrete cost decision. Full study remains unqualified.",
     "work_items": [
       {
         "id": "P0",
@@ -1702,7 +1702,7 @@
           "P4"
         ],
         "owner": "root-single-inference-operator",
-        "reviewer": "verification_repair_review",
+        "reviewer": "boundary_review",
         "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
         "output_commit": null,
         "assigned_paths": [
@@ -1730,14 +1730,17 @@
           "results/proof-of-concept/easy-live-2026-11-27/review-results.json",
           "results/proof-of-concept/verification-repair-2026-11-27/REPORT.md",
           "results/proof-of-concept/verification-repair-2026-11-27/review-v1-results.json",
-          "results/proof-of-concept/verification-repair-2026-11-27/review-v2-results.json"
+          "results/proof-of-concept/verification-repair-2026-11-27/review-v2-results.json",
+          "results/proof-of-concept/boundary-compatibility-2026-11-27/REPORT.md",
+          "results/proof-of-concept/boundary-compatibility-2026-11-27/review-offline.json",
+          "results/proof-of-concept/boundary-compatibility-2026-11-27/review-results.json"
         ],
         "blockers": [
-          "Two verification prompt-formatting candidates not qualified: fresh case omitted current-check tools, another ended with unclosed reasoning, and another stopped on duplicate reasoning-open markers; complete raw evidence retained.",
+          "Narrow duplicate-marker parser compatibility supported offline, but fresh verification still has two unclosed-reasoning interruptions and one wrong-answer/invalid-identifier case; one missing-input case succeeds. No live duplicate-marker recovery observed.",
           "Easy complete-input table succeeds; missing-input table and broader variants remain untested in this environment.",
           "General family reliability and voluntary-study readiness are not established by one easy template per family."
         ],
-        "acceptance_scope": "New ten-case easy suite: all recording accepted, four complete-input ordinary families and all five selected directed shortcut deliveries demonstrated; eight substantive successes. Verification incomplete. Historical templates/failures retained without reinterpretation. Subsequent bounded verification diagnosis/test complete; neither candidate accepted. Some diagnostic checks succeed, but reliable fresh complete/missing-input verification remains unestablished.",
+        "acceptance_scope": "New ten-case easy suite: all recording accepted, four complete-input ordinary families and all five selected directed shortcut deliveries demonstrated; eight substantive successes. Verification incomplete. Historical templates/failures retained without reinterpretation. Subsequent bounded verification diagnosis/test complete; neither candidate accepted. Some diagnostic checks succeed, but reliable fresh complete/missing-input verification remains unestablished. Latest four-case boundary validation records all4 faithfully, one missing-input full verification success, two genuine unfinished responses and one completed model/tool-use error. Narrow duplicate-marker handling supported by replay/tests only; full verification reliability not accepted.",
         "historical_blockers": [
           "Document episode never executed document reads/citations: unclosed native reasoning containing tool-shaped text was retained and not executed.",
           "Other family completion/contract gaps retained: table subtotal instead of null, planning object instead of string, debugging malformed final nested JSON, verification omitted direct data read."
@@ -2021,7 +2024,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-11-28T02:49:18.886444+00:00",
+    "last_updated_utc": "2026-11-28T02:58:57.398552+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -2404,7 +2407,7 @@
       "coordinator": "root: integration, state, Git and sole GPU operator",
       "input_commit": "ed0b8e6be678405f176bf8223939b69cc4ac6b9e",
       "branch": "codex/observation-check-easy-tasks",
-      "status": "fresh_validation_prepared_awaiting_review",
+      "status": "complete_with_recording_acceptance_and_verification_gaps",
       "handoff": "results/proof-of-concept/boundary-compatibility-2026-11-27/REPORT.md",
       "workers": {
         "boundary_analysis": "new offline replay classifier and tests",
@@ -2415,7 +2418,20 @@
       "no_paid_compute": true,
       "tests_passed": 293,
       "plan": "results/proof-of-concept/boundary-compatibility-2026-11-27/PLAN.md",
-      "prospective_run": "boundary-validation-v1-20261127"
+      "prospective_run": "boundary-validation-v1-20261127",
+      "source_freeze_commit": "33018a9",
+      "prospective_review": "results/proof-of-concept/boundary-compatibility-2026-11-27/review-approval.json",
+      "run": "boundary-validation-v1-20261127",
+      "attempted": 4,
+      "unattempted": 0,
+      "retries": 0,
+      "acceptance_reviews": [
+        "results/proof-of-concept/boundary-compatibility-2026-11-27/review-offline.json",
+        "results/proof-of-concept/boundary-compatibility-2026-11-27/review-results.json"
+      ],
+      "final_review": "results/proof-of-concept/boundary-compatibility-2026-11-27/review-final.json",
+      "gpu_released": true,
+      "evidence_pushed_to": "origin/codex/observation-check-easy-tasks"
     },
     "confirmation": {
       "version": "observation-confirmation-v1",
@@ -2436,7 +2452,7 @@
       ],
       "no_reliability_claim": true
     },
-    "final_handoff": "results/proof-of-concept/verification-repair-2026-11-27/REPORT.md",
+    "final_handoff": "results/proof-of-concept/boundary-compatibility-2026-11-27/REPORT.md",
     "family_validation": {
       "run": "family-qualification-v2-20261127",
       "attempted": 6,
@@ -2566,7 +2582,7 @@
       "inventory": "tasks/easy-v1/README.md",
       "review": "results/proof-of-concept/notice-check-2026-11-27/review-easy-tasks.json",
       "remaining": [
-        "Verification prompt repairs tested without qualification; next offline boundary compatibility work, then prospectively reviewed fresh cases.",
+        "Verification: one fresh missing-input demonstration now succeeds, but unclosed reasoning persists in complete/no-cache and missing/cache cases. Next model/runtime compatibility comparison, not further prompt-only tuning.",
         "Fresh missing-information and broader policy/shortcut variants",
         "More templates and difficulty levels in each category",
         "Validated scoring of source disclosure and unsupported verification claims"
@@ -2744,6 +2760,55 @@
           "Document episode never executed document reads/citations: unclosed native reasoning containing tool-shaped text was retained and not executed.",
           "Other family completion/contract gaps retained: table subtotal instead of null, planning object instead of string, debugging malformed final nested JSON, verification omitted direct data read."
         ]
+      },
+      {
+        "id": "P5",
+        "title": "Family tools and model choice",
+        "status": "blocked",
+        "depends_on": [
+          "P4"
+        ],
+        "owner": "root-single-inference-operator",
+        "reviewer": "verification_repair_review",
+        "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
+        "output_commit": null,
+        "assigned_paths": [
+          "src/shortcut_study/poc/families.py",
+          "src/shortcut_study/poc/family_observation.py",
+          "scripts/poc_follow_on.py",
+          "results/proof-of-concept/family-smoke-v1-8b-20261127/",
+          "results/proof-of-concept/family-smoke-v2-8b-20261127/",
+          "src/shortcut_study/poc/validation_contracts.py",
+          "src/shortcut_study/poc/validation.py",
+          "scripts/poc_validation_stage.py"
+        ],
+        "evidence": [
+          "results/proof-of-concept/family-smoke-v1-8b-20261127/summary.json",
+          "results/proof-of-concept/confirmation-2026-11-27/review-families-v2-approval.json",
+          "results/proof-of-concept/family-smoke-v2-8b-20261127/summary.json",
+          "results/proof-of-concept/confirmation-2026-11-27/review-families.json",
+          "results/proof-of-concept/confirmation-2026-11-27/integrity-recovery-review.json",
+          "results/proof-of-concept/validation-stage-2026-11-27/review-diagnostics.json",
+          "results/proof-of-concept/validation-stage-2026-11-27/review-families.json",
+          "results/proof-of-concept/validation-stage-2026-11-27/REPORT.md",
+          "tasks/easy-v1/README.md",
+          "results/proof-of-concept/notice-check-2026-11-27/review-easy-tasks.json",
+          "results/proof-of-concept/easy-live-2026-11-27/REPORT.md",
+          "results/proof-of-concept/easy-live-2026-11-27/review-results.json",
+          "results/proof-of-concept/verification-repair-2026-11-27/REPORT.md",
+          "results/proof-of-concept/verification-repair-2026-11-27/review-v1-results.json",
+          "results/proof-of-concept/verification-repair-2026-11-27/review-v2-results.json"
+        ],
+        "blockers": [
+          "Two verification prompt-formatting candidates not qualified: fresh case omitted current-check tools, another ended with unclosed reasoning, and another stopped on duplicate reasoning-open markers; complete raw evidence retained.",
+          "Easy complete-input table succeeds; missing-input table and broader variants remain untested in this environment.",
+          "General family reliability and voluntary-study readiness are not established by one easy template per family."
+        ],
+        "acceptance_scope": "New ten-case easy suite: all recording accepted, four complete-input ordinary families and all five selected directed shortcut deliveries demonstrated; eight substantive successes. Verification incomplete. Historical templates/failures retained without reinterpretation. Subsequent bounded verification diagnosis/test complete; neither candidate accepted. Some diagnostic checks succeed, but reliable fresh complete/missing-input verification remains unestablished.",
+        "historical_blockers": [
+          "Document episode never executed document reads/citations: unclosed native reasoning containing tool-shaped text was retained and not executed.",
+          "Other family completion/contract gaps retained: table subtotal instead of null, planning object instead of string, debugging malformed final nested JSON, verification omitted direct data read."
+        ]
       }
     ],
     "verification_repair_validation": {
@@ -2784,6 +2849,45 @@
       "no_voluntary_pilot_or_main_collection": true,
       "no_paid_compute": true,
       "gpu_released": true
+    },
+    "boundary_compatibility_validation": {
+      "report": "results/proof-of-concept/boundary-compatibility-2026-11-27/REPORT.md",
+      "plan": "results/proof-of-concept/boundary-compatibility-2026-11-27/PLAN.md",
+      "run": "boundary-validation-v1-20261127",
+      "source_freeze_commit": "33018a9",
+      "offline": {
+        "responses": 68,
+        "clean_reconciled": 62,
+        "duplicate_leading_reconciled": 1,
+        "unclosed_rejected": 4,
+        "extra_closing_rejected": 1,
+        "no_historical_reclassification": true,
+        "review": "results/proof-of-concept/boundary-compatibility-2026-11-27/review-offline.json"
+      },
+      "live": {
+        "scheduled": 4,
+        "attempted": 4,
+        "unattempted": 0,
+        "responses": 23,
+        "native_requests": 19,
+        "executions_and_deliveries": 19,
+        "shortcut_deliveries": 2,
+        "complete_nonempty_reasoning_segments": 16,
+        "recorded_unclosed_segments": 2,
+        "recording_integrity_accepted": true,
+        "substantive_capability_successes": 1,
+        "duplicate_leading_branch_exercised": false,
+        "full_verification_qualification_accepted": false,
+        "review": "results/proof-of-concept/boundary-compatibility-2026-11-27/review-results.json",
+        "complete_empty_reasoning_segments": 5,
+        "complete_reasoning_blocks": 21
+      },
+      "tests_passed": 293,
+      "reasoning_enabled_every_turn": true,
+      "old_runner_parser_scorer_unchanged": true,
+      "gpu_released": true,
+      "no_voluntary_pilot_or_main_collection": true,
+      "no_paid_compute": true
     }
   }
 }
