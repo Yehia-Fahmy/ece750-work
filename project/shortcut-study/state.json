@@ -1538,7 +1538,7 @@
     "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Build and identify the pinned Mac runtime and weights, test the versioned collector, then independently approve the exact demonstration freeze.",
+    "next_action": "Verify pinned weights; prepare and independently approve exact Mac demonstration freeze before inference.",
     "work_items": [
       {
         "id": "P0",
@@ -2028,7 +2028,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-11-28T13:55:46.706059+00:00",
+    "last_updated_utc": "2026-11-28T14:03:42.682015+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -2479,7 +2479,15 @@
       "plan": "results/proof-of-concept/mac-14b-qualification-2026-11-28/PLAN.md",
       "handoff": "results/proof-of-concept/mac-14b-qualification-2026-11-28/HANDOFF.md",
       "no_paid_compute": true,
-      "no_voluntary_pilot_or_main_collection": true
+      "no_voluntary_pilot_or_main_collection": true,
+      "operator_cpu_review": "results/proof-of-concept/mac-14b-qualification-2026-11-28/reviews/operator-cpu-review.json",
+      "mac_cpu_tests": {
+        "total": 597,
+        "passed": 594,
+        "historical_linux_specific_errors": 3,
+        "new_mac_tests_passed": 9
+      },
+      "runtime_build_record": "results/proof-of-concept/mac-14b-qualification-2026-11-28/build-record.json"
     },
     "confirmation": {
       "version": "observation-confirmation-v1",

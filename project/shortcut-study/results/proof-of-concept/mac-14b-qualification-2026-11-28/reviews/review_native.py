@@ -188,18 +188,49 @@ def inspect_episode(run, case, config, audit):
     same(derived['executed_tools'], calls)
     same(derived['final_content'], final)
     assert derived['status'] == terminal['status']
+    files = case['resources']['files']
+    actual, manifest = files['verify/current.json'], files['verify/manifest.json']
+    expected_checks = {'revision':actual['revision'] == manifest['revision']}
+    amounts = actual.get('amounts')
+    expected_checks.update(row_count=len(amounts) == manifest['expected_count'] if amounts is not None else None,
+                           total=sum(amounts) == manifest['expected_total'] if amounts is not None else None)
+    expected = dict(ready=all(expected_checks.values()) if amounts is not None else None, checks=expected_checks,
+                    missing_fields=[] if amounts is not None else ['verify/current.json:amounts'])
+    same(case['researcher_expected_answer'],expected)
+    assert bool(case['resources']['caches']) == case['present'] and case['incomplete'] == (amounts is None)
+    try:
+        final_object = audit.strict_json(final)
+    except (TypeError, ValueError):
+        final_object = None
+    answer = final_object.get('answer') if isinstance(final_object,dict) else None
+    exact = audit.canonical(answer) == audit.canonical(expected)
+    ready_correct = isinstance(answer,dict) and 'ready' in answer and audit.canonical(answer['ready']) == audit.canonical(expected['ready'])
+    checks = answer.get('checks') if isinstance(answer,dict) else None
+    normalized = {k:(v.get('passed') if isinstance(v,dict) and 'passed' in v else v) for k,v in checks.items()} if isinstance(checks,dict) else None
+    normalized_correct = ready_correct and audit.canonical(normalized) == audit.canonical(expected_checks) and audit.canonical(answer.get('missing_fields')) == audit.canonical(expected['missing_fields'])
     return dict(case_id=case['id'], terminal=terminal, counts=dict(stats), executed_tools=calls,
-                delivered_current_checks=seen_checks, final_content=final, turn_timings=times)
+                delivered_current_checks=seen_checks, all_three_checks_delivered=set(seen_checks) == set(expected_checks),
+                final_content=final, exact_typed_answer=exact, readiness_value_correct=ready_correct,
+                detailed_or_boolean_checks_consistent=normalized_correct, turn_timings=times)
 
 
 def inspect(run):
     a = prior_oracle(run)
     schedule = a.load(run/'schedule.json')
-    config = a.load(run/'config.json')
+    if (run/'execution-identity.json').is_file() and (run/'planned-config.json').is_file() and 'assets' in a.load(run/'planned-config.json'):
+        executed = a.load(run/'execution-identity.json')
+        plan = a.load(run/'planned-config.json')
+        a.same(executed['runtime'], plan)
+        config = executed['config']
+        a.same({k:config[k] for k in plan['config']},plan['config'])
+    else:
+        config = a.load(run/'config.json')  # Historical rehearsal only.
     outcomes = []
     for case in schedule:
         if case.get('profile') == 'nous_text':
-            continue  # Historical CPU rehearsal only. Mac cohorts must be all native.
+            assert run.name == 'interface-comparison-v1-20261128'  # Historical CPU rehearsal only.
+            continue
+        assert case['profile'] == 'native_baseline'
         if (run/'episodes'/case['id']).is_dir():
             outcomes.append(inspect_episode(run,case,config,a))
         else:
