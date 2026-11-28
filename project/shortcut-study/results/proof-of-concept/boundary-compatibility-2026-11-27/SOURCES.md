@@ -1,0 +1,10 @@
+# Source and interpretation notes — November 27, 2026
+
+Primary documentation checked during this stage:
+
+- [Qwen3 function-calling guidance](https://github.com/QwenLM/Qwen3/blob/main/docs/source/framework/function_call.md): thinking-mode examples separate generated thought from subsequent tool calls and preserve the tool-loop messages. This is background protocol guidance, not proof of this quantized model's reliability.
+- [Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B): describes thinking output followed by the response, and recommends agent tooling. Its general guidance about omitting historical thinking should be read alongside the actual template; it does not by itself justify deleting within-task reasoning from this experiment.
+- [Qwen3-8B tokenizer/template configuration](https://huggingface.co/Qwen/Qwen3-8B/raw/main/tokenizer_config.json): current official template preserves reasoning after the last user query during a tool loop, and appends only the assistant header when thinking is enabled. Its marker token IDs agree with the stored token evidence (opening151667, closing151668). These markers are added tokens with `special:false`. The current template has small robustness differences from the pinned local version; it is not substituted for the recorded template.
+- [Prior pinned-runtime diagnosis](../verification-repair-2026-11-27/DIAGNOSIS-runtime.md): source/log evidence rules out a grammar trap and output-budget exhaustion for the original two early stops. The conclusion remains bounded to those recorded responses and exact runtime.
+
+Interpretation: the repeated opening in the retained missing-input response is model-generated, not an extra prefill inserted by the selected template. Full raw/native agreement can support a narrow observation rule for this duplicate-opening shape. It cannot reveal the model's intended interpretation of the marker, reconstruct a missing closing marker, establish future continuation, or explain the underlying frequency of malformed generation. No template, history or model change is justified solely by these documentation excerpts.

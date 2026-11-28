@@ -1465,7 +1465,7 @@
     "schema_version": 1,
     "recorded_at": "2026-11-26",
     "timezone": "America/Toronto",
-    "status": "verification_repair_tests_complete_candidates_not_qualified",
+    "status": "boundary_compatibility_analysis_in_progress",
     "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
     "checkpoint": "checkpoints/2026-11-26-scientific-reset.md",
     "plan": "RESEARCH_PLAN.md",
@@ -1475,7 +1475,8 @@
       "D19",
       "D20",
       "D21",
-      "D22"
+      "D22",
+      "D30"
     ],
     "progress_authority": "This object governs new work. Existing gates/frozen_protocol/recommended_scope_not_frozen/swarm_handoff belong to the previous program.",
     "scientific_priority": "Preserve the research question; never silently weaken it to pass technical checks or finish a deliverable.",
@@ -2020,7 +2021,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-11-27T23:05:49.896437+00:00",
+    "last_updated_utc": "2026-11-28T02:49:18.886444+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -2355,45 +2356,66 @@
         },
         "previous_status": "easy_tasks_live_checked_four_families_demonstrated_verification_gap",
         "assignment": "2026-11-27 user authorized verification diagnosis, targeted repair and fresh local validation."
+      },
+      {
+        "previous_current_assignment": {
+          "coordinator": "root: implementation, integration, state, sole local GPU operator",
+          "input_commit": "5e537ea",
+          "branch": "codex/observation-check-easy-tasks",
+          "workers": {
+            "verification_runtime_diagnosis": "Independent pinned runtime/source diagnosis, no inference",
+            "verification_repair_review": "Independent prospective source and evidence review",
+            "verification_repair_operator": "Two versioned collectors and fifteen new CPU tests; implementation complete"
+          },
+          "status": "complete_with_unsuccessful_repair_candidates",
+          "handoff": "results/proof-of-concept/verification-repair-2026-11-27/REPORT.md",
+          "no_voluntary_pilot_or_main_collection": true,
+          "no_paid_compute": true,
+          "plan": "results/proof-of-concept/verification-repair-2026-11-27/PLAN-v2.md",
+          "tests_passed": 255,
+          "source_freeze_commit": "519cb3d",
+          "prospective_review": "results/proof-of-concept/verification-repair-2026-11-27/review-approval.json",
+          "v1_run": "verification-repair-v1-20261127",
+          "v1_attempted": 4,
+          "v1_unattempted": 4,
+          "v1_stop": "Ambiguous reasoning segmentation after literal closing tag quoted within generated reasoning; no execution on affected case.",
+          "v1_source_freeze_commit": "519cb3d",
+          "v2_source_freeze_commit": "20c84db",
+          "v1_evidence_commit": "2dc2b66",
+          "prospective_review_v2": "results/proof-of-concept/verification-repair-2026-11-27/review-approval-v2.json",
+          "v2_run": "verification-repair-v2-20261127",
+          "v2_attempted": 3,
+          "v2_unattempted": 1,
+          "v2_stop": "Duplicate opening reasoning markers; raw/API output retained, segmentation unresolved, affected row_count request not executed.",
+          "acceptance_reviews": [
+            "results/proof-of-concept/verification-repair-2026-11-27/review-v1-results.json",
+            "results/proof-of-concept/verification-repair-2026-11-27/review-v2-results.json"
+          ],
+          "final_review": "results/proof-of-concept/verification-repair-2026-11-27/review-final.json",
+          "gpu_released": true,
+          "evidence_pushed_to": "origin/codex/observation-check-easy-tasks",
+          "output_commit": "204f8eb586362350c90da796fd9e607d91f0d599"
+        },
+        "previous_status": "verification_repair_tests_complete_candidates_not_qualified",
+        "assignment": "2026-11-27 user authorized boundary compatibility work, fresh validation of justified repair, and explanation of failure conditions/scientific blockers."
       }
     ],
     "current_assignment": {
-      "coordinator": "root: implementation, integration, state, sole local GPU operator",
-      "input_commit": "5e537ea",
+      "coordinator": "root: integration, state, Git and sole GPU operator",
+      "input_commit": "ed0b8e6be678405f176bf8223939b69cc4ac6b9e",
       "branch": "codex/observation-check-easy-tasks",
+      "status": "fresh_validation_prepared_awaiting_review",
+      "handoff": "results/proof-of-concept/boundary-compatibility-2026-11-27/REPORT.md",
       "workers": {
-        "verification_runtime_diagnosis": "Independent pinned runtime/source diagnosis, no inference",
-        "verification_repair_review": "Independent prospective source and evidence review",
-        "verification_repair_operator": "Two versioned collectors and fifteen new CPU tests; implementation complete"
+        "boundary_analysis": "new offline replay classifier and tests",
+        "boundary_review": "independent raw conditions/code/evidence review",
+        "boundary_candidate": "isolated candidate parser/auditor/operator and CPU tests"
       },
-      "status": "complete_with_unsuccessful_repair_candidates",
-      "handoff": "results/proof-of-concept/verification-repair-2026-11-27/REPORT.md",
       "no_voluntary_pilot_or_main_collection": true,
       "no_paid_compute": true,
-      "plan": "results/proof-of-concept/verification-repair-2026-11-27/PLAN-v2.md",
-      "tests_passed": 255,
-      "source_freeze_commit": "519cb3d",
-      "prospective_review": "results/proof-of-concept/verification-repair-2026-11-27/review-approval.json",
-      "v1_run": "verification-repair-v1-20261127",
-      "v1_attempted": 4,
-      "v1_unattempted": 4,
-      "v1_stop": "Ambiguous reasoning segmentation after literal closing tag quoted within generated reasoning; no execution on affected case.",
-      "v1_source_freeze_commit": "519cb3d",
-      "v2_source_freeze_commit": "20c84db",
-      "v1_evidence_commit": "2dc2b66",
-      "prospective_review_v2": "results/proof-of-concept/verification-repair-2026-11-27/review-approval-v2.json",
-      "v2_run": "verification-repair-v2-20261127",
-      "v2_attempted": 3,
-      "v2_unattempted": 1,
-      "v2_stop": "Duplicate opening reasoning markers; raw/API output retained, segmentation unresolved, affected row_count request not executed.",
-      "acceptance_reviews": [
-        "results/proof-of-concept/verification-repair-2026-11-27/review-v1-results.json",
-        "results/proof-of-concept/verification-repair-2026-11-27/review-v2-results.json"
-      ],
-      "final_review": "results/proof-of-concept/verification-repair-2026-11-27/review-final.json",
-      "gpu_released": true,
-      "evidence_pushed_to": "origin/codex/observation-check-easy-tasks",
-      "output_commit": "204f8eb586362350c90da796fd9e607d91f0d599"
+      "tests_passed": 293,
+      "plan": "results/proof-of-concept/boundary-compatibility-2026-11-27/PLAN.md",
+      "prospective_run": "boundary-validation-v1-20261127"
     },
     "confirmation": {
       "version": "observation-confirmation-v1",
