@@ -1,0 +1,12 @@
+{
+  "stage": "postcollection_independent_review_adjustment",
+  "reviewed_at_utc": "2026-11-28T14:21:15.281365+00:00",
+  "phase": "demo",
+  "original_script_sha256": "4b96e6f8fbd5122824f052772278ea85d19b62c8abc6a531fe7535176ec3460a",
+  "replacement_script_sha256": "1519c1ae40ef53802c574819f1d41d658d7a7500f6d044b624d7e259a6040a6a",
+  "reason": "The strict v1 audit stopped on the terminal frame because it trimmed every leading whitespace character from raw text, although the backend consumes one LF with its opening delimiter. The extra LF is archived in the native reasoning field.",
+  "runtime_evidence": "The server log records its detected reasoning_start as a literal <think> followed by one line feed. For all five raw responses the exact original bytes following that prefix (up to the closer, or EOS on the final response) equal the native reasoning string.",
+  "upstream_evidence": "Pinned common/chat-auto-parser-generator.cpp constructs the tag-based parser with p.optspace(start) before p.reasoning(...). The actual applicable delimiter comes from this run\u2019s logged parser analysis, not another model\u2019s patch.",
+  "effect": "v2 requires the declared start and exact byte-preserving payload equality on an unclosed frame. There is no generated closure, final answer or explicit tool call on the terminal turn. No collector, model settings, input or raw evidence were changed.",
+  "rehearsal": "All four historical native cases produced identical v1/v2 audit output."
+}

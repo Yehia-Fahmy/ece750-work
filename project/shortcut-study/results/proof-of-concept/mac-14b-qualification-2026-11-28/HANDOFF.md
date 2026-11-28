@@ -12,6 +12,8 @@ Full regression on this Mac: 597 tests ran, 594 passed and three historical Linu
 
 ## Collection status
 
-The pinned model matched 9,001,752,960 bytes and SHA-256 `500a8806e85ee9c83f3ae08420295592451379b4f8cf2d0f41c15dffeb6b81f0`. The initial demo schedule is one directed complete-input verification case (instance 20). No assignment has been attempted. [Exact schedule](../mac14b-demo-v1-20261128/schedule.json) · [Precollection manifest](../mac14b-demo-v1-20261128/precollection.json) · [Independent reviews](reviews)
+The demo passed the recording and cleanup gate under freeze `db6d31e`. One conversation ran. All four executed calls and their results reached subsequent requests. This included the cached verdict, resource discovery, revision and row-count checks. The model generated post-tool reasoning, then ended with unclosed reasoning before a final answer or a completed total check. The terminal generation was retained. The demo establishes capture at this scope; substantive task completion remains an observed gap.
 
-Run from repository root via the Mac CLI with the exact reviewed model/server paths in planned-config.json. The operator must bind a phase-specific approval to the manifest digest and verify the freeze on the remote branch before collecting. Inference and all progress records belong to the sole integrator. [Assignment state](../../../state.json)
+The M4 Pro loaded 41/41 layers onto Metal and a 1,360 MiB q8_0 KV cache. Readiness took 9.75 s. Across five responses it generated 2,612 tokens at 24.17 timed tokens/s; prompt processing was 224.96 tokens/s. The historical desktop's six responses yielded 5.46 timed generation tokens/s. Tasks, prompt lengths and placement differ. System swap and sampled process RSS are recorded separately. [Performance details](demo-performance.json) · [Independent acceptance](reviews/demo-acceptance.json) · [Raw demo](../mac14b-demo-v1-20261128) · [Commands](COMMANDS.md)
+
+Next prepare the exact four-case grid, independently approve its source and schedule, and push the freeze before local inference. Broader family coverage and the observation study remain pending.
