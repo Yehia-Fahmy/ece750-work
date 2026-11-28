@@ -4,7 +4,7 @@
 
 **Completion swarm:** use [SWARM_START](shortcut-study/SWARM_START.md) for the latest user-selected goal, deadlines, ownership, review gaps and launch instruction. The original completed experiment below remains protected.
 
-**Course deadlines:** Final project report due **December 4, 2026** (11:59pm ET under the general written-work policy). Project presentation date **TBD**. See the [course deadline table](../README.md#deliverables-and-due-dates) for the instructor’s clarification.
+**Course deadlines:** Final report PDF and recorded presentation (at most five minutes) are both due **December 8, 2026, 11:59pm ET**, with a **no-late-penalty extension through December 15, 2026, 11:59pm ET**. Submit both to **LEARN Dropbox only**. Use the supplied report template; main text is at most four pages, excluding references and appendices. See the [professor’s rubric, unchanged template files, and requirements summary](course-materials/final-project-2026-11-28/README.md). These new instructions supersede the older course deadlines in protected historical documents below; the existing completed report is not a compliance review against the new rubric.
 
 **Completed:** [final report (PDF)](report/final-report.pdf), [readable Markdown](report/final-report.md), and [reproduction instructions](report/README.md). The report has four main pages plus references. All 240 responses were audited, all 179 eligible automated judgments revalidated, both original analyses reproduced, and 58 tests passed. The [final evaluation](results/final-automated-evaluation.json) includes derived rows and automated grading robustness checks.
 

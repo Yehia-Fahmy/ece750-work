@@ -6,9 +6,9 @@ Course work for ECE 750T at the University of Waterloo, Fall 2026.
 
 Instructor: Prof. Elliot Creager. TAs: Chenghao Tan and Ambreesh Parthasarathy.
 
-Class meets Fridays, 1:00–3:50pm, in PSE 4053. Office hours are by appointment in EIT 3116. Announcements and files are on LEARN. Lectures are not recorded. Written work goes to both Crowdmark and LEARN Dropbox unless a handout says otherwise, and is due at 11:59pm ET on the stated date. The Week 1 slides say late submissions are not accepted except where an accommodation applies. The project proposal is the one published exception: it has a no-penalty window through October 12.
+Class meets Fridays, 1:00–3:50pm, in PSE 4053. Office hours are by appointment in EIT 3116. Announcements and files are on LEARN. Lectures are not recorded. Written work goes to both Crowdmark and LEARN Dropbox unless a handout says otherwise, and is due at 11:59pm ET on the stated date. The Week 1 slides say late submissions are not accepted except where an accommodation applies. Published no-penalty windows apply to the proposal through October 12 and to the final report and presentation through December 15. The final report and presentation go to LEARN Dropbox only.
 
-Dates and weights below come from the October 3 LEARN materials in this repo, updated with the instructor’s clarification in course discussion question #16 ("Clarification on Project Presentation and Report Deadlines"), supplied November 14, 2026. Where a calendar date is inferred from the week numbering, the UW Fall 2026 calendar, and the dates the handouts do print, it is marked as expected.
+Dates and weights below come from the October 3 LEARN materials in this repo, updated with the instructor’s clarification in course discussion question #16 ("Clarification on Project Presentation and Report Deadlines"), supplied November 14, 2026, and the [final-project rubric and template received November 28](project/course-materials/final-project-2026-11-28/README.md). The new final-project materials supersede the earlier report date and presentation arrangements. Where a calendar date is inferred from the week numbering, the UW Fall 2026 calendar, and the dates the handouts do print, it is marked as expected.
 
 ## Mark breakdown
 
@@ -29,8 +29,8 @@ The research project is split as follows:
 | Piece | Course weight | Handout marks |
 | --- | ---: | --- |
 | Proposal | 5% | 20 |
-| Final report | 35% | Instructions not in this export |
-| Presentation | 10% | Instructions not in this export |
+| Final report | 35% | 35 |
+| Presentation | 10% | 10 |
 
 Assignment handouts use their own point totals, then scale to the course weight: Assignment 1 is 40 points, Assignment 2 is 40 points, and the proposal is 20 points (19 across the eight questions, plus 1 for writing, citations, and format).
 
@@ -44,14 +44,14 @@ Assignment handouts use their own point totals, then scale to the course weight:
 | Midterm exam | 10% | Fri Oct 23, in class | Confirmed. Covers Weeks 1–5: conceptual questions and worked problems. The prof lecture is replaced by the exam. |
 | Group paper presentation | 15% | Your sign-up Friday | Sign-up sheet was still TBA in the Week 1 slides. Email slides as a PDF before class. Email Markdown discussion notes by the Monday after that class. 28–30 minutes, including discussion. |
 | Micro-survey | 5% | Fri Nov 27 | Confirmed due date. One submission per group. Compare your paper with two others from that week’s list, and include a contribution statement. |
-| Project presentation | 10% | TBD | Individual. Explain the research and findings. The instructor is still determining the presentation arrangements; the date will be announced. |
-| Project report | 35% | Fri Dec 4, 2026, 11:59pm ET | Individual. December 4 is confirmed by the instructor in course discussion question #16; the time follows the course’s general written-work deadline. Final-report instructions are not in this export. |
+| Project presentation | 10% | Tue Dec 8, 2026, 11:59pm ET | Individual recorded video, at most 5 minutes. LEARN Dropbox only. No-late-penalty extension through Tue Dec 15, 11:59pm ET. |
+| Project report | 35% | Tue Dec 8, 2026, 11:59pm ET | Individual PDF using the supplied template; main text at most 4 pages, excluding references/appendices. LEARN Dropbox only. No-late-penalty extension through Tue Dec 15, 11:59pm ET. |
 
 Assignment 2 points: context 8, critique 20, proposed changes 12.
 
 Proposal points: research question 3, prior work 3, novelty 3, impact 2, risks 2, resources 2, weekly plan 2, milestones 2, plus 1 for writing quality. The weekly plan should cover about eight weeks from the proposal to the final submission, including reading week.
 
-Two report-length statements are in the export. The Week 1 slide says the report is 6–8 pages, excluding references. The proposal handout (released September 25) says the final report will be 4 pages, excluding references and appendices. The proposal template says final-report instructions will be issued separately.
+The [final-project rubric](project/course-materials/final-project-2026-11-28/research-project-rubric.pdf) and [report template](project/course-materials/final-project-2026-11-28/final-report-template/README.md) now govern final submission: four pages of main text, excluding references and optional appendices, with the supplied font size, margins, and spacing. The report is graded on clarity (15 marks) and technical contribution (20); the recorded presentation is worth 10 marks. See the [requirements summary](project/course-materials/final-project-2026-11-28/README.md) for required sections, the grading breakdown, supporting materials, and AI-use disclosure.
 
 ## Required in-person days
 
@@ -63,7 +63,8 @@ These are the dates a graded component requires you to be there:
 | --- | --- |
 | Your presentation Friday | Group paper presentation. Show up on time, ready to present. The day comes from the sign-up sheet, which was not in this export. Student-led sessions run in Weeks 3–10, and each student presents once. |
 | Fri Oct 23 | Midterm exam, in class. |
-| TBD | Individual research-project presentations. Date and arrangements are still to be determined. |
+
+The individual research-project presentation is a recorded video submitted online; the new rubric does not require an in-person project presentation.
 
 Every other Friday in the table below is a regular class meeting. The materials do not describe a separate attendance grade for those days. Guest lectures were still listed as “Week ??”.
 
@@ -83,7 +84,7 @@ Week numbers below follow the slides: Week 5 is the October 9 proposal, and Week
 | 9 | Fri Nov 13 | Expected: prof lecture and student paper sessions |
 | 10 | Fri Nov 20 | Expected: last week of student paper sessions |
 | 11 | Fri Nov 27 | Expected class. Micro-survey is due this date. |
-| 12 | Fri Dec 4 | Project report due. Project presentation date remains TBD. |
+| 12 | Fri Dec 4 | Expected regular class. Final report and recorded presentation are due Tue Dec 8, with a no-penalty extension through Dec 15. |
 
 ## Repository
 
@@ -92,7 +93,7 @@ Week numbers below follow the slides: Week 5 is the October 9 proposal, and Week
 | [`assignments/`](assignments/) | Assignment handouts, starter zips, and write-ups (`a1/`, `a2/`) |
 | [`lectures/`](lectures/) | Slides L01–L05, annotated copies of L01–L04, and summary PDFs; [LaTeX sources and build script](lectures/summaries/) |
 | [`midterm/`](midterm/) | [Exam cover](midterm/midterm-cover.pdf), [reference sheet](midterm/reference-sheet.pdf), and [study guide](midterm/midterm-guide.pdf) |
-| [`project/`](project/README.md) | Experiment harness, proposal, feasibility analysis, and [research plan](project/research-plan.md) |
+| [`project/`](project/README.md) | Experiment harness, proposal, feasibility analysis, [research plan](project/research-plan.md), and [current final-project course materials](project/course-materials/final-project-2026-11-28/README.md) |
 
 Lecture topics: L01 AI risks and taxonomies, L02 algorithmic fairness, L03 evaluation and auditing, L04 measurement and data curation, L05 data memorization and private learning.
 
