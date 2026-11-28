@@ -1,0 +1,35 @@
+{
+  "stage": "offline_ordered_native_replay",
+  "independent_accepted": true,
+  "ordered_execution_and_delivery_accepted": true,
+  "reviewer": "/root/reviewer",
+  "reviewed_at_utc": "2026-11-28T15:18:30.238111+00:00",
+  "replay_manifest_sha256": "aac141f0a798a4f6051a342b914dbc09b568cfb70cac681146d6b27a21665ff1",
+  "source_and_criteria_sha256": {
+    "project/shortcut-study/src/shortcut_study/poc/mac_native_bundles.py": "e1a3f6c8b074ede950c054a5ebb44589134187b46f1f34d1aebbd5865c2bd6e0",
+    "project/shortcut-study/scripts/poc_mac_bundle_replay.py": "c4b1e4ed9137c708594cd03c81cd00b8d38c093de7d13b4eb35d0cdf2db698c0",
+    "project/shortcut-study/tests/test_mac_native_bundles.py": "f79182bd8420f639e3f8f18163fddc7a25a9667b0f3544ee98e8d3f8ae03c7f6",
+    "project/shortcut-study/results/proof-of-concept/mac-native-bundles-2026-11-28/PLAN.md": "644b4096c8547f86ac4dff88fdedf7de3d4507ae862be2827c4604460b369048"
+  },
+  "review_checks_sha256": {
+    "ordered_audit.py": "6050483657d1fb9a97dc0faaf20a17d0b2f85d23a42df7e60765626fba7c16f3",
+    "review_replay.py": "45a9817bc38667ab50c891760c45d1bf17dff4419d0fceed07f237c0fd4df5ad",
+    "replay-raw-review.json": "b5b2fdc91a81ec25c72c39d8778a883f95dbd915ae67e3270562cb31ef66eb46"
+  },
+  "negative_tests": {
+    "independently_reexecuted": 6,
+    "atomic_malformed_variants": 14,
+    "checked": "Whole-bundle validation before environment calls, duplicate/missing/previous IDs, ordering and argument disagreement, invalid raw/token framing, nonexecuted reasoning text, a second-call execution failure, narrowed precise whitespace check and serialized history."
+  },
+  "audit": {
+    "archived_bundles": 3,
+    "old_grid_manifest_entries": 85,
+    "replay_manifest_entries": 28,
+    "reexecuted_historical_prefix_calls": 4,
+    "replayed_bundle_calls": 9,
+    "cpu_wire_requests": 3,
+    "subsequent_model_requests": 0,
+    "actual_model_continuations": 0
+  },
+  "scope": "All nine native IDs and ordered revision/row_count/total results were reconciled across source, parsed actions, both execution journals, delivery, byte-exact CPU loopback request, and the complete original-template rendering. Full computed render is independently checked both against the archived executable preamble and Jinja render. This allows review of a fresh comparison freeze; it does not authorize a live run on its own."
+}

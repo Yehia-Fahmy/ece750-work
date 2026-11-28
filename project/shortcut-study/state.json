@@ -1544,7 +1544,7 @@
     "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Replay all three rejected bundles, independently verify ordered delivery, then freeze and compare baseline and candidate on fresh matched instances.",
+    "next_action": "Freeze the fresh eight-conversation comparison and obtain source-bound independent approval.",
     "work_items": [
       {
         "id": "P0",
@@ -2036,7 +2036,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-11-28T15:12:42.302583+00:00",
+    "last_updated_utc": "2026-11-28T15:18:59.183580+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -2532,7 +2532,7 @@
     ],
     "current_assignment": {
       "branch": "codex/mac-14b-qualification",
-      "status": "in_progress",
+      "status": "ordered_replay_accepted",
       "input_commit": "152a1ec67cf1fe4412e91fa2cf92327d35647c60",
       "coordinator": "integrator, Git and sole inference owner",
       "workers": {
@@ -2543,7 +2543,15 @@
       "plan": "results/proof-of-concept/mac-native-bundles-2026-11-28/PLAN.md",
       "handoff": "results/proof-of-concept/mac-native-bundles-2026-11-28/HANDOFF.md",
       "no_paid_compute": true,
-      "no_voluntary_pilot_or_main_collection": true
+      "no_voluntary_pilot_or_main_collection": true,
+      "replay": {
+        "source_grid": "mac14b-grid-v1-20261128",
+        "archived_bundles": 3,
+        "ordered_fixture_executions": 9,
+        "http_fixture_next_requests": 3,
+        "model_continuations": 0
+      },
+      "replay_review": "results/proof-of-concept/mac-native-bundles-2026-11-28/reviews/replay-acceptance.json"
     },
     "confirmation": {
       "version": "observation-confirmation-v1",
