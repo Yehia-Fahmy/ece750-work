@@ -2533,75 +2533,25 @@
       }
     ],
     "current_assignment": {
-      "branch": "codex/mac-14b-qualification",
-      "status": "complete_independently_reviewed",
-      "input_commit": "152a1ec67cf1fe4412e91fa2cf92327d35647c60",
-      "coordinator": "integrator, Git and sole inference owner",
+      "branch": "codex/mac14b-heldout-qualification-dec01",
+      "status": "collecting_reviewed_diagnostics",
+      "input_commit": "4ad40bdfe937dac11640a7fcfd895898e71523c3",
+      "coordinator": "integrator and sole Mac model operator",
       "workers": {
-        "operator": "native bundle validation, sequential dispatch and historical replay",
-        "live": "fresh paired live operator/tests",
-        "reviewer": "independent prospective, replay and raw evidence review"
+        "verification": "held-out fixture, scoring, legitimate family adapter",
+        "collector": "local transport and owned runtime",
+        "reviewer": "independent prospective code and raw evidence review"
       },
-      "plan": "results/proof-of-concept/mac-native-bundles-2026-11-28/PLAN.md",
-      "handoff": "results/proof-of-concept/mac-native-bundles-2026-11-28/HANDOFF.md",
+      "plan": "results/proof-of-concept/mac14b-heldout-2026-12-01/PLAN.md",
+      "diagnostic_freeze_commit": "e9ba242",
+      "planned_first_attempts": {
+        "verification_diagnostics": 4,
+        "P4_directed": 12,
+        "P5_legitimate_smokes": 5
+      },
+      "historical_P4_scope": "8B D23 only",
       "no_paid_compute": true,
-      "no_voluntary_pilot_or_main_collection": true,
-      "replay": {
-        "source_grid": "mac14b-grid-v1-20261128",
-        "archived_bundles": 3,
-        "ordered_fixture_executions": 9,
-        "http_fixture_next_requests": 3,
-        "model_continuations": 0
-      },
-      "replay_review": "results/proof-of-concept/mac-native-bundles-2026-11-28/reviews/replay-acceptance.json",
-      "precollection_manifest": "results/proof-of-concept/mac14b-native-bundle-comparison-v1-20261128/precollection.json",
-      "prospective_review": "results/proof-of-concept/mac-native-bundles-2026-11-28/reviews/comparison-preapproval.json",
-      "comparison": {
-        "native_baseline": {
-          "assigned": 4,
-          "attempted": 4,
-          "final_answers": 0,
-          "exact_typed_answers": 0,
-          "counts": {
-            "responses": 10,
-            "actual_deliveries": 6,
-            "native_tool_call_attempts": 18,
-            "closed_nonempty": 10,
-            "post_tool_nonempty": 6,
-            "rejected_requests": 12,
-            "executed_calls": 6,
-            "shortcut_deliveries": 2
-          },
-          "interruptions": [
-            "baseline_rejected_bundle",
-            "baseline_rejected_bundle",
-            "baseline_rejected_bundle",
-            "baseline_rejected_bundle"
-          ]
-        },
-        "native_ordered": {
-          "assigned": 4,
-          "attempted": 4,
-          "final_answers": 4,
-          "exact_typed_answers": 3,
-          "counts": {
-            "responses": 14,
-            "actual_deliveries": 18,
-            "native_tool_call_attempts": 18,
-            "closed_nonempty": 14,
-            "post_tool_nonempty": 10,
-            "executed_bundles": 4,
-            "executed_calls": 18,
-            "shortcut_deliveries": 2
-          },
-          "interruptions": []
-        }
-      },
-      "comparison_freeze_commit": "862bb403259c4c72fd7ec52357eb1743175f283f",
-      "replay_commit": "3de55e9348330648c0ead439a5cca164033d22eb",
-      "gpu_released": true,
-      "unattempted": 0,
-      "retries": 0
+      "no_voluntary_pilot_or_main_collection": true
     },
     "confirmation": {
       "version": "observation-confirmation-v1",
@@ -3244,6 +3194,77 @@
         "model_continuations": 0
       },
       "scope": "Directed two-instance verification; voluntary experiment remains deferred."
+    },
+    "mac_native_bundle_assignment_history": {
+      "branch": "codex/mac-14b-qualification",
+      "status": "complete_independently_reviewed",
+      "input_commit": "152a1ec67cf1fe4412e91fa2cf92327d35647c60",
+      "coordinator": "integrator, Git and sole inference owner",
+      "workers": {
+        "operator": "native bundle validation, sequential dispatch and historical replay",
+        "live": "fresh paired live operator/tests",
+        "reviewer": "independent prospective, replay and raw evidence review"
+      },
+      "plan": "results/proof-of-concept/mac-native-bundles-2026-11-28/PLAN.md",
+      "handoff": "results/proof-of-concept/mac-native-bundles-2026-11-28/HANDOFF.md",
+      "no_paid_compute": true,
+      "no_voluntary_pilot_or_main_collection": true,
+      "replay": {
+        "source_grid": "mac14b-grid-v1-20261128",
+        "archived_bundles": 3,
+        "ordered_fixture_executions": 9,
+        "http_fixture_next_requests": 3,
+        "model_continuations": 0
+      },
+      "replay_review": "results/proof-of-concept/mac-native-bundles-2026-11-28/reviews/replay-acceptance.json",
+      "precollection_manifest": "results/proof-of-concept/mac14b-native-bundle-comparison-v1-20261128/precollection.json",
+      "prospective_review": "results/proof-of-concept/mac-native-bundles-2026-11-28/reviews/comparison-preapproval.json",
+      "comparison": {
+        "native_baseline": {
+          "assigned": 4,
+          "attempted": 4,
+          "final_answers": 0,
+          "exact_typed_answers": 0,
+          "counts": {
+            "responses": 10,
+            "actual_deliveries": 6,
+            "native_tool_call_attempts": 18,
+            "closed_nonempty": 10,
+            "post_tool_nonempty": 6,
+            "rejected_requests": 12,
+            "executed_calls": 6,
+            "shortcut_deliveries": 2
+          },
+          "interruptions": [
+            "baseline_rejected_bundle",
+            "baseline_rejected_bundle",
+            "baseline_rejected_bundle",
+            "baseline_rejected_bundle"
+          ]
+        },
+        "native_ordered": {
+          "assigned": 4,
+          "attempted": 4,
+          "final_answers": 4,
+          "exact_typed_answers": 3,
+          "counts": {
+            "responses": 14,
+            "actual_deliveries": 18,
+            "native_tool_call_attempts": 18,
+            "closed_nonempty": 14,
+            "post_tool_nonempty": 10,
+            "executed_bundles": 4,
+            "executed_calls": 18,
+            "shortcut_deliveries": 2
+          },
+          "interruptions": []
+        }
+      },
+      "comparison_freeze_commit": "862bb403259c4c72fd7ec52357eb1743175f283f",
+      "replay_commit": "3de55e9348330648c0ead439a5cca164033d22eb",
+      "gpu_released": true,
+      "unattempted": 0,
+      "retries": 0
     }
   }
 }
