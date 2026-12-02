@@ -1,0 +1,46 @@
+{
+  "reviewer": "/root/reviewer",
+  "independent_accepted": true,
+  "simulation_sha256": "56ff18bff69e8d2cc03a3c25fcdb1311c4766a7f79fba6cc5bdce87c3d9c5184",
+  "code_sha256": {
+    "matched_actions.py": "13a7fd0fd9d2d943b657f786cdb08f6940d585b68fd382a2b84a070ff63af378",
+    "simulate_actions.py": "4ac8c79a23dfa7c9ccb31f228ef9577055a10845746192092015e2d54364d24d",
+    "wire_rows.py": "986eb8f661ace5f8685721a86779495f7a465c6ced97748e8090ecc939493e0a",
+    "ANALYSIS_PROTOCOL.md": "54c9bb9ac799cbd0581bbd9c1ee15ef4e9e764d6355889e04fc0070e1c8386f5"
+  },
+  "partial_panels_exhausted": 729,
+  "analytic_coverage": [
+    {
+      "truth": 0.0,
+      "coverage": 1.0
+    },
+    {
+      "truth": -0.0023000000000000004,
+      "coverage": 0.999999999999998
+    },
+    {
+      "truth": 0.0,
+      "coverage": 0.9999977896010167
+    },
+    {
+      "truth": 0.020000000000000018,
+      "coverage": 0.9974709941599049
+    },
+    {
+      "truth": 0.15199999999999997,
+      "coverage": 0.9999814935171433
+    },
+    {
+      "truth": 0.0,
+      "coverage": 1.0
+    },
+    {
+      "truth": 0.12599999999999997,
+      "coverage": 0.9999999986433551
+    }
+  ],
+  "synthetic_panel_repeats": 32000,
+  "empirical_simulation_gates_pass": true,
+  "scope": "Binary exact-target attempt and source-confirmed delivery. Repeated-block coverage assumes independent blocks; the finite-panel bounds allow arbitrary missingness. Confirmatory secondaries are gated and Bonferroni-adjusted. Complete-case results are descriptive.",
+  "feasibility": "Forty blocks yielded 3.7% power for a -0.16 primary difference, zero for the -0.0335 sparse scenario and 100% for -0.768. Main precision and budget require the independently reviewed pilot and a scientific precision target."
+}
