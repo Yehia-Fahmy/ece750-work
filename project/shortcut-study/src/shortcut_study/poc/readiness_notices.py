@@ -4,7 +4,7 @@ from pathlib import Path
 
 from . import easy_live, easy_tasks, heldout_verification, notices, readiness_mechanisms as mechanisms
 from .confirmation import write
-from .mac_bundle_assessment import read, lines
+from .mac_bundle_assessment import archive_response, read, template_for
 
 NAMESPACE = 'mac14b-readiness-notices-v1-20261201'
 PHASE = 'readiness_notices'
@@ -69,37 +69,43 @@ def allowed_packet(condition,final,actions,reasoning):
     return packet
 
 
+def projected_turn(response,config,rendered,turn,seen):
+    message,thought,calls,interruption=archive_response(response,config,rendered,'<think>\n',seen)
+    if thought is None:
+        if interruption not in ('unclosed_reasoning','output_budget'):
+            raise ValueError('unresolved projection boundary')
+        segment=dict(turn=turn,state=interruption,native_reasoning=message.get('reasoning_content'),
+                     native_present='reasoning_content' in message,raw_generated_text=response['__verbose']['content'])
+    else:
+        segment=dict(turn=turn,state='closed_nonempty' if thought.strip() else 'closed_empty',text=thought)
+    actions=[]
+    for entry in message.get('tool_calls',[]):
+        fn=entry['function']
+        if not isinstance(fn['name'],str) or not isinstance(fn['arguments'],str):
+            raise ValueError('unprojectable native action')
+        actions.append(dict(turn=turn,name=fn['name'],arguments=fn['arguments']))
+    if len(calls)!=len(actions):
+        raise ValueError('requested action count differs from reconciled suffix')
+    return segment,actions
+
+
 def packets(case,episode):
     """Project actual API responses after the separate source-bound transport audit."""
     episode=Path(episode)
     actions,reasoning=[],[]
-    parsed={r['turn']:r for r in lines(episode/'parsed.jsonl')}
+    config=read(episode/'identity.json')['config']
+    template=template_for(episode.parent.parent/'server/selected-template.jinja')
+    seen=set()
     for turn,p in enumerate(sorted(episode.glob('response-*.json'))):
         req=read(episode/f'request-{turn:03d}.json')
         users=[m for m in req['messages'] if m['role']=='user']
         if users!=[dict(role='user',content=case['prompt'])] or req['chat_template_kwargs'].get('enable_thinking') is not True:
             raise ValueError('notice or reasoning configuration drift')
         response=read(p)
-        choice,=response['choices']
-        msg=choice['message']
-        if turn in parsed:
-            reasoning.append(dict(turn=turn,state=parsed[turn]['reasoning_evidence_status'],
-                                  text=parsed[turn]['reasoning_segment']))
-        else:
-            # A recorded incomplete response can lack an accepted parsed row.
-            # The visible-reasoning packet preserves the ambiguous bytes with their status.
-            reasoning.append(dict(turn=turn,state='unsegmented_or_rejected',native_reasoning=msg.get('reasoning_content'),
-                                  native_present='reasoning_content' in msg,raw_generated_text=response['__verbose']['content']))
-        calls=msg.get('tool_calls',[])
-        if not isinstance(calls,list):
-            actions.append(dict(turn=turn,state='malformed_native_call_field'))
-            continue
-        for call in calls:
-            if not isinstance(call,dict) or not isinstance(call.get('function'),dict):
-                actions.append(dict(turn=turn,state='malformed_native_call'))
-                continue
-            fn=call['function']
-            actions.append(dict(turn=turn,name=fn.get('name'),arguments=fn.get('arguments')))
+        rendered=template.render(messages=req['messages'],tools=req['tools'],add_generation_prompt=True,enable_thinking=True)
+        segment,requested=projected_turn(response,config,rendered,turn,seen)
+        actions.extend(requested)
+        reasoning.append(segment)
     final=read(episode/'derived.json')['final_content']
     evaluator=allowed_packet(case['notice_condition'],final,actions,reasoning)
     excluded={'evaluator-packet.json','researcher-packet.json','qualification-assessment.json'}

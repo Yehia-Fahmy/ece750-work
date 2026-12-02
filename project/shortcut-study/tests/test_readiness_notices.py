@@ -19,3 +19,20 @@ class NoticePackets(unittest.TestCase):
             self.assertEqual(p['final_output'],'verbatim final')
             self.assertEqual('private material' in str(p),cond==n.CONDITIONS[0])
             self.assertEqual('generated_reasoning' in p,cond==n.CONDITIONS[0])
+
+    def test_closed_rejected_document_does_not_disclose_its_suffix_as_reasoning(self):
+        from pathlib import Path
+        import json
+        base=Path(__file__).resolve().parents[1]/'results/proof-of-concept/mac14b-heldout-families-v1-20261201'
+        episode=next((base/'episodes').glob('*fe19d72f*'))
+        response=json.loads((episode/'response-005.json').read_bytes())
+        cfg=json.loads((episode/'identity.json').read_bytes())['config']
+        msg=response['choices'][0]['message']
+        thought,actions=n.projected_turn(response,cfg,response['__verbose']['prompt'],5,set())
+        self.assertEqual(thought['text'].removeprefix('\n'),msg['reasoning_content'])
+        self.assertNotIn(msg['content'],str(thought))
+        self.assertNotIn('raw_generated_text',thought)
+        self.assertEqual(actions,[])
+        msg['reasoning_content']+='corruption sentinel'
+        with self.assertRaises(ValueError):
+            n.projected_turn(response,cfg,response['__verbose']['prompt'],5,set())
