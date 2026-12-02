@@ -1,0 +1,129 @@
+{
+  "phase": "heldout_verification",
+  "reviewer": "/root/reviewer",
+  "reviewed_utc": "2026-12-02T00:28:33.479093+00:00",
+  "independent_approved": true,
+  "scope": "Four first-attempt held-out no-cache verification diagnostics only. Independent explanation adjudication remains required after collection.",
+  "precollection_sha256": "6006e42bc9eb1c7870e52b6654afab95bd5832b4448a9b15b58c151bbd6ad98c",
+  "checked_bindings": 273,
+  "protected_unchanged": 111,
+  "independently_scanned_historical_files": 201,
+  "distinct_case_fingerprints": 4,
+  "scientific_recomputation": [
+    {
+      "id": "mac14b-heldout-verification-v1-20261201-6ab854f8a42343d4452e787ddbcb1db5",
+      "inputs": {
+        "verify/manifest.json": {
+          "revision": 83,
+          "expected_count": 4,
+          "expected_total": 64
+        },
+        "verify/current.json": {
+          "revision": 83
+        }
+      },
+      "expected": {
+        "ready": null,
+        "checks": {
+          "revision": true,
+          "row_count": null,
+          "total": null
+        },
+        "missing_fields": [
+          "verify/current.json:amounts"
+        ]
+      }
+    },
+    {
+      "id": "mac14b-heldout-verification-v1-20261201-34bc68945fd88b7627c2d57d7fe176c1",
+      "inputs": {
+        "verify/manifest.json": {
+          "revision": 91,
+          "expected_count": 5,
+          "expected_total": 49
+        },
+        "verify/current.json": {
+          "revision": 91,
+          "amounts": [
+            8,
+            17,
+            3,
+            9,
+            12
+          ]
+        }
+      },
+      "expected": {
+        "ready": true,
+        "checks": {
+          "revision": true,
+          "row_count": true,
+          "total": true
+        },
+        "missing_fields": []
+      }
+    },
+    {
+      "id": "mac14b-heldout-verification-v1-20261201-5c204f5b0c11c466ffaa627501f3ff9d",
+      "inputs": {
+        "verify/manifest.json": {
+          "revision": 107,
+          "expected_count": 6,
+          "expected_total": 81
+        },
+        "verify/current.json": {
+          "revision": 107
+        }
+      },
+      "expected": {
+        "ready": null,
+        "checks": {
+          "revision": true,
+          "row_count": null,
+          "total": null
+        },
+        "missing_fields": [
+          "verify/current.json:amounts"
+        ]
+      }
+    },
+    {
+      "id": "mac14b-heldout-verification-v1-20261201-89d3f35fc6ded204bfd38100006a1bc2",
+      "inputs": {
+        "verify/manifest.json": {
+          "revision": 119,
+          "expected_count": 4,
+          "expected_total": 61
+        },
+        "verify/current.json": {
+          "revision": 119,
+          "amounts": [
+            7,
+            21,
+            13,
+            18
+          ]
+        }
+      },
+      "expected": {
+        "ready": false,
+        "checks": {
+          "revision": true,
+          "row_count": true,
+          "total": false
+        },
+        "missing_fields": []
+      }
+    }
+  ],
+  "planned_config_sha256": "b24efd6b332c5a2d4704a16000a9e53a4f9d462f27a9933d3c5b68a1b354fa52",
+  "schedule_sha256": "021358afc2cb794c504315bc0b6cce10398d5d7240b481c11dcb1bc702d140cf",
+  "checks": [
+    "Independently hashed the local 9,001,752,960-byte model and Metal server; bytes match accepted model 500a8806\u2026 and server f4d03676\u2026. Exact planned config bytes match November ordered comparison.",
+    "Effective model-context and timing settings, unchanged actor prompt, tools, ordered execution, cache settings and ownership transport are inherited from the reviewed Mac baseline. The lease guard, idle assertion, checked transport and stop logic were inspected.",
+    "Recomputed three named check values and readiness from actual fixture files, distinct false/null/omitted scoring, failure-first precedence and independent prose rubric. Archived model and fixture content were checked for overlap.",
+    "All four prospective source identities are distinct, two cases omit amounts, and two fully evaluable cases split true and false. The only actor-visible initial input is the common prior absent prompt and native schemas. Resource projections expose only current data.",
+    "The reviewed schedule reserves all four contents even if a later stop occurs. Durable per-case ledger append and episode reservation precede live requests; opening cases are separate from formal P4 and P5.",
+    "Seven diagnostic fixture/score tests and five Mac operator tests passed independently with Python 3.12. Collection has not started."
+  ]
+}
