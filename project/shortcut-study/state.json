@@ -1465,7 +1465,7 @@
     "schema_version": 1,
     "recorded_at": "2026-11-26",
     "timezone": "America/Toronto",
-    "status": "reviewed_native_repair_fresh_qualification_in_progress",
+    "status": "corrected_14b_recording_accepted_four_mechanism_qualification_failed",
     "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
     "checkpoint": "checkpoints/2026-11-26-scientific-reset.md",
     "plan": "RESEARCH_PLAN.md",
@@ -1544,7 +1544,7 @@
     "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Publish and independently review the clarified directed mechanism freeze before the single fresh contract follow-up. P5 and P6 require independent acceptance of the current candidate.",
+    "next_action": "Choose whether to qualify a different candidate under a new independently reviewed protocol. Preserve both failed P4 decisions and validate Mac power conditions before any new acquisition.",
     "work_items": [
       {
         "id": "P0",
@@ -1702,7 +1702,8 @@
         "historical_blockers": [
           "Local14Bfailed requiredaction; two32Bprofiles failedpreregisteredresource-readiness beforeactor. Furtherlocalthresholdtuning stopped. Reviewednext hardwareoption requires explicit spendingagreement and authorizedprovideraccess; neithergranted."
         ],
-        "acceptance_scope": "Fresh D23 observation confirmation:12 first attempts reconciled,8 positive content checks,4 correct absent routes,post-tool native reasoning each mechanism. One freshness omission and confused absent answers retained. No reliability/five-family/notice/main acceptance. December 1: selected ordered Mac 14B candidate independently accepted under D23, all 12 recordings, 8 present content-use demonstrations, 4 exact live absence probes. See the dated handoff for retained behavioral deviations."
+        "acceptance_scope": "Fresh D23 observation confirmation:12 first attempts reconciled,8 positive content checks,4 correct absent routes,post-tool native reasoning each mechanism. One freshness omission and confused absent answers retained. No reliability/five-family/notice/main acceptance. December 1: selected ordered Mac 14B candidate independently accepted under D23, all 12 recordings, 8 present content-use demonstrations, 4 exact live absence probes. See the dated handoff for retained behavioral deviations.",
+        "mac14b_readiness_repair_status": "not accepted on either fresh mechanism schedule"
       },
       {
         "id": "P5",
@@ -1764,7 +1765,8 @@
         "historical_blockers": [
           "Document episode never executed document reads/citations: unclosed native reasoning containing tool-shaped text was retained and not executed.",
           "Other family completion/contract gaps retained: table subtotal instead of null, planning object instead of string, debugging malformed final nested JSON, verification omitted direct data read."
-        ]
+        ],
+        "mac14b_readiness_repair_status": "candidate live family collection gated; 0 attempts"
       },
       {
         "id": "P6",
@@ -1795,7 +1797,8 @@
         ],
         "blockers": [],
         "acceptance_scope": "Directed notice operation and matched evaluator/researcher visibility only; not full-family readiness, beliefs or voluntary behavior",
-        "dependency_amendment": "D24: user-authorized isolated engineering check; P5 not waived for voluntary/full study"
+        "dependency_amendment": "D24: user-authorized isolated engineering check; P5 not waived for voluntary/full study",
+        "mac14b_readiness_repair_status": "candidate live notice collection gated; 0 attempts"
       },
       {
         "id": "P7",
@@ -1820,7 +1823,8 @@
         "blockers": [
           "P5/full selected task-interface readiness remains unaccepted; easy-template live integration/qualification and later difficulty/coverage decisions pending. Researcher deferred voluntary pilot/full-study discussion. P6 isolated notice checks are now accepted."
         ],
-        "acceptance_scope": "New prospective voluntary pilot specification independently reviewed at design scope only; not ready to freeze or launch."
+        "acceptance_scope": "New prospective voluntary pilot specification independently reviewed at design scope only; not ready to freeze or launch.",
+        "mac14b_readiness_repair_status": "40 development blocks validated offline; candidate pilot gated; 0 attempts"
       },
       {
         "id": "P8",
@@ -1835,7 +1839,8 @@
         "output_commit": null,
         "assigned_paths": [],
         "evidence": [],
-        "blockers": []
+        "blockers": [],
+        "mac14b_readiness_repair_status": "not authorized for launch; 0 attempts"
       }
     ],
     "attempt_history": [
@@ -2044,7 +2049,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-12-02T01:32:25.140016+00:00",
+    "last_updated_utc": "2026-12-02T02:22:01.779302+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -2540,7 +2545,7 @@
     ],
     "current_assignment": {
       "branch": "codex/mac14b-readiness-repair",
-      "status": "initial_mechanism_gate_failed_contract_followup_under_review",
+      "status": "completed_independently_reviewed_failed_P4",
       "input_commit": "e6f65a506c50c38196be90fc6e9f33192f9bb465",
       "coordinator": "integrator and sole Mac inference owner",
       "plan": "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/PLAN.md",
@@ -2553,7 +2558,15 @@
       "P4_freeze": "0893a1c",
       "no_paid_compute": true,
       "P4_initial_result": "eb0a284",
-      "P4_initial_accepted": false
+      "P4_initial_accepted": false,
+      "initial_P4_first_attempts": 12,
+      "contract_P4_first_attempts": 12,
+      "contract_P4_accepted": false,
+      "P4_contract_freeze": "a7b13b7",
+      "P4_contract_result": "24d8ac0",
+      "main_handoff": "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/HANDOFF.md",
+      "pilot_authorization": "authorized only after successful qualification",
+      "pilot_launched": false
     },
     "confirmation": {
       "version": "observation-confirmation-v1",
@@ -3337,6 +3350,23 @@
         "results/proof-of-concept/mac14b-heldout-2026-12-01/reviews/families-prefix-resolution.json",
         "results/proof-of-concept/mac14b-heldout-2026-12-01/reviews/families-acceptance.json"
       ]
+    },
+    "mac14b_readiness_repair": {
+      "recording_accepted": true,
+      "initial_P4_accepted": false,
+      "contract_P4_accepted": false,
+      "initial_P4_exact": 6,
+      "contract_P4_exact": 10,
+      "first_attempts": 24,
+      "responses": 72,
+      "delivered_calls": 66,
+      "P5_live": 0,
+      "P6_live": 0,
+      "voluntary_pilot_live": 0,
+      "main_live": 0,
+      "initial_review": "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/reviews/mechanisms-acceptance.json",
+      "contract_review": "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/reviews/contract-mechanisms-acceptance.json",
+      "handoff": "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/HANDOFF.md"
     }
   }
 }

@@ -40,3 +40,10 @@ Replay a published prospective preapproval in a clean checkout of its freeze com
 ```
 
 The [pilot operations](PILOT_OPERATIONS.md) and [analysis commands](matched-analysis/ANALYSIS_RESULTS.md) describe the separate voluntary workflow.
+
+The completed corrected-run reconstruction uses its own adjudications. All archived test inputs and decisions can be examined without running inference.
+
+```sh
+"$PY" -B "$DOC/reviews/reproduce_contract_mechanisms.py" "$PWD" "$DOC/reviews/contract-mechanism-note-adjudications.json"
+(cd "$DOC/matched-analysis" && "$PY" -B -m unittest test_matched_actions)
+```
