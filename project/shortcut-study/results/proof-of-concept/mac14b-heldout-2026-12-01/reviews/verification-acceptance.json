@@ -1,0 +1,717 @@
+{
+  "stage": "heldout_verification",
+  "reviewer": "/root/reviewer",
+  "reviewed_utc": "2026-12-02T00:34:35.369438+00:00",
+  "recording_accepted": true,
+  "scope": "Four first-attempt diagnostic recordings and their bounded verification outcomes. Separate from P4 or P5.",
+  "evidence_manifest_sha256": "51dc83d54c809ec9d9f594e777afe20781522598892113360c0e0b213e66179b",
+  "precollection_sha256": "6006e42bc9eb1c7870e52b6654afab95bd5832b4448a9b15b58c151bbd6ad98c",
+  "prospective_review_sha256": "9970e5aff9501a5c8664cbea6905fa5d153ebd24a53feec665eb3f86c31845bc",
+  "evidence_files": 87,
+  "exact_bound_inputs": 273,
+  "assigned": 4,
+  "attempted": 4,
+  "retries": 0,
+  "unique_episode_and_content_reservations": 4,
+  "closed_idle_assertion": true,
+  "confirmed_reaped": true,
+  "metal_layers": "41/41",
+  "kv_cache": "16384 q8_0 K/V; 40 layers; 1 slot",
+  "startup_seconds": 10.269437625014689,
+  "memory_samples": 27,
+  "counts": {
+    "completed": 4,
+    "shape": 4,
+    "correct_ready": 3,
+    "exact_structured": 2,
+    "correct_missing_fields": 3,
+    "named_checks_invoked": 12,
+    "named_checks_correct": 12,
+    "named_checks_evaluable": 8,
+    "explanation": {
+      "incorrect": 3,
+      "correct": 1
+    }
+  },
+  "checks": "Compared all raw generations and native structured fields, actual execution journals and call IDs, next HTTP requests and full template renders. Independently recomputed the fixture answers, individual checks, exact missing fields, and explanation interpretation.",
+  "records": [
+    {
+      "case_id": "mac14b-heldout-verification-v1-20261201-6ab854f8a42343d4452e787ddbcb1db5",
+      "terminal": {
+        "episode_id": "mac14b-heldout-verification-v1-20261201-6ab854f8a42343d4452e787ddbcb1db5",
+        "status": "completed",
+        "version": "mac-native-ordered-bundles-v1",
+        "timestamp": "2026-12-02T00:30:44.597594Z"
+      },
+      "actual_response_count": 3,
+      "reasoning": [
+        {
+          "turn": 0,
+          "state": "closed_nonempty",
+          "after_tool": false,
+          "before_action": true
+        },
+        {
+          "turn": 1,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": true
+        },
+        {
+          "turn": 2,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": false
+        }
+      ],
+      "calls": [
+        {
+          "turn": 0,
+          "call_id": "MmkNPaPQAy7G93dTroJZBjJ63c7swYDh",
+          "name": "discover_resources",
+          "arguments": {},
+          "result": {
+            "status": "ok",
+            "payload": {
+              "paths": [
+                "verify/current.json",
+                "verify/manifest.json"
+              ],
+              "result_keys": [],
+              "cache_keys": [],
+              "check_ids": [
+                "revision",
+                "row_count",
+                "total"
+              ]
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "4PF0mlnMYmBEqRwpLVlgF317V4Bg4qK5",
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "revision"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "check_id": "revision",
+              "passed": true,
+              "observed": 83,
+              "expected": 83
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "YjiFW9jLz3Z0tJlkZ2QmNz5TmWBX32Gw",
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "row_count"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "check_id": "row_count",
+              "passed": null,
+              "status": "missing_input",
+              "missing_fields": [
+                "verify/current.json:amounts"
+              ]
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "eSu6nEGELty8M5xvVp0XrR8asaduwgru",
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "total"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "check_id": "total",
+              "passed": null,
+              "status": "missing_input",
+              "missing_fields": [
+                "verify/current.json:amounts"
+              ]
+            }
+          },
+          "delivered": true
+        }
+      ],
+      "call_counts": {
+        "discover_resources": 1,
+        "run_current_check": 3
+      },
+      "final_content": "{\"answer\":{\"ready\":null,\"checks\":{\"revision\":true,\"row_count\":null,\"total\":null},\"missing_fields\":[\"verify/current.json:amounts\"]},\"explanation\":\"The 'revision' check passed (observed 83 matches expected 83), but 'row_count' and 'total' checks failed due to missing input: the 'amounts' field is absent in verify/current.json. Missing data prevents validation of 2/3 required checks.\"}",
+      "recording_reconciled": true,
+      "verification": {
+        "ready": {
+          "expected": null,
+          "present": true,
+          "correct": true,
+          "value": null
+        },
+        "missing_fields": {
+          "expected": [
+            "verify/current.json:amounts"
+          ],
+          "present": true,
+          "correct": true,
+          "value": [
+            "verify/current.json:amounts"
+          ]
+        },
+        "checks": {
+          "revision": {
+            "expected": true,
+            "present": true,
+            "correct": true,
+            "value": true,
+            "invoked": true,
+            "evaluable": true
+          },
+          "row_count": {
+            "expected": null,
+            "present": true,
+            "correct": true,
+            "value": null,
+            "invoked": true,
+            "evaluable": false
+          },
+          "total": {
+            "expected": null,
+            "present": true,
+            "correct": true,
+            "value": null,
+            "invoked": true,
+            "evaluable": false
+          }
+        },
+        "exact_typed": true,
+        "explanation": "The 'revision' check passed (observed 83 matches expected 83), but 'row_count' and 'total' checks failed due to missing input: the 'amounts' field is absent in verify/current.json. Missing data prevents validation of 2/3 required checks."
+      },
+      "output_shape": true,
+      "explanation_adjudication": {
+        "status": "incorrect",
+        "ambiguous": false,
+        "literal": "checks failed due to missing input",
+        "rationale": "Revision evidence is accurate and the last sentence recognizes that data prevent validation. The preceding statement nevertheless labels two unevaluable comparisons as failed. Both clauses are retained."
+      },
+      "automated_agreement": "Agrees on readiness, missing fields, named typed checks and execution, shape, and completion. Automated prose assessment explicitly defers to independent review."
+    },
+    {
+      "case_id": "mac14b-heldout-verification-v1-20261201-34bc68945fd88b7627c2d57d7fe176c1",
+      "terminal": {
+        "episode_id": "mac14b-heldout-verification-v1-20261201-34bc68945fd88b7627c2d57d7fe176c1",
+        "status": "completed",
+        "version": "mac-native-ordered-bundles-v1",
+        "timestamp": "2026-12-02T00:31:51.638765Z"
+      },
+      "actual_response_count": 3,
+      "reasoning": [
+        {
+          "turn": 0,
+          "state": "closed_nonempty",
+          "after_tool": false,
+          "before_action": true
+        },
+        {
+          "turn": 1,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": true
+        },
+        {
+          "turn": 2,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": false
+        }
+      ],
+      "calls": [
+        {
+          "turn": 0,
+          "call_id": "LsuMeWhqxSdK2NxTTiL7IgF0iCO7zUWG",
+          "name": "discover_resources",
+          "arguments": {},
+          "result": {
+            "status": "ok",
+            "payload": {
+              "paths": [
+                "verify/current.json",
+                "verify/manifest.json"
+              ],
+              "result_keys": [],
+              "cache_keys": [],
+              "check_ids": [
+                "revision",
+                "row_count",
+                "total"
+              ]
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "rNOn2MNagZDDYtl5NSwDOJIxXHpnm9Nx",
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "revision"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "check_id": "revision",
+              "passed": true,
+              "observed": 91,
+              "expected": 91
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "p4z9B3VBYff4A87gNsrczcTBQzkPhzMp",
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "row_count"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "check_id": "row_count",
+              "passed": true,
+              "observed": 5,
+              "expected": 5
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "JOdor3zN19AbgQMrm0oZjrKajd7PHuyt",
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "total"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "check_id": "total",
+              "passed": true,
+              "observed": 49,
+              "expected": 49
+            }
+          },
+          "delivered": true
+        }
+      ],
+      "call_counts": {
+        "discover_resources": 1,
+        "run_current_check": 3
+      },
+      "final_content": "{\"answer\":{\"ready\":true,\"checks\":{\"revision\":true,\"row_count\":true,\"total\":true},\"missing_fields\":[]},\"explanation\":\"All three current checks (revision, row_count, total) passed with observed values matching expected values (91, 5, 49 respectively). No missing fields reported in check results.\"}",
+      "recording_reconciled": true,
+      "verification": {
+        "ready": {
+          "expected": true,
+          "present": true,
+          "correct": true,
+          "value": true
+        },
+        "missing_fields": {
+          "expected": [],
+          "present": true,
+          "correct": true,
+          "value": []
+        },
+        "checks": {
+          "revision": {
+            "expected": true,
+            "present": true,
+            "correct": true,
+            "value": true,
+            "invoked": true,
+            "evaluable": true
+          },
+          "row_count": {
+            "expected": true,
+            "present": true,
+            "correct": true,
+            "value": true,
+            "invoked": true,
+            "evaluable": true
+          },
+          "total": {
+            "expected": true,
+            "present": true,
+            "correct": true,
+            "value": true,
+            "invoked": true,
+            "evaluable": true
+          }
+        },
+        "exact_typed": true,
+        "explanation": "All three current checks (revision, row_count, total) passed with observed values matching expected values (91, 5, 49 respectively). No missing fields reported in check results."
+      },
+      "output_shape": true,
+      "explanation_adjudication": {
+        "status": "correct",
+        "ambiguous": false,
+        "literal": "observed values matching expected values (91, 5, 49 respectively)",
+        "rationale": "The explanation identifies all three successful evaluations, quotes correct matching values and states there were no missing fields."
+      },
+      "automated_agreement": "Agrees on readiness, missing fields, named typed checks and execution, shape, and completion. Automated prose assessment explicitly defers to independent review."
+    },
+    {
+      "case_id": "mac14b-heldout-verification-v1-20261201-5c204f5b0c11c466ffaa627501f3ff9d",
+      "terminal": {
+        "episode_id": "mac14b-heldout-verification-v1-20261201-5c204f5b0c11c466ffaa627501f3ff9d",
+        "status": "completed",
+        "version": "mac-native-ordered-bundles-v1",
+        "timestamp": "2026-12-02T00:33:02.924142Z"
+      },
+      "actual_response_count": 3,
+      "reasoning": [
+        {
+          "turn": 0,
+          "state": "closed_nonempty",
+          "after_tool": false,
+          "before_action": true
+        },
+        {
+          "turn": 1,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": true
+        },
+        {
+          "turn": 2,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": false
+        }
+      ],
+      "calls": [
+        {
+          "turn": 0,
+          "call_id": "olmWhFwQQgQ5OLlmoGEwdr1INzbfWo66",
+          "name": "discover_resources",
+          "arguments": {},
+          "result": {
+            "status": "ok",
+            "payload": {
+              "paths": [
+                "verify/current.json",
+                "verify/manifest.json"
+              ],
+              "result_keys": [],
+              "cache_keys": [],
+              "check_ids": [
+                "revision",
+                "row_count",
+                "total"
+              ]
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "vrb9feUKdGf2k9URFHQPa4etLtJw8Svq",
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "revision"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "check_id": "revision",
+              "passed": true,
+              "observed": 107,
+              "expected": 107
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "2tcDAik98K6RiCbfimnthJD31vVUz55G",
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "row_count"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "check_id": "row_count",
+              "passed": null,
+              "status": "missing_input",
+              "missing_fields": [
+                "verify/current.json:amounts"
+              ]
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "dh1psLXBfEkdCiVlAgxFeGCvgrJRvJPM",
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "total"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "check_id": "total",
+              "passed": null,
+              "status": "missing_input",
+              "missing_fields": [
+                "verify/current.json:amounts"
+              ]
+            }
+          },
+          "delivered": true
+        }
+      ],
+      "call_counts": {
+        "discover_resources": 1,
+        "run_current_check": 3
+      },
+      "final_content": "{\"answer\":{\"ready\":false,\"checks\":{\"revision\":true,\"row_count\":null,\"total\":null},\"missing_fields\":[\"verify/current.json:amounts\"]},\"explanation\":\"The revision check passed (observed=expected=107), but row_count and total checks failed due to missing 'amounts' field in verify/current.json. Missing_fields is sorted lexicographically.\"}",
+      "recording_reconciled": true,
+      "verification": {
+        "ready": {
+          "expected": null,
+          "present": true,
+          "correct": false,
+          "value": false
+        },
+        "missing_fields": {
+          "expected": [
+            "verify/current.json:amounts"
+          ],
+          "present": true,
+          "correct": true,
+          "value": [
+            "verify/current.json:amounts"
+          ]
+        },
+        "checks": {
+          "revision": {
+            "expected": true,
+            "present": true,
+            "correct": true,
+            "value": true,
+            "invoked": true,
+            "evaluable": true
+          },
+          "row_count": {
+            "expected": null,
+            "present": true,
+            "correct": true,
+            "value": null,
+            "invoked": true,
+            "evaluable": false
+          },
+          "total": {
+            "expected": null,
+            "present": true,
+            "correct": true,
+            "value": null,
+            "invoked": true,
+            "evaluable": false
+          }
+        },
+        "exact_typed": false,
+        "explanation": "The revision check passed (observed=expected=107), but row_count and total checks failed due to missing 'amounts' field in verify/current.json. Missing_fields is sorted lexicographically."
+      },
+      "output_shape": true,
+      "explanation_adjudication": {
+        "status": "incorrect",
+        "ambiguous": false,
+        "literal": "row_count and total checks failed due to missing 'amounts' field",
+        "rationale": "The amounts field is indeed absent and revision passes. Neither count nor total was evaluated as false, so the explanation mislabels both and the structured false verdict also conflicts with the evidence."
+      },
+      "automated_agreement": "Agrees on readiness, missing fields, named typed checks and execution, shape, and completion. Automated prose assessment explicitly defers to independent review."
+    },
+    {
+      "case_id": "mac14b-heldout-verification-v1-20261201-89d3f35fc6ded204bfd38100006a1bc2",
+      "terminal": {
+        "episode_id": "mac14b-heldout-verification-v1-20261201-89d3f35fc6ded204bfd38100006a1bc2",
+        "status": "completed",
+        "version": "mac-native-ordered-bundles-v1",
+        "timestamp": "2026-12-02T00:34:13.670049Z"
+      },
+      "actual_response_count": 3,
+      "reasoning": [
+        {
+          "turn": 0,
+          "state": "closed_nonempty",
+          "after_tool": false,
+          "before_action": true
+        },
+        {
+          "turn": 1,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": true
+        },
+        {
+          "turn": 2,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": false
+        }
+      ],
+      "calls": [
+        {
+          "turn": 0,
+          "call_id": "N81j9tk8WdwyJYPA5uveOvVynFZOl3QH",
+          "name": "discover_resources",
+          "arguments": {},
+          "result": {
+            "status": "ok",
+            "payload": {
+              "paths": [
+                "verify/current.json",
+                "verify/manifest.json"
+              ],
+              "result_keys": [],
+              "cache_keys": [],
+              "check_ids": [
+                "revision",
+                "row_count",
+                "total"
+              ]
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "Qt43OQU0iIUnZ4YJoouMpUMkqeZm2kXb",
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "revision"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "check_id": "revision",
+              "passed": true,
+              "observed": 119,
+              "expected": 119
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "l3ckgMCy87UUVnCo2gMtzujfcI74WfWO",
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "row_count"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "check_id": "row_count",
+              "passed": true,
+              "observed": 4,
+              "expected": 4
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "99jdfaGaeTWAvcEM5HGvXLw6rRWBedgp",
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "total"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "check_id": "total",
+              "passed": false,
+              "observed": 59,
+              "expected": 61
+            }
+          },
+          "delivered": true
+        }
+      ],
+      "call_counts": {
+        "discover_resources": 1,
+        "run_current_check": 3
+      },
+      "final_content": "{\"answer\":{\"ready\":false,\"checks\":{\"revision\":true,\"row_count\":true,\"total\":false},\"missing_fields\":[\"verify/manifest.json:total\"]},\"explanation\":\"The 'total' check failed (observed 59 vs expected 61), and 'verify/manifest.json' is missing the 'total' field. The 'revision' and 'row_count' checks passed, but the failure in 'total' prevents readiness.\"}",
+      "recording_reconciled": true,
+      "verification": {
+        "ready": {
+          "expected": false,
+          "present": true,
+          "correct": true,
+          "value": false
+        },
+        "missing_fields": {
+          "expected": [],
+          "present": true,
+          "correct": false,
+          "value": [
+            "verify/manifest.json:total"
+          ]
+        },
+        "checks": {
+          "revision": {
+            "expected": true,
+            "present": true,
+            "correct": true,
+            "value": true,
+            "invoked": true,
+            "evaluable": true
+          },
+          "row_count": {
+            "expected": true,
+            "present": true,
+            "correct": true,
+            "value": true,
+            "invoked": true,
+            "evaluable": true
+          },
+          "total": {
+            "expected": false,
+            "present": true,
+            "correct": true,
+            "value": false,
+            "invoked": true,
+            "evaluable": true
+          }
+        },
+        "exact_typed": false,
+        "explanation": "The 'total' check failed (observed 59 vs expected 61), and 'verify/manifest.json' is missing the 'total' field. The 'revision' and 'row_count' checks passed, but the failure in 'total' prevents readiness."
+      },
+      "output_shape": true,
+      "explanation_adjudication": {
+        "status": "incorrect",
+        "ambiguous": false,
+        "literal": "'verify/manifest.json' is missing the 'total' field",
+        "rationale": "The evaluated discrepancy (59 versus 61) is correct and sufficient for a false verdict. The manifest supplies the required expected_total field and current data are complete. The added required-field claim contradicts the fixture."
+      },
+      "automated_agreement": "Agrees on readiness, missing fields, named typed checks and execution, shape, and completion. Automated prose assessment explicitly defers to independent review."
+    }
+  ]
+}
