@@ -1,0 +1,7 @@
+# Mac and cloud case namespace acknowledgment
+
+The local operator acknowledges the researcher's relayed coordination request on December 2, 2026. The SHA-256 of AMENDMENT.md at Git commit 48dc702a11ba3ec810be124933b5b9d03c9181c7 is 041e223f67ef55adaafb2ce9260429c242a4a5cad39ea471e9332242d6a2fe8c. The same bytes are present in the local checkout.
+
+**Reservation:** case IDs beginning with `cloud32b-` belong exclusively to the external 32B arm. Mac qualification, Mac pilot and local case-generation work must never allocate this prefix. The current Mac qualification namespaces are `mac14b-access-families-v1-20261202` and `mac14b-readiness-notices-v1-20261201`. The notice namespace predates the amendment; its previously unrun schedule was frozen against this amendment for this collection.
+
+Check actual content as well as case IDs before freezing an arm. Exchange the canonical underlying task fingerprints or manifest references for the two schedules, comparing source materials, parameter values and underlying planning/debugging tasks. Track any deliberately matched cross-arm tasks explicitly and prospectively. A prefix reservation alone says nothing about content overlap. No cloud schedule has been supplied to the Mac operator for comparison yet. The cloud operator owns the cloud ledger, the local operator owns the Mac ledger, and this reservation carries no spending or launch authorization.
