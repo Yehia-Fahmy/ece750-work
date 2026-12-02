@@ -1,0 +1,26 @@
+{
+  "reviewer": "/root/reviewer",
+  "independent_accepted": true,
+  "all_21_replayed": true,
+  "negative_tests_accepted": true,
+  "replay_sha256": "cae4920cf936d79d96bfeab6b93d61691c38fc7d445cb8849a8736198932d767",
+  "client_sha256": "ed19c555737379451618a50600871874820054b9c6f00187aaaf6c85c42b96d0",
+  "audit_sha256": "0199b51ffa9db532d3f44572f465caaaec288d6c2a63af304456c4849b4878e7",
+  "counts": {
+    "responses": 60,
+    "calls": 63,
+    "cases": 21,
+    "replay_final": 21,
+    "original_final": 20
+  },
+  "only_parser_divergence": [
+    {
+      "case_id": "mac14b-heldout-families-v1-20261201-fe19d72f0cd4ff20167618b2f49ea57f",
+      "turn": 5,
+      "response_sha256": "fb0f38b1d8475239d0de913d212bfa1dcd1362db6007d8c9a84bc20a5376c2f1",
+      "old_error": "native reasoning differs from unparsed generation"
+    }
+  ],
+  "scope": "Independent CPU replay of archived bytes. A new live case is necessary for any claim of fresh in-model behavior.",
+  "negative_evidence": "Ten dedicated v2 tests rerun by reviewer. Malformed envelopes, bad opening/marker/channel evidence, changed native thought, malformed sibling bundles, duplicate/reused IDs, reasoning-only tool text, confirmed single-LF preservation, authentic rejection, and missing rejection receipt reviewed. Prior end-to-end independent replay scripts separately passed on all 21 first attempts."
+}
