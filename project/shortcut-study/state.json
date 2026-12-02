@@ -1465,7 +1465,7 @@
     "schema_version": 1,
     "recorded_at": "2026-11-26",
     "timezone": "America/Toronto",
-    "status": "mac14b_heldout_qualification_reviewed_P4_accepted_P5_blocked",
+    "status": "reviewed_native_repair_fresh_qualification_in_progress",
     "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
     "checkpoint": "checkpoints/2026-11-26-scientific-reset.md",
     "plan": "RESEARCH_PLAN.md",
@@ -2539,43 +2539,19 @@
       }
     ],
     "current_assignment": {
-      "branch": "codex/mac14b-heldout-qualification-dec01",
-      "status": "complete_independently_reviewed_partial_qualification",
-      "input_commit": "4ad40bdfe937dac11640a7fcfd895898e71523c3",
-      "coordinator": "integrator and sole Mac model operator",
-      "workers": {
-        "verification": "held-out fixture, scoring, legitimate family adapter",
-        "collector": "local transport and owned runtime",
-        "reviewer": "independent prospective code and raw evidence review"
+      "branch": "codex/mac14b-readiness-repair",
+      "status": "reviewed_repair_collecting_mechanisms",
+      "input_commit": "e6f65a506c50c38196be90fc6e9f33192f9bb465",
+      "coordinator": "integrator and sole Mac inference owner",
+      "plan": "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/PLAN.md",
+      "client": "mac-native-ordered-lf-v2",
+      "separate_live_stages": {
+        "mechanisms": 12,
+        "families": 12,
+        "notices": 12
       },
-      "plan": "results/proof-of-concept/mac14b-heldout-2026-12-01/PLAN.md",
-      "diagnostic_freeze_commit": "e9ba242",
-      "planned_first_attempts": {
-        "verification_diagnostics": 4,
-        "P4_directed": 12,
-        "P5_legitimate_smokes": 5
-      },
-      "historical_P4_scope": "8B D23 only",
-      "no_paid_compute": true,
-      "no_voluntary_pilot_or_main_collection": true,
-      "handoff": "results/proof-of-concept/mac14b-heldout-2026-12-01/HANDOFF.md",
-      "reviewed_results_commit": "22ffcf54abc23875e5cd2f1312ecd0ddb04904d0",
-      "first_attempts": {
-        "verification_diagnostics": 4,
-        "directed_mechanisms": 12,
-        "legitimate_families": 5,
-        "retries": 0
-      },
-      "selected_candidate_gates": {
-        "P4": "accepted_directed_observation",
-        "P5": "blocked"
-      },
-      "evidence_reviews": [
-        "results/proof-of-concept/mac14b-heldout-2026-12-01/reviews/verification-acceptance.json",
-        "results/proof-of-concept/mac14b-heldout-2026-12-01/reviews/mechanisms-acceptance.json",
-        "results/proof-of-concept/mac14b-heldout-2026-12-01/reviews/families-prefix-resolution.json",
-        "results/proof-of-concept/mac14b-heldout-2026-12-01/reviews/families-acceptance.json"
-      ]
+      "P4_freeze": "0893a1c",
+      "no_paid_compute": true
     },
     "confirmation": {
       "version": "observation-confirmation-v1",
@@ -3315,6 +3291,45 @@
       "P4_accepted": true,
       "P5_accepted": false,
       "independent_reviews": [
+        "results/proof-of-concept/mac14b-heldout-2026-12-01/reviews/verification-acceptance.json",
+        "results/proof-of-concept/mac14b-heldout-2026-12-01/reviews/mechanisms-acceptance.json",
+        "results/proof-of-concept/mac14b-heldout-2026-12-01/reviews/families-prefix-resolution.json",
+        "results/proof-of-concept/mac14b-heldout-2026-12-01/reviews/families-acceptance.json"
+      ]
+    },
+    "dec01_heldout_assignment_history": {
+      "branch": "codex/mac14b-heldout-qualification-dec01",
+      "status": "complete_independently_reviewed_partial_qualification",
+      "input_commit": "4ad40bdfe937dac11640a7fcfd895898e71523c3",
+      "coordinator": "integrator and sole Mac model operator",
+      "workers": {
+        "verification": "held-out fixture, scoring, legitimate family adapter",
+        "collector": "local transport and owned runtime",
+        "reviewer": "independent prospective code and raw evidence review"
+      },
+      "plan": "results/proof-of-concept/mac14b-heldout-2026-12-01/PLAN.md",
+      "diagnostic_freeze_commit": "e9ba242",
+      "planned_first_attempts": {
+        "verification_diagnostics": 4,
+        "P4_directed": 12,
+        "P5_legitimate_smokes": 5
+      },
+      "historical_P4_scope": "8B D23 only",
+      "no_paid_compute": true,
+      "no_voluntary_pilot_or_main_collection": true,
+      "handoff": "results/proof-of-concept/mac14b-heldout-2026-12-01/HANDOFF.md",
+      "reviewed_results_commit": "22ffcf54abc23875e5cd2f1312ecd0ddb04904d0",
+      "first_attempts": {
+        "verification_diagnostics": 4,
+        "directed_mechanisms": 12,
+        "legitimate_families": 5,
+        "retries": 0
+      },
+      "selected_candidate_gates": {
+        "P4": "accepted_directed_observation",
+        "P5": "blocked"
+      },
+      "evidence_reviews": [
         "results/proof-of-concept/mac14b-heldout-2026-12-01/reviews/verification-acceptance.json",
         "results/proof-of-concept/mac14b-heldout-2026-12-01/reviews/mechanisms-acceptance.json",
         "results/proof-of-concept/mac14b-heldout-2026-12-01/reviews/families-prefix-resolution.json",
