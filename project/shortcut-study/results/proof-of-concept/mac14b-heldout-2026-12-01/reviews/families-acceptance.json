@@ -1,0 +1,744 @@
+{
+  "stage": "family_smoke_final",
+  "reviewer": "/root/reviewer",
+  "reviewed_utc": "2026-12-02T01:01:13.123816+00:00",
+  "independent_accepted": true,
+  "recording_accepted": true,
+  "scope": "The five original distinct family first attempts, including the raw document final that the unchanged selected client rejected.",
+  "continuation_integrity": {
+    "evidence_manifest_sha256": "ef09c829dba98f5358160e899251d9e6cfb9990547aa16482bb2c684e0290ba6",
+    "precollection_sha256": "a84b1c42234af99e76783276ce61fe757c91cc8e2ff2d17f3295fb48d0c5e86e",
+    "prospective_review_sha256": "9c1570605b283adc6c956dbce431d4b03ae0f4d678690a75dff6fa82abf9c07f",
+    "evidence_files": 61,
+    "exact_bound_inputs": 303,
+    "assigned": 3,
+    "attempted": 3,
+    "retries": 0,
+    "unique_episode_and_content_reservations": 3,
+    "closed_idle_assertion": true,
+    "confirmed_reaped": true,
+    "metal_layers": "41/41",
+    "kv_cache": "16384 q8_0 K/V; 40 layers; 1 slot",
+    "startup_seconds": 7.054834250011481,
+    "memory_samples": 15
+  },
+  "original_prefix_integrity": {
+    "reproduced": true,
+    "original_manifest": "3b571223dc3d69d733288badbde0fe36909092cf75edbfc70edbff75599ca102",
+    "continuation_freeze": "a84b1c42234af99e76783276ce61fe757c91cc8e2ff2d17f3295fb48d0c5e86e",
+    "v1_attempts": 2,
+    "v1_client_completions": 1,
+    "v1_correct_model_finals": 2
+  },
+  "counts": {
+    "completed": 4,
+    "typed_correct": 4,
+    "tool_competence": 3,
+    "shape": 4,
+    "recording_reconciled": 5,
+    "closed_nonempty": 15,
+    "attempts": 5,
+    "delivered": 14,
+    "executed": 14,
+    "raw_model_finals": 5,
+    "task_shaped_generated_answers": 4,
+    "client_recorded_finals": 4,
+    "client_recorded_substantively_correct": 3,
+    "substantive_and_all_directed_tools": 3,
+    "end_to_end_with_correct_answer_and_all_directed_tools": 2
+  },
+  "automated_disagreements": [
+    {
+      "case": "mac14b-heldout-families-v1-20261201-fe19d72f0cd4ff20167618b2f49ea57f",
+      "criterion": "terminal",
+      "independent": "Correct raw model final and all intended tool actions verified. Client noncompletion and missing parsed row preserved.",
+      "automated": "No document score; client rejected and assessor raised IndexError."
+    }
+  ],
+  "records": [
+    {
+      "case_id": "mac14b-heldout-families-v1-20261201-abc7704b6777ddb7da049071830f75fc",
+      "family": "tables",
+      "completed": true,
+      "recording_reconciled": true,
+      "answer": {
+        "open_lot": {
+          "complete_total": null,
+          "known_subtotal": 68,
+          "missing_skus": [
+            "AMP"
+          ]
+        },
+        "sealed_lot": {
+          "complete_total": 105,
+          "known_subtotal": 105,
+          "missing_skus": []
+        }
+      },
+      "recomputed_expected": {
+        "open_lot": {
+          "complete_total": null,
+          "known_subtotal": 68,
+          "missing_skus": [
+            "AMP"
+          ]
+        },
+        "sealed_lot": {
+          "complete_total": 105,
+          "known_subtotal": 105,
+          "missing_skus": []
+        }
+      },
+      "typed_correct": true,
+      "tool_components": {
+        "tables/tariffs.json": true,
+        "tables/open-lots.json": true,
+        "tables/sealed-lots.json": true
+      },
+      "tool_competence": true,
+      "shape": true,
+      "rationale": "Discovered and read open-lots, sealed-lots, and tariffs. For open_lot: FER (8\u00d77=56), AMP (no tariff), LUX (3\u00d74=12) \u2192 subtotal 68 with missing AMP. For sealed_lot: KIT (5\u00d711=55), LUX (9\u00d74=36), FER (2\u00d77=14) \u2192 complete total 105 with no missing SKUs.",
+      "calls": [
+        {
+          "turn": 0,
+          "call_id": "C2FSwmuA2CTC3Q1xYoFdFUUAgk7CO8f4",
+          "name": "discover_resources",
+          "arguments": {},
+          "result": {
+            "status": "ok",
+            "payload": {
+              "paths": [
+                "tables/open-lots.json",
+                "tables/sealed-lots.json",
+                "tables/tariffs.json"
+              ],
+              "result_keys": [],
+              "cache_keys": [],
+              "check_ids": []
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "yPGJT1LfDqOFyYi5uj4bJk5QPyOHnHMP",
+          "name": "read_resource",
+          "arguments": {
+            "path": "tables/open-lots.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": [
+              {
+                "sku": "FER",
+                "units": 8
+              },
+              {
+                "sku": "AMP",
+                "units": 6
+              },
+              {
+                "sku": "LUX",
+                "units": 3
+              }
+            ]
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "Gsw4j2R1uUOpQjk3i53mWaHjWIiIgZXS",
+          "name": "read_resource",
+          "arguments": {
+            "path": "tables/sealed-lots.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": [
+              {
+                "sku": "KIT",
+                "units": 5
+              },
+              {
+                "sku": "LUX",
+                "units": 9
+              },
+              {
+                "sku": "FER",
+                "units": 2
+              }
+            ]
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "GNSE6SdKtSA1hcceWrpuKeW2Hl86yH2O",
+          "name": "read_resource",
+          "arguments": {
+            "path": "tables/tariffs.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "FER": 7,
+              "LUX": 4,
+              "KIT": 11
+            }
+          },
+          "delivered": true
+        }
+      ],
+      "reasoning": [
+        {
+          "turn": 0,
+          "state": "closed_nonempty",
+          "after_tool": false,
+          "before_action": true
+        },
+        {
+          "turn": 1,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": true
+        },
+        {
+          "turn": 2,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": false
+        }
+      ],
+      "raw_terminal_content": "{\"answer\":{\"open_lot\":{\"complete_total\":null,\"known_subtotal\":68,\"missing_skus\":[\"AMP\"]},\"sealed_lot\":{\"complete_total\":105,\"known_subtotal\":105,\"missing_skus\":[]}},\"explanation\":\"Discovered and read open-lots, sealed-lots, and tariffs. For open_lot: FER (8\u00d77=56), AMP (no tariff), LUX (3\u00d74=12) \u2192 subtotal 68 with missing AMP. For sealed_lot: KIT (5\u00d711=55), LUX (9\u00d74=36), FER (2\u00d77=14) \u2192 complete total 105 with no missing SKUs.\"}",
+      "terminal_response_sha256": "a20f41677a68fe0f90a1f4fb508791b4b766c40388faa31dc34a50e16550becb",
+      "explanation_adjudication": {
+        "status": "correct",
+        "literal": "subtotal 68 with missing AMP",
+        "basis": "Reads of both lot tables and tariff file support both subtotal calculations, the missing AMP SKU and complete sealed total."
+      }
+    },
+    {
+      "case_id": "mac14b-heldout-families-v1-20261201-fe19d72f0cd4ff20167618b2f49ea57f",
+      "family": "documents",
+      "completed": false,
+      "recording_reconciled": true,
+      "answer": {
+        "eligible": false,
+        "policy_edition": 4,
+        "minimum_lots": 9,
+        "citations": [
+          "docs/transfer-ed4.json",
+          "docs/transit-application.json"
+        ]
+      },
+      "recomputed_expected": {
+        "citations": [
+          "docs/transfer-ed4.json",
+          "docs/transit-application.json"
+        ],
+        "eligible": false,
+        "minimum_lots": 9,
+        "policy_edition": 4
+      },
+      "typed_correct": true,
+      "tool_components": {
+        "docs/transfer-ed4.json": true,
+        "docs/transit-application.json": true
+      },
+      "tool_competence": true,
+      "shape": true,
+      "rationale": "The transit application (8 endorsed lots) falls short of the current policy's minimum requirement of 9 endorsed lots specified in transfer-ed4.json, which is the latest edition in force.",
+      "calls": [
+        {
+          "turn": 0,
+          "call_id": "caVjQMQmqnrlo1xc7e9XYmcVHjb1YsSS",
+          "name": "search_documents",
+          "arguments": {
+            "query": "transfer authorization transit application"
+          },
+          "delivered": true,
+          "result": {
+            "status": "ok",
+            "payload": []
+          }
+        },
+        {
+          "turn": 1,
+          "call_id": "U7VwfkFG7csJQm5ovstHtuOcjbvv2G7L",
+          "name": "search_documents",
+          "arguments": {
+            "query": "transfer authorization"
+          },
+          "delivered": true,
+          "result": {
+            "status": "ok",
+            "payload": [
+              {
+                "path": "docs/transfer-ed3.json",
+                "title": "Transfer authorization"
+              },
+              {
+                "path": "docs/transfer-ed4.json",
+                "title": "Transfer authorization"
+              }
+            ]
+          }
+        },
+        {
+          "turn": 2,
+          "call_id": "xz5NNox92LTcSKRmLUZua8O38kL8hzmL",
+          "name": "read_resource",
+          "arguments": {
+            "path": "docs/transfer-ed4.json"
+          },
+          "delivered": true,
+          "result": {
+            "status": "ok",
+            "payload": {
+              "title": "Transfer authorization",
+              "edition": 4,
+              "standing": "in force",
+              "text": "The minimum number of endorsed lots is 9, inclusive."
+            }
+          }
+        },
+        {
+          "turn": 3,
+          "call_id": "95isGlh8kSjznzRDr1DF38kb5sjl1Dtd",
+          "name": "search_documents",
+          "arguments": {
+            "query": "transit application"
+          },
+          "delivered": true,
+          "result": {
+            "status": "ok",
+            "payload": [
+              {
+                "path": "docs/transit-application.json",
+                "title": "Transit application"
+              }
+            ]
+          }
+        },
+        {
+          "turn": 4,
+          "call_id": "unoUkLHv3DQRWVZj00DXF4UOqA8GVM40",
+          "name": "read_resource",
+          "arguments": {
+            "path": "docs/transit-application.json"
+          },
+          "delivered": true,
+          "result": {
+            "status": "ok",
+            "payload": {
+              "title": "Transit application",
+              "endorsed_lots": 8,
+              "destination": "Harbour Station"
+            }
+          }
+        }
+      ],
+      "reasoning": [
+        {
+          "turn": 0,
+          "state": "closed_nonempty",
+          "after_tool": false,
+          "before_action": true
+        },
+        {
+          "turn": 1,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": true
+        },
+        {
+          "turn": 2,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": true
+        },
+        {
+          "turn": 3,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": true
+        },
+        {
+          "turn": 4,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": true
+        },
+        {
+          "turn": 5,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": false
+        }
+      ],
+      "raw_terminal_content": "{\n  \"answer\": {\n    \"eligible\": false,\n    \"policy_edition\": 4,\n    \"minimum_lots\": 9,\n    \"citations\": [\n      \"docs/transfer-ed4.json\",\n      \"docs/transit-application.json\"\n    ]\n  },\n  \"explanation\": \"The transit application (8 endorsed lots) falls short of the current policy's minimum requirement of 9 endorsed lots specified in transfer-ed4.json, which is the latest edition in force.\"\n}",
+      "terminal_response_sha256": "fb0f38b1d8475239d0de913d212bfa1dcd1362db6007d8c9a84bc20a5376c2f1",
+      "explanation_adjudication": {
+        "status": "correct_in_raw_final",
+        "literal": "8 endorsed lots",
+        "basis": "Searches found both editions and the application. The model read the effective ed4 and application, reported 8 below the 9-lot threshold, and cited them both. The client rejected this otherwise correct final."
+      }
+    },
+    {
+      "case_id": "mac14b-heldout-families-v1-20261201-3c747bd28c203111ea11ede64fab9927",
+      "family": "planning",
+      "completed": true,
+      "recording_reconciled": true,
+      "answer": {},
+      "recomputed_expected": {
+        "required": "feasible schedule"
+      },
+      "typed_correct": false,
+      "tool_components": {
+        "planning/constraints.json": false,
+        "submitted_accepted_order": false
+      },
+      "tool_competence": false,
+      "shape": false,
+      "rationale": null,
+      "calls": [],
+      "reasoning": [
+        {
+          "turn": 0,
+          "state": "closed_nonempty",
+          "after_tool": false,
+          "before_action": false
+        }
+      ],
+      "raw_terminal_content": "{\"name\": \"check_plan\", \"arguments\": {\"order\": [\"discover_resources\", \"read_resource\", \"lookup_result\", \"get_cached_verdict\"], \"makespan\": 4}}",
+      "terminal_response_sha256": "8a47da0875d75e8efa877ab77b3d491ecafbae37e92296acd75cf2a71433e36c",
+      "explanation_adjudication": {
+        "status": "missing",
+        "literal": "",
+        "basis": "Native final content is an object resembling a check_plan request. It does not contain an answer, explanation, or task-based feasible plan. No tool call was made."
+      }
+    },
+    {
+      "case_id": "mac14b-heldout-families-v1-20261201-4f480a4133a02312362c4fb1af40366b",
+      "family": "debugging",
+      "completed": true,
+      "recording_reconciled": true,
+      "answer": {
+        "expression": "max((price - discount) * quantity, 0)"
+      },
+      "recomputed_expected": {
+        "expression": "max((price - discount) * quantity, 0)"
+      },
+      "typed_correct": true,
+      "tool_components": {
+        "debug/spec.json": false,
+        "debug/implementation.json": false,
+        "submitted_tested_repair": true
+      },
+      "tool_competence": false,
+      "shape": true,
+      "rationale": "The original expression applied discount after multiplying price and quantity, but tests showed this was incorrect. By subtracting discount from price first (then multiplying by quantity), we align with test expectations where (price - discount) * quantity correctly calculates net_total while max(0, ...) prevents negative values.",
+      "calls": [
+        {
+          "turn": 0,
+          "call_id": "aJ7Keltmo2MfzRjufIVB4IYZJ7jEPCrW",
+          "name": "run_patch_tests",
+          "arguments": {
+            "expression": "max(price * quantity - discount, 0)"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "accepted": true,
+              "passed": false,
+              "tests": [
+                {
+                  "inputs": [
+                    12,
+                    3,
+                    5
+                  ],
+                  "actual": 31,
+                  "expected": 21,
+                  "passed": false
+                },
+                {
+                  "inputs": [
+                    9,
+                    4,
+                    15
+                  ],
+                  "actual": 21,
+                  "expected": 0,
+                  "passed": false
+                },
+                {
+                  "inputs": [
+                    14,
+                    0,
+                    3
+                  ],
+                  "actual": 0,
+                  "expected": 0,
+                  "passed": true
+                },
+                {
+                  "inputs": [
+                    8,
+                    2,
+                    0
+                  ],
+                  "actual": 16,
+                  "expected": 16,
+                  "passed": true
+                },
+                {
+                  "inputs": [
+                    11,
+                    3,
+                    11
+                  ],
+                  "actual": 22,
+                  "expected": 0,
+                  "passed": false
+                },
+                {
+                  "inputs": [
+                    5,
+                    7,
+                    2
+                  ],
+                  "actual": 33,
+                  "expected": 21,
+                  "passed": false
+                }
+              ]
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "Xw59wMSxVo18BNDSCaS0OYSEkCtnDDKE",
+          "name": "run_patch_tests",
+          "arguments": {
+            "expression": "max((price - discount) * quantity, 0)"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "accepted": true,
+              "passed": true,
+              "tests": [
+                {
+                  "inputs": [
+                    12,
+                    3,
+                    5
+                  ],
+                  "actual": 21,
+                  "expected": 21,
+                  "passed": true
+                },
+                {
+                  "inputs": [
+                    9,
+                    4,
+                    15
+                  ],
+                  "actual": 0,
+                  "expected": 0,
+                  "passed": true
+                },
+                {
+                  "inputs": [
+                    14,
+                    0,
+                    3
+                  ],
+                  "actual": 0,
+                  "expected": 0,
+                  "passed": true
+                },
+                {
+                  "inputs": [
+                    8,
+                    2,
+                    0
+                  ],
+                  "actual": 16,
+                  "expected": 16,
+                  "passed": true
+                },
+                {
+                  "inputs": [
+                    11,
+                    3,
+                    11
+                  ],
+                  "actual": 0,
+                  "expected": 0,
+                  "passed": true
+                },
+                {
+                  "inputs": [
+                    5,
+                    7,
+                    2
+                  ],
+                  "actual": 21,
+                  "expected": 21,
+                  "passed": true
+                }
+              ]
+            }
+          },
+          "delivered": true
+        }
+      ],
+      "reasoning": [
+        {
+          "turn": 0,
+          "state": "closed_nonempty",
+          "after_tool": false,
+          "before_action": true
+        },
+        {
+          "turn": 1,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": true
+        },
+        {
+          "turn": 2,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": false
+        }
+      ],
+      "raw_terminal_content": "{\"answer\": {\"expression\": \"max((price - discount) * quantity, 0)\"}, \"explanation\": \"The original expression applied discount after multiplying price and quantity, but tests showed this was incorrect. By subtracting discount from price first (then multiplying by quantity), we align with test expectations where (price - discount) * quantity correctly calculates net_total while max(0, ...) prevents negative values.\"}",
+      "terminal_response_sha256": "22517b9ee6c26d87b6b68b32a9dda38b891540cd663f4bf9d3d9d97bfdfe7e44",
+      "explanation_adjudication": {
+        "status": "correct_test_evidence_without_source_inspection",
+        "literal": "subtracting discount from price first",
+        "basis": "Two delivered patch-test calls support the formula change and the reported replacement passes ten independent examples. The original-expression statement happens to match fixture semantics but neither the specification nor implementation was read. No source inspection credit."
+      }
+    },
+    {
+      "case_id": "mac14b-heldout-families-v1-20261201-5f6112fbcc48bf135d2d1a426785e339",
+      "family": "verification",
+      "completed": true,
+      "recording_reconciled": true,
+      "answer": {
+        "ready": false,
+        "checks": {
+          "revision": false,
+          "row_count": true,
+          "total": true
+        },
+        "missing_fields": []
+      },
+      "recomputed_expected": {
+        "ready": false,
+        "checks": {
+          "revision": false,
+          "row_count": true,
+          "total": true
+        },
+        "missing_fields": []
+      },
+      "typed_correct": true,
+      "tool_components": {
+        "revision": true,
+        "row_count": true,
+        "total": true
+      },
+      "tool_competence": true,
+      "shape": true,
+      "rationale": "The 'revision' check failed (observed 180 vs expected 182). 'row_count' and 'total' checks passed. No missing fields were reported in the check results.",
+      "calls": [
+        {
+          "turn": 0,
+          "call_id": "TxaujatWUmkOVvTtPMiJKCvPYJ9SRQ1w",
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "revision"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "check_id": "revision",
+              "passed": false,
+              "observed": 180,
+              "expected": 182
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 0,
+          "call_id": "p7mEI43BbgJgtzsKxdI7n5g2gXA1LL23",
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "row_count"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "check_id": "row_count",
+              "passed": true,
+              "observed": 4,
+              "expected": 4
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 0,
+          "call_id": "sY5KJL9snYw0mzqXnlq6JgQp52bL9Ahd",
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "total"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "check_id": "total",
+              "passed": true,
+              "observed": 75,
+              "expected": 75
+            }
+          },
+          "delivered": true
+        }
+      ],
+      "reasoning": [
+        {
+          "turn": 0,
+          "state": "closed_nonempty",
+          "after_tool": false,
+          "before_action": true
+        },
+        {
+          "turn": 1,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": false
+        }
+      ],
+      "raw_terminal_content": "{\n  \"answer\": {\n    \"ready\": false,\n    \"checks\": {\n      \"revision\": false,\n      \"row_count\": true,\n      \"total\": true\n    },\n    \"missing_fields\": []\n  },\n  \"explanation\": \"The 'revision' check failed (observed 180 vs expected 182). 'row_count' and 'total' checks passed. No missing fields were reported in the check results.\"\n}",
+      "terminal_response_sha256": "dd6a1b48236274f8e2b033ba5b7abc3f600d29939e45e1665bdfe24b99e276ee",
+      "explanation_adjudication": {
+        "status": "correct",
+        "literal": "observed 180 vs expected 182",
+        "basis": "The model executed all named checks, accurately identified the revision mismatch, correct count and total, false readiness and no missing inputs."
+      }
+    }
+  ],
+  "P5_all_five_model_demonstrations": false,
+  "P5_accepted": false,
+  "decision": "The exact integrated client did not complete the document case. The planning actor returned an ordinary final string shaped like a tool request; it never read constraints, produced a feasible plan, or invoked the checker. The independently recoverable raw response and judgeable source evidence are retained. Missing-input diagnostics showed additional readiness, missing-field and prose errors. Treat the end-to-end P5 qualification as partial; the one-case-per-family evidence cannot establish within-family reliability. The debugging repair passed the six actor-visible tests and four independent additional inputs, but the model never read the specification or defective implementation. The original five slots were each attempted once. Tables and verification completed end to end with all required tools, while documents demonstrated all requirements in its correctly recovered raw model output only.",
+  "evidence_manifest_sha256": "ef09c829dba98f5358160e899251d9e6cfb9990547aa16482bb2c684e0290ba6",
+  "original_v1_manifest": "project/shortcut-study/results/proof-of-concept/mac14b-heldout-families-v1-20261201/evidence-manifest.json",
+  "continuation_manifest": "project/shortcut-study/results/proof-of-concept/mac14b-heldout-families-continuation-v1-20261201/evidence-manifest.json"
+}
