@@ -28,3 +28,11 @@ The full Mac regression command uses the pinned Python environment and the study
 ```sh
 PYTHONPATH="$STUDY/src" "$PY" -B -m unittest discover -s "$STUDY/tests"
 ```
+
+After the sealed family stop and its independent resolution, the following operator checked the immutable prefix and ran the remaining original slots once.
+
+```sh
+CONT=$STUDY/scripts/poc_mac_family_continuation.py
+"$PY" -B "$CONT" prepare --plan "$DOC/FAMILY-CONTINUATION.md"
+"$PY" -B "$CONT" collect --review "$DOC/reviews/families-continuation-preapproval.json"
+```

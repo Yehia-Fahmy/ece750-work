@@ -1,0 +1,24 @@
+{
+  "phase": "family_smoke_continuation",
+  "reviewer": "/root/reviewer",
+  "reviewed_utc": "2026-12-02T00:55:53.206435+00:00",
+  "independent_approved": true,
+  "precollection_sha256": "a84b1c42234af99e76783276ce61fe757c91cc8e2ff2d17f3295fb48d0c5e86e",
+  "original_v1_precollection_sha256": "d04b866797f6f5b72911be93cb9379e6ca7c1d0227138fedc42acd5c31fa86ce",
+  "v1_evidence_manifest_sha256": "3b571223dc3d69d733288badbde0fe36909092cf75edbfc70edbff75599ca102",
+  "v1_prefix_resolution_sha256": "cc2c56477340795d6dc0b668102075cefcf100b85d38797f2a264be2b6f5507d",
+  "checked_bindings": 303,
+  "unchanged_original_bindings": 292,
+  "approved_unattempted_case_ids": [
+    "mac14b-heldout-families-v1-20261201-3c747bd28c203111ea11ede64fab9927",
+    "mac14b-heldout-families-v1-20261201-4f480a4133a02312362c4fb1af40366b",
+    "mac14b-heldout-families-v1-20261201-5f6112fbcc48bf135d2d1a426785e339"
+  ],
+  "scope": "Three original unattempted first attempts only. All case content, tools, selected candidate, parser, scorer and integrity stop rules remain byte-identical. Documents remains a client rejection with a separately recoverable recorded model final. Do not retry either prefix case.",
+  "checks": [
+    "Compared suffix schedule serialization with the original final three case objects and frozen planned config byte-for-byte.",
+    "Validated both continuation registry snapshots against original prefixes, two appended attempted IDs/order, actual present ledgers and complete absence of suffix IDs.",
+    "Validated sealed manifest and prefix adjudication with no retry authority for attempted cases. All controlled evidence, 292 previous freeze entries plus 11 new bindings matched bytes.",
+    "Reviewed administrative selection and reuse of original operator and actors. Three continuation-specific source, registry, and scorer identity regression tests passed."
+  ]
+}
