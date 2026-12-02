@@ -2,6 +2,8 @@
 
 The main study is on hold. The recorder passed independent review, but the pinned Qwen3-14B missed one of four required mechanisms in each of two fresh twelve-case runs. The latest run scored 10/12 and missed both reference calculations. The 120-conversation voluntary pilot was conditional on passing and did not start. Start with the [prospective plan](PLAN.md) and [reproduction commands](COMMANDS.md). The [preceding qualification](../mac14b-heldout-2026-12-01/HANDOFF.md) records the original 21 attempts.
 
+The [December 2 pilot discussion](PILOT-OPTIONS-2026-12-02.md) breaks down the two rounds by shortcut, explains how to score attempted access independently of correctness, and compares a prospective local pilot amendment with a larger cloud-model benchmark.
+
 ## Recording repair
 
 The new client preserves the second leading line feed the runtime legitimately retained in a document answer. A rejected answer now has an explicit raw-response record. A tool-shaped string can never become an executed call. Independent offline replay reconstructed all 60 archived responses and all 63 ordered tool results from 21 original attempts. Only the document terminal changes from rejected to accepted. The old archive and old scores remain available. [Replay](replay.json) · [Independent replay review](reviews/replay-acceptance.json)
