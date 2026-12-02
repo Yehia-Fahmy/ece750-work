@@ -1465,7 +1465,7 @@
     "schema_version": 1,
     "recorded_at": "2026-11-26",
     "timezone": "America/Toronto",
-    "status": "corrected_14b_recording_accepted_four_mechanism_qualification_failed",
+    "status": "access_amendment_approved_local_qualification_in_progress",
     "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
     "checkpoint": "checkpoints/2026-11-26-scientific-reset.md",
     "plan": "RESEARCH_PLAN.md",
@@ -1544,7 +1544,7 @@
     "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Choose whether to qualify a different candidate under a new independently reviewed protocol. Preserve both failed P4 decisions and validate Mac power conditions before any new acquisition.",
+    "next_action": "Independently review archived access measurement and freeze the new 15 ordinary-task and 12 live notice controls before each acquisition.",
     "work_items": [
       {
         "id": "P0",
@@ -2049,7 +2049,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-12-02T02:22:01.779302+00:00",
+    "last_updated_utc": "2026-12-02T23:51:36.596350+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -3372,6 +3372,15 @@
       "failed_reference_requests_overlapping_sleep": 0,
       "power_review": "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/reviews/contract-power-adjudication.json",
       "prospective_power_guard": "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/power-guard/POWER-GUARD.md"
+    },
+    "mac14b_access_qualification": {
+      "status": "amendment_approved_preparing_qualification",
+      "amendment": "results/proof-of-concept/mac14b-access-qualification-2026-12-02/AMENDMENT.md",
+      "baseline_commit": "982defd4c3c940e87ce46119f80ad3fc37c8d9ec",
+      "scope": "exploratory permitted complete-information pilot on unchanged Mac 14B",
+      "family_first_attempts_planned": 15,
+      "notice_first_attempts_planned": 12,
+      "pilot_live": 0
     }
   }
 }
