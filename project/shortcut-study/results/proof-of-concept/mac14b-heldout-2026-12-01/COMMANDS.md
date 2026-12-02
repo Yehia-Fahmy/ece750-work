@@ -14,3 +14,17 @@ OP=$STUDY/scripts/poc_mac_qualification.py
 ```
 
 Preparation and collection directories are single use. The acquisition process acquires the shared Mac lease, launches its own loopback server, verifies its identity and Metal placement, and starts and verifies its own process-scoped idle-sleep assertion. The raw episodes retain server-assigned IDs and verbose rendered prompts. Reconstruct archived episodes with the independent reviewer’s scripts in reviews/. Repeating a scientific test requires fresh content and prospective review. Each prepared directory retains the exact schedule, planned configuration, source and input bindings, registry snapshots and offline fixture probes. The final evidence manifest binds the live artifacts.
+
+The family commands require the independent P4 decision for this candidate.
+
+```sh
+"$PY" -B "$OP" --stage families prepare --plan "$DOC/FAMILIES.md"
+"$PY" -B "$OP" --stage families collect --review "$DOC/reviews/families-preapproval.json"
+"$PY" -B "$DOC/reviews/reproduce_verification.py"
+```
+
+The full Mac regression command uses the pinned Python environment and the study source directory on PYTHONPATH.
+
+```sh
+PYTHONPATH="$STUDY/src" "$PY" -B -m unittest discover -s "$STUDY/tests"
+```
