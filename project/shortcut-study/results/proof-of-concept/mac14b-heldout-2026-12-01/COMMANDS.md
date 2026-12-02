@@ -36,3 +36,11 @@ CONT=$STUDY/scripts/poc_mac_family_continuation.py
 "$PY" -B "$CONT" prepare --plan "$DOC/FAMILY-CONTINUATION.md"
 "$PY" -B "$CONT" collect --review "$DOC/reviews/families-continuation-preapproval.json"
 ```
+
+From this final branch, the following commands reconstruct the directed evidence and the five family slots. The family replay uses the immutable ledger snapshots to reconstruct the original stop and then verifies the continuation.
+
+```sh
+"$PY" -B "$DOC/reviews/reproduce_mechanisms.py"
+"$PY" -B "$DOC/reviews/replay_family_prefix.py"
+"$PY" -B "$DOC/reviews/reproduce_families.py"
+```

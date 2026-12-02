@@ -2,7 +2,7 @@
 
 Start with the [November 26 checkpoint](checkpoints/2026-11-26-scientific-reset.md), then the [proof-of-concept and research plan](RESEARCH_PLAN.md). Scientific validity takes priority: keep reasoning enabled, verify capture across all four shortcut mechanisms, and use the researcher's three observation conditions. Deadline-driven narrowing is superseded; rented GPUs may be considered with a concrete cost decision.
 
-**Current progress.** The [ordered native bundle comparison](results/proof-of-concept/mac-native-bundles-2026-11-28/HANDOFF.md) records the replay of all three previous rejections, the fresh paired live runs and their independently reviewed capability limits. The [previous Mac qualification](results/proof-of-concept/mac-14b-qualification-2026-11-28/HANDOFF.md) retains the original single-call results.
+**Current progress.** The December 1 Mac 14B qualification accepted P4 on 12 directed mechanism cases. P5 remains open after five family smokes and four separate verification diagnostics. The dated handoff records all 21 first attempts, the document-client interruption, the independently reviewed continuation, and the next offline check. [December 1 qualification](results/proof-of-concept/mac14b-heldout-2026-12-01/HANDOFF.md) · [Previous ordered comparison](results/proof-of-concept/mac-native-bundles-2026-11-28/HANDOFF.md)
 
 **Historical implementation reference below:** commands, caveats and gate statements describe earlier versions and may be superseded by later code/reviews. They do not establish current readiness or override the new plan. Verify an exact source/configuration before reusing a command.
 

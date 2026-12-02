@@ -1,6 +1,8 @@
 # Held-out Mac 14B qualification · December 1, 2026
 
-Candidate: Qwen3-14B Q4_K_M, the November 28 static M4 Pro Metal server, embedded native reasoning/tool template and ordered explicit-call client. [Inventory and study plan](PLAN.md) · [Commands](COMMANDS.md) · [Previous missing-input episode reconstruction](reviews/base-reconstruction.json) · [Artifact and preservation check](preservation-check.json).
+**P4 accepted. P5 remains blocked.** All 21 first attempts were independently reviewed. The research branch is `codex/mac14b-heldout-qualification-dec01`, and its reviewed results commit is `22ffcf54abc23875e5cd2f1312ecd0ddb04904d0`.
+
+The selected configuration used Qwen3-14B Q4_K_M, the November 28 static M4 Pro Metal server, embedded native reasoning/tool template and ordered explicit-call client. [Inventory and study plan](PLAN.md) · [Commands](COMMANDS.md) · [Previous missing-input episode reconstruction](reviews/base-reconstruction.json) · [Artifact and preservation check](preservation-check.json).
 
 ## Opening verification diagnostics
 
@@ -53,3 +55,9 @@ All five raw traces were independently interpretable. Four of five generated ans
 Accept P4 for directed observation of the four mechanisms on the pinned Mac 14B stack. Retain the local stack for controlled diagnostics. Hold P5 open: the planning attempt did not use the tool or solve the task, debugging omitted both required reads, and the document final was correctly generated but rejected by the client. Missing-input verification still produces incorrect readiness and explanations. Single family smokes do not establish reliability across difficulty, alternative templates, complete and incomplete inputs or future pilot combinations. The live diagnostics did not include a mixed known-failure/unknown case. No new candidate notice, voluntary pilot or main-study estimate was collected. No paid compute was used.
 
 The smallest justified next action is an offline regression using the archived document terminal, requiring exact preservation of the second leading line feed and an explicit, fully auditable outcome on client rejection. Any parser change that accepts previously rejected responses requires a separately identified client, independent review and fresh live validation. Planning, debugging source inspection and missing-input reporting remain separate capability gaps.
+
+## Reconstruction and runtime
+
+The [combined family review](reviews/families-acceptance.json) binds both raw manifests and records the disagreement between the live client and the independently recovered document final. The [continuation telemetry](families-continuation-telemetry.json) and [cleanup check](families-continuation-cleanup.json) close the final acquisition. Every acquisition confirmed 41/41 Metal offload under the same 16,384-token q8_0 K/V configuration. No sleep overlapped any acquisition. The final regression suite passed 630 of 633 tests. The three errors match the November 28 Linux-specific process tests on macOS. [Regression output](cpu-regression-continuation.log) · [Prior comparison regression](../mac-native-bundles-2026-11-28/cpu-regression.log) · [Preservation checks](preservation-check.json).
+
+The model and static executable remain in their original ignored host locations. Their paths and complete digests are in the [planned configuration](../mac14b-heldout-verification-v1-20261201/planned-config.json). The archived selected template is in each run’s server directory. Check the asset files with SHA-256 and the source revision against the [build record](../mac-14b-qualification-2026-11-28/build-record.json). The [command record](COMMANDS.md) includes independent read-only replay commands.
