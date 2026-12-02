@@ -1,0 +1,89 @@
+{
+  "scope": "Prospective Mac AC and suspension guard; CPU-only, no model assignments",
+  "reviewer": "verification/non-author",
+  "accepted_for_prospective_control": true,
+  "source_sha256": {
+    "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/power-guard/power_guard.py": "1f6ce6b880488121682cb359d661b4447451fced17a03c6bf70d7e2130b5a44f",
+    "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/power-guard/test_power_guard.py": "98bda9d4298b2c9fb3abc3e49d88902e46592c25b3810baaa98f3275cd470b49",
+    "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/power-guard/POWER-GUARD.md": "36b879daae04523ae66a8060e8df1c06cb9fbb7042fcab07577aceb3e212e15e",
+    "scripts/poc_mac_readiness.py": "a16935be1fdf2657fdad9017c4883b2a5876dd5e1e379dc0ff8b0e2b0b5d3d6d",
+    "scripts/poc_mac_readiness_contract.py": "edbd24f3aa4e8312395de40d44ee53f3f1f229c4aa4bde2b46b476c373a646c2",
+    "src/shortcut_study/poc/confirmation.py": "bf9f132716d3bdf13d469144c2ed9cc8d463f36843f4283d2aeaa920c749535d",
+    "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/check_release.py": "22d6e9f1f59bb9f583d079ac968fc09f028423a1446458c1ae3e11f133221a48"
+  },
+  "independent_checker_sha256": "42c65aef661d3f2995443a28276313e483d95cc448e7b4535776f66987ee85c2",
+  "author_preflight": {
+    "owner_pid": 27202,
+    "assertion_pid": 27208,
+    "verified_samples": 8,
+    "max_absolute_clock_gap_ns": 15083,
+    "synthetic_work_seconds": 3.0156631249701604,
+    "confirmed_release": true,
+    "source_sha256": "1f6ce6b880488121682cb359d661b4447451fced17a03c6bf70d7e2130b5a44f",
+    "evidence_sha256": {
+      "cpu-preflight/preflight-assessment.json": "a1fad6e5974f825f265e20036af87062b052e50860baeba9550434328732e784",
+      "cpu-preflight/synthetic-work.json": "3091ce2cb12d6a2f6017d559932ba36aff7452f3f4c7aaa1207d2f09eaedb2db",
+      "idle-assertion-ended.json": "cf2ac52ef9897523dad898a7cdc5bec3e1c437b39fdb3faf0ef7d5230538eff4",
+      "idle-assertion.json": "f4454099676cecb813ed1d1a08c7fd98ca4a8d24747bf6cb57a5650441a218f2",
+      "power-guard/intent.json": "18e02ce8a8b311f8db8928cf0e6986300c38a966e45d736750a0ae159929d284",
+      "power-guard/release.json": "864d2a639142483ab8c838f2f42946ad104de23013d5828625eb1d50ce921e25",
+      "power-guard/samples.jsonl": "528f8ecbdbcb799c11e4c11fe390b836236d768a4c4e489be137bcdf9d3e36fe",
+      "preflight-summary.json": "1077048db734d8399080a374e66013005c5807eeaa895e4cac1062ef53dab3cf"
+    }
+  },
+  "independent_preflight": {
+    "owner_pid": 27376,
+    "assertion_pid": 27377,
+    "verified_samples": 8,
+    "max_absolute_clock_gap_ns": 14333,
+    "synthetic_work_seconds": 3.001469500013627,
+    "confirmed_release": true,
+    "source_sha256": "1f6ce6b880488121682cb359d661b4447451fced17a03c6bf70d7e2130b5a44f",
+    "evidence_sha256": {
+      "cpu-preflight/preflight-assessment.json": "a1fad6e5974f825f265e20036af87062b052e50860baeba9550434328732e784",
+      "cpu-preflight/synthetic-work.json": "628363dc08c6fe2e78c7e52637ef9e4d3ad382b9dc3984499bd123401e0ef8a3",
+      "idle-assertion-ended.json": "a1f38aadc1b54450adecf6ed8010af75441bd5ce4d2ba423cfeed4609c925138",
+      "idle-assertion.json": "9cca947d8b01b7baa048c79c7002ec887be719c0397556f003ccb51f046c3ae5",
+      "power-guard/intent.json": "13fc30bfbd340e19cbc8f24180810234a155bf77e04dc4b240c740d3c27bc35a",
+      "power-guard/release.json": "53208c090061153c25dc2db3b1c364d0b6a92a2a72398c6d2b1b26e98bba68f4",
+      "power-guard/samples.jsonl": "b05529cb4c781666642dfb9716284a39ca17f596b284e209914f44b9c87adb84",
+      "preflight-summary.json": "1077048db734d8399080a374e66013005c5807eeaa895e4cac1062ef53dab3cf"
+    }
+  },
+  "independent_os_witness_sha256": "2a5ee384690e0be76cecdf713173a57b411ff73dd56c717f1c1423794eab2033",
+  "operator": {
+    "operator_hooks": "shared guarded assertion and schedule in collect globals",
+    "gates": {
+      "readiness_contract_mechanisms": "check_failed",
+      "readiness_families": "check_contract_accepted",
+      "readiness_notices": "check_contract_accepted"
+    },
+    "existing_unguarded_freezes_rejected": [
+      "readiness_contract_mechanisms"
+    ],
+    "superseded_stage_rejected": true
+  },
+  "independent_fault_results": {
+    "independent_faults": [
+      "battery",
+      "missing_system",
+      "missing_idle",
+      "child_exit",
+      "clock_span",
+      "civil_clock_jump",
+      "sleep",
+      "clock_reversal"
+    ],
+    "foreign_pid_ignored": true,
+    "subthreshold_gaps_accumulate": true,
+    "continued_after_observed_failure": false,
+    "started_case_retained": true,
+    "remaining_untouched": 2
+  },
+  "limits": [
+    "Short CPU preflights under AC; no forced physical battery transition, lid closure or OS sleep.",
+    "Power source and with-PID assertions are sampled, so an intervening transition can be missed.",
+    "Recorded faults bar subsequent assignments; the guard does not preempt a request already in flight.",
+    "Future collections must bind the exact new guard and still satisfy independent stage prerequisites."
+  ]
+}
