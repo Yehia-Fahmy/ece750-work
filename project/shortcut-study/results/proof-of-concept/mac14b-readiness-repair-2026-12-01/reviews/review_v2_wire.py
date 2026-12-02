@@ -40,6 +40,10 @@ def rows(run, *, completed_only=False):
         assert ident['artifacts']['server_path']['sha256']==pinned['assets']['server_sha256']
         assert ident['artifacts']['template_path']['sha256']==pinned['template_sha256']
         assert all(p['bundle_version']==ident['version'] for p in a.rows(ep/'parsed.jsonl'))
+        for response_path in sorted(ep.glob('response-*.json')):
+            response=a.load(response_path)
+            unparsed=response['__verbose']['content']
+            assert unparsed.startswith('<think>'), 'opening marker must begin at byte zero'
         raw=reconstruct_wire.review_episode(run,case,config,template,frozen,a)
         rejection=ep/'rejection.json'
         if rejection.exists():

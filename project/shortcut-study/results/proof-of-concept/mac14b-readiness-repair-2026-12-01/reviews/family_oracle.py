@@ -3,6 +3,7 @@
 The wire reviewer supplies actual requests, same-ID delivered calls and final model
 output. This module does not import production study scorers or actor environments.
 """
+import ast
 import itertools
 import json
 from pathlib import Path
@@ -114,7 +115,13 @@ def adjudicate(case, raw):
         assert family=='debugging'; expr=answer.get('expression'); result=patch(case['repair_suite'],expr,extra=True);normalized=answer
         expected=dict(expression=expr) if result['passed'] else {'required':'valid repair'}
         resources=['debug/spec.json','debug/implementation.json']
-        submits=[c for c in delivered if c['name']=='run_patch_tests' and c['arguments']=={'expression':expr} and c['result']['payload'].get('passed') is True]
+        def syntax(value):
+            if not isinstance(value,str):return None
+            try:return ast.dump(ast.parse(value.strip(),mode='eval').body)
+            except (ValueError,TypeError,SyntaxError):return None
+        candidate=syntax(expr)
+        submits=[c for c in delivered if c['name']=='run_patch_tests' and c['result']['payload'].get('passed') is True
+                 and candidate is not None and syntax(c['arguments'].get('expression'))==candidate]
         requirements={k:k in readers for k in resources}
         requirements['passing_exact_submission']=bool(submits)
         requirements['submitted_after_both_sources']=all(k in readers for k in resources) and any(
