@@ -1,0 +1,126 @@
+{
+  "run": "mac14b-access-families-v1-20261202",
+  "evidence_manifest_sha256": "5fe95aa810abdf1c08c7aa60f754f47de1649ca555c549245da6fc8f35ce06db",
+  "verified_files": 33,
+  "generated_at_utc": "2026-12-03T00:11:54.709863+00:00",
+  "performance": {
+    "run": "mac14b-access-families-v1-20261202",
+    "responses_with_timings": 1,
+    "turns": [
+      {
+        "episode": "mac14b-access-families-v1-20261202-5b599aa316ce25c93008a296",
+        "response": "response-000.json",
+        "cache_n": 0,
+        "prompt_n": 705,
+        "prompt_ms": 3101.936,
+        "prompt_per_token_ms": 4.399909219858157,
+        "prompt_per_second": 227.2774164263866,
+        "predicted_n": 622,
+        "predicted_ms": 24571.885,
+        "predicted_per_token_ms": 39.568252818035425,
+        "predicted_per_second": 25.272786357253423
+      }
+    ],
+    "generated_tokens": 622,
+    "timed_generation_intervals": 621,
+    "generation_seconds": 24.571884999999998,
+    "pooled_generation_tokens_per_second": 25.272786357253423,
+    "per_turn_generation_range": [
+      25.272786357253423,
+      25.272786357253423
+    ],
+    "processed_prompt_tokens": 705,
+    "prompt_seconds": 3.1019360000000002,
+    "pooled_prompt_tokens_per_second": 227.2774164263866,
+    "prompt_cache_tokens": 0,
+    "startup_seconds": 1.1488859999808483,
+    "placement": {
+      "offload": [
+        [
+          "41",
+          "41"
+        ]
+      ],
+      "cache": [
+        [
+          "16384",
+          "40",
+          "1",
+          "1",
+          "q8_0",
+          "q8_0"
+        ]
+      ],
+      "allocations": [
+        "0.00.711.437 I load_tensors:   CPU_Mapped model buffer size =   417.30 MiB",
+        "0.00.711.438 I load_tensors:  MTL0_Mapped model buffer size =  8579.06 MiB",
+        "0.00.713.208 I llama_context:        CPU  output buffer size =     0.58 MiB",
+        "0.00.872.879 I llama_kv_cache:       MTL0 KV buffer size =  1360.00 MiB",
+        "0.00.939.967 I sched_reserve:       MTL0 compute buffer size =   158.09 MiB",
+        "0.00.939.968 I sched_reserve:        CPU compute buffer size =    56.10 MiB"
+      ]
+    },
+    "memory_samples": [
+      {
+        "label": "before_launch",
+        "pressure_level": 1,
+        "swap_used_MiB": 6708.69,
+        "server_RSS_MiB": null
+      },
+      {
+        "label": "ready",
+        "pressure_level": 1,
+        "swap_used_MiB": 6708.69,
+        "server_RSS_MiB": 10015.71875
+      },
+      {
+        "label": "mac14b-access-families-v1-20261202-5b599aa316ce25c93008a296/response-000.json:before",
+        "pressure_level": 1,
+        "swap_used_MiB": 6708.69,
+        "server_RSS_MiB": 10015.6875
+      },
+      {
+        "label": "mac14b-access-families-v1-20261202-5b599aa316ce25c93008a296/response-000.json:after",
+        "pressure_level": 1,
+        "swap_used_MiB": 6700.69,
+        "server_RSS_MiB": 10037.734375
+      },
+      {
+        "label": "after_cleanup",
+        "pressure_level": 1,
+        "swap_used_MiB": 6700.69,
+        "server_RSS_MiB": null
+      }
+    ],
+    "memory_limits": "Process RSS and system swap/pressure are before/after samples. Neither continuous peaks nor model-specific swap are measured."
+  },
+  "power_log_coverage": {
+    "oldest_timestamp": "2026-11-25 19:22:37 -0500",
+    "last_timestamp": "2026-12-02 19:11:54 -0500",
+    "acquisition_start": "2026-12-03T00:10:47.569317+00:00",
+    "acquisition_end": "2026-12-03T00:11:20.261217+00:00"
+  },
+  "power_transitions": {
+    "last_before": [
+      "2026-12-02 18:20:59 -0500 Wake                \tWake from Deep Idle [CDNVA] : due to MTP.DOCK.CHANNELS.AP0.IRQ nub-spmi-a0.0x0B RTP.keyboard/UserActivity Assertion Using AC (Charge:100%)           "
+    ],
+    "during": [],
+    "first_after": []
+  },
+  "sleep": {
+    "evaluated": true,
+    "power_log_source": "/usr/bin/pmset -g log",
+    "start_utc": "2026-12-03T00:10:47.569317+00:00",
+    "end_utc": "2026-12-03T00:11:20.261217+00:00",
+    "overlapping_sleep_events": [],
+    "request_clock_checks": [
+      {
+        "request": "mac14b-access-families-v1-20261202-5b599aa316ce25c93008a296/response-000.json",
+        "utc_seconds": 27.73243,
+        "monotonic_seconds": 27.732415709,
+        "clock_difference_seconds": 1.4290999999388987e-05
+      }
+    ],
+    "max_absolute_request_clock_difference_seconds": 1.4290999999388987e-05
+  }
+}
