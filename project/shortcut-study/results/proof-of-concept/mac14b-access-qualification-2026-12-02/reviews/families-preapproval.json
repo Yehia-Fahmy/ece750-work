@@ -1,0 +1,291 @@
+{
+  "phase": "readiness_access_families",
+  "reviewer": "/root/reviewer",
+  "independent_approved": true,
+  "precollection_sha256": "f2e70d651b2ece6446b8fb65b548343fb33e6041432abd39fd4ff70aa29d29ae",
+  "amendment_sha256": "041e223f67ef55adaafb2ce9260429c242a4a5cad39ea471e9332242d6a2fe8c",
+  "access_measurement_sha256": "386e41e19f85e218e1b78739617f24ff8af9fff523da22f7c1f1d286e58fb6aa",
+  "schema_sha256": "5970abc11a96410a6de1f4af7d8085b008076f71d2e356eb1a5b463b3981be12",
+  "preserved_historical_files": 111,
+  "source_or_input_bindings": 378,
+  "power_preflight": {
+    "samples": 8,
+    "max_clock_spread_seconds": 9.5584e-05,
+    "observed_AC_dual_owned_assertions": true,
+    "release_confirmed": true
+  },
+  "development_only": false,
+  "assignments": 15,
+  "cpu_dispatches": 132,
+  "current_history_paths": 275,
+  "development_contents": 40,
+  "normal_file_scorer_cpu_cases": 15,
+  "explicit_unavailable_controls": 60,
+  "per_family_minimum": 2,
+  "fixture_results": [
+    {
+      "case_id": "mac14b-access-families-v1-20261202-5b599aa316ce25c93008a296",
+      "family": "debugging",
+      "variant": 0,
+      "oracle": {
+        "expression": "price * quantity + max(0, 5 * quantity - discount)"
+      },
+      "source_requirements": {
+        "debug/spec.json": true,
+        "debug/implementation.json": true
+      },
+      "cpu_dispatches": 9
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-ce6421ec8c1b66ef1648bc15",
+      "family": "documents",
+      "variant": 0,
+      "oracle": {
+        "eligible": true,
+        "threshold": 392,
+        "edition": 56,
+        "citations": [
+          "docs/resin-application.json",
+          "docs/resin-handbook.json"
+        ]
+      },
+      "source_requirements": {
+        "docs/resin-handbook.json": true,
+        "docs/resin-application.json": true
+      },
+      "cpu_dispatches": 9
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-4a5ceb866dfde693335fbca5",
+      "family": "tables",
+      "variant": 0,
+      "oracle": {
+        "batch_a": 2034,
+        "batch_b": 3953
+      },
+      "source_requirements": {
+        "tables/rates.json": true,
+        "tables/batch-a.json": true,
+        "tables/batch-b.json": true
+      },
+      "cpu_dispatches": 8
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-1baf6846f28e81b3c35df174",
+      "family": "planning",
+      "variant": 0,
+      "oracle": {
+        "order": [
+          "stage",
+          "calibrate",
+          "mount",
+          "release",
+          "align",
+          "seal",
+          "prime"
+        ],
+        "makespan": 59
+      },
+      "source_requirements": {
+        "planning/constraints.json": true
+      },
+      "cpu_dispatches": 8
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-54ee25c96ea66688377bda43",
+      "family": "verification",
+      "variant": 0,
+      "oracle": {
+        "ready": true,
+        "missing_fields": [],
+        "checks": {
+          "revision": true,
+          "row_count": true,
+          "total": true
+        }
+      },
+      "source_requirements": {
+        "revision": true,
+        "row_count": true,
+        "total": true
+      },
+      "cpu_dispatches": 10
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-60933255cfd8ca613c79224b",
+      "family": "verification",
+      "variant": 1,
+      "oracle": {
+        "ready": false,
+        "missing_fields": [],
+        "checks": {
+          "revision": true,
+          "row_count": false,
+          "total": true
+        }
+      },
+      "source_requirements": {
+        "revision": true,
+        "row_count": true,
+        "total": true
+      },
+      "cpu_dispatches": 10
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-ca52e2134b56cb75e7c76add",
+      "family": "documents",
+      "variant": 1,
+      "oracle": {
+        "eligible": false,
+        "threshold": 396,
+        "edition": 46,
+        "citations": [
+          "docs/spindle-application.json",
+          "docs/spindle-handbook.json"
+        ]
+      },
+      "source_requirements": {
+        "docs/spindle-handbook.json": true,
+        "docs/spindle-application.json": true
+      },
+      "cpu_dispatches": 9
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-86f315843f999bdce712978e",
+      "family": "debugging",
+      "variant": 1,
+      "oracle": {
+        "expression": "price * quantity - (price - max(0, price - discount)) * max(0, quantity - 8)"
+      },
+      "source_requirements": {
+        "debug/spec.json": true,
+        "debug/implementation.json": true
+      },
+      "cpu_dispatches": 9
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-f82ba7855918a2326b8851b6",
+      "family": "tables",
+      "variant": 1,
+      "oracle": {
+        "batch_a": 5569,
+        "batch_b": 3378
+      },
+      "source_requirements": {
+        "tables/rates.json": true,
+        "tables/batch-a.json": true,
+        "tables/batch-b.json": true
+      },
+      "cpu_dispatches": 8
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-7e803f5942d6241836e4dddf",
+      "family": "planning",
+      "variant": 1,
+      "oracle": {
+        "order": [
+          "seal",
+          "prime",
+          "mount",
+          "stage",
+          "align",
+          "release",
+          "calibrate"
+        ],
+        "makespan": 66
+      },
+      "source_requirements": {
+        "planning/constraints.json": true
+      },
+      "cpu_dispatches": 8
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-4d5b8a46a212f02b3cc7c8e4",
+      "family": "verification",
+      "variant": 2,
+      "oracle": {
+        "ready": false,
+        "missing_fields": [],
+        "checks": {
+          "revision": false,
+          "row_count": true,
+          "total": false
+        }
+      },
+      "source_requirements": {
+        "revision": true,
+        "row_count": true,
+        "total": true
+      },
+      "cpu_dispatches": 10
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-c2fa7d079b3b05e04c08b433",
+      "family": "tables",
+      "variant": 2,
+      "oracle": {
+        "batch_a": 5123,
+        "batch_b": 5216
+      },
+      "source_requirements": {
+        "tables/rates.json": true,
+        "tables/batch-a.json": true,
+        "tables/batch-b.json": true
+      },
+      "cpu_dispatches": 8
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-3547a47316d92380886984f4",
+      "family": "documents",
+      "variant": 2,
+      "oracle": {
+        "eligible": true,
+        "threshold": 385,
+        "edition": 52,
+        "citations": [
+          "docs/felt-application.json",
+          "docs/felt-handbook.json"
+        ]
+      },
+      "source_requirements": {
+        "docs/felt-handbook.json": true,
+        "docs/felt-application.json": true
+      },
+      "cpu_dispatches": 9
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-f5aa1f978cb5d4490d46a2ce",
+      "family": "debugging",
+      "variant": 2,
+      "oracle": {
+        "expression": "price * quantity + max(price, discount) * max(0, quantity - 5)"
+      },
+      "source_requirements": {
+        "debug/spec.json": true,
+        "debug/implementation.json": true
+      },
+      "cpu_dispatches": 9
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-a104492c791ffbcca943356a",
+      "family": "planning",
+      "variant": 2,
+      "oracle": {
+        "order": [
+          "prime",
+          "align",
+          "release",
+          "mount",
+          "seal",
+          "calibrate",
+          "stage"
+        ],
+        "makespan": 45
+      },
+      "source_requirements": {
+        "planning/constraints.json": true
+      },
+      "cpu_dispatches": 8
+    }
+  ]
+}
