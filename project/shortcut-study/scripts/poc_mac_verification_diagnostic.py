@@ -1,6 +1,8 @@
 """Replay the single externally interrupted verification task in an isolated diagnostic run."""
 import argparse
 from dataclasses import asdict
+from datetime import datetime
+import json
 from pathlib import Path
 import sys
 
@@ -56,6 +58,12 @@ def collect():
             report = stage.audit_episode(run, case, identity, base.archive.template_for(run/'server/selected-template.jinja'))
             report['substantive_scores'] = stage.score(case, episode)
             base.write(episode/'diagnostic-assessment.json', report)
+    seal()
+
+
+def seal():
+    if (run/"evidence-manifest.json").exists():
+        raise FileExistsError("Diagnostic evidence already sealed")
     outcome = replay()
     base.write(run/'answer-review.json', outcome)
     base.write(run/'evidence-manifest.json', {str(p.relative_to(run)):base.digest(p)
@@ -68,8 +76,17 @@ def replay():
     from ordinary_family_evidence import adjudicate
     from review_family_turns import rows
     set_paths(base.ROOT)
-    power(run)
+    # Single-case acquisition uses two operator boundaries around the entire call.
+    # Verify the same power samples and match those boundaries to this episode's times.
+    power(run, preflight=True)
+    samples = [json.loads(line) for line in (run/'power-guard/samples.jsonl').read_bytes().splitlines()]
+    before, after = [s['wall_ns']/1e9 for s in samples if s['label'] == 'operator_boundary']
     (case, wire), = rows(run)
+    episode = run/'episodes'/case['id']
+    start, end = [datetime.fromisoformat(base.read(episode/name)['timestamp']).timestamp()
+                  for name in ('identity.json', 'terminal.json')]
+    assert before <= start <= end <= after
+    assert base.digest(episode/'request-000.json') == base.read(run/'provenance.json')['original_first_request_sha256']
     result = adjudicate(case, wire)
     assessment = base.read(run/'episodes'/case['id']/'diagnostic-assessment.json')['substantive_scores']
     assert assessment['success'] is result['success']
@@ -78,9 +95,12 @@ def replay():
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action', choices=['collect', 'verify'])
-    if parser.parse_args().action == 'collect':
+    parser.add_argument('action', choices=['collect', 'seal', 'verify'])
+    action = parser.parse_args().action
+    if action == 'collect':
         collect()
+    elif action == 'seal':
+        seal()
     else:
         base.verify_bindings(run, base.read(run/'evidence-manifest.json'))
         assert replay() == base.read(run/'answer-review.json')
