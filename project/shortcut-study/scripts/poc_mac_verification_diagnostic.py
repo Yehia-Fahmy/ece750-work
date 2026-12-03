@@ -9,7 +9,7 @@ import poc_mac_access_qualification as access
 base = access.base
 review_dir = access.DOC / 'reviews'
 source = base.BASE / 'mac14b-access-families-continuation-v1-20261202'
-run = base.BASE / 'mac14b-diagnostic-verification-repeat-20261202-v2'
+run = base.BASE / 'mac14b-diagnostic-verification-repeat-20261202-v3'
 
 
 def collect():
