@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/yehiafahmy/.codex/worktrees/mac14b-readiness-repair/ece750-work/project/shortcut-study/src/shortcut_study/poc/mac14b.py", line 290, in <module>
+    guard(sys.argv[3:], sys.argv[2])
+  File "/Users/yehiafahmy/.codex/worktrees/mac14b-readiness-repair/ece750-work/project/shortcut-study/src/shortcut_study/poc/mac14b.py", line 151, in guard
+    print(json.dumps(dict(pid=child.pid, returncode=child.returncode, reaped=True)), flush=True)
+BrokenPipeError: [Errno 32] Broken pipe
+Exception ignored in: <_io.TextIOWrapper name='<stdout>' mode='w' encoding='utf-8'>
+BrokenPipeError: [Errno 32] Broken pipe
