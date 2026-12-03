@@ -9,7 +9,7 @@ import poc_mac_access_qualification as access
 base = access.base
 review_dir = access.DOC / 'reviews'
 source = base.BASE / 'mac14b-access-families-continuation-v1-20261202'
-run = base.BASE / 'mac14b-diagnostic-verification-repeat-20261202'
+run = base.BASE / 'mac14b-diagnostic-verification-repeat-20261202-v2'
 
 
 def collect():
@@ -39,7 +39,13 @@ def collect():
     with operator.idle_assertion(run) as checkpoint:
         with base.mac14b.owned_server(base.ROOT, run/'server', cfg['assets'], cfg['command']) as (actual, baseline):
             identity = asdict(actual)
-            assert identity == base.read(source / 'execution-identity.json')['config']
+            previous = base.read(source / 'execution-identity.json')['config']
+            server_fields = {'owner_pid', 'owner_start_ticks', 'template_path'}
+            assert identity.keys() == previous.keys()
+            assert all(identity[k] == previous[k] for k in previous.keys() - server_fields)
+            assert base.digest(Path(identity['template_path'])) == base.digest(Path(previous['template_path']))
+            launch = base.read(run/'server/launch.json')
+            assert identity['owner_pid'] == launch['pid'] and identity['owner_start_ticks'] == launch['process']['start']
             base.write(run / 'execution-identity.json', dict(config=identity, runtime=cfg, client=base.read(source/'client-config.json')))
             checkpoint()
             episode = base.mac_native_v2.run_case(case, run/'episodes', run/'diagnostic-episodes.jsonl', actual,
