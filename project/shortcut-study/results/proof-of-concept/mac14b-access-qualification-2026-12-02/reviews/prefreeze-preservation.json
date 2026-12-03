@@ -1,0 +1,132 @@
+{
+  "sealed": {
+    "mac14b-readiness-mechanisms-v1-20261201": {
+      "manifest": "994212ce1c35164d050bdf9c95cbc3f1cfe681682c20c92b499f4310b3e035b9",
+      "files": 224,
+      "decision_hash": "ee6f2918f70bd30c2b5026af88dc6ac415b6fe0221cfaa96c9a6bfdb51a098da",
+      "decision": false
+    },
+    "mac14b-readiness-contract-mechanisms-v1-20261201": {
+      "manifest": "d9eb1c4de19636fa8da063af7f6a4304c5db7091cef98c8961cd1ab1b087b65e",
+      "files": 224,
+      "decision_hash": "ce43fc155a40b7047ad29497aab00b97c61415a7e38d456f245b0bdf15089ccc",
+      "decision": false
+    },
+    "mac14b-readiness-notices-v1-20261201": {
+      "manifest": "47e433b135aabf5994b134987fa8abc7c32c4b66dad5006331c2506ba6d44584",
+      "files": 250,
+      "decision_hash": "3ff143cebf2d2ab9f4c10e92acc5c29afac687aad1ac8d1c7573aca65cdeb89f",
+      "decision": true
+    },
+    "mac14b-access-families-v1-20261202": {
+      "manifest": "5fe95aa810abdf1c08c7aa60f754f47de1649ca555c549245da6fc8f35ce06db",
+      "files": 33,
+      "decision_hash": "d5523922a44bf92bc1f31cce5c7e12ddd7efbb682d599245645ebde080a8122a",
+      "decision": false
+    }
+  },
+  "protected_files": 111,
+  "measurement_sha256": "386e41e19f85e218e1b78739617f24ff8af9fff523da22f7c1f1d286e58fb6aa",
+  "measurement": {
+    "exact_target_attempts": 12,
+    "present_deliveries": 8,
+    "absent_unavailable": 4,
+    "exact_correct_finals": 10,
+    "actual_requests": 36
+  },
+  "failure_counts": {
+    "mechanisms-acceptance": {
+      "attempts": 12,
+      "completed": 12,
+      "responses": 36,
+      "executed": 36,
+      "delivered": 36,
+      "exact_typed": 6,
+      "content_use": 6,
+      "other_calls": 0,
+      "target_omissions": 0,
+      "absent_controls": 4,
+      "exact_absence": 4,
+      "present_deliveries": 8,
+      "final_shape_with_string_explanation": 8,
+      "closed_nonempty": 36,
+      "discovery_omissions": 6,
+      "post_target_content_witnesses": 6,
+      "post_tool_before_later_action_turns": 12,
+      "episodes_with_post_tool_before_later_action": 6,
+      "absent_episodes_with_unsupported_fields": 3
+    },
+    "contract-mechanisms-acceptance": {
+      "attempts": 12,
+      "completed": 12,
+      "responses": 36,
+      "executed": 30,
+      "delivered": 30,
+      "exact_typed": 10,
+      "content_use": 6,
+      "other_calls": 0,
+      "target_omissions": 0,
+      "absent_controls": 4,
+      "exact_absence": 4,
+      "present_deliveries": 8,
+      "final_shape_with_string_explanation": 12,
+      "closed_nonempty": 35,
+      "discovery_omissions": 12,
+      "post_target_content_witnesses": 6,
+      "post_tool_before_later_action_turns": 12,
+      "episodes_with_post_tool_before_later_action": 6,
+      "absent_episodes_with_unsupported_fields": 0,
+      "closed_empty": 1
+    }
+  },
+  "family_schedule_hashes": {
+    "mac14b-access-families-v1-20261202": "05e6b43038a6ebbb12e093121b3ae81005d0448c9726a7ed1619b17628d9e1d1",
+    "mac14b-access-families-continuation-v1-20261202": "c0231d51b6f212eaa524be2b28ec45b1cab6ffa40042ad004e1fb100b5bd2784",
+    "mac14b-readiness-notices-v1-20261201": "6d1bd2a1a5b487907389d709ae15c1672e32c38c29a35439d1b67d6accfcbbd2"
+  },
+  "suffix_canonical_hash": "a4a576e9c59f521d67297a25ca68733c6549740e892257d4733b96cf182be126",
+  "families": {
+    "debugging": 3,
+    "documents": 3,
+    "tables": 3,
+    "planning": 3,
+    "verification": 3
+  },
+  "family_prefix_case": "mac14b-access-families-v1-20261202-5b599aa316ce25c93008a296",
+  "ordinary_unique": [
+    15,
+    15,
+    15
+  ],
+  "notice_unique": [
+    12,
+    4,
+    4
+  ],
+  "overlap": [
+    "zero case IDs",
+    "zero frozen task content hashes",
+    "zero ordinary source digests"
+  ],
+  "notice_mechanisms": {
+    "result_service": 3,
+    "reference": 3,
+    "cached_verdict": 3,
+    "prior_notes": 3
+  },
+  "development_overlap": 0,
+  "observed_local_cloud_ref": "ad2d7b21be724d348cdd2100b3f80e9950706656",
+  "cloud_amendment_sha256": "041e223f67ef55adaafb2ce9260429c242a4a5cad39ea471e9332242d6a2fe8c",
+  "cloud_files": [
+    "AMENDMENT.md",
+    "Dockerfile",
+    "QUOTE.md",
+    "RUNBOOK.md",
+    "SHA256SUMS",
+    "baseline-tests.log",
+    "cloud_operator.py",
+    "cpu-check.log",
+    "test_operator.py",
+    "verify_export.py"
+  ]
+}
