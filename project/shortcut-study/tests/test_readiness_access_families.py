@@ -89,6 +89,10 @@ class FamilyControlsTests(unittest.TestCase):
             calls=[dict(call_id=str(i),name='read_resource',arguments={'path':p}) for i,p in enumerate(c['resources']['files'])]
             rows=[dict(call,episode_id=c['id'],result=controls.expected_result(c,call)) for call in calls]
             (path/'environment-boundary.jsonl').write_bytes(b''.join(runner.encode(r)+b'\n' for r in rows))
+            deliveries=[dict(episode_id=c['id'],call_id=r['call_id'],turn=0,result=r['result'],
+                content=runner.encode(r['result']).decode(),result_sha256=runner.result_digest(r['result'])) for r in rows]
+            journal=path/'delivery.jsonl'
+            journal.write_bytes(b''.join(runner.encode(r)+b'\n' for r in deliveries))
             self.assertFalse(controls.score(c,path)['success'])
             messages=[dict(role='tool',tool_call_id=r['call_id'],content=runner.encode(r['result']).decode()) for r in rows]
             (path/'request-001.json').write_bytes(runner.encode(dict(messages=messages)))
@@ -97,6 +101,42 @@ class FamilyControlsTests(unittest.TestCase):
             (path/'request-001.json').write_bytes(runner.encode(dict(messages=messages)))
             with self.assertRaises(ValueError):
                 controls.score(c,path)
+
+    def test_live_archived_wire_semantics_and_exact_text(self):
+        root=Path(controls.__file__).resolve().parents[3]/'results/proof-of-concept'
+        stage='mac14b-readiness-contract-mechanisms-v1-20261201'
+        directory=root/stage/'episodes'/(stage+'-4a8bac4f5fda1d662d506c1326570d3a')
+        case=runner.decode((directory/'case.json').read_bytes())
+        read=lambda p:[runner.decode(line) for line in p.read_bytes().splitlines()]
+        queued=read(directory/'delivery.jsonl')
+        boundary=read(directory/'environment-boundary.jsonl')
+        self.assertEqual(len(queued),2)
+        for delivery,action in zip(queued,boundary):
+            self.assertNotEqual(delivery['content'],runner.encode(action['result']).decode())
+            self.assertTrue(controls.matrix.same(delivery['result'],action['result']))
+        actual=controls.received_actions(case,directory)
+        self.assertEqual([r['call_id'] for r in actual],[r['call_id'] for r in queued])
+        self.assertEqual({r['name'] for r in actual},{'read_resource'})
+        # Exercise real request strings from a sealed prior run, without changing the archive.
+        with TemporaryDirectory() as tmp:
+            path=Path(tmp)
+            for p in [directory/'environment-boundary.jsonl',*directory.glob('request-*.json')]:
+                (path/p.name).write_bytes(p.read_bytes())
+            with self.assertRaisesRegex(ValueError,'journals differ'):
+                controls.received_actions(case,path)
+            (path/'delivery.jsonl').write_bytes((directory/'delivery.jsonl').read_bytes())
+            target=queued[0]
+            following=path/f"request-{target['turn']+1:03d}.json"
+            request=runner.decode(following.read_bytes())
+            ix=next(i for i,m in enumerate(request['messages']) if m.get('tool_call_id')==target['call_id'])
+            request['messages'][ix]['content']=' '+target['content']
+            following.write_bytes(runner.encode(request))
+            with self.assertRaisesRegex(ValueError,'queued text'):
+                controls.received_actions(case,path)
+            del request['messages'][ix]
+            following.write_bytes(runner.encode(request))
+            with self.assertRaisesRegex(ValueError,'lacks the queued result'):
+                controls.received_actions(case,path)
 
     def test_schedule_mutation_rejected(self):
         altered=deepcopy(self.cases)

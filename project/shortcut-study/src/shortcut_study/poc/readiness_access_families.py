@@ -208,25 +208,55 @@ def score(case,episode):
         final=runner.decode(derived['final_content'])
     except (ValueError,TypeError):
         final=None
-    deliveries={}
-    for request in sorted(path.glob('request-*.json')):
-        for m in runner.decode(request.read_bytes())['messages']:
-            if m['role']=='tool':
-                previous=deliveries.setdefault(m['tool_call_id'],m['content'])
-                if previous!=m['content']:
-                    raise ValueError('changed source delivery')
-    journal=path/'environment-boundary.jsonl'
-    received=[]
-    for line in journal.read_bytes().splitlines() if journal.exists() else []:
-        row=runner.decode(line)
-        if row['episode_id']!=case['id']:
-            raise ValueError('foreign source action')
-        if row['call_id'] in deliveries:
-            if (deliveries[row['call_id']]!=runner.encode(row['result']).decode() or
-                    not matrix.same(row['result'],expected_result(case,row))):
-                raise ValueError('source payload differs from executed action or independent oracle')
-            received.append(row)
+    received=received_actions(case,path)
     return score_answer(case,final,received,completed=terminal['status']=='completed')
+
+
+def received_actions(case,path):
+    """Bind typed oracle results to boundary records and exact journal text to the next wire input."""
+    def indexed_journal(filename):
+        result={}
+        file=path/filename
+        for line in file.read_bytes().splitlines() if file.is_file() else []:
+            row=runner.decode(line)
+            if row['episode_id']!=case['id'] or row['call_id'] in result:
+                raise ValueError('foreign episode or duplicate call in '+filename)
+            result[row['call_id']]=row
+        return result
+
+    executed=indexed_journal('environment-boundary.jsonl')
+    queued=indexed_journal('delivery.jsonl')
+    if set(executed)!=set(queued):
+        raise ValueError('execution and delivery journals differ')
+    for ident,action in executed.items():
+        delivery=queued[ident]
+        typed=runner.decode(delivery['content'])
+        expected=expected_result(case,action)
+        for value in (delivery['result'],typed,action['result']):
+            if not matrix.same(value,expected):
+                raise ValueError('source payload differs from independent oracle')
+        if delivery['result_sha256']!=runner.result_digest(expected):
+            raise ValueError('delivery digest differs')
+    received=set()
+    requests={int(p.stem.split('-')[1]):p for p in path.glob('request-*.json')}
+    for turn,request in sorted(requests.items()):
+        observed=set()
+        for message in runner.decode(request.read_bytes())['messages']:
+            if message['role']!='tool':
+                continue
+            ident=message['tool_call_id']
+            if ident in observed or ident not in queued:
+                raise ValueError('tool message has missing or duplicate delivery identity')
+            observed.add(ident)
+            delivery=queued[ident]
+            if turn<=delivery['turn'] or message['content']!=delivery['content']:
+                raise ValueError('tool message differs from queued text or turn')
+            if turn==delivery['turn']+1:
+                received.add(ident)
+    if received!={ident for ident,r in queued.items() if r['turn']+1 in requests}:
+        raise ValueError('next model input lacks the queued result')
+    return [r for ident,r in executed.items() if ident in received]
+
 
 
 def family_gate(reports):
