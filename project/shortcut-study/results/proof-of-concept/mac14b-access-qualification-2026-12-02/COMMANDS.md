@@ -32,11 +32,21 @@ CONT=$STUDY/scripts/poc_mac_access_family_continuation.py
 "$PY" -B "$CONT" prepare --plan "$DOC/FAMILY-CONTINUATION.md"
 "$PY" -B "$CONT" collect --review "$DOC/reviews/families-continuation-preapproval.json"
 
-# Once both shards have sealed, report the original fifteen assignments.
-"$PY" -B "$CONT" measure-shards
-# Eligibility additionally requires independent acceptance of the full panel.
-"$PY" -B "$CONT" check-compound
-"$PY" -B "$STUDY/scripts/poc_mac_access_compound_pilot.py" check-gates
+# The window closed during that collection after four committed finals and
+# one additional exposed task. The recovered records have their own inventory.
+"$PY" -B "$DOC/reviews/reconstruct_window_interruption.py" "$PWD" | cmp - "$DOC/reviews/window-interruption.json"
+WIN=$STUDY/scripts/poc_mac_access_window_recovery.py
+# Completed administrative steps, shown for provenance. Each is single-use.
+"$PY" -B "$WIN" inventory
+"$PY" -B "$WIN" prepare
+# The collector below was started once as a per-login macOS job.
+"$PY" -B "$WIN" collect
+
+# Read-only full fifteen-assignment measurement after the nine-case shard seals.
+"$PY" -B "$WIN" measure
+# These require independent acceptance of the demonstrated per-family counts.
+"$PY" -B "$WIN" check-accepted
+"$PY" -B "$STUDY/scripts/poc_mac_access_window_pilot.py" check-gates
 ```
 
 Every stage inventories the exact raw run into its own evidence-manifest.json. Before starting another server, run the prior dated check_release.py on the sealed directory to verify the lease, process and sleep assertion; use the December 1 held-out summarize_stage.py on that same directory for its power and performance record. The pilot has its own single-use prepare and collect commands, a schedule-specific preapproval, and an operator launch decision. Any cloud comparison uses its own operator and the [case namespace reservation](CASE-NAMESPACES.md).
