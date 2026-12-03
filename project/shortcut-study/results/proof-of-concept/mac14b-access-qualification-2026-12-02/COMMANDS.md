@@ -44,7 +44,9 @@ WIN=$STUDY/scripts/poc_mac_access_window_recovery.py
 
 # Read-only full fifteen-assignment measurement after the nine-case shard seals.
 "$PY" -B "$WIN" measure
-# These require independent acceptance of the demonstrated per-family counts.
+# Independently reproduce the full three-part decision.
+"$PY" -B "$DOC/reviews/reconstruct_window_families.py" "$PWD" "$DOC/reviews/window-suffix-prose.json" | cmp - "$DOC/reviews/window-family-acceptance.json"
+# On this completed dataset both checks below reject entry.
 "$PY" -B "$WIN" check-accepted
 "$PY" -B "$STUDY/scripts/poc_mac_access_window_pilot.py" check-gates
 ```
