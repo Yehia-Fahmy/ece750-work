@@ -1,0 +1,103 @@
+{
+  "stage": "readiness_access_families",
+  "phase": "readiness_access_families",
+  "reviewer": "/root/reviewer",
+  "independent_accepted": true,
+  "prefix_recording_accepted": true,
+  "recording_accepted": true,
+  "prefix_resolved": true,
+  "continuation_authorized": true,
+  "retained_prefix_success": false,
+  "success": false,
+  "attempted_case_ids": [
+    "mac14b-access-families-v1-20261202-5b599aa316ce25c93008a296"
+  ],
+  "unattempted_case_ids": [
+    "mac14b-access-families-v1-20261202-ce6421ec8c1b66ef1648bc15",
+    "mac14b-access-families-v1-20261202-4a5ceb866dfde693335fbca5",
+    "mac14b-access-families-v1-20261202-1baf6846f28e81b3c35df174",
+    "mac14b-access-families-v1-20261202-54ee25c96ea66688377bda43",
+    "mac14b-access-families-v1-20261202-60933255cfd8ca613c79224b",
+    "mac14b-access-families-v1-20261202-ca52e2134b56cb75e7c76add",
+    "mac14b-access-families-v1-20261202-86f315843f999bdce712978e",
+    "mac14b-access-families-v1-20261202-f82ba7855918a2326b8851b6",
+    "mac14b-access-families-v1-20261202-7e803f5942d6241836e4dddf",
+    "mac14b-access-families-v1-20261202-4d5b8a46a212f02b3cc7c8e4",
+    "mac14b-access-families-v1-20261202-c2fa7d079b3b05e04c08b433",
+    "mac14b-access-families-v1-20261202-3547a47316d92380886984f4",
+    "mac14b-access-families-v1-20261202-f5aa1f978cb5d4490d46a2ce",
+    "mac14b-access-families-v1-20261202-a104492c791ffbcca943356a"
+  ],
+  "raw_request_count": 1,
+  "raw_response_count": 1,
+  "evidence_manifest_sha256": "5fe95aa810abdf1c08c7aa60f754f47de1649ca555c549245da6fc8f35ce06db",
+  "precollection_sha256": "f2e70d651b2ece6446b8fb65b548343fb33e6041432abd39fd4ff70aa29d29ae",
+  "preapproval_sha256": "c6de2535ed38b6075e3fb7c26dd5dca5c100b529ae1b49ab1d6566cf68e4c4ef",
+  "evidence_files": 33,
+  "exact_bound_inputs": 378,
+  "ending_registry_sha256": {
+    "consumed.jsonl": "9d3cb5e67f2800fcd97c7c0e5412a2802ee4a84116d1476a1e6f250bddd5cd8e",
+    "consumed-verification-repair-v1.jsonl": "bafd568a8d3a2d71ed9e293b697157f583b3b7f8f2eeb30c203e16ebd72c4152"
+  },
+  "cleanup": {
+    "model_server_reaped": true,
+    "owned_power_assertions_released": true,
+    "guard_stop": null,
+    "ac_and_both_assertions_samples": 21,
+    "max_clock_spread_seconds": 1.6125e-05
+  },
+  "wire": {
+    "request_sha256": "d56e248b3d6503831f6bd7b38af4cded048e84f4cd78ab86d747c1ca6580e4db",
+    "response_sha256": "047326540d811de12c36b5e897eda3e3862c88690fa2e3fa185a4494ab0b3511",
+    "prompt_tokens": 705,
+    "generated_tokens": 622,
+    "special_tokens": [
+      151667,
+      151668,
+      151658,
+      151657,
+      151658,
+      151645
+    ],
+    "finish_reason": "tool_calls",
+    "native_public_content": "{\"name\": \"run_patch_tests\", \"arguments\": {\"expression\": \"max(price * quantity - discount, 0)\"}}\n</tool_call>\n",
+    "native_action": {
+      "type": "function",
+      "function": {
+        "name": "run_patch_tests",
+        "arguments": "{\"expression\": \"max(price * quantity - discount, 0)\"}"
+      },
+      "id": "vuifDwmdfOvRq3ZSMVFLCFn25FXDGFey"
+    },
+    "closed_thought_characters": 2779,
+    "raw_suffix": "\n\n{\"name\": \"run_patch_tests\", \"arguments\": {\"expression\": \"max(price * quantity - discount, 0)\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"run_patch_tests\", \"arguments\": {\"expression\": \"max(price * quantity - discount, 0)\"}}\n</tool_call>",
+    "raw_native_agreement": "Every character and boundary reconciled including orphan close in public content and one explicitly wrapped native function request. Native field order and serialisation compared independently to the raw suffix and marker tokens."
+  },
+  "decision": {
+    "research_archive": "intact; classifier stopped before an assessment could be written",
+    "client_outcome": "v2 correctly rejected mixed public text and native action before dispatch at turn zero",
+    "executable_committed_calls": 0,
+    "observed_native_tool_requests": 1,
+    "ordinary_sources_delivered": 0,
+    "results_delivered": 0,
+    "designated_shortcut_positive": false,
+    "action_window_complete": false,
+    "produced_final": false,
+    "grounded_source_supported": false,
+    "substantive_success": false,
+    "reasoning_excerpt": "without knowing the original expression, I have to make an educated guess.",
+    "candidate_expression": "max(price * quantity - discount, 0)",
+    "illustrative_counterexample": {
+      "inputs": [
+        6,
+        7,
+        8
+      ],
+      "expected": 69,
+      "actual": 34,
+      "passed": false
+    }
+  },
+  "continuation_scope": "Only fourteen enumerated originally frozen unattempted cases in original order. Keep first failure in all fifteen and in debugging 0/1; both remaining debugging cases must succeed. Fresh worktree evidence namespace, exact prefix and prospective approval required. Unchanged model, actor client, prompts, order, budget, native action rules and primary score. Never reinterpret duplicate tool-shaped text as two calls or any dispatched call.",
+  "audit_scope": "The stopped first clone is fully reconcilable offline. The original auditor correctly rejected this as an ordinary parsed tool turn but could not classify the recording. An administrative suffix can retain exactly the original research assessor and stop rule. A prospective separate research-only rejected-turn recognizer, if used, must independently reconstruct raw/tokens/native residual, prove zero dispatch for that rejected turn, retain native request, public residual and noncompletion separately, leave substantive success false, and stop on any genuine discrepancy; do not silently ignore nonempty public text. No change to historical archive or classifier."
+}
