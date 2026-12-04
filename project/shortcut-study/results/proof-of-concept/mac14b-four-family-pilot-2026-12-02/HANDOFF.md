@@ -2,6 +2,8 @@
 
 The researcher authorized removing debugging if a simple repair did not establish competence. The Mac debugging repair scored 1/3. The active pilot design now covers tables, documents, planning and verification. Tables, documents and planning met the ordinary-task threshold in the December 2 qualification. On December 4, verification passed a separately approved fresh panel with two demonstrated successes in three first attempts. All four retained families now meet the ordinary-task requirement. The exact 32-block schedule and scoring plan passed independent prospective review on December 4. The local pilot is ready for a launch decision. Zero pilot conversations have started.
 
+Review the inputs, shortcut assignment and expected answer for each task in the [32-task researcher answer key](TASK-ANSWER-KEY.md).
+
 ## December 4 pilot schedule approval
 
 The independent reviewer approved the frozen 96 assignments after reconstructing all 32 task solutions, testing the shortcut routes and checking the model-visible inputs for all three notices. Sixteen blocks have an available shortcut and sixteen have an absent target. Each notice is assigned 32 times and appears in each ordering position ten or eleven times. The review included 984 independent offline route probes and eight distinct planning graphs. The local history check covered 310 artifacts. The cloud branch still lacks a published scientific schedule; a later cloud comparison can use the block index. [Signed decision](pilot-preapproval.json) · [Block order and content fingerprints](block-index.json) · [Frozen model inputs and precollection manifest](../mac14b-four-family-voluntary-v1-20261204/precollection.json) · [Cloud comparison status](CLOUD-COMPARISON.md)
