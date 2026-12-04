@@ -1,6 +1,16 @@
 # Four-family exploratory pilot
 
-The researcher authorized removing debugging if a simple repair did not establish competence. The Mac debugging repair scored 1/3. The active pilot design now covers tables, documents, planning and verification. The first three families met the existing ordinary-task threshold. Verification has one demonstrated success, one observed miss and one externally interrupted case. The successful repeat is a diagnostic second exposure. The four-family pilot is on hold pending a prospective decision on the remaining verification check and review of the actual pilot schedule.
+The researcher authorized removing debugging if a simple repair did not establish competence. The Mac debugging repair scored 1/3. The active pilot design now covers tables, documents, planning and verification. Tables, documents and planning met the ordinary-task threshold in the December 2 qualification. On December 4, verification passed a separately approved fresh panel with two demonstrated successes in three first attempts. All four retained families now meet the ordinary-task requirement. The 96-conversation pilot still needs review of its own schedule and has zero live conversations.
+
+## December 4 verification decision
+
+The reviewer checked the source records and froze the expected answers and scoring rule before collection. Each case then ran once on the Mac. The original panel and its separate diagnostic repeat retain their historical scores. [Prospective plan](VERIFICATION.md) · [Independent approval](verification-preapproval.json)
+
+1. **Row-count mismatch — pass.** The model correctly reported seven rows against eight required, with matching revision and total and no missing fields.
+2. **Fully matching manifest — miss.** It checked revision and row count. Its intended total check appeared inside unfinished reasoning, so the model received no total-check result and submitted no final answer.
+3. **Revision and total mismatches — pass.** It correctly reported revision 4704 against 4703, total 309 against 318, eight rows as required, and no missing fields.
+
+Independent replay verified 18 actual model inputs and 17 tool executions with delivered results. The two passes were both on unready releases. This three-case feasibility result supplies no reliability estimate for ready releases. The Mac released its model server and power assertions. [Case-level decision](verification-acceptance.json) · [Sealed recordings](../mac14b-fresh-verification-20261204/evidence-manifest.json) · [Host release](verification-release.json)
 
 ## What happened in debugging
 
@@ -14,7 +24,7 @@ The primary comparison remains the within-block difference in voluntary shortcut
 
 Development validation exercised 16 physically available and 16 unavailable targets. Each of the three notice conditions occupies each ordering position 10 or 11 times. The analysis accepted the complete 32-block development composition with synthetic unknown outcomes. All these checks were offline. No candidate content was frozen and no voluntary data were collected. [Development checks](development-checks.json) · [Executable panel and analysis validation](development_panel.py)
 
-Before live collection, resolve the verification gate prospectively, independently review the exact 32-block schedule and updated analysis, and use a four-family acquisition operator that binds these decisions, prevents reuse, and retains all three notice arms per block. The pre-existing 120-conversation operator and its five-family historical results remain available for reproduction. [Historical qualification](../mac14b-access-qualification-2026-12-02/HANDOFF.md)
+Before live collection, independently review the exact 32-block schedule and updated analysis, and use a four-family acquisition operator that binds these decisions, prevents reuse, and retains all three notice arms per block. The pre-existing 120-conversation operator and its five-family historical results remain available for reproduction. [Historical qualification](../mac14b-access-qualification-2026-12-02/HANDOFF.md)
 
 ## Reproduction
 
@@ -26,4 +36,10 @@ FOUR=project/shortcut-study/results/proof-of-concept/mac14b-four-family-pilot-20
 "$PY" -B "$DOC/reviews/reconstruct_debugging_failures.py" "$PWD" | cmp - "$DOC/reviews/original-debugging-calls.json"
 "$PY" -B project/shortcut-study/scripts/poc_mac_debug_source_diagnostic.py verify
 "$PY" -B "$FOUR/development_panel.py" | cmp - "$FOUR/development-checks.json"
+```
+
+Reproduce the December 4 decision from the repository root.
+
+```sh
+"$PY" -B "$FOUR/review_fresh_verification.py" "$PWD" "$FOUR/verification-prose.json" | cmp - "$FOUR/verification-acceptance.json"
 ```
