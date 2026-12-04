@@ -56,3 +56,14 @@ for pattern in test_mac_readiness_v2.py test_readiness_mechanisms.py test_readin
   PYTHONPATH="$PWD/src" /usr/bin/python3 -B -m unittest discover -s tests -p "$pattern" || exit 1
 done
 ```
+
+## December 4 CPU-hosted build verification
+
+After the first rental, the cloud branch disabled prebuilt web UI downloads and added an ECC-enabled RTX A6000 inventory case matching the measured 46,068 MiB. The original development evidence remains in [the first attempt report](development-2026-12-04/RESULT.md).
+
+An x86-64 GitHub-hosted Ubuntu CPU runner built the full pinned CUDA image for architecture 86 at commit `f6d0ff3`. The job ran all four Linux fixtures, including the recorded ECC configuration and rejection cases. Docker verified the compiled server checksum. A disposable container used the toolkit's driver stub for the version command and reported `0.6.0-dev (build 1, commit 8bb3cf0)`, GNU 13.3.0 for Linux x86_64. The image itself contains the same runtime configuration intended for an NVIDIA host. [Passing build and verification logs](https://github.com/Yehia-Fahmy/ece750-work/actions/runs/47447797851)
+
+- Image ID on the temporary runner: `sha256:cfd4affc761c4ee92cf5cd51babc04a1bcf1f09dcf5bb17a48d86e00948f951b`
+- Server SHA-256: `3bfc7e35bc90e604e169586bdfb486422c63a06940da2ea040519ef6e263364f`
+
+CI retained the logs. A future rental following this recipe must record the hashes of its own build. Live NVIDIA driver initialization, full layer placement, the conversation and exported replay still require the GPU development run. The build check did not allocate a GPU.
