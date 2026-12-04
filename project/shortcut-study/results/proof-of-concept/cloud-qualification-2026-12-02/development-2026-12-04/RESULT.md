@@ -20,4 +20,4 @@ All four files in the VM evidence directory were synced to the Mac and verified 
 
 ## Billing and release
 
-The provider's December workspace Usage Dashboard displayed US$0.04 spend for this instance at US$1.09/hour. The dashboard values are transcribed in `provider-usage.json`. Lambda issues weekly invoices; invoice tax and final settled total have not been verified. Lambda accepted the exact-instance termination request at 22:45:41 UTC. Its first post-request check reported terminating, with zero account filesystems. Final release confirmation is pending.
+The provider's December workspace Usage Dashboard displayed US$0.04 spend for this instance at US$1.09/hour. The dashboard values are transcribed in `provider-usage.json`. Lambda issues weekly invoices; invoice tax and final settled total have not been verified. Lambda accepted the exact-instance termination request at 22:45:41 UTC. Its first post-request check reported terminating, with zero account filesystems. At 22:57:41 UTC (5:57 p.m. Toronto time), the provider inventory no longer listed the instance. A subsequent inventory check found zero remaining instances and zero persistent filesystems.
