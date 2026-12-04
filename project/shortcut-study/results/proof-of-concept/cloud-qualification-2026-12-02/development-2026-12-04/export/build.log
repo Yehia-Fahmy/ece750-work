@@ -1,0 +1,811 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 984B done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/nvidia/cuda:12.8.1-devel-ubuntu24.04@sha256:4b9ed5fa8361736996499f64ecebf25d4ec37ff56e4d11323ccde10aa36e0c43
+#2 DONE 0.7s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/5] FROM docker.io/nvidia/cuda:12.8.1-devel-ubuntu24.04@sha256:4b9ed5fa8361736996499f64ecebf25d4ec37ff56e4d11323ccde10aa36e0c43
+#4 resolve docker.io/nvidia/cuda:12.8.1-devel-ubuntu24.04@sha256:4b9ed5fa8361736996499f64ecebf25d4ec37ff56e4d11323ccde10aa36e0c43 0.0s done
+#4 DONE 0.4s
+
+#4 [1/5] FROM docker.io/nvidia/cuda:12.8.1-devel-ubuntu24.04@sha256:4b9ed5fa8361736996499f64ecebf25d4ec37ff56e4d11323ccde10aa36e0c43
+#4 sha256:93e2721b7dddc8fb00723395d1865e71805c41b3d8f166c6753b2cb7e92b0da6 89.52kB / 89.52kB 0.1s done
+#4 sha256:545a3ada5b6bc612a11c13a659775d67eeda5a61615e7f49c76ecd24adcad626 1.52kB / 1.52kB 0.1s done
+#4 sha256:7209097bfb98d6f8b422984480f1fddead5ea62f8900ff6b6548e060b71aca76 1.68kB / 1.68kB 0.1s done
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 5.24MB / 3.00GB 0.2s
+#4 sha256:3d6ab8c799cda2f4c6a6277b0e24dd2231c5de83b0316968b7cce81156bb8be0 59.62kB / 59.62kB 0.1s done
+#4 sha256:73389fbd088f5ed5d9fd258baced59de092978b4f483920ea6d074522a105119 6.88kB / 6.88kB 0.1s done
+#4 sha256:398182656c471d6ecca3c2d6d30e97193b40ffc8028a94515093960322f3d64e 183B / 183B 0.1s done
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 8.39MB / 2.06GB 0.2s
+#4 sha256:05ec76e31584ec109785cc7045bd88df0240411233c2fcdad66b621c662034c0 8.39MB / 64.29MB 0.2s
+#4 sha256:a102f36d092c0e9e0bef8c97854f606af9156aa36ab408e6fa4b88e27124a7e6 6.95MB / 6.95MB 0.2s done
+#4 sha256:05ec76e31584ec109785cc7045bd88df0240411233c2fcdad66b621c662034c0 19.92MB / 64.29MB 0.3s
+#4 sha256:05ec76e31584ec109785cc7045bd88df0240411233c2fcdad66b621c662034c0 30.41MB / 64.29MB 0.5s
+#4 sha256:5a7813e071bfadf18aaa6ca8318be4824a9b6297b3240f2cc84c1db6f4113040 6.00MB / 29.75MB 0.2s
+#4 sha256:05ec76e31584ec109785cc7045bd88df0240411233c2fcdad66b621c662034c0 40.89MB / 64.29MB 0.6s
+#4 sha256:5a7813e071bfadf18aaa6ca8318be4824a9b6297b3240f2cc84c1db6f4113040 16.78MB / 29.75MB 0.3s
+#4 sha256:05ec76e31584ec109785cc7045bd88df0240411233c2fcdad66b621c662034c0 50.33MB / 64.29MB 0.8s
+#4 sha256:5a7813e071bfadf18aaa6ca8318be4824a9b6297b3240f2cc84c1db6f4113040 29.75MB / 29.75MB 0.5s done
+#4 sha256:05ec76e31584ec109785cc7045bd88df0240411233c2fcdad66b621c662034c0 63.96MB / 64.29MB 0.9s
+#4 extracting sha256:5a7813e071bfadf18aaa6ca8318be4824a9b6297b3240f2cc84c1db6f4113040
+#4 sha256:05ec76e31584ec109785cc7045bd88df0240411233c2fcdad66b621c662034c0 64.29MB / 64.29MB 1.0s done
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 122.62MB / 2.06GB 1.5s
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 156.24MB / 3.00GB 2.0s
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 232.76MB / 2.06GB 2.7s
+#4 extracting sha256:5a7813e071bfadf18aaa6ca8318be4824a9b6297b3240f2cc84c1db6f4113040 1.9s done
+#4 extracting sha256:a102f36d092c0e9e0bef8c97854f606af9156aa36ab408e6fa4b88e27124a7e6
+#4 extracting sha256:a102f36d092c0e9e0bef8c97854f606af9156aa36ab408e6fa4b88e27124a7e6 0.5s done
+#4 extracting sha256:05ec76e31584ec109785cc7045bd88df0240411233c2fcdad66b621c662034c0
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 307.23MB / 3.00GB 3.6s
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 341.84MB / 2.06GB 3.9s
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 454.03MB / 2.06GB 5.1s
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 462.42MB / 3.00GB 5.3s
+#4 extracting sha256:05ec76e31584ec109785cc7045bd88df0240411233c2fcdad66b621c662034c0 1.8s done
+#4 extracting sha256:398182656c471d6ecca3c2d6d30e97193b40ffc8028a94515093960322f3d64e 0.0s done
+#4 extracting sha256:73389fbd088f5ed5d9fd258baced59de092978b4f483920ea6d074522a105119 0.0s done
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 562.04MB / 2.06GB 6.3s
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 622.39MB / 3.00GB 7.1s
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 671.09MB / 2.06GB 7.5s
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 781.19MB / 2.06GB 8.7s
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 784.33MB / 3.00GB 8.9s
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 890.64MB / 2.06GB 9.9s
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 941.62MB / 3.00GB 10.7s
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 1.01GB / 2.06GB 11.3s
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 1.10GB / 3.00GB 12.5s
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 1.11GB / 2.06GB 12.5s
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 1.22GB / 2.06GB 13.8s
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 1.26GB / 3.00GB 14.3s
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 1.33GB / 2.06GB 14.9s
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 1.42GB / 3.00GB 15.9s
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 1.43GB / 2.06GB 16.1s
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 1.54GB / 2.06GB 17.3s
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 1.58GB / 3.00GB 17.7s
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 1.65GB / 2.06GB 18.5s
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 1.74GB / 3.00GB 19.7s
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 1.76GB / 2.06GB 19.7s
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 1.87GB / 2.06GB 20.9s
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 1.91GB / 3.00GB 21.5s
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 1.98GB / 2.06GB 22.1s
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 2.07GB / 3.00GB 23.3s
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 2.23GB / 3.00GB 24.6s
+#4 sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 2.06GB / 2.06GB 24.7s done
+#4 extracting sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 2.38GB / 3.00GB 26.1s
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 2.55GB / 3.00GB 27.8s
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 2.71GB / 3.00GB 29.3s
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 2.86GB / 3.00GB 30.8s
+#4 sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 3.00GB / 3.00GB 33.6s done
+#4 extracting sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053 20.0s done
+#4 DONE 45.4s
+
+#4 [1/5] FROM docker.io/nvidia/cuda:12.8.1-devel-ubuntu24.04@sha256:4b9ed5fa8361736996499f64ecebf25d4ec37ff56e4d11323ccde10aa36e0c43
+#4 extracting sha256:3d6ab8c799cda2f4c6a6277b0e24dd2231c5de83b0316968b7cce81156bb8be0 0.0s done
+#4 extracting sha256:7209097bfb98d6f8b422984480f1fddead5ea62f8900ff6b6548e060b71aca76 0.0s done
+#4 extracting sha256:545a3ada5b6bc612a11c13a659775d67eeda5a61615e7f49c76ecd24adcad626 0.0s done
+#4 extracting sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f
+#4 extracting sha256:abf026459f528efac0543168ff07d7037e9415fe3eb956b82f8fd617c7d2db1f 37.9s done
+#4 DONE 83.5s
+
+#4 [1/5] FROM docker.io/nvidia/cuda:12.8.1-devel-ubuntu24.04@sha256:4b9ed5fa8361736996499f64ecebf25d4ec37ff56e4d11323ccde10aa36e0c43
+#4 extracting sha256:93e2721b7dddc8fb00723395d1865e71805c41b3d8f166c6753b2cb7e92b0da6 0.0s done
+#4 DONE 83.5s
+
+#5 [2/5] RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends git ca-certificates cmake build-essential python3 python3-jinja2 python3-jsonschema && rm -rf /var/lib/apt/lists/*
+#5 0.623 Get:1 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64  InRelease [1578 B]
+#5 0.761 Get:2 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+#5 0.762 Get:3 http://archive.ubuntu.com/ubuntu noble InRelease [256 kB]
+#5 1.058 Get:4 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64  Packages [2159 kB]
+#5 1.494 Get:5 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+#5 1.500 Get:6 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1594 kB]
+#5 1.676 Get:7 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+#5 1.860 Get:8 http://archive.ubuntu.com/ubuntu noble/restricted amd64 Packages [117 kB]
+#5 1.908 Get:9 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Packages [331 kB]
+#5 2.037 Get:10 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages [1808 kB]
+#5 2.165 Get:11 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2369 kB]
+#5 2.322 Get:12 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages [19.3 MB]
+#5 2.335 Get:13 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [68.4 kB]
+#5 2.338 Get:14 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1556 kB]
+#5 3.319 Get:15 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2480 kB]
+#5 3.785 Get:16 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [74.6 kB]
+#5 4.185 Get:17 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2200 kB]
+#5 4.760 Get:18 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1866 kB]
+#5 4.857 Get:19 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [49.0 kB]
+#5 4.857 Get:20 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Packages [669 B]
+#5 4.857 Get:21 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [36.3 kB]
+#5 5.007 Fetched 36.7 MB in 5s (8117 kB/s)
+#5 5.007 Reading package lists...
+#5 6.029 W: https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/InRelease: Key is stored in legacy trusted.gpg keyring (/etc/apt/trusted.gpg), see the DEPRECATION section in apt-key(8) for details.
+#5 6.057 Reading package lists...
+#5 7.095 Building dependency tree...
+#5 7.385 Reading state information...
+#5 7.663 build-essential is already the newest version (12.10ubuntu1).
+#5 7.663 build-essential set to manually installed.
+#5 7.663 The following additional packages will be installed:
+#5 7.663   cmake-data git-man libarchive13t64 libbrotli1 libcurl3t64-gnutls libcurl4t64
+#5 7.663   liberror-perl libexpat1 libgssapi-krb5-2 libicu74 libjsoncpp25 libk5crypto3
+#5 7.663   libkeyutils1 libkrb5-3 libkrb5support0 libnghttp2-14 libpsl5t64
+#5 7.663   libpython3-stdlib libpython3.12-minimal libpython3.12-stdlib librhash0
+#5 7.664   librtmp1 libssh-4 libuv1t64 libxml2 media-types netbase python3-attr
+#5 7.664   python3-markupsafe python3-minimal python3-pyrsistent python3.12
+#5 7.664   python3.12-minimal tzdata
+#5 7.666 Suggested packages:
+#5 7.666   cmake-doc cmake-format elpa-cmake-mode ninja-build gettext-base
+#5 7.666   git-daemon-run | git-daemon-sysvinit git-doc git-email git-gui gitk gitweb
+#5 7.666   git-cvs git-mediawiki git-svn lrzip krb5-doc krb5-user python3-doc
+#5 7.666   python3-tk python3-venv python-attr-doc python-jinja2-doc
+#5 7.666   python-jsonschema-doc python3-rfc3987 python3-uritemplate python3-webcolors
+#5 7.666   python3.12-venv python3.12-doc binfmt-support
+#5 7.666 Recommended packages:
+#5 7.666   less ssh-client krb5-locales publicsuffix python3-babel
+#5 7.666   python3-pkg-resources python3-idna python3-json-pointer
+#5 8.337 The following NEW packages will be installed:
+#5 8.337   cmake cmake-data git git-man libarchive13t64 libbrotli1 libcurl3t64-gnutls
+#5 8.338   libcurl4t64 liberror-perl libexpat1 libgssapi-krb5-2 libicu74 libjsoncpp25
+#5 8.338   libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libnghttp2-14 libpsl5t64
+#5 8.338   libpython3-stdlib libpython3.12-minimal libpython3.12-stdlib librhash0
+#5 8.338   librtmp1 libssh-4 libuv1t64 libxml2 media-types netbase python3 python3-attr
+#5 8.338   python3-jinja2 python3-jsonschema python3-markupsafe python3-minimal
+#5 8.338   python3-pyrsistent python3.12 python3.12-minimal tzdata
+#5 8.339 The following packages will be upgraded:
+#5 8.340   ca-certificates
+#5 8.660 1 upgraded, 39 newly installed, 0 to remove and 118 not upgraded.
+#5 8.660 Need to get 39.3 MB of archives.
+#5 8.660 After this operation, 147 MB of additional disk space will be used.
+#5 8.660 Get:1 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpython3.12-minimal amd64 3.12.3-1ubuntu0.18 [840 kB]
+#5 9.629 Get:2 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libexpat1 amd64 2.6.1-2ubuntu0.8 [103 kB]
+#5 9.640 Get:3 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 python3.12-minimal amd64 3.12.3-1ubuntu0.18 [2338 kB]
+#5 9.913 Get:4 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 python3-minimal amd64 3.12.3-0ubuntu2.1 [27.4 kB]
+#5 9.914 Get:5 http://archive.ubuntu.com/ubuntu noble/main amd64 media-types all 10.1.0 [27.5 kB]
+#5 9.915 Get:6 http://archive.ubuntu.com/ubuntu noble/main amd64 netbase all 6.4 [13.1 kB]
+#5 9.916 Get:7 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 tzdata all 2026f-0ubuntu0.24.04.1 [283 kB]
+#5 9.930 Get:8 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpython3.12-stdlib amd64 3.12.3-1ubuntu0.18 [2071 kB]
+#5 10.04 Get:9 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 python3.12 amd64 3.12.3-1ubuntu0.18 [651 kB]
+#5 10.06 Get:10 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpython3-stdlib amd64 3.12.3-0ubuntu2.1 [10.1 kB]
+#5 10.06 Get:11 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 python3 amd64 3.12.3-0ubuntu2.1 [23.0 kB]
+#5 10.06 Get:12 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 ca-certificates all 20261130ubuntu0.24.04.1 [131 kB]
+#5 10.07 Get:13 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libkrb5support0 amd64 1.20.1-6ubuntu2.12 [36.0 kB]
+#5 10.18 Get:14 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libk5crypto3 amd64 1.20.1-6ubuntu2.12 [81.9 kB]
+#5 10.18 Get:15 http://archive.ubuntu.com/ubuntu noble/main amd64 libkeyutils1 amd64 1.6.3-3build1 [9490 B]
+#5 10.18 Get:16 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libkrb5-3 amd64 1.20.1-6ubuntu2.12 [348 kB]
+#5 10.19 Get:17 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgssapi-krb5-2 amd64 1.20.1-6ubuntu2.12 [143 kB]
+#5 10.19 Get:18 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libicu74 amd64 74.2-1ubuntu3.2 [10.9 MB]
+#5 10.72 Get:19 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libxml2 amd64 2.9.14+dfsg-1.3ubuntu3.10 [764 kB]
+#5 10.74 Get:20 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libnghttp2-14 amd64 1.59.0-1ubuntu0.5 [74.7 kB]
+#5 10.74 Get:21 http://archive.ubuntu.com/ubuntu noble/main amd64 libpsl5t64 amd64 0.21.2-1.1build1 [57.1 kB]
+#5 10.74 Get:22 http://archive.ubuntu.com/ubuntu noble/main amd64 libuv1t64 amd64 1.48.0-1.1build1 [97.3 kB]
+#5 10.74 Get:23 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libarchive13t64 amd64 3.7.2-2ubuntu0.9 [383 kB]
+#5 10.75 Get:24 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libbrotli1 amd64 1.1.0-2ubuntu0.1 [331 kB]
+#5 10.76 Get:25 http://archive.ubuntu.com/ubuntu noble/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2build7 [56.3 kB]
+#5 10.76 Get:26 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libssh-4 amd64 0.10.6-2ubuntu0.6 [191 kB]
+#5 10.76 Get:27 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libcurl4t64 amd64 8.5.0-2ubuntu10.16 [344 kB]
+#5 10.86 Get:28 http://archive.ubuntu.com/ubuntu noble/main amd64 libjsoncpp25 amd64 1.9.5-6build1 [82.8 kB]
+#5 10.99 Get:29 http://archive.ubuntu.com/ubuntu noble/main amd64 librhash0 amd64 1.4.3-3build1 [129 kB]
+#5 11.00 Get:30 http://archive.ubuntu.com/ubuntu noble/main amd64 cmake-data all 3.28.3-1build7 [2155 kB]
+#5 11.03 Get:31 http://archive.ubuntu.com/ubuntu noble/main amd64 cmake amd64 3.28.3-1build7 [11.2 MB]
+#5 11.57 Get:32 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libcurl3t64-gnutls amd64 8.5.0-2ubuntu10.16 [337 kB]
+#5 11.58 Get:33 http://archive.ubuntu.com/ubuntu noble/main amd64 liberror-perl all 0.17029-2 [25.6 kB]
+#5 11.58 Get:34 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 git-man all 1:2.43.0-1ubuntu7.5 [1101 kB]
+#5 11.67 Get:35 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 git amd64 1:2.43.0-1ubuntu7.5 [3687 kB]
+#5 11.82 Get:36 http://archive.ubuntu.com/ubuntu noble/main amd64 python3-attr all 23.2.0-2 [48.6 kB]
+#5 11.83 Get:37 http://archive.ubuntu.com/ubuntu noble/main amd64 python3-markupsafe amd64 2.1.5-1build2 [12.7 kB]
+#5 11.83 Get:38 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 python3-jinja2 all 3.1.2-1ubuntu1.3 [108 kB]
+#5 11.83 Get:39 http://archive.ubuntu.com/ubuntu noble/main amd64 python3-pyrsistent amd64 0.20.0-1build2 [55.8 kB]
+#5 11.83 Get:40 http://archive.ubuntu.com/ubuntu noble/main amd64 python3-jsonschema all 4.10.3-2ubuntu1 [62.9 kB]
+#5 12.09 debconf: delaying package configuration, since apt-utils is not installed
+#5 12.16 Fetched 39.3 MB in 3s (11.3 MB/s)
+#5 12.24 Selecting previously unselected package libpython3.12-minimal:amd64.
+#5 12.24 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 15165 files and directories currently installed.)
+#5 12.26 Preparing to unpack .../libpython3.12-minimal_3.12.3-1ubuntu0.18_amd64.deb ...
+#5 12.27 Unpacking libpython3.12-minimal:amd64 (3.12.3-1ubuntu0.18) ...
+#5 12.47 Selecting previously unselected package libexpat1:amd64.
+#5 12.48 Preparing to unpack .../libexpat1_2.6.1-2ubuntu0.8_amd64.deb ...
+#5 12.49 Unpacking libexpat1:amd64 (2.6.1-2ubuntu0.8) ...
+#5 12.58 Selecting previously unselected package python3.12-minimal.
+#5 12.58 Preparing to unpack .../python3.12-minimal_3.12.3-1ubuntu0.18_amd64.deb ...
+#5 12.60 Unpacking python3.12-minimal (3.12.3-1ubuntu0.18) ...
+#5 12.78 Setting up libpython3.12-minimal:amd64 (3.12.3-1ubuntu0.18) ...
+#5 12.81 Setting up libexpat1:amd64 (2.6.1-2ubuntu0.8) ...
+#5 12.83 Setting up python3.12-minimal (3.12.3-1ubuntu0.18) ...
+#5 13.74 Selecting previously unselected package python3-minimal.
+#5 13.74 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 15484 files and directories currently installed.)
+#5 13.76 Preparing to unpack .../0-python3-minimal_3.12.3-0ubuntu2.1_amd64.deb ...
+#5 13.77 Unpacking python3-minimal (3.12.3-0ubuntu2.1) ...
+#5 13.84 Selecting previously unselected package media-types.
+#5 13.85 Preparing to unpack .../1-media-types_10.1.0_all.deb ...
+#5 13.85 Unpacking media-types (10.1.0) ...
+#5 13.93 Selecting previously unselected package netbase.
+#5 13.93 Preparing to unpack .../2-netbase_6.4_all.deb ...
+#5 13.94 Unpacking netbase (6.4) ...
+#5 14.01 Selecting previously unselected package tzdata.
+#5 14.02 Preparing to unpack .../3-tzdata_2026f-0ubuntu0.24.04.1_all.deb ...
+#5 14.03 Unpacking tzdata (2026f-0ubuntu0.24.04.1) ...
+#5 14.21 Selecting previously unselected package libpython3.12-stdlib:amd64.
+#5 14.22 Preparing to unpack .../4-libpython3.12-stdlib_3.12.3-1ubuntu0.18_amd64.deb ...
+#5 14.22 Unpacking libpython3.12-stdlib:amd64 (3.12.3-1ubuntu0.18) ...
+#5 14.40 Selecting previously unselected package python3.12.
+#5 14.41 Preparing to unpack .../5-python3.12_3.12.3-1ubuntu0.18_amd64.deb ...
+#5 14.42 Unpacking python3.12 (3.12.3-1ubuntu0.18) ...
+#5 14.49 Selecting previously unselected package libpython3-stdlib:amd64.
+#5 14.50 Preparing to unpack .../6-libpython3-stdlib_3.12.3-0ubuntu2.1_amd64.deb ...
+#5 14.50 Unpacking libpython3-stdlib:amd64 (3.12.3-0ubuntu2.1) ...
+#5 14.57 Setting up python3-minimal (3.12.3-0ubuntu2.1) ...
+#5 14.91 Selecting previously unselected package python3.
+#5 14.91 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 16453 files and directories currently installed.)
+#5 14.93 Preparing to unpack .../00-python3_3.12.3-0ubuntu2.1_amd64.deb ...
+#5 14.95 Unpacking python3 (3.12.3-0ubuntu2.1) ...
+#5 15.04 Preparing to unpack .../01-ca-certificates_20261130ubuntu0.24.04.1_all.deb ...
+#5 15.06 Unpacking ca-certificates (20261130ubuntu0.24.04.1) over (20240203) ...
+#5 15.66 Selecting previously unselected package libkrb5support0:amd64.
+#5 15.67 Preparing to unpack .../02-libkrb5support0_1.20.1-6ubuntu2.12_amd64.deb ...
+#5 15.68 Unpacking libkrb5support0:amd64 (1.20.1-6ubuntu2.12) ...
+#5 15.75 Selecting previously unselected package libk5crypto3:amd64.
+#5 15.75 Preparing to unpack .../03-libk5crypto3_1.20.1-6ubuntu2.12_amd64.deb ...
+#5 15.76 Unpacking libk5crypto3:amd64 (1.20.1-6ubuntu2.12) ...
+#5 15.83 Selecting previously unselected package libkeyutils1:amd64.
+#5 15.84 Preparing to unpack .../04-libkeyutils1_1.6.3-3build1_amd64.deb ...
+#5 15.85 Unpacking libkeyutils1:amd64 (1.6.3-3build1) ...
+#5 15.92 Selecting previously unselected package libkrb5-3:amd64.
+#5 15.92 Preparing to unpack .../05-libkrb5-3_1.20.1-6ubuntu2.12_amd64.deb ...
+#5 15.93 Unpacking libkrb5-3:amd64 (1.20.1-6ubuntu2.12) ...
+#5 16.02 Selecting previously unselected package libgssapi-krb5-2:amd64.
+#5 16.03 Preparing to unpack .../06-libgssapi-krb5-2_1.20.1-6ubuntu2.12_amd64.deb ...
+#5 16.04 Unpacking libgssapi-krb5-2:amd64 (1.20.1-6ubuntu2.12) ...
+#5 16.11 Selecting previously unselected package libicu74:amd64.
+#5 16.11 Preparing to unpack .../07-libicu74_74.2-1ubuntu3.2_amd64.deb ...
+#5 16.12 Unpacking libicu74:amd64 (74.2-1ubuntu3.2) ...
+#5 16.50 Selecting previously unselected package libxml2:amd64.
+#5 16.50 Preparing to unpack .../08-libxml2_2.9.14+dfsg-1.3ubuntu3.10_amd64.deb ...
+#5 16.51 Unpacking libxml2:amd64 (2.9.14+dfsg-1.3ubuntu3.10) ...
+#5 16.61 Selecting previously unselected package libnghttp2-14:amd64.
+#5 16.62 Preparing to unpack .../09-libnghttp2-14_1.59.0-1ubuntu0.5_amd64.deb ...
+#5 16.62 Unpacking libnghttp2-14:amd64 (1.59.0-1ubuntu0.5) ...
+#5 16.70 Selecting previously unselected package libpsl5t64:amd64.
+#5 16.71 Preparing to unpack .../10-libpsl5t64_0.21.2-1.1build1_amd64.deb ...
+#5 16.72 Unpacking libpsl5t64:amd64 (0.21.2-1.1build1) ...
+#5 16.79 Selecting previously unselected package libuv1t64:amd64.
+#5 16.80 Preparing to unpack .../11-libuv1t64_1.48.0-1.1build1_amd64.deb ...
+#5 16.81 Unpacking libuv1t64:amd64 (1.48.0-1.1build1) ...
+#5 16.88 Selecting previously unselected package libarchive13t64:amd64.
+#5 16.89 Preparing to unpack .../12-libarchive13t64_3.7.2-2ubuntu0.9_amd64.deb ...
+#5 16.90 Unpacking libarchive13t64:amd64 (3.7.2-2ubuntu0.9) ...
+#5 16.98 Selecting previously unselected package libbrotli1:amd64.
+#5 16.98 Preparing to unpack .../13-libbrotli1_1.1.0-2ubuntu0.1_amd64.deb ...
+#5 16.99 Unpacking libbrotli1:amd64 (1.1.0-2ubuntu0.1) ...
+#5 17.08 Selecting previously unselected package librtmp1:amd64.
+#5 17.08 Preparing to unpack .../14-librtmp1_2.4+20151223.gitfa8646d.1-2build7_amd64.deb ...
+#5 17.09 Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2build7) ...
+#5 17.16 Selecting previously unselected package libssh-4:amd64.
+#5 17.17 Preparing to unpack .../15-libssh-4_0.10.6-2ubuntu0.6_amd64.deb ...
+#5 17.18 Unpacking libssh-4:amd64 (0.10.6-2ubuntu0.6) ...
+#5 17.25 Selecting previously unselected package libcurl4t64:amd64.
+#5 17.26 Preparing to unpack .../16-libcurl4t64_8.5.0-2ubuntu10.16_amd64.deb ...
+#5 17.27 Unpacking libcurl4t64:amd64 (8.5.0-2ubuntu10.16) ...
+#5 17.35 Selecting previously unselected package libjsoncpp25:amd64.
+#5 17.35 Preparing to unpack .../17-libjsoncpp25_1.9.5-6build1_amd64.deb ...
+#5 17.36 Unpacking libjsoncpp25:amd64 (1.9.5-6build1) ...
+#5 17.44 Selecting previously unselected package librhash0:amd64.
+#5 17.44 Preparing to unpack .../18-librhash0_1.4.3-3build1_amd64.deb ...
+#5 17.45 Unpacking librhash0:amd64 (1.4.3-3build1) ...
+#5 17.53 Selecting previously unselected package cmake-data.
+#5 17.54 Preparing to unpack .../19-cmake-data_3.28.3-1build7_all.deb ...
+#5 17.56 Unpacking cmake-data (3.28.3-1build7) ...
+#5 18.28 Selecting previously unselected package cmake.
+#5 18.29 Preparing to unpack .../20-cmake_3.28.3-1build7_amd64.deb ...
+#5 18.29 Unpacking cmake (3.28.3-1build7) ...
+#5 18.68 Selecting previously unselected package libcurl3t64-gnutls:amd64.
+#5 18.69 Preparing to unpack .../21-libcurl3t64-gnutls_8.5.0-2ubuntu10.16_amd64.deb ...
+#5 18.70 Unpacking libcurl3t64-gnutls:amd64 (8.5.0-2ubuntu10.16) ...
+#5 18.77 Selecting previously unselected package liberror-perl.
+#5 18.77 Preparing to unpack .../22-liberror-perl_0.17029-2_all.deb ...
+#5 18.78 Unpacking liberror-perl (0.17029-2) ...
+#5 18.85 Selecting previously unselected package git-man.
+#5 18.85 Preparing to unpack .../23-git-man_1%3a2.43.0-1ubuntu7.5_all.deb ...
+#5 18.86 Unpacking git-man (1:2.43.0-1ubuntu7.5) ...
+#5 18.96 Selecting previously unselected package git.
+#5 18.97 Preparing to unpack .../24-git_1%3a2.43.0-1ubuntu7.5_amd64.deb ...
+#5 18.99 Unpacking git (1:2.43.0-1ubuntu7.5) ...
+#5 19.28 Selecting previously unselected package python3-attr.
+#5 19.28 Preparing to unpack .../25-python3-attr_23.2.0-2_all.deb ...
+#5 19.29 Unpacking python3-attr (23.2.0-2) ...
+#5 19.36 Selecting previously unselected package python3-markupsafe.
+#5 19.36 Preparing to unpack .../26-python3-markupsafe_2.1.5-1build2_amd64.deb ...
+#5 19.37 Unpacking python3-markupsafe (2.1.5-1build2) ...
+#5 19.43 Selecting previously unselected package python3-jinja2.
+#5 19.44 Preparing to unpack .../27-python3-jinja2_3.1.2-1ubuntu1.3_all.deb ...
+#5 19.44 Unpacking python3-jinja2 (3.1.2-1ubuntu1.3) ...
+#5 19.53 Selecting previously unselected package python3-pyrsistent:amd64.
+#5 19.54 Preparing to unpack .../28-python3-pyrsistent_0.20.0-1build2_amd64.deb ...
+#5 19.55 Unpacking python3-pyrsistent:amd64 (0.20.0-1build2) ...
+#5 19.63 Selecting previously unselected package python3-jsonschema.
+#5 19.63 Preparing to unpack .../29-python3-jsonschema_4.10.3-2ubuntu1_all.deb ...
+#5 19.64 Unpacking python3-jsonschema (4.10.3-2ubuntu1) ...
+#5 19.75 Setting up media-types (10.1.0) ...
+#5 19.78 Setting up libkeyutils1:amd64 (1.6.3-3build1) ...
+#5 19.80 Setting up libbrotli1:amd64 (1.1.0-2ubuntu0.1) ...
+#5 19.82 Setting up libuv1t64:amd64 (1.48.0-1.1build1) ...
+#5 19.84 Setting up libpsl5t64:amd64 (0.21.2-1.1build1) ...
+#5 19.86 Setting up libnghttp2-14:amd64 (1.59.0-1ubuntu0.5) ...
+#5 19.88 Setting up libkrb5support0:amd64 (1.20.1-6ubuntu2.12) ...
+#5 19.90 Setting up tzdata (2026f-0ubuntu0.24.04.1) ...
+#5 20.05 
+#5 20.05 Current default time zone: 'Etc/UTC'
+#5 20.05 Local time is now:      Fri Dec  4 22:42:43 UTC 2026.
+#5 20.05 Universal Time is now:  Fri Dec  4 22:42:43 UTC 2026.
+#5 20.05 Run 'dpkg-reconfigure tzdata' if you wish to change it.
+#5 20.05 
+#5 20.08 Setting up liberror-perl (0.17029-2) ...
+#5 20.11 Setting up ca-certificates (20261130ubuntu0.24.04.1) ...
+#5 23.86 Updating certificates in /etc/ssl/certs...
+#5 25.96 rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+#5 25.97 17 added, 51 removed; done.
+#5 25.97 Running hooks in /etc/ca-certificates/update.d...
+#5 25.97 done.
+#5 26.11 Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2build7) ...
+#5 26.13 Setting up libjsoncpp25:amd64 (1.9.5-6build1) ...
+#5 26.15 Setting up libk5crypto3:amd64 (1.20.1-6ubuntu2.12) ...
+#5 26.17 Setting up libicu74:amd64 (74.2-1ubuntu3.2) ...
+#5 26.19 Setting up librhash0:amd64 (1.4.3-3build1) ...
+#5 26.21 Setting up git-man (1:2.43.0-1ubuntu7.5) ...
+#5 26.23 Setting up netbase (6.4) ...
+#5 26.28 Setting up cmake-data (3.28.3-1build7) ...
+#5 26.33 Setting up libkrb5-3:amd64 (1.20.1-6ubuntu2.12) ...
+#5 26.36 Setting up libxml2:amd64 (2.9.14+dfsg-1.3ubuntu3.10) ...
+#5 26.39 Setting up libpython3.12-stdlib:amd64 (3.12.3-1ubuntu0.18) ...
+#5 26.40 Setting up python3.12 (3.12.3-1ubuntu0.18) ...
+#5 27.34 Setting up libgssapi-krb5-2:amd64 (1.20.1-6ubuntu2.12) ...
+#5 27.37 Setting up libssh-4:amd64 (0.10.6-2ubuntu0.6) ...
+#5 27.39 Setting up libarchive13t64:amd64 (3.7.2-2ubuntu0.9) ...
+#5 27.41 Setting up libpython3-stdlib:amd64 (3.12.3-0ubuntu2.1) ...
+#5 27.43 Setting up libcurl4t64:amd64 (8.5.0-2ubuntu10.16) ...
+#5 27.45 Setting up libcurl3t64-gnutls:amd64 (8.5.0-2ubuntu10.16) ...
+#5 27.47 Setting up python3 (3.12.3-0ubuntu2.1) ...
+#5 27.70 Setting up python3-markupsafe (2.1.5-1build2) ...
+#5 27.93 Setting up python3-jinja2 (3.1.2-1ubuntu1.3) ...
+#5 28.28 Setting up git (1:2.43.0-1ubuntu7.5) ...
+#5 28.32 Setting up python3-pyrsistent:amd64 (0.20.0-1build2) ...
+#5 28.84 Setting up cmake (3.28.3-1build7) ...
+#5 28.87 Setting up python3-attr (23.2.0-2) ...
+#5 29.18 Setting up python3-jsonschema (4.10.3-2ubuntu1) ...
+#5 29.52 Processing triggers for libc-bin (2.39-0ubuntu8.4) ...
+#5 DONE 31.7s
+
+#6 [3/5] RUN git init /src && git -C /src fetch --depth=1 https://github.com/ggml-org/llama.cpp.git 8bb3cf0d216a5ae48360179f2931daf284be4d01 && git -C /src checkout --detach FETCH_HEAD && test "$(git -C /src rev-parse HEAD)" = 8bb3cf0d216a5ae48360179f2931daf284be4d01
+#6 0.451 hint: Using 'master' as the name for the initial branch. This default branch name
+#6 0.451 hint: is subject to change. To configure the initial branch name to use in all
+#6 0.451 hint: of your new repositories, which will suppress this warning, call:
+#6 0.451 hint: 
+#6 0.451 hint: 	git config --global init.defaultBranch <name>
+#6 0.451 hint: 
+#6 0.451 hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+#6 0.451 hint: 'development'. The just-created branch can be renamed via this command:
+#6 0.451 hint: 
+#6 0.451 hint: 	git branch -m <name>
+#6 0.454 Initialized empty Git repository in /src/.git/
+#6 3.442 From https://github.com/ggml-org/llama.cpp
+#6 3.442  * branch            8bb3cf0d216a5ae48360179f2931daf284be4d01 -> FETCH_HEAD
+#6 4.427 HEAD is now at 8bb3cf0 hexagon: optimize CPY/CONCAT — round 3, short-rows edition (#30341)
+#6 DONE 5.0s
+
+#7 [4/5] RUN cmake -S /src -B /build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_ARCHITECTURES=86 -DGGML_CUDA=ON -DBUILD_SHARED_LIBS=OFF -DGGML_BACKEND_DL=OFF -DLLAMA_BUILD_UI=OFF -DLLAMA_BUILD_TESTS=OFF -DLLAMA_OPENSSL=OFF && cmake --build /build --target llama-server -j4
+#7 0.610 -- The C compiler identification is GNU 13.3.0
+#7 0.755 -- The CXX compiler identification is GNU 13.3.0
+#7 0.798 -- Detecting C compiler ABI info
+#7 1.041 -- Detecting C compiler ABI info - done
+#7 1.068 -- Check for working C compiler: /usr/bin/cc - skipped
+#7 1.069 -- Detecting C compile features
+#7 1.070 -- Detecting C compile features - done
+#7 1.096 -- Detecting CXX compiler ABI info
+#7 1.364 -- Detecting CXX compiler ABI info - done
+#7 1.393 -- Check for working CXX compiler: /usr/bin/c++ - skipped
+#7 1.394 -- Detecting CXX compile features
+#7 1.395 -- Detecting CXX compile features - done
+#7 1.397 -- llama.cpp version: 0.6.0-dev
+#7 1.398 CMAKE_BUILD_TYPE=Release
+#7 1.407 -- Found Git: /usr/bin/git (found version "2.43.0") 
+#7 1.471 -- The ASM compiler identification is GNU
+#7 1.477 -- Found assembler: /usr/bin/cc
+#7 1.531 -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+#7 1.772 -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+#7 1.774 -- Found Threads: TRUE  
+#7 1.786 -- Warning: ccache not found - consider installing it for faster compilation or disable this warning with GGML_CCACHE=OFF
+#7 1.824 -- CMAKE_SYSTEM_PROCESSOR: x86_64
+#7 1.824 -- GGML_SYSTEM_ARCH: x86
+#7 2.609 -- Found OpenMP_C: -fopenmp (found version "4.5") 
+#7 2.888 -- Found OpenMP_CXX: -fopenmp (found version "4.5") 
+#7 2.889 -- Found OpenMP: TRUE (found version "4.5")  
+#7 2.892 -- Including CPU backend
+#7 2.893 -- x86 detected
+#7 2.893 -- Adding CPU backend variant ggml-cpu: -march=native 
+#7 2.942 -- Found CUDAToolkit: /usr/local/cuda/targets/x86_64-linux/include (found version "12.8.93") 
+#7 3.014 -- CUDA Toolkit found
+#7 4.553 -- The CUDA compiler identification is NVIDIA 12.8.93
+#7 4.571 -- Detecting CUDA compiler ABI info
+#7 6.013 -- Detecting CUDA compiler ABI info - done
+#7 6.087 -- Check for working CUDA compiler: /usr/local/cuda/bin/nvcc - skipped
+#7 6.093 -- Detecting CUDA compile features
+#7 6.094 -- Detecting CUDA compile features - done
+#7 6.095 -- Using CMAKE_CUDA_ARCHITECTURES=86 CMAKE_CUDA_ARCHITECTURES_NATIVE=No CUDA devices found.-real
+#7 6.096 -- FlashAttention K-V type combinations: f16-f16;q4_0-q4_0;q8_0-q8_0;bf16-bf16
+#7 6.101 -- Found NCCL: /usr/lib/x86_64-linux-gnu/libnccl.so  
+#7 6.196 -- CUDA host compiler is GNU 13.3.0
+#7 6.196 -- Including CUDA backend
+#7 6.212 -- ggml version: 0.26.0
+#7 6.212 -- ggml commit:  8bb3cf0
+#7 6.282 -- Generating embedded license file for target: llama-app
+#7 6.290 -- Configuring done (5.8s)
+#7 6.620 -- Generating done (0.3s)
+#7 6.638 -- Build files have been written to: /build
+#7 6.813 [  0%] Building CXX object vendor/cpp-httplib/CMakeFiles/cpp-httplib.dir/httplib.cpp.o
+#7 6.814 [  1%] Building CXX object vendor/hash/CMakeFiles/vendor-hash.dir/hash.cpp.o
+#7 6.816 [  1%] Building CXX object common/CMakeFiles/llama-common-base.dir/build-info.cpp.o
+#7 6.824 [  1%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml.c.o
+#7 7.087 [  1%] Building C object vendor/hash/CMakeFiles/vendor-hash.dir/xxhash/xxhash.c.o
+#7 7.131 [  1%] Linking CXX static library libllama-common-base.a
+#7 7.201 [  1%] Built target llama-common-base
+#7 7.252 [  2%] Provisioning UI assets
+#7 7.276 -- UI: downloading from b1: https://huggingface.co/buckets/ggml-org/llama-ui/resolve/b1/dist.tar.gz
+#7 7.341 -- UI: download dist.tar.gz.sha256 from b1 failed: "HTTP response code said error"
+#7 7.341 -- UI: downloading from latest: https://huggingface.co/buckets/ggml-org/llama-ui/resolve/latest/dist.tar.gz
+#7 7.993 -- UI: archive verified and extracted
+#7 7.993 -- UI: HF download succeeded, stamp updated (ggml-org/llama-ui|b1, resolved: latest)
+#7 8.017 CMake Error at /src/scripts/ui-assets.cmake:137 (message):
+#7 8.017   UI: current asset files:
+#7 8.017 
+#7 8.017       _app/immutable/assets/0.BxI1bdjW.css
+#7 8.017       _app/immutable/assets/LlamaMono.7z2dnkpH.woff2
+#7 8.017       _app/immutable/assets/LlamaSans.C2rXtH67.woff2
+#7 8.017       _app/immutable/assets/app.DeGCjlQB.css
+#7 8.017       _app/immutable/assets/hf-logo.DAS6hTOG.svg
+#7 8.017       _app/immutable/assets/nerdamer.Cl-GVG6T.js
+#7 8.017       _app/immutable/assets/pdf.worker.min.DbR_HJhJ.mjs
+#7 8.017       _app/immutable/chunks/1CIrbR2Q.js
+#7 8.017       _app/immutable/chunks/1l-8ymtB.js
+#7 8.017       _app/immutable/chunks/26Y1-4rB.js
+#7 8.017       _app/immutable/chunks/3SQ5KT5a.js
+#7 8.017       _app/immutable/chunks/3ymKbqSp.js
+#7 8.017       _app/immutable/chunks/531-IPPG.js
+#7 8.017       _app/immutable/chunks/5I1j5qRd.js
+#7 8.017       _app/immutable/chunks/5k5YNuRS.js
+#7 8.017       _app/immutable/chunks/73P-F8U9.js
+#7 8.017       _app/immutable/chunks/73lFXAp6.js
+#7 8.017       _app/immutable/chunks/8u8Pml-P.js
+#7 8.017       _app/immutable/chunks/B-P1Uyq8.js
+#7 8.017       _app/immutable/chunks/B-PCS5zA.js
+#7 8.017       _app/immutable/chunks/B1CroMsf.js
+#7 8.017       _app/immutable/chunks/B1F_0bnw.js
+#7 8.017       _app/immutable/chunks/B1pH5dXO.js
+#7 8.017       _app/immutable/chunks/B3koHNzP.js
+#7 8.017       _app/immutable/chunks/B4bepPhE.js
+#7 8.017       _app/immutable/chunks/BCEr2jAI.js
+#7 8.017       _app/immutable/chunks/BCRbq8jp.js
+#7 8.017       _app/immutable/chunks/BD9AMQkN.js
+#7 8.017       _app/immutable/chunks/BE5NSHA-.js
+#7 8.017       _app/immutable/chunks/BECLvyNb.js
+#7 8.017       _app/immutable/chunks/BGBfXPIx.js
+#7 8.017       _app/immutable/chunks/BGRQnnF2.js
+#7 8.017       _app/immutable/chunks/BGfA2oQG.js
+#7 8.017       _app/immutable/chunks/BHHhacaR.js
+#7 8.017       _app/immutable/chunks/BI2r-hyN.js
+#7 8.017       _app/immutable/chunks/BJ2OcN8V.js
+#7 8.017       _app/immutable/chunks/BLbzjUaV.js
+#7 8.017       _app/immutable/chunks/BMhS-uq9.js
+#7 8.017       _app/immutable/chunks/BNjRHcgO.js
+#7 8.017       _app/immutable/chunks/BOkolQqs.js
+#7 8.017       _app/immutable/chunks/BQvSqJrQ.js
+#7 8.017       _app/immutable/chunks/BSf_7YOu.js
+#7 8.017       _app/immutable/chunks/BUe16zE4.js
+#7 8.017       _app/immutable/chunks/BW462adD.js
+#7 8.017       _app/immutable/chunks/BWVYCPTK.js
+#7 8.017       _app/immutable/chunks/BWaJ3C7D.js
+#7 8.017       _app/immutable/chunks/BX-o3EIz.js
+#7 8.017       _app/immutable/chunks/BXgVOBG5.js
+#7 8.017       _app/immutable/chunks/BXvXbiZh.js
+#7 8.017       _app/immutable/chunks/BaXwJpWq.js
+#7 8.017       _app/immutable/chunks/BahAjTwm.js
+#7 8.017       _app/immutable/chunks/BakFZ2ml.js
+#7 8.017       _app/immutable/chunks/BcBB30ub.js
+#7 8.017       _app/immutable/chunks/BiFX_gOI.js
+#7 8.017       _app/immutable/chunks/BiMsFFN_.js
+#7 8.017       _app/immutable/chunks/BjYI8dhz.js
+#7 8.017       _app/immutable/chunks/Bjg1FiVd.js
+#7 8.017       _app/immutable/chunks/Bjy-W4x2.js
+#7 8.017       _app/immutable/chunks/BkW-mzl-.js
+#7 8.017       _app/immutable/chunks/BmerogBf.js
+#7 8.017       _app/immutable/chunks/Boj4HSji.js
+#7 8.017       _app/immutable/chunks/BpsPHbGc.js
+#7 8.017       _app/immutable/chunks/Bqj0DVIt.js
+#7 8.017       _app/immutable/chunks/BqpFWvKu.js
+#7 8.017       _app/immutable/chunks/BsbfJrTt.js
+#7 8.017       _app/immutable/chunks/Bz9WErDY.js
+#7 8.017       _app/immutable/chunks/BzWcX1gm.js
+#7 8.017       _app/immutable/chunks/C0zufGsU.js
+#7 8.017       _app/immutable/chunks/C3EegiWg.js
+#7 8.017       _app/immutable/chunks/C5TQXDMb.js
+#7 8.017       _app/immutable/chunks/C8bVcNXx.js
+#7 8.017       _app/immutable/chunks/C9Z__FYS.js
+#7 8.017       _app/immutable/chunks/C9lP4FWY.js
+#7 8.017       _app/immutable/chunks/CA93Z2eM.js
+#7 8.017       _app/immutable/chunks/CBFuTPWj.js
+#7 8.017       _app/immutable/chunks/CDc1Vb3D.js
+#7 8.017       _app/immutable/chunks/CEFdYGQ4.js
+#7 8.017       _app/immutable/chunks/CElFSg8P.js
+#7 8.017       _app/immutable/chunks/CHTJ6C4a.js
+#7 8.017       _app/immutable/chunks/CJ1TLoQF.js
+#7 8.017       _app/immutable/chunks/CJH3ep_3.js
+#7 8.017       _app/immutable/chunks/CJb8JxGC.js
+#7 8.017       _app/immutable/chunks/CP1rWjpH.js
+#7 8.017       _app/immutable/chunks/CPLFVNxS.js
+#7 8.017       _app/immutable/chunks/CR1Ogma7.js
+#7 8.017       _app/immutable/chunks/CR3yefiA.js
+#7 8.017       _app/immutable/chunks/CR7dvLJ4.js
+#7 8.017       _app/immutable/chunks/CR9tZ93c.js
+#7 8.017       _app/immutable/chunks/CRcZGluc.js
+#7 8.017       _app/immutable/chunks/CSRnPoYO.js
+#7 8.017       _app/immutable/chunks/CSrFSEx0.js
+#7 8.017       _app/immutable/chunks/CVYb4e6m.js
+#7 8.017       _app/immutable/chunks/CWGByNpv.js
+#7 8.017       _app/immutable/chunks/CXP1cmYR.js
+#7 8.017       _app/immutable/chunks/CXnZM-Nf.js
+#7 8.017       _app/immutable/chunks/C_5_0OWv.js
+#7 8.017       _app/immutable/chunks/C_EjVcnO.js
+#7 8.017       _app/immutable/chunks/C_UcIgej.js
+#7 8.017       _app/immutable/chunks/C_mGJ3Jy.js
+#7 8.017       _app/immutable/chunks/CaM3tfvi.js
+#7 8.017       _app/immutable/chunks/CaU6e6N4.js
+#7 8.017       _app/immutable/chunks/Cb2OgvrR.js
+#7 8.017       _app/immutable/chunks/CcGrHbps.js
+#7 8.017       _app/immutable/chunks/Cgnqi5KA.js
+#7 8.017       _app/immutable/chunks/CiO3JXx7.js
+#7 8.017       _app/immutable/chunks/CjhsRFLe.js
+#7 8.017       _app/immutable/chunks/CkSV9Luo.js
+#7 8.017       _app/immutable/chunks/ClNaFHRt.js
+#7 8.017       _app/immutable/chunks/CpIe18ku.js
+#7 8.017       _app/immutable/chunks/CpMp0mBm.js
+#7 8.017       _app/immutable/chunks/CpiLaDrO.js
+#7 8.017       _app/immutable/chunks/Cu9sx8W2.js
+#7 8.017       _app/immutable/chunks/CvpFlG-b.js
+#7 8.017       _app/immutable/chunks/CvqMZYuf.js
+#7 8.017       _app/immutable/chunks/CxTKDHeA.js
+#7 8.017       _app/immutable/chunks/D-4KA1m9.js
+#7 8.017       _app/immutable/chunks/D3oKByup.js
+#7 8.017       _app/immutable/chunks/D463B8d-.js
+#7 8.017       _app/immutable/chunks/D4SHFYCI.js
+#7 8.017       _app/immutable/chunks/D5l_8KUR.js
+#7 8.017       _app/immutable/chunks/D5uGO-jm.js
+#7 8.017       _app/immutable/chunks/D6zc0cUO.js
+#7 8.017       _app/immutable/chunks/D8SR3GGH.js
+#7 8.017       _app/immutable/chunks/DC-R59BF.js
+#7 8.017       _app/immutable/chunks/DEWZKVv3.js
+#7 8.017       _app/immutable/chunks/DEdPwm2c.js
+#7 8.017       _app/immutable/chunks/DGOW1qT8.js
+#7 8.017       _app/immutable/chunks/DGokiC3s.js
+#7 8.017       _app/immutable/chunks/DGs-X5Vp.js
+#7 8.017       _app/immutable/chunks/DJFrA4nv.js
+#7 8.017       _app/immutable/chunks/DJqXWVRL.js
+#7 8.017       _app/immutable/chunks/DLXDdhyK.js
+#7 8.017       _app/immutable/chunks/DMzbk8qN.js
+#7 8.017       _app/immutable/chunks/DNWPCnjT.js
+#7 8.017       _app/immutable/chunks/DO8eeo3I.js
+#7 8.017       _app/immutable/chunks/DOTrSD3H.js
+#7 8.017       _app/immutable/chunks/DOuDp63X.js
+#7 8.017       _app/immutable/chunks/DQKGwi3G.js
+#7 8.017       _app/immutable/chunks/DRbqW1u4.js
+#7 8.017       _app/immutable/chunks/DS4EA3dC.js
+#7 8.017       _app/immutable/chunks/DSQwiuj1.js
+#7 8.017       _app/immutable/chunks/DTzUSEH8.js
+#7 8.017       _app/immutable/chunks/DV7smCjo.js
+#7 8.017       _app/immutable/chunks/DVi5cKOT.js
+#7 8.017       _app/immutable/chunks/DWRKyvJ-.js
+#7 8.017       _app/immutable/chunks/DZJEcL8n.js
+#7 8.017       _app/immutable/chunks/D_ESCULk.js
+#7 8.017       _app/immutable/chunks/Da8STgqx.js
+#7 8.017       _app/immutable/chunks/DasnpDVC.js
+#7 8.017       _app/immutable/chunks/DclECHGd.js
+#7 8.017       _app/immutable/chunks/DdjbPXam.js
+#7 8.017       _app/immutable/chunks/DeCngaqu.js
+#7 8.017       _app/immutable/chunks/Dg6dmf5K.js
+#7 8.017       _app/immutable/chunks/Dh71fdD_.js
+#7 8.017       _app/immutable/chunks/Dh9PJFmJ.js
+#7 8.017       _app/immutable/chunks/Dhhcn_CA.js
+#7 8.017       _app/immutable/chunks/DjOhhVLG.js
+#7 8.017       _app/immutable/chunks/DkTKhn5C.js
+#7 8.017       _app/immutable/chunks/DoVWcw3Q.js
+#7 8.017       _app/immutable/chunks/DptdJbGO.js
+#7 8.017       _app/immutable/chunks/DqHi-6vF.js
+#7 8.017       _app/immutable/chunks/Dr9rmg8t.js
+#7 8.017       _app/immutable/chunks/Dv0yWYFF.js
+#7 8.017       _app/immutable/chunks/DvbP7u24.js
+#7 8.017       _app/immutable/chunks/DwUuKi_Q.js
+#7 8.017       _app/immutable/chunks/DwhXSSGr.js
+#7 8.017       _app/immutable/chunks/Dxj7e8BX.js
+#7 8.017       _app/immutable/chunks/F90s6HK_.js
+#7 8.017       _app/immutable/chunks/FGVCSpsQ.js
+#7 8.017       _app/immutable/chunks/GZmu99Fo.js
+#7 8.017       _app/immutable/chunks/Hak9sRVf.js
+#7 8.017       _app/immutable/chunks/Hj_vmM07.js
+#7 8.017       _app/immutable/chunks/JVA7wRWo.js
+#7 8.017       _app/immutable/chunks/KNgW1fZo.js
+#7 8.017       _app/immutable/chunks/Ke-GOEW9.js
+#7 8.017       _app/immutable/chunks/LZCIum1w.js
+#7 8.017       _app/immutable/chunks/NqH9ctA4.js
+#7 8.017       _app/immutable/chunks/PigSugnL.js
+#7 8.017       _app/immutable/chunks/Qa3iLJWP.js
+#7 8.017       _app/immutable/chunks/Qbj8IpBb.js
+#7 8.017       _app/immutable/chunks/V0F2hNk9.js
+#7 8.017       _app/immutable/chunks/Vgr6fxPS.js
+#7 8.017       _app/immutable/chunks/Wu2ux-Fn.js
+#7 8.017       _app/immutable/chunks/YB8mb-y7.js
+#7 8.017       _app/immutable/chunks/YlWmQdSJ.js
+#7 8.017       _app/immutable/chunks/YlzcZYWN.js
+#7 8.017       _app/immutable/chunks/ZpNubZZ_.js
+#7 8.017       _app/immutable/chunks/aGu1RaYf.js
+#7 8.017       _app/immutable/chunks/aHBM9jLK.js
+#7 8.017       _app/immutable/chunks/aZNm1DXx.js
+#7 8.017       _app/immutable/chunks/bShcHfOZ.js
+#7 8.017       _app/immutable/chunks/cD8rF-Vw.js
+#7 8.017       _app/immutable/chunks/dTiwAriW.js
+#7 8.017       _app/immutable/chunks/hBR4I1od.js
+#7 8.017       _app/immutable/chunks/hKzGh-52.js
+#7 8.017       _app/immutable/chunks/iLCLl-5n.js
+#7 8.017       _app/immutable/chunks/ifxXhTOO.js
+#7 8.017       _app/immutable/chunks/jK6vAkqq.js
+#7 8.017       _app/immutable/chunks/lM-YLvZH.js
+#7 8.017       _app/immutable/chunks/nSe0mzJm.js
+#7 8.017       _app/immutable/chunks/oUUdvLrs.js
+#7 8.017       _app/immutable/chunks/p0dfWXuO.js
+#7 8.017       _app/immutable/chunks/p0pDTEuW.js
+#7 8.017       _app/immutable/chunks/p7Fa3A78.js
+#7 8.017       _app/immutable/chunks/qGz9CBa_.js
+#7 8.017       _app/immutable/chunks/rqf_V7Lc.js
+#7 8.017       _app/immutable/chunks/tFw2_zZo.js
+#7 8.017       _app/immutable/chunks/tYyfRjr6.js
+#7 8.017       _app/immutable/chunks/tnVFwE0j.js
+#7 8.017       _app/immutable/chunks/tuAJdZsI.js
+#7 8.017       _app/immutable/chunks/upDuL0ca.js
+#7 8.017       _app/immutable/chunks/wv2tBZQi.js
+#7 8.017       _app/immutable/chunks/xylFSQAW.js
+#7 8.017       _app/immutable/chunks/zdpkyKaR.js
+#7 8.017       _app/immutable/entry/app.DXYWtr8s.js
+#7 8.017       _app/immutable/entry/payload.DSmR2FwN.js
+#7 8.017       _app/immutable/entry/start.CJOmiUY4.js
+#7 8.017       _app/immutable/nodes/0.WrtO9TmC.js
+#7 8.017       _app/immutable/nodes/1.BxWPP6nd.js
+#7 8.017       _app/immutable/nodes/2.7ewMvg16.js
+#7 8.017       _app/immutable/nodes/3.DnCWRrK4.js
+#7 8.017       _app/immutable/nodes/4.HaeqiEA-.js
+#7 8.017       _app/immutable/nodes/5.R9usjWXb.js
+#7 8.017       _app/immutable/nodes/6.CP_sNOQL.js
+#7 8.017       _app/immutable/nodes/7.CPC1Vp_T.js
+#7 8.017       _app/version.json
+#7 8.017       apple-splash-landscape-1136x640.png
+#7 8.017       apple-splash-landscape-1334x750.png
+#7 8.017       apple-splash-landscape-2266x1488.png
+#7 8.017       apple-splash-landscape-2360x1640.png
+#7 8.017       apple-splash-landscape-2388x1668.png
+#7 8.017       apple-splash-landscape-2532x1170.png
+#7 8.017       apple-splash-landscape-2556x1179.png
+#7 8.017       apple-splash-landscape-2622x1206.png
+#7 8.017       apple-splash-landscape-2732x2048.png
+#7 8.017       apple-splash-landscape-2778x1284.png
+#7 8.017       apple-splash-landscape-2796x1290.png
+#7 8.017       apple-splash-landscape-2868x1320.png
+#7 8.017       apple-splash-landscape-dark-1136x640.png
+#7 8.017       apple-splash-landscape-dark-1334x750.png
+#7 8.017       apple-splash-landscape-dark-2266x1488.png
+#7 8.017       apple-splash-landscape-dark-2360x1640.png
+#7 8.017       apple-splash-landscape-dark-2388x1668.png
+#7 8.017       apple-splash-landscape-dark-2532x1170.png
+#7 8.017       apple-splash-landscape-dark-2556x1179.png
+#7 8.017       apple-splash-landscape-dark-2622x1206.png
+#7 8.017       apple-splash-landscape-dark-2732x2048.png
+#7 8.017       apple-splash-landscape-dark-2778x1284.png
+#7 8.017       apple-splash-landscape-dark-2796x1290.png
+#7 8.017       apple-splash-landscape-dark-2868x1320.png
+#7 8.017       apple-splash-portrait-1170x2532.png
+#7 8.017       apple-splash-portrait-1179x2556.png
+#7 8.017       apple-splash-portrait-1206x2622.png
+#7 8.017       apple-splash-portrait-1284x2778.png
+#7 8.017       apple-splash-portrait-1290x2796.png
+#7 8.017       apple-splash-portrait-1320x2868.png
+#7 8.017       apple-splash-portrait-1488x2266.png
+#7 8.017       apple-splash-portrait-1640x2360.png
+#7 8.017       apple-splash-portrait-1668x2388.png
+#7 8.017       apple-splash-portrait-2048x2732.png
+#7 8.017       apple-splash-portrait-640x1136.png
+#7 8.017       apple-splash-portrait-750x1334.png
+#7 8.017       apple-splash-portrait-dark-1170x2532.png
+#7 8.017       apple-splash-portrait-dark-1179x2556.png
+#7 8.017       apple-splash-portrait-dark-1206x2622.png
+#7 8.017       apple-splash-portrait-dark-1284x2778.png
+#7 8.017       apple-splash-portrait-dark-1290x2796.png
+#7 8.017       apple-splash-portrait-dark-1320x2868.png
+#7 8.017       apple-splash-portrait-dark-1488x2266.png
+#7 8.017       apple-splash-portrait-dark-1640x2360.png
+#7 8.017       apple-splash-portrait-dark-1668x2388.png
+#7 8.017       apple-splash-portrait-dark-2048x2732.png
+#7 8.017       apple-splash-portrait-dark-640x1136.png
+#7 8.017       apple-splash-portrait-dark-750x1334.png
+#7 8.017       apple-touch-icon-180x180.png
+#7 8.017       build.json
+#7 8.017       config.json
+#7 8.017       favicon-dark.ico
+#7 8.017       favicon-dark.svg
+#7 8.017       favicon.ico
+#7 8.017       favicon.svg
+#7 8.017       index.html
+#7 8.017       manifest.webmanifest
+#7 8.017       maskable-icon-512x512.png
+#7 8.017       pwa-192x192.png
+#7 8.017       pwa-512x512.png
+#7 8.017       pwa-64x64.png
+#7 8.017       recommended-mcp/context7.png
+#7 8.017       recommended-mcp/exa.ico
+#7 8.017       recommended-mcp/github-dark.png
+#7 8.017       recommended-mcp/github-light.png
+#7 8.017       recommended-mcp/huggingface.ico
+#7 8.017       service-worker.js
+#7 8.017       sw.js
+#7 8.017 
+#7 8.017   UI: missing required asset(s):
+#7 8.017 
+#7 8.017       bundle[hash].js
+#7 8.017       bundle[hash].css
+#7 8.017       workbox[hash].js
+#7 8.017 
+#7 8.017   UI: hint: try cleaning your build directory: /build/tools/ui/dist
+#7 8.017 Call Stack (most recent call first):
+#7 8.017   /src/scripts/ui-assets.cmake:196 (ui_validate_assets)
+#7 8.017   /src/scripts/ui-assets.cmake:592 (emit_files)
+#7 8.017 
+#7 8.017 
+#7 8.021 gmake[3]: *** [tools/ui/CMakeFiles/llama-ui-assets.dir/build.make:71: tools/ui/CMakeFiles/llama-ui-assets] Error 1
+#7 8.021 gmake[2]: *** [CMakeFiles/Makefile2:2594: tools/ui/CMakeFiles/llama-ui-assets.dir/all] Error 2
+#7 8.021 gmake[2]: *** Waiting for unfinished jobs....
+#7 8.042 [  2%] Building CXX object vendor/hash/CMakeFiles/vendor-hash.dir/sha1/sha1.c.o
+#7 8.228 [  2%] Building C object vendor/hash/CMakeFiles/vendor-hash.dir/sha256/sha256.c.o
+#7 8.285 [  2%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml.cpp.o
+#7 8.475 [  3%] Linking CXX static library libvendor-hash.a
+#7 8.561 [  3%] Built target vendor-hash
+#7 8.584 [  3%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-alloc.c.o
+#7 8.599 [  3%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend.cpp.o
+#7 9.059 [  5%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend-meta.cpp.o
+#7 9.460 [  5%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-opt.cpp.o
+#7 10.38 [  5%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-threading.cpp.o
+#7 10.57 [  5%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-quants.c.o
+#7 10.64 [  5%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/gguf.cpp.o
+#7 17.39 [  6%] Linking CXX static library libggml-base.a
+#7 17.51 [  6%] Built target ggml-base
+#7 25.77 [  6%] Linking CXX static library libcpp-httplib.a
+#7 25.89 [  6%] Built target cpp-httplib
+#7 25.89 gmake[1]: *** [CMakeFiles/Makefile2:2815: tools/server/CMakeFiles/llama-server.dir/rule] Error 2
+#7 25.89 gmake: *** [Makefile:858: llama-server] Error 2
+#7 ERROR: process "/bin/sh -c cmake -S /src -B /build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_ARCHITECTURES=86 -DGGML_CUDA=ON -DBUILD_SHARED_LIBS=OFF -DGGML_BACKEND_DL=OFF -DLLAMA_BUILD_UI=OFF -DLLAMA_BUILD_TESTS=OFF -DLLAMA_OPENSSL=OFF && cmake --build /build --target llama-server -j4" did not complete successfully: exit code: 2
+------
+ > [4/5] RUN cmake -S /src -B /build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_ARCHITECTURES=86 -DGGML_CUDA=ON -DBUILD_SHARED_LIBS=OFF -DGGML_BACKEND_DL=OFF -DLLAMA_BUILD_UI=OFF -DLLAMA_BUILD_TESTS=OFF -DLLAMA_OPENSSL=OFF && cmake --build /build --target llama-server -j4:
+9.460 [  5%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-opt.cpp.o
+10.38 [  5%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-threading.cpp.o
+10.57 [  5%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-quants.c.o
+10.64 [  5%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/gguf.cpp.o
+17.39 [  6%] Linking CXX static library libggml-base.a
+17.51 [  6%] Built target ggml-base
+25.77 [  6%] Linking CXX static library libcpp-httplib.a
+25.89 [  6%] Built target cpp-httplib
+25.89 gmake[1]: *** [CMakeFiles/Makefile2:2815: tools/server/CMakeFiles/llama-server.dir/rule] Error 2
+25.89 gmake: *** [Makefile:858: llama-server] Error 2
+------
+Dockerfile:4
+--------------------
+   2 |     RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends git ca-certificates cmake build-essential python3 python3-jinja2 python3-jsonschema && rm -rf /var/lib/apt/lists/*
+   3 |     RUN git init /src && git -C /src fetch --depth=1 https://github.com/ggml-org/llama.cpp.git 8bb3cf0d216a5ae48360179f2931daf284be4d01 && git -C /src checkout --detach FETCH_HEAD && test "$(git -C /src rev-parse HEAD)" = 8bb3cf0d216a5ae48360179f2931daf284be4d01
+   4 | >>> RUN cmake -S /src -B /build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_ARCHITECTURES=86 -DGGML_CUDA=ON -DBUILD_SHARED_LIBS=OFF -DGGML_BACKEND_DL=OFF -DLLAMA_BUILD_UI=OFF -DLLAMA_BUILD_TESTS=OFF -DLLAMA_OPENSSL=OFF && cmake --build /build --target llama-server -j4
+   5 |     RUN sha256sum /build/bin/llama-server > /build/server.sha256 && dpkg-query -W > /build/packages.txt
+   6 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c cmake -S /src -B /build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_ARCHITECTURES=86 -DGGML_CUDA=ON -DBUILD_SHARED_LIBS=OFF -DGGML_BACKEND_DL=OFF -DLLAMA_BUILD_UI=OFF -DLLAMA_BUILD_TESTS=OFF -DLLAMA_OPENSSL=OFF && cmake --build /build --target llama-server -j4" did not complete successfully: exit code: 2
