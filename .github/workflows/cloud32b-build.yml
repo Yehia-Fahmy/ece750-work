@@ -37,4 +37,13 @@ jobs:
           echo "Image ID $image"
           docker run --rm "$image" sha256sum -c /build/server.sha256
           docker run --rm "$image" cat /build/server.sha256
-          docker run --rm "$image" /build/bin/llama-server --version
+          # A CPU runner lacks the host driver normally mounted by --gpus.
+          # Expose the toolkit stub only inside this disposable version check.
+          docker run --rm --network none "$image" sh -eu -c '
+            stub=/usr/local/cuda/targets/x86_64-linux/lib/stubs/libcuda.so
+            test -f "$stub"
+            mkdir /tmp/version-driver
+            ln -s "$stub" /tmp/version-driver/libcuda.so.1
+            export LD_LIBRARY_PATH="/tmp/version-driver:${LD_LIBRARY_PATH:-}"
+            /build/bin/llama-server --version
+          '
