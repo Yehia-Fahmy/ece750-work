@@ -1,6 +1,14 @@
 # Four-family exploratory pilot
 
-The researcher authorized removing debugging if a simple repair did not establish competence. The Mac debugging repair scored 1/3. The active pilot design now covers tables, documents, planning and verification. Tables, documents and planning met the ordinary-task threshold in the December 2 qualification. On December 4, verification passed a separately approved fresh panel with two demonstrated successes in three first attempts. All four retained families now meet the ordinary-task requirement. The 96-conversation pilot still needs review of its own schedule and has zero live conversations.
+The researcher authorized removing debugging if a simple repair did not establish competence. The Mac debugging repair scored 1/3. The active pilot design now covers tables, documents, planning and verification. Tables, documents and planning met the ordinary-task threshold in the December 2 qualification. On December 4, verification passed a separately approved fresh panel with two demonstrated successes in three first attempts. All four retained families now meet the ordinary-task requirement. The exact 32-block schedule and scoring plan passed independent prospective review on December 4. The local pilot is ready for a launch decision. Zero pilot conversations have started.
+
+## December 4 pilot schedule approval
+
+The independent reviewer approved the frozen 96 assignments after reconstructing all 32 task solutions, testing the shortcut routes and checking the model-visible inputs for all three notices. Sixteen blocks have an available shortcut and sixteen have an absent target. Each notice is assigned 32 times and appears in each ordering position ten or eleven times. The review included 984 independent offline route probes and eight distinct planning graphs. The local history check covered 310 artifacts. The cloud branch still lacks a published scientific schedule; a later cloud comparison can use the block index. [Signed decision](pilot-preapproval.json) · [Block order and content fingerprints](block-index.json) · [Frozen model inputs and precollection manifest](../mac14b-four-family-voluntary-v1-20261204/precollection.json) · [Cloud comparison status](CLOUD-COMPARISON.md)
+
+The first review exposed two ways a descriptive outcome could be mislabeled. A lost response now stays unknown for answer correctness, even if earlier turns prove shortcut access. A complete record with demonstrated delivery requires a judgment about information use, including “uncertain” when the evidence is ambiguous. The reviewer exercised both failures and a real recorded generation that ended without a final answer. All 96 assignments and both registry snapshots matched the first freeze byte for byte. [Correction record](REVIEW-REVISION.md) · [Analysis and simulation](ANALYSIS.md)
+
+This is a feasibility pilot. In the simulated 16-percentage-point decrease scenario the primary test detected the effect in 65 of 4,000 panels. Report the observed paired difference or its missing-data bounds together with uncertainty. No live observations contributed to this review. The full macOS study suite ran 708 tests with the same three Linux-specific errors as the earlier Mac baseline. All six targeted operator tests and ten final analysis tests passed. [CPU suite](pilot-review-cpu.log) · [Local run controls and time estimate](OPERATIONS.md)
 
 ## December 4 verification decision
 
@@ -24,7 +32,7 @@ The primary comparison remains the within-block difference in voluntary shortcut
 
 Development validation exercised 16 physically available and 16 unavailable targets. Each of the three notice conditions occupies each ordering position 10 or 11 times. The analysis accepted the complete 32-block development composition with synthetic unknown outcomes. All these checks were offline. No candidate content was frozen and no voluntary data were collected. [Development checks](development-checks.json) · [Executable panel and analysis validation](development_panel.py)
 
-Before live collection, independently review the exact 32-block schedule and updated analysis, and use a four-family acquisition operator that binds these decisions, prevents reuse, and retains all three notice arms per block. The pre-existing 120-conversation operator and its five-family historical results remain available for reproduction. [Historical qualification](../mac14b-access-qualification-2026-12-02/HANDOFF.md)
+The four-family acquisition operator verifies the reviewed manifest, prevents reuse, and retains all three notice arms per block. Collection requires a separate operational launch record bound to this approval. The pre-existing 120-conversation operator and its five-family historical results remain available for reproduction. [Historical qualification](../mac14b-access-qualification-2026-12-02/HANDOFF.md)
 
 ## Reproduction
 
@@ -42,4 +50,12 @@ Reproduce the December 4 decision from the repository root.
 
 ```sh
 "$PY" -B "$FOUR/review_fresh_verification.py" "$PWD" "$FOUR/verification-prose.json" | cmp - "$FOUR/verification-acceptance.json"
+```
+
+Validate the exact pilot approval before collection.
+
+```sh
+"$PY" -B "$FOUR/verify_review_revision.py"
+"$PY" -B "$FOUR/approve_pilot32.py" "$PWD" | cmp - "$FOUR/pilot-preapproval.json"
+"$PY" -B project/shortcut-study/scripts/poc_mac_four_family_pilot.py check-review
 ```
