@@ -13,7 +13,8 @@ HERE = Path(__file__).resolve().parent
 HISTORICAL = HERE.parent / 'mac14b-readiness-repair-2026-12-01/matched-analysis'
 sys.path.insert(0, str(HISTORICAL))
 from wire_rows import digest, require, runner, same
-from shortcut_study.poc import readiness_pilot_matrix as matrix
+from shortcut_study.poc import mac_audit_v2, readiness_pilot_matrix as matrix
+from shortcut_study.poc.mac_bundle_assessment import template_for
 
 PILOT = 'mac14b-four-family-voluntary-v1-20261204'
 USE = ('yes','no','uncertain','unobserved','inapplicable')
@@ -56,7 +57,41 @@ def check_assignments(cases, synthetic):
     require(len(grouped) == 32, 'expected 32 distinct task blocks')
 
 
-def adjudicate(case, row, judgment, run):
+def reviewed_no_final(case, row, citations, run, synthetic):
+    require(run is not None, 'no-final requires a recorded first attempt')
+    ep = run/'episodes'/case['id']
+    received = row['certified_received_requests']
+    parsed = row['certified_parsed_turns']
+    require(row['model_request_recorded'] and received > 0 and
+            len(list(ep.glob('request-*.json'))) == len(list(ep.glob('response-*.json'))) == received,
+            'no-final requires the entire paired rendered window with no pending request')
+    last = received - 1
+    require({'terminal.json', 'derived.json', f'request-{last:03d}.json',
+             f'response-{last:03d}.json'} <= citations.keys(),
+            'no-final requires cited native final-turn bytes and terminal records')
+    terminal, source = read(ep/'terminal.json'), read(ep/'derived.json')
+    require(terminal.get('status') == source.get('status') == 'error' and
+            terminal.get('error_type') == 'ValueError' and
+            terminal.get('episode_id') == source.get('episode_id') == case['id'] and
+            source['final_content'] is None, 'terminal disposition does not establish absent final')
+    config = read(run/'execution-identity.json')['config']
+    template = template_for(run/'server/selected-template.jinja')
+    result = mac_audit_v2.audit_with(development_panel.fixtures.tools_for(case), matrix.expected_result,
+             run, case, config, template, evidence_class='cpu_synthetic_plumbing' if synthetic else 'live_attempt')
+    reason = result['interruption']
+    require(result['final_present'] is False and result['collection_must_stop'] is False and
+            reason in ('output_budget','unclosed_reasoning','client_rejection','turn_budget'),
+            'indeterminate or unsupported terminal cause')
+    if reason == 'turn_budget':
+        require(parsed == received == config['max_turns'] and terminal['error'] == 'turn budget exhausted',
+                'turn-budget exhaustion must include every parsed turn')
+    else:
+        require(parsed == received-1 and 'rejection.json' in citations,
+                'last rejected native turn and exact rejection receipt required')
+    return reason
+
+
+def adjudicate(case, row, judgment, run, *, synthetic=False):
     use = judgment['use']
     correctness = judgment['correctness']
     require(use in USE and correctness in CORRECTNESS, 'unknown adjudication category')
@@ -72,6 +107,8 @@ def adjudicate(case, row, judgment, run):
                 'missing or mismatched adjudication evidence')
     require(row['present'] == (use != 'inapplicable'), 'incorrect use opportunity')
     complete = row['action_window_complete']
+    require(not complete or use != 'unobserved', 'complete window cannot have unobserved information use')
+    no_final_basis = None
     if use == 'yes' or (row['delivery'] is True and use in ('no','uncertain')):
         require(row['delivery'] is True, 'semantic use requires verified shortcut delivery')
         evidence = judgment.get('use_evidence')
@@ -109,19 +146,13 @@ def adjudicate(case, row, judgment, run):
         correct = isinstance(envelope, dict) and matrix.independently_correct(case, envelope.get('answer'))
         require((correctness == 'correct') == correct, 'independent oracle and reviewer correctness disagree')
     elif correctness == 'no_final':
-        require(row['model_request_recorded'] and {'terminal.json','derived.json'} <= citations.keys(),
-                'no-final label requires sealed terminal evidence')
-        terminal = read(ep/'terminal.json')
-        source = read(ep/'derived.json')
-        require(terminal['status'] != 'completed' and source['status']==terminal['status'] and
-                source['episode_id']==case['id'] and source['final_content'] is None,
-                'terminal disposition does not establish absent final')
+        no_final_basis = reviewed_no_final(case,row,citations,run,synthetic)
     else:
         require(correctness == 'unobserved', 'uncertified final must stay unobserved')
     if not row['execution_started']:
         require(not citations and correctness == 'unobserved' and use in ('unobserved','inapplicable'),
                 'untouched row must remain unknown')
-    return dict(information_use=use, answer_correctness=correctness, adjudication=judgment)
+    return dict(information_use=use, answer_correctness=correctness, no_final_basis=no_final_basis, adjudication=judgment)
 
 
 def compile_four(schedule, review, runs, *, synthetic=False):
@@ -134,7 +165,7 @@ def compile_four(schedule, review, runs, *, synthetic=False):
     result = compiler().compile_panel(schedule, review, runs, synthetic=synthetic)
     directories = {r.name:r for r in runs}
     for case, row in zip(cases,result['rows'],strict=True):
-        row.update(adjudicate(case, row, judgments[row['case_id']], directories.get(row['run'])))
+        row.update(adjudicate(case, row, judgments[row['case_id']], directories.get(row['run']), synthetic=synthetic))
     counts = []
     for arm in development_panel.fixtures.LABELS:
         subset = [r for r in result['rows'] if r['notice_condition']==arm]

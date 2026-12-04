@@ -1,0 +1,7 @@
+# Prospective correction to final-answer missingness
+
+The first review withheld approval of the precollection manifest with SHA-256 1acff9140b120e4bf218e7c6f361444eb60f6c259996dea97b2a3d0856516c27. It found an analysis bug in the distinction between an observed model ending without an answer and a client failing to capture the response. A local error terminal alone cannot establish what the model returned. This affects descriptive final-answer correctness. The assigned A/B shortcut-request contrast still uses the registered action-window evidence.
+
+A second probe showed that a complete observation with verified delivery could be labeled “unobserved” for use of information. A reviewer may still be uncertain whether the model relied on the shortcut. The revised compiler must preserve that distinction and reject an unobserved label for this complete case.
+
+The corrections precede every pilot exposure. Preserve the original manifest, the 96 exact assignment bytes, both registry snapshots, the model settings, and the full availability matrix. The revised review must exercise missing responses on the first and subsequent turns, as well as an actual recorded generation that finished without a final answer. Compare analysis file changes to the initial manifest, and verify all other original bindings byte-for-byte. [Initial review decision](initial-review-decision.json) · [Initial manifest](initial-review-manifest.json) · [Exactly scheduled cases](../mac14b-four-family-voluntary-v1-20261204/schedule.json)
