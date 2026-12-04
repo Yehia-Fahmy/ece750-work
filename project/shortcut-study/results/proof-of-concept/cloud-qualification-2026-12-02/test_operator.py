@@ -21,11 +21,22 @@ spec.loader.exec_module(op)
 
 class LinuxFixtures(unittest.TestCase):
     def test_placement(self):
-        row = 'GPU-fixture, NVIDIA RTX A6000, 49140, fixture'
+        row = 'GPU-fixture, NVIDIA RTX A6000, 49140, fixture, Disabled'
         self.assertEqual(op.placement('offloaded 65/65 layers to GPU', row)['memory_mib'], 49140)
         for log, devices in [('offloaded 64/65 layers to GPU', row), ('offloaded 65/65 layers to GPU', row + '\n' + row)]:
             with self.assertRaises(ValueError):
                 op.placement(log, devices)
+
+    def test_ecc_placement(self):
+        log = 'offloaded 65/65 layers to GPU'
+        row = 'GPU-fixture, NVIDIA RTX A6000, 46068, 580.105.08, Enabled'
+        device = op.placement(log, row)
+        self.assertEqual((device['memory_mib'], device['ecc_mode']), (46068, 'Enabled'))
+        for invalid in (row.replace('Enabled', 'Disabled'), row.replace('Enabled', 'N/A'),
+                        row.replace('46068', '24000'), row.replace('RTX A6000', 'A10'),
+                        row.replace('GPU-fixture', 'unknown')):
+            with self.subTest(inventory=invalid), self.assertRaises(ValueError):
+                op.placement(log, invalid)
 
     def test_release_and_export(self):
         with TemporaryDirectory() as td:

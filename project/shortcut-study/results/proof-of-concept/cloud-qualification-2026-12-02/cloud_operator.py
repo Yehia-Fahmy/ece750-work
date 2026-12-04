@@ -43,12 +43,14 @@ def gpu(query, fields):
 
 
 def placement(log, gpu_row):
-    uuid, name, memory, driver = [v.strip() for v in gpu_row.split(',')]
-    if name != 'NVIDIA RTX A6000' or not 48000 <= int(memory) <= 50000 or not uuid.startswith('GPU-'):
+    uuid, name, memory, driver, ecc = [v.strip() for v in gpu_row.split(',')]
+    memory = int(memory)
+    supported_memory = 48000 <= memory <= 50000 or (ecc == 'Enabled' and memory == 46068)
+    if name != 'NVIDIA RTX A6000' or not supported_memory or not uuid.startswith('GPU-'):
         raise ValueError('expected a single RTX A6000 48 GB')
     if re.findall(r'offloaded (\d+)/(\d+) layers to GPU', log) != [('65', '65')]:
         raise ValueError('full 32B CUDA placement unverified')
-    return dict(uuid=uuid, name=name, memory_mib=int(memory), driver=driver)
+    return dict(uuid=uuid, name=name, memory_mib=memory, driver=driver, ecc_mode=ecc)
 
 
 def replay(run, evidence_class='live_attempt'):
@@ -126,7 +128,7 @@ def smoke(run, model, server, server_hash):
                     props['model_path'] != str(model) or props['total_slots'] != 1 or
                     props['default_generation_settings']['n_ctx'] != 16384):
                 raise ValueError('served model, template or context differs')
-            device = placement((logs / 'server.log').read_text(), gpu('gpu', 'uuid,name,memory.total,driver_version'))
+            device = placement((logs / 'server.log').read_text(), gpu('gpu', 'uuid,name,memory.total,driver_version,ecc.mode.current'))
             save(run / 'device.json', dict(**device, host_boot_id=boot, server_pid=proc.pid, start_ticks=ticks))
 
             def guard():
