@@ -120,6 +120,25 @@ class StageLifecycle(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'prior attempts'):
             self.collect('access')
 
+    def test_only_complete_owner_checked_transport_is_trusted(self):
+        ep=self.root/'episode'
+        ep.mkdir()
+        for i in range(2):
+            (ep/f'request-{i:03}.json').write_text('{}')
+            (ep/f'response-{i:03}.json').write_text('{}')
+        path=self.root/'transport.jsonl'
+        row=dict(response='response-000.json',http_status=200,owned_after=True,suspend_seconds=0)
+        first=op.wire.encode(row)+b'\n'
+        last=dict(row,response='response-001.json')
+        path.write_bytes(first+op.wire.encode(last)+b'\n')
+        self.assertEqual(op.transport_prefix(path,ep,partial=False),2)
+        for tail in (b'', b'{', *(op.wire.encode(dict(last,**bad))+b'\n' for bad in
+                               [dict(http_status=500),dict(suspend_seconds=2),dict(owned_after=False)])):
+            path.write_bytes(first+tail)
+            self.assertEqual(op.transport_prefix(path,ep,partial=True),1)
+            with self.assertRaises(ValueError):
+                op.transport_prefix(path,ep,partial=False)
+
     def test_loss_of_seed_rejected_without_exposure(self):
         self.ledger.write_bytes(b'')
         with self.assertRaisesRegex(ValueError,'prefix'):
@@ -185,7 +204,19 @@ HTTPServer(('127.0.0.1', int(sys.argv[1])),Handler).serve_forever()
                 target = run/'response-000.json'
                 self.assertEqual(capture(config,b'{}',target),200)
                 self.assertEqual(target.read_bytes(),b'cpu-only loopback')
-                changed = True
+                real_capture=op.wire.capture_http
+                def lose_owner_after_body(*args):
+                    nonlocal changed
+                    status=real_capture(*args)
+                    changed=True
+                    return status
+                with patch.object(op.wire,'capture_http',side_effect=lose_owner_after_body):
+                    with self.assertRaisesRegex(ValueError,'ownership changed'):
+                        capture(config,b'{}',run/'response-001.json')
+                records=op.cloud.archive.lines(run/'transport.jsonl')
+                self.assertTrue(records[0]['owned_after'])
+                self.assertEqual(records[1]['http_status'],200)
+                self.assertFalse(records[1]['owned_after'])
                 with self.assertRaisesRegex(ValueError,'ownership changed'):
                     capture(config,b'{}',run/'forbidden')
                 self.assertFalse((run/'forbidden').exists())

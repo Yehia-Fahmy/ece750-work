@@ -102,6 +102,14 @@ class Measurement(unittest.TestCase):
                 self.assertNotIn(current,report['rendered_delivery_ids'])
                 self.assertIsNone(report['final_correctness'])
                 self.assertFalse(report['accepted_for_continuation'])
+            # Valid JSON/prompt bytes alone cannot certify the last rendered delivery.
+            shutil.copyfile(source/'episodes'/case['id']/'response-003.json',final)
+            report=s.score_prefix(run,case,evidence_class='cpu_synthetic_plumbing',trusted_response_count=3)
+            self.assertEqual(report['tail_status'],'uncertified_transport_tail')
+            self.assertEqual(report['verified_response_prefix'],3)
+            self.assertIn(target,report['rendered_delivery_ids'])
+            self.assertNotIn(current,report['rendered_delivery_ids'])
+            self.assertEqual(report['final_saved_request_only_ids'],[current])
             # A one-sided final dispatch is visible as unverified journal data.
             final.unlink()
             (ep/'request-003.json').unlink()

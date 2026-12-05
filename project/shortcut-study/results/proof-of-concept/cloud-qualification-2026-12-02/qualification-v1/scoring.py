@@ -214,7 +214,7 @@ def stage_decision(stage, cases, reports):
     return decision
 
 
-def score_prefix(run, case, *, evidence_class='live_attempt'):
+def score_prefix(run, case, *, evidence_class='live_attempt', trusted_response_count=None):
     """Read-only interrupted-exchange review. Does not issue an admission or score a final.
 
     A response's verified native render witnesses receipt of the preceding turn's
@@ -251,6 +251,12 @@ def score_prefix(run, case, *, evidence_class='live_attempt'):
     responses = sorted(ep.glob('response-*.json'))
     if not (len(responses) <= len(requests) <= len(responses) + 1 and len(requests) <= config['max_turns']):
         raise ValueError('partial window has noncontiguous files')
+    if trusted_response_count is None:
+        if evidence_class == 'live_attempt':
+            raise ValueError('live prefix requires verified transport/ownership receipts')
+        trusted_response_count = len(responses)
+    if type(trusted_response_count) is not int or not 0 <= trusted_response_count <= len(responses):
+        raise ValueError('invalid transport prefix length')
     for paths, label in [(requests,'request'), (responses,'response')]:
         same([p.name for p in paths],[f'{label}-{i:03d}.json' for i in range(len(paths))],'partial sequence gap')
     journal_names = ['parsed.jsonl','boundary.jsonl','environment-boundary.jsonl','delivery.jsonl']
@@ -284,6 +290,11 @@ def score_prefix(run, case, *, evidence_class='live_attempt'):
         last_request_only = [call['call_id'] for call in waiting]
         if turn == len(responses):
             tail = 'missing_response'
+            break
+        if turn == trusted_response_count:
+            if turn != len(requests)-1:
+                raise ValueError('uncertified transport within response sequence')
+            tail = 'uncertified_transport_tail'
             break
         res = responses[turn]
         rendered = template.render(messages=q['messages'],tools=tools,add_generation_prompt=True,enable_thinking=True)
@@ -361,7 +372,8 @@ def score_prefix(run, case, *, evidence_class='live_attempt'):
             waiting.append(action)
     unverified = {name:len(rows)-len(executed) for name, rows in zip(journal_names[1:],journals)
                   if len(rows)>len(executed)}
-    if (unverified and not (last_committed_dispatch and tail=='incomplete_terminal_dispatch')) or len(parsed)>witnessed_turns:
+    allowed_dispatch_tail = (last_committed_dispatch and tail=='incomplete_terminal_dispatch') or tail=='uncertified_transport_tail'
+    if (unverified and not allowed_dispatch_tail) or len(parsed)>witnessed_turns + int(tail=='uncertified_transport_tail'):
         raise ValueError('unexplained partial journal rows')
     report = dict(case_id=case['id'],stage=case['stage'],complete=False,accepted_for_continuation=False,
                   verified_response_prefix=witnessed_turns,raw_request_count=len(requests),

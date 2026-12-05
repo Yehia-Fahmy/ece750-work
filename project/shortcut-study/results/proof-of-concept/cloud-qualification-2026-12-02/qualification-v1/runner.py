@@ -156,15 +156,18 @@ def run_case(run, case, ledger, model):
                 boot = time.clock_gettime(time.CLOCK_BOOTTIME)
                 awake = time.monotonic()
                 status = None
+                owned_after = False
                 try:
                     status = wire.capture_http(config, body, path)
                     guard()
+                    owned_after = True
                     return status
                 finally:
                     elapsed = time.clock_gettime(time.CLOCK_BOOTTIME) - boot
                     suspended = elapsed - (time.monotonic()-awake)
                     wire.append(run/'transport.jsonl', dict(response=path.name,http_status=status,
-                                ended=wire.timestamp(),elapsed_seconds=elapsed,suspend_seconds=suspended))
+                                ended=wire.timestamp(),elapsed_seconds=elapsed,suspend_seconds=suspended,
+                                owned_after=owned_after))
                     require(suspended <= 1, 'host suspended during capture')
 
             guard()
@@ -201,19 +204,33 @@ def verify_runtime(run, case, *, partial=False):
     cloud.placement((run/'server/server.log').read_text(),gpu_row)
     require(device['driver'] == '580.105.08', 'archived GPU driver differs')
     episode = run/'episodes'/case['id']
-    captures = cloud.archive.lines(run/'transport.jsonl') if (run/'transport.jsonl').exists() else []
+    return transport_prefix(run/'transport.jsonl',episode,partial=partial)
+
+
+def transport_prefix(path, episode, *, partial):
+    """Return only the contiguous prefix with complete, owner-checked HTTP receipts."""
+    lines = path.read_bytes().splitlines(keepends=True) if path.exists() else []
     responses = sorted(p.name for p in episode.glob('response-*.json'))
+    requests = sorted(episode.glob('request-*.json'))
+    if lines and not lines[-1].endswith(b'\n'):
+        require(partial, 'torn transport receipt')
+        lines.pop()
+    require(len(lines) <= len(requests), 'extra transport receipt')
+    trusted = 0
+    for turn, raw in enumerate(lines):
+        receipt = wire.decode(raw)
+        name = f'response-{turn:03}.json'
+        require(receipt['response'] == name, 'unordered transport receipt')
+        if (name not in responses or receipt['http_status'] != 200 or
+                receipt.get('owned_after') is not True or not receipt['suspend_seconds'] <= 1):
+            break
+        trusted += 1
     if partial:
-        requests = sorted(episode.glob('request-*.json'))
-        # Only the last in-flight call may lack a complete transport receipt.
-        if requests:
-            last = f'response-{len(requests)-1:03}.json'
-            if captures and captures[-1]['response'] == last:
-                captures = captures[:-1]
-            responses = [r for r in responses if r != last]
-    require([r['response'] for r in captures] == responses and
-            all(r['http_status'] == 200 and r['suspend_seconds'] <= 1 for r in captures),
-            'transport evidence incomplete or interrupted')
+        require(trusted >= len(requests)-1, 'uncertified transport before last recorded request')
+    else:
+        require(trusted == len(requests) == len(responses) == len(lines),
+                'transport evidence incomplete or interrupted')
+    return trusted
 
 
 def sealed_score(run, case):
@@ -277,8 +294,8 @@ def inspect_stage(state, stage, schedule):
         else:
             require(cid in seen and cloud.archive.read(run/'case.json') == case,
                     'partial exposure missing registry or case binding')
-            verify_runtime(run,case,partial=True)
-            record.update(status='partial',prefix=score_prefix(run,case))
+            trusted = verify_runtime(run,case,partial=True)
+            record.update(status='partial',prefix=score_prefix(run,case,trusted_response_count=trusted))
             encountered_gap = True
         require(inventory(run) == files, 'inspect a stable off-instance copy')
     return dict(stage=stage,freeze_sha256=freeze_sha,records=records,
