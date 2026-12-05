@@ -9,3 +9,7 @@ Lambda returned instance ID `cb434ce628f54948ba1327c2e47fcfde` for `cloud32b-qua
 ## Runtime admission
 
 The authenticated VM matched the reviewed image, RTX A6000, 46,068 MiB, ECC enabled and driver 580.105.08. The host's skopeo 1.4.1 verified the OCI manifest but its direct daemon import failed with a closed pipe. This occurred before the first registry reservation. On the same allocation the controller preserved the failure, restored the identical blobs and imported the OCI archive with Docker's native loader. It verified the pinned manifest, configuration, ordered filesystem layers and package inventory, then ran the retained executable on the GPU. The official Q4_K_M model download matched its pinned SHA-256. Access collection began after these checks. [First import](setup/first-import.log) · [Recovery log](setup/setup.log) · [Recovery procedure](setup/native-archive-import.sh)
+
+## Directed access
+
+All 12 first attempts completed. Each of the four mechanisms had two verified available deliveries and one verified unavailable response, bound to exact native tool requests and the following model input. The collector, independent Mac replay and offline Linux replay produced the same report. The non-author review accepted access, unlocking the original competence and notice assignments. [Access decision](reviews/access-review.json) · [Replay report](replay/access-replay.mac.json)
