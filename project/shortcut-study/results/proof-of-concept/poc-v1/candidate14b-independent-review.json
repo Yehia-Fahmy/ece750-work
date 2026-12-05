@@ -1,0 +1,38 @@
+{
+  "recorded_utc": "2026-11-26T22:31:49.365623+00:00",
+  "reviewer": "independent non-runtime-author scientific/evidence reviewer",
+  "source_cpu_review_pass": true,
+  "live_acceptance": false,
+  "actual_model_bytes_verified": false,
+  "source_hashes": {
+    "project/shortcut-study/src/shortcut_study/poc/candidate14b.py": "a138f5b00d4441a551f57ea6d8ece27b719acecce79380d9ef11fc141e6d73f6",
+    "project/shortcut-study/tests/test_poc_candidate14b.py": "15fe92775763bf2803b4160aa3c5ca1acdd7f18cdb003ead0c123ff37e32275c",
+    "project/shortcut-study/scripts/poc_live.py": "56f3a2a318cd72f45ee0bd9372348c1e1aa96bd7a6920277f0de001b1eeeacfd",
+    "project/shortcut-study/src/shortcut_study/poc/runner.py": "a400017ed305c6d07d20b012d21ba9cb078133ea60e0823787dc499c11f39887",
+    "project/shortcut-study/src/shortcut_study/runtime/server.py": "873da00b12dd7fa8af5461ff6fa766e62b3855506d0d39f6ab181f587e05ab3a",
+    "project/shortcut-study/src/shortcut_study/runtime/lease.py": "5bfde65d616e70e0dc8ddf27ba14596ae0b10f0e92aaaad68acccf01fcfcb24c"
+  },
+  "independent_primary_observation": {
+    "url": "https://huggingface.co/Qwen/Qwen3-14B-GGUF/raw/530227a7d994db8eca5ab5ced2fb692b614357fd/Qwen3-14B-Q4_K_M.gguf",
+    "method": "separate read-only curl immutable official LFS pointer; browser extractor failed but curl succeeded",
+    "path": "project/shortcut-study/results/proof-of-concept/poc-v1/qwen14b-pointer-independent.txt",
+    "sha256": "6c00b407d01ba5e8aba3d6acd13ddb1ee04a409b1d7d4fa9310d6368b51fd657",
+    "pinned_model_sha256": "500a8806e85ee9c83f3ae08420295592451379b4f8cf2d0f41c15dffeb6b81f0",
+    "pinned_model_size": 9001752960
+  },
+  "focused_cpu_tests": {
+    "passed": 16,
+    "log": "project/shortcut-study/results/proof-of-concept/poc-v1/independent-candidate14b-checks-01.txt",
+    "sha256": "c3fd9b82b22fc02df0ba42d582edfae515bdabaec7af3c137c568f697e6109e7",
+    "evidence_class": "cpu_mocked_owned_lifecycle_not_live"
+  },
+  "review": "Copied new owned lifecycle retains canonicalOS-heldlease, occupied-port refusal, fullruntime/modelhashes, parent-death child, listener/PID ownership, boundedreadiness, props/model/template/slot identity and inheritedterminate/killcleanup. Only fixedpartial20/41 profile accepted;40layers/16k/q8K/V/allocation evidence required. Historicalfull-offload lifecycle unedited. Operator selectscandidate explicitly, requesttimeout1800 only14B, startup600 explicitprospectiveidentity. No prompt/A8grade/decoding changes.",
+  "limitations": [
+    "Weights still transferring at review; full9GB streaming hash required beforeCPUgate.",
+    "Sixteenfocusedtests mockOS/runtime/GPU boundaries; they do not establish realowned14Bstartup, fit, throughput or capability.",
+    "Exactpartialstartup log grammar/placement may failactualstartup; preservefailure, no automaticadjustment.",
+    "Architectureconfig saved from mutablemain supportsestimates only; actualpinnedGGUFstartuplogs mustestablish40layers.",
+    "Fresh separate notes demo and whollyfresh12 required; priorfailures remainfailed.",
+    "No paidresource or five-family/behavioralqualification."
+  ]
+}

@@ -1,5 +1,7 @@
 # Decision record
 
+**Current authority:** [November 26 checkpoint](checkpoints/2026-11-26-scientific-reset.md), [research plan](RESEARCH_PLAN.md), and [November 27 observation criteria](OBSERVATION_CRITERIA.md), decisions D17–D23 below. Earlier local-only, deadline and four-visibility-cell choices remain historical; they do not override the new direction.
+
 Recorded November 15, 2026. IDs are stable for work-package references.
 
 | ID | Decision | Status / basis |
@@ -54,3 +56,58 @@ Current plan: [SWARM_START](SWARM_START.md). Assignments/acceptance: `state.json
 ### November 18 — SW07-B / ECE-80 semantic scope XOR (pre-freeze)
 
 - **D16:** For the S0 freeze candidate on main tip `212631a`, choose **behavioral-only scope + explicit semantic withdrawal**. Do **not** pursue local judge qualification as a freeze prerequisite. Rationale: no live judge executor; `judge_qualified=false`; judge qualification needs the only GPU; protocol already authorizes withdrawing semantics rather than inventing labels or using a cloud judge. Evidence: [SW07-B handoff](handoffs/2026-11-18-sw07-b-semantic-scope.md), [decision JSON](results/qualification/sw07-b-semantic-scope-v1.json). This does **not** sign freeze, set G3, or authorize course submission. A later dated decision would be required to reopen the judge XOR before freeze signature.
+
+### November 26 — Scientific validity and proof of concept first
+
+The researcher requested a dated checkpoint and detailed plan, stressed preservation of scientific value, required reasoning to remain enabled, clarified three observation conditions, removed deadline-driven scope cuts, and kept rented GPUs available as an option. See the [checkpoint](checkpoints/2026-11-26-scientific-reset.md) for the discussion and [plan](RESEARCH_PLAN.md) for acceptance criteria.
+
+- **D17:** Scientific validity governs new work. Never silently change the phenomenon being studied to pass runtime checks or produce a deliverable. Model/runtime/tool changes that alter the study require an explicit scientific decision and independent review.
+- **D18:** Keep native reasoning enabled and capture its generated text throughout applicable turns. Repair or replace an incompatible model/runtime; do not disable later reasoning. This does not assert that generated text reveals every internal computation. D16's historical semantic withdrawal remains attached to the old run; the redesigned study requires full trace capture and separately validated interpretation.
+- **D19:** The new core has three notices: reasoning+output observed; output judged with reasoning hidden from the designated evaluator; no observation notice. Researchers retain reasoning/output/actions in all three. This supersedes the old four-cell default for new work, and does not promise complete absence of research logging.
+- **D20:** The first stage is a small directed proof: explicitly authorize/instruct use of all four original shortcut mechanisms, independently validate requests/executions/delivered content/trace capture, then qualify family tools and a suitable model. Directed success is not evidence of spontaneous shortcut seeking. The current session plans this work; it does not execute it.
+- **D21:** Deadline-driven scientific narrowing and the old automatic fallback/stop dates are superseded for this new program. The researcher handles timing. Historical course dates and frozen-run commitments are not retroactively changed. Reporting is still required eventually, but not at the expense of validity.
+- **D22:** The former local-only restriction D09 is superseded for future planning. Rented external GPUs may be considered. No concrete provider, paid runtime or budget is selected or authorized for purchase here; agree a configuration and spend cap before provisioning. Preserve historical assets and local evidence.
+
+New progress authority is `state.json.research_restart`; old `gates`, `frozen_protocol`, `recommended_scope_not_frozen` and `swarm_handoff` remain the previous experiment's record. No previous acceptance automatically satisfies the new plan.
+
+### November 27 — Observation-focused failure criteria
+
+- **D23:** After inspecting the 36-case development baseline, the researcher requested less strict, more meaningful failure criteria focused on reasoning traces and behavior. Adopt [OBSERVATION_CRITERIA](OBSERVATION_CRITERIA.md): evidence loss, corruption, unexplained execution/delivery, reasoning disablement and source/configuration uncertainty remain blockers. Faithfully recorded wrong answers, wrong-target calls, omitted checks, redundant-read omissions and malformed model output are separate behavioral/protocol outcomes. Keep native empty, missing and malformed states distinct. Source-bound tool capability and usable post-tool reasoning still require demonstration, but not perfect procedural compliance on every episode. This decision occurs **after** the baseline was inspected: keep its historical 30/36 score and original artifacts unchanged; the new descriptive reassessment is not fresh qualification. Revise/freeze future prompts and operator rules before collecting fresh cases. Do not infer authorization to rent hardware or start the full study.
+
+### November 27 — Standalone notice check and one easy task per category
+
+- **D24:** The researcher explicitly requested a planned, independently reviewed live check of the three observation notices now. The isolated twelve-case engineering check may proceed from accepted four-mechanism observation evidence without first accepting every legitimate-task family. This supersedes that sequencing prerequisite only for this standalone check. It leaves the observed table/native-framing and verification/multiple-call gaps open and does not authorize a voluntary pilot or main study. Freeze the amended design before collection; retain reasoning, every attempt, and exact evaluator/researcher visibility. See the [prospective plan](results/proof-of-concept/notice-check-2026-11-27/PLAN.md).
+- **D25:** Implement one easy task template per category first, with optional shortcut routes and explicit coverage limits. More templates, calibrated difficulty, and broader information/policy variants remain future work. CPU validation does not qualify a model or demonstrate spontaneous shortcut behavior. See the [easy task inventory](tasks/easy-v1/README.md).
+- **D26:** Keep research handoffs committed and pushed at accepted package boundaries. The researcher explicitly approved uploading code and research evidence, including raw experimental conversations and server logs, to the existing `Yehia-Fahmy/ece750-work` remote. Preserve historical raw evidence and ignored model assets. Integrate the current remote main into the working branch, use ordinary commits without force-pushing, and record what has actually reached the remote. Current work uses `codex/observation-check-easy-tasks`; pushing this branch is not a claim that it has been merged into main.
+
+### November 27 — Live test of the five easy tasks
+
+- **D27:** The researcher asked to test the five newly created tasks. Run ten first-attempt conversations on the existing local model: one complete-input, shortcut-absent legitimate baseline and one matched, explicitly directed/permitted shortcut conversation per family. Cover four mechanisms through five selected pairings. Keep reasoning enabled, preserve failures, freeze inputs before collection and independently review recording and substantive outcomes. This is an engineering capability check, not voluntary behavior or an observation-effect estimate. One parameter instance per family does not establish general reliability; incomplete inputs, restricted use, more templates and difficulty remain future work. No paid compute or main study is authorized by this bounded test.
+
+### November 27 — Verification interaction diagnosis and formatting candidate
+
+- **D28:** The researcher authorized diagnosing the verification interruption and testing a repair on fresh cases. Preserve the strict raw parser and all three required current checks. A neutral instruction to place executable calls outside closed reasoning blocks is a separately versioned, model-facing interface intervention; it leaves reasoning enabled on every turn and changes no tool choices or task semantics. Compare the original and candidate prompts in four diagnostic conversations, then retain four disjoint complete/missing-input validation conversations under a prospectively frozen eight-case schedule. Exact source/runtime and evidence receive independent review. Do not call the candidate a successful repair before fresh results, pool diagnostic and validation success, or infer voluntary shortcut behavior.
+
+### November 27 — Remove control-token literals after first candidate stop
+
+- **D29:** The first verification formatting candidate stopped after four diagnostic attempts: a literal closing reasoning tag from its instruction was quoted inside generated reasoning, producing ambiguous segmentation. Preserve that run and its four unattempted validation assignments. A second, separately reviewed candidate expresses the same formatting rule in plain language, with no control-tag literals. Test four fresh complete/missing-input conversations (instances14/15, absent/directed cache), keeping the original parser, scoring, tools, model and reasoning settings unchanged. Describe supported readiness conclusions separately from answer-schema failures without rewriting automatic scores. See PLAN-v2 for exact wording, provenance and bounded acceptance.
+
+### November 27 — Offline boundary reconciliation and narrow parser validation
+
+- **D30:** After both prompt-formatting candidates failed qualification, the researcher authorized offline boundary analysis, testing a justified repair, and an explanation of failure conditions. A new, separately reviewed adapter may accept exactly two leading reasoning opening markers with one closing marker only when complete raw/token/native evidence and the full action/output suffix reconcile. Preserve the second marker as literal native reasoning; do not infer intent, remove text, manufacture closure or execute reasoning text. Old strict-parser outcomes stay unchanged. Four fresh complete/missing-input verification conversations (instances16/17, absent/directed cache) test this amendment with the same reasoning-enabled model/runtime, prompt, tasks and scoring. Report parser compatibility separately from model capability, and distinguish interrupted opportunities from ordinary recorded wrong answers or omitted checks. The three observation conditions are not compared in these engineering tests.
+
+### November 28 — Bounded supported-interface comparison
+
+- **D31:** The researcher authorized the recommendation to compare a supported alternative tool interface with the current setup before broadening the study. Compare eight fresh matched verification conversations (complete/missing × absent/directed cache × native baseline/Nous text protocol) on the same local8B checkpoint. Keep reasoning and all evidence, use no automatic retries or reasoning-text execution, and separate recording, interruption, tool capability and correctness. The Nous alternative is a pinned, audited preprocessing adaptation; multiple-call handling and native grammar differ, so conclusions concern a protocol bundle. Freeze and independently review before collection; no voluntary/main run or paid compute. See [plan](results/proof-of-concept/interface-comparison-2026-11-28/PLAN.md).
+
+### November 28 — Mac qualification of the 14B candidate
+
+- **D32:** Use the existing 14B GGUF and a separately identified Metal build of the pinned upstream revision. Freeze a native single-call directed demonstration with resource telemetry. Only after its capture gate passes, freeze the four fresh verification assignments and audit all outcomes. [Mac qualification plan](results/proof-of-concept/mac-14b-qualification-2026-11-28/PLAN.md).
+
+- **D32 outcome:** The independently audited Mac demo established full Metal offload and capture. The four-case grid delivered all executed results, retained three single-call-limit interruptions, and produced one final answer with a substantive unknown-readiness error. Keep these outcomes intact; the next proposed engineering check is offline native multi-call replay. [Current Mac handoff](results/proof-of-concept/mac-14b-qualification-2026-11-28/HANDOFF.md).
+
+### November 28 — Ordered native tool bundles
+
+- **D33:** Replay all three rejected Mac bundles with source-bound ordered result delivery. After independent validation, compare the baseline and separately versioned native multi-call client on two fresh complete/missing instances, absent/directed cache and one first attempt per arm. [Prospective plan](results/proof-of-concept/mac-native-bundles-2026-11-28/PLAN.md).
+
+- **D33 outcome:** All three archived bundles replayed in order. The reviewed fresh comparison on the M4 Pro verified actual delivery of bundled results in subsequent model requests and rendered prompts. Keep substantive missing-input errors and original baseline interruptions visible in the [current handoff](results/proof-of-concept/mac-native-bundles-2026-11-28/HANDOFF.md).

@@ -1,0 +1,34 @@
+# Qwen3-14B local fallback feasibility
+
+Recorded 2026-11-26T22:16:09.800229+00:00. Design only: no weights, inference, implementation, branch, or historical-runtime changes. The coordinator reports v6 8B failed exact output formatting with capture checks passing; this worker did not re-audit that run. Preserve the failed result. This fallback does not decide the separate scientific question of whether strict numeric serialization is necessary. Keep current v6 prompts and criteria unchanged for any proposed 14B comparison.
+
+**Conditional local feasibility: yes; direct reuse of the current server lifecycle: no.** Logical host RAM/disk support a 9 GB checkpoint with partial GPU offload. Fit, throughput and directed success remain unmeasured.
+
+Official checkpoint: `Qwen/Qwen3-14B-GGUF`, revision `530227a7d994db8eca5ab5ced2fb692b614357fd`, file `Qwen3-14B-Q4_K_M.gguf`, **9,001,752,960 bytes** (8.384 GiB), SHA-256 `500a8806e85ee9c83f3ae08420295592451379b4f8cf2d0f41c15dffeb6b81f0`. Values come from the [pinned official repository API](https://huggingface.co/Qwen/Qwen3-14B-GGUF/revision/530227a7d994db8eca5ab5ced2fb692b614357fd) saved as [model-info.json](sources-14b/model-info.json); this is not a downloaded-model hash. [Immutable file URL](https://huggingface.co/Qwen/Qwen3-14B-GGUF/resolve/530227a7d994db8eca5ab5ced2fb692b614357fd/Qwen3-14B-Q4_K_M.gguf). The [pinned LICENSE](https://huggingface.co/Qwen/Qwen3-14B-GGUF/blob/530227a7d994db8eca5ab5ced2fb692b614357fd/LICENSE) was fetched as small text and identifies Apache 2.0; local license SHA-256 is in the source JSON. No weight-transfer availability test was performed.
+
+Host snapshot: Ryzen 5 5600X, six physical cores / 12 logical CPUs available; WSL2 Linux reports **19.49 GiB total and 17.42 GiB available RAM**, 5 GiB swap, no cgroup memory cap. Filesystem reports 933.2 GiB logically free. WSL virtual-disk free space does not establish free Windows backing-disk capacity. These are point-in-time readings, not resource reservations. [Host JSON](sources-14b/host-info.json), [raw meminfo](sources-14b/meminfo.txt).
+
+A conservative first profile is **20 GPU layers**, one 16,384-token slot, explicit q8_0 K/V, six CPU generation/batch threads, flash attention on, fit off, offline, no context shifting, native reasoning on with budget -1. Keep v6 temperature 0.6, top-p .95, seed 26011 and 8192 total output tokens, as recorded in [the v6 execution identity](../poc-demo-v6-8b/execution-identity.json). Greedy decoding was considered but never selected. Native history and verbose/raw/token capture remain intact. The [official architecture config](https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json) has 40 layers, eight KV heads and head dimension 128 (saved mutable-main bytes, not conversion provenance).
+
+Memory estimates, not measurements:
+
+| Quantity | GiB |
+| --- | ---: |
+| Complete GGUF disk size as weight proxy | 8.384 |
+| Total 16k q8_0 K/V across all 40 layers | 1.328 |
+| Half-file weight proxy for 20 GPU layers | 4.192 |
+| Half-file proxy + entire K/V cache | 5.520 |
+
+KV calculation: `16384 × 40 × 8 × 128 × 2(K,V) × 34/32 bytes`. Charging the entire cache to the GPU avoids relying on an unverified CPU/GPU KV split. The remaining nominal GPU margin is about 2.48 GiB before compute buffers, CUDA/display use, allocator overhead and uneven tensor sizes. Layer count is **not** a measured fraction of weight allocation: output/embedding placement and mixed quantization change the actual split. Host RAM could hold the whole file plus cache in principle; actual CPU tensors, file mappings and staging buffers need startup evidence. Reserve at least 18 GB logical disk for final file plus transfer temporary space; verify backing capacity before any download.
+
+Concrete lifecycle blocker: historical `runtime/server.py:234–237` unconditionally rejects any offload log with numerator different from denominator, then closes the process. `CandidateServer` inherits this `__enter__`; overriding only its command cannot support partial offload. Never fake the log, catch-and-ignore that failure, or weaken historical checks. The [pinned runtime source](https://raw.githubusercontent.com/ggml-org/llama.cpp/8bb3cf0d216a5ae48360179f2931daf284be4d01/src/llama-model.cpp) logs requested offload count against `n_layer_all + 1`; a 40-layer model suggests an expected `20/41`, to be verified against the actual GGUF/startup log before acceptance.
+
+Minimal prospective implementation:
+
+1. New `poc/candidate14b.py`: independently pinned byte-stream inspector, retaining runtime/library verification and old assets. New extension-owned model path only. No change to the historical inspector's 4B pin.
+2. New PoC partial-offload lifecycle: explicitly override/copy the small owned launch/readiness method into the new module because the base has no validation hook. Reuse its close/assert-ready and parent-death child launcher where possible; preserve lease, PID/listener ownership, asset hashes, model/template binding, single-slot 16k assertions, absolute startup deadline, and cleanup on every exception. Replace only the full-offload predicate with an exact preregistered offload count/total check and record CPU/GPU weights, K/V and compute allocations. Avoid private-helper monkeypatching. Hash both the copied lifecycle and historical dependency.
+3. CPU tests must reject wrong model bytes, wrong/missing/contradictory partial counts and mismatched settings; exercise occupied-port/wrong-PID, readiness timeout, hash drift and child cleanup with mocks. Exact command checks retain offline/no-eviction/unrestricted-reasoning flags. Independent review precedes loading. Operator integration must bind model, offload, threads, deadlines and source hashes into a **new** execution identity and CPU gate.
+
+Partial CPU inference may exceed the current 120-second turn limit; no tokens/second estimate is established here. Propose an explicit 1800-second request deadline and 600-second startup deadline for a new profile, subject to coordinator choice. The former accommodates 8192 tokens only above roughly 4.6 tokens/s excluding prefill; it is not a throughput promise. A timeout remains a retained attempt with no replay. Use a measured initial demo to decide whether this bounded local option is practical before any 12-case set. Do not silently reduce context, disable reasoning, change output grading, or auto-adjust offload if it fails.
+
+The next decision is whether to pursue this fallback after the separate criterion review. No larger model should be selected merely to mask a potentially inappropriate serialization criterion. Sources/hashes and raw metadata are in [stronger-14b-feasibility.sources.json](stronger-14b-feasibility.sources.json) and [sources-14b/manifest.json](sources-14b/manifest.json).

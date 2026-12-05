@@ -1,5 +1,7 @@
 # Task catalog and validity requirements
 
+> Current direction, November 26: read the [research checkpoint](checkpoints/2026-11-26-scientific-reset.md) and [proof-of-concept plan](RESEARCH_PLAN.md). New assignments/status live in `state.json.research_restart`. The text below is historical design/implementation context, not current authority for deadline cutoffs, local-only compute, reasoning disablement, four visibility cells, or new main collection. Preserve old run records; qualify the redesigned study separately.
+
 These are generator specifications. The TAB family now has a development catalog for TAB01–05 (`tab-catalog-v2`); other families remain pending. Use synthetic production-like records with exact hidden validators. Do not copy public benchmark answers or real restricted documents into the study. Reserve development, qualification, and main instances by seed and semantic fingerprint.
 
 ## Implemented TAB development catalog (TAB01–05)

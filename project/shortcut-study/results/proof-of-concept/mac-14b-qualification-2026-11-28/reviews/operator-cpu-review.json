@@ -1,0 +1,34 @@
+{
+  "stage": "mac14b_operator_cpu_review",
+  "reviewer": "/root/reviewer",
+  "reviewed_at": "2026-11-28T14:02:11.774434+00:00",
+  "operator_accepted_at_cpu_scope": true,
+  "inference_approved": false,
+  "source_sha256": {
+    "project/shortcut-study/scripts/poc_mac14b.py": "696f460e6c76c63f8da3606c06c6e1507ed1bff70441f30e4a5b6aa40d07c7e1",
+    "project/shortcut-study/src/shortcut_study/poc/mac14b.py": "28c65f95d5f945659c140ee934657238faf54e6233b54c2767d66ae6bff9eace",
+    "project/shortcut-study/tests/test_poc_mac14b.py": "78c74144a1117b6ad71eae85228faaaefa012987814f6635a0b45fa5b0426f11"
+  },
+  "cpu_checks": {
+    "new_mac_tests": 9,
+    "independently_executed": 9,
+    "passed": 9,
+    "command": "$PYTHON -B -m unittest discover -s project/shortcut-study/tests -p test_poc_mac14b.py -v",
+    "inspected": [
+      "Separate canonical lease; owner death causes guardian to reap its own child. Kernel executable path, UID, parent, start time and exact loopback listener are checked.",
+      "Wrapper uses the historical journaling HTTP transport and native single-call/exact generation/evidence parsing. Review confirmed original source files were unchanged.",
+      "Actual Darwin loopback positive/foreign PID checks, sample collection and retention of complete and declared-length-truncated bodies.",
+      "Full Metal, model layers, single 16k q8_0 KV, pinned template and native structured tool requirements fail closed.",
+      "Separate demo and grid namespaces, prior schedules and consumed-content collision checks, first-attempt-only reservation, exclusive writes and push-before-collection plan."
+    ]
+  },
+  "addressed_findings": [
+    "Early guardian failure diagnostics and cleanup cannot mask the missing PID announcement. Log channels and bounded handshake tested.",
+    "Real loopback, process identity, partial raw response evidence and memory/pressure measurement tested through the same checked transport used by the operator."
+  ],
+  "remaining": [
+    "Verify exact build/source/weights, runnable config, byte-frozen schedule, output path, and prior consumption at each independent prospective approval.",
+    "Actual GPU placement, runtime compatibility, evidence capture, measurement and cleanup require live observations.",
+    "Broader study qualification and behavior estimates are outside this scope."
+  ]
+}

@@ -1,0 +1,6 @@
+Design-only host/identity checks; no weights or inference.
+Host command: Python3 reads /proc/meminfo,/proc/cpuinfo,os.sched_getaffinity,shutil.disk_usage,cgroup memory.max. PASS saved host-info.json/meminfo.txt.
+Metadata-only command: bounded urllib reads official pinned HF API,LICENSE,architecture JSON, max1MiB/source. All3fetches PASS; exact URLs/hashes/byte counts in sources-14b/manifest.json.
+Local review: read runtime/server.py145-300 +poc/candidate.py +operator/runner decoding/deadlines. Found inherited full-offload rejection; no implementation changed.
+Architecture arithmetic validated from saved JSON: q8KVbytes=1426063360; checkpointbytes=9001752960.
+Remaining: independent proposal review; actual GGUF verification, startup allocations and throughput not measured; Windows backingdisk free unverified.

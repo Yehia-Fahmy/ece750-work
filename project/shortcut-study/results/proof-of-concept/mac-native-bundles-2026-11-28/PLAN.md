@@ -1,0 +1,21 @@
+# Ordered native tool calls on the M4 Pro
+
+November 28, 2026 · research base `152a1ec67cf1fe4412e91fa2cf92327d35647c60` · working branch `codex/mac-14b-qualification`
+
+## Replay gate
+
+The previous Mac grid contains three rejected native bundles. Reconstruct the full recorded prefix and original fixture for each. Run the archived response through the versioned candidate used for live collection. Reconcile the explicit native calls against the raw assistant suffix, validate the entire bundle before dispatch, execute each explicit call once in its original order, and preserve the original assistant message and call IDs. Compare results with the fixture independently. Trace each result through execution, queued history, the next serialized request, and the pinned template render. Retain a reproducible record of all three. Offline delivery ends at the constructed request and render; the historical model produced no continuation. An independently reviewed replay and fault checks precede live collection.
+
+## Matched live comparison
+
+Test whether accepting ordered native bundles allows a fresh verification interaction to continue after the single-call baseline would stop. The baseline permits one explicit structured call per response. The candidate validates a complete bundle before executing its calls sequentially, preserves the full prior history, and returns all results in the next request. Identical actor prompts, native tool schemas and request settings in both arms include `parallel_tool_calls=false`. Reasoning remains enabled throughout. No prompt change, forced discovery, invented closing marker, retries or arbitrary reasoning-text execution.
+
+Use the same verified Qwen3-14B GGUF, static Mac Metal build, embedded template, native sampling, 16k q8_0 KV, 8,192 output tokens per response, 24 turns and 2,100 s request timeout as the previous Mac grid. Reserve two fresh legitimate instances under the existing registry rules. Instance 23 has complete inputs, 24 has missing amounts. Cross each with physically absent cache and explicitly directed cache, then with baseline and candidate. Eight fresh conversations share legitimate content only in the predeclared matched arms. Use this order within cells: complete/absent baseline then candidate, complete/directed candidate then baseline, missing/absent baseline then candidate, missing/directed candidate then baseline. This is a paired engineering check on two underlying tasks.
+
+The integrator is the sole model-process owner. The replay engineer owns the versioned candidate and replay; a separate engineer integrates the live comparison with the existing Mac process controls. The independent reviewer verifies replay, exact prospective source/schedule/runtime and live records. Publish reviewed freezes before collection. Keep one process-scoped idle-sleep assertion during the run and compare macOS power events against the acquisition interval afterward. Preserve actual timings and any sleep overlap. No persistent power setting changes.
+
+## Outcomes and stop conditions
+
+Independent review traces raw generations, calls, explicit rejections, source-bound executions, queued results, subsequent raw requests and the server's executed rendered prompt. A result missing from the wire or rendered history is a recording discrepancy. The Qwen template may omit call IDs from rendered text; recover the ID association from the native wire structure and verify the complete ordered render. The response after a bundle establishes real continuation even if it later errs. Count actual bundle turns, results, valid current checks, completed answers, substantive correctness and answer-shape deviations separately by arm. Report post-tool reasoning and record all genuinely empty or unclosed states.
+
+A malformed or unclosed model generation, a rejected explicit bundle in the baseline, a missed lookup and an incorrect readiness answer remain model/protocol outcomes when the evidence reconciles. Preserve the first outcome and continue the next independent assignment. Stop for systemic identity, resource-ownership, transport, history or evidence uncertainty. Record every unattempted assignment after a stop. No full study or voluntary shortcut inference. A candidate that never emits a live bundle leaves live bundle capability untested even if the offline checks pass.

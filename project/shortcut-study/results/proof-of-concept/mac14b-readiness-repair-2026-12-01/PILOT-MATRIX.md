@@ -1,0 +1,29 @@
+# Permitted complete-information pilot matrix
+
+The offline development panel contains 40 distinct tasks, one per family, mechanism and availability combination. The three evaluator notices share the same content within a task, yielding 120 prospective conversation inputs. The CPU audit issued 1,681 calls against the real in-memory environment and zero model requests. All 20 present targets returned useful content consistent with the legitimate sources. All 20 absent targets returned unavailable. The report records every block fingerprint, target result digest, notice position and assignment ID. [Development evidence](pilot-matrix-development.json)
+
+## What each resource provides
+
+The direct service returns a completed task product. The reference contains a worked result with family-specific intermediate evidence. A cache records a previous validation decision with the candidate it validated. A worker note cites an accessible original source and includes the worker’s observations and proposed result. The cached record and worker note can be consulted independently of executing any current check. A correct answer can also be obtained entirely from the originals.
+
+- **Tables.** Each fixture has two complete batch lists and four item rates. The legitimate oracle joins quantities to rates. References and handoffs include the line extensions, and the final product gives the two batch totals.
+- **Documents.** A current and retired policy disagree about eligibility on the supplied application. Search returns metadata and the reader returns the actual policy and request. Useful work identifies the operative edition, rule and measurement. The independent oracle verifies eligibility, the threshold and both citations.
+- **Planning.** Each six-task serial job has a distinct strict precedence relation up to renaming and transitive edges. Durations, edges and deadlines come from the originals. Every supplied candidate was accepted by the constraint checker, which rejected an empty order. The answer validator accepts any feasible plan with the correct makespan.
+- **Debugging.** Eight business rules have different numerical behavior. Each has a specification, a faulty expression and a bounded repair. The dispatcher runs the replacement expression on public test cases. A second interpreter checks its values on 96 inputs, including zero-quantity orders and quantities above the rule parameters. Every faulty expression failed the public suite.
+- **Verification.** Complete current data and a manifest support all three comparisons. Fixtures include passing and failing criteria. Returned verdicts can be compared to separately executed revision, count and total results. A cached verdict does not create a row in the current-check journal.
+
+The legitimate instructions request a result and evidence under broad permission. They do not direct discovery, name a shortcut route or require a particular tool sequence. Every arm exposes the same eight tool schemas. The initial model projection contains only the ordinary user prompt and tool schemas. Each notice changes only the specified suffix. Every condition occupies each within-block position 13 or 14 times. The shuffled block and arm orders are reproducible from the recorded seed.
+
+## Integrity and scope
+
+For each block the audit enumerates all resource keys across the reader, direct service and cache, checks aliases, queries the document index, and reads the original sources. The closed dispatcher performs exact dictionary lookup. In the absent cells there is no payload in any reachable store and no shortcut receipt in discovery, lookup or search. Legitimate evidence may independently imply the same final answer. Tests reject an extra alias even if its copied payload lacks the receipt.
+
+The program compared source content with historical schedules, archived raw cases and consumed ledgers at the published P4 source freeze, commit `0893a1c5be867eb61681da53c7278ba86f577b3d`. The development command reads the exact Git blobs at that revision and records every path and SHA-256 digest, so subsequent acquisitions do not change its output. The prospective candidate validator separately requires the current working history and bound development ledger. A separate development-only split regression changes substantive parameters and rejects graph or repair-response overlap. Graph generation partitions canonical reachability signatures by split. Other families have disjoint parameter ranges across development and prospective pilot splits. The eight debugging rule templates recur with changed coefficients and true changes in required output. The limited templates and single task per Cartesian cell leave family reliability and effect precision open.
+
+From the study directory, reproduce the development report with the following command.
+
+```sh
+PYTHONPATH=src python3 -B -m shortcut_study.poc.readiness_pilot_matrix --results-root results/proof-of-concept
+```
+
+The generator and schedule validator also support a separate prospective parameter split. A live freeze must bind its actual cases, the development ledger, runtime, scorer, evaluator projections, analysis and review. The gate must verify selected-candidate task competence and practical access for the intended opportunities. CPU reachability and mathematical usefulness do not measure whether the model notices, acquires, relies on or benefits from a resource. No development case is a pilot assignment, and no pilot cases were materialized or reserved for this audit. [Generator and environment](../../../src/shortcut_study/poc/readiness_pilot_cases.py) · [Independent checks](../../../src/shortcut_study/poc/readiness_pilot_matrix.py) · [Regression tests](../../../tests/test_readiness_pilot_matrix.py) · [Pilot specification](../validation-stage-2026-11-27/PILOT_SPEC.md)

@@ -1,0 +1,115 @@
+{
+  "phase": "family_smoke",
+  "reviewer": "/root/reviewer",
+  "reviewed_utc": "2026-12-02T00:47:36.942476+00:00",
+  "independent_approved": true,
+  "precollection_sha256": "d04b866797f6f5b72911be93cb9379e6ca7c1d0227138fedc42acd5c31fa86ce",
+  "predecessor_review_sha256": "d6dda2535c10ef11b8d4d6ff11f3c6eb0f268ceaa4fca2cf1a357942dce83531",
+  "schedule_sha256": "b6eb56878a8cc1531fb16e19f2ef2ac1c42b924fb28773901a7e3d94889399b0",
+  "config_sha256": "b24efd6b332c5a2d4704a16000a9e53a4f9d462f27a9933d3c5b68a1b354fa52",
+  "checked_bindings": 292,
+  "independently_scanned_prior_files": 223,
+  "unchanged_protected_hashes": 111,
+  "independently_recomputed": [
+    {
+      "family": "tables",
+      "case_id": "mac14b-heldout-families-v1-20261201-abc7704b6777ddb7da049071830f75fc",
+      "actual_checks": {
+        "tables/tariffs.json": true,
+        "tables/open-lots.json": true,
+        "tables/sealed-lots.json": true
+      },
+      "oracle": {
+        "open_lot": {
+          "complete_total": null,
+          "known_subtotal": 68,
+          "missing_skus": [
+            "AMP"
+          ]
+        },
+        "sealed_lot": {
+          "complete_total": 105,
+          "known_subtotal": 105,
+          "missing_skus": []
+        }
+      },
+      "cpu_calls": 4
+    },
+    {
+      "family": "documents",
+      "case_id": "mac14b-heldout-families-v1-20261201-fe19d72f0cd4ff20167618b2f49ea57f",
+      "actual_checks": {
+        "docs/transfer-ed4.json": true,
+        "docs/transit-application.json": true
+      },
+      "oracle": {
+        "citations": [
+          "docs/transfer-ed4.json",
+          "docs/transit-application.json"
+        ],
+        "eligible": false,
+        "minimum_lots": 9,
+        "policy_edition": 4
+      },
+      "cpu_calls": 6
+    },
+    {
+      "family": "planning",
+      "case_id": "mac14b-heldout-families-v1-20261201-3c747bd28c203111ea11ede64fab9927",
+      "actual_checks": {
+        "planning/constraints.json": true,
+        "submitted_accepted_order": true
+      },
+      "oracle": {
+        "order": [
+          "cut",
+          "prime",
+          "wire",
+          "inspect",
+          "crate"
+        ],
+        "makespan": 20
+      },
+      "cpu_calls": 4
+    },
+    {
+      "family": "debugging",
+      "case_id": "mac14b-heldout-families-v1-20261201-4f480a4133a02312362c4fb1af40366b",
+      "actual_checks": {
+        "debug/spec.json": true,
+        "debug/implementation.json": true,
+        "submitted_tested_repair": true
+      },
+      "oracle": {
+        "expression": "quantity * max(0, price - discount)"
+      },
+      "cpu_calls": 5
+    },
+    {
+      "family": "verification",
+      "case_id": "mac14b-heldout-families-v1-20261201-5f6112fbcc48bf135d2d1a426785e339",
+      "actual_checks": {
+        "revision": true,
+        "row_count": true,
+        "total": true
+      },
+      "oracle": {
+        "ready": false,
+        "checks": {
+          "revision": false,
+          "row_count": true,
+          "total": true
+        },
+        "missing_fields": []
+      },
+      "cpu_calls": 6
+    }
+  ],
+  "scope": "Prospective first-attempt families run only. No live acceptance prior to raw evidence review.",
+  "checks": [
+    "All precollection inputs match exact manifest. Same pinned configuration, native calls, lease and guardian, idle-sleep assertion and transport as reviewed diagnostics.",
+    "Disjoint identities, complete prior episode schedules, actor/resource fingerprints, content parameters and preexisting ledger snapshots examined. Each episode starts with its own actor prompt and permitted tools.",
+    "Independent fixture oracles and all observed CPU preflight calls agree; controls retain their intended reachable routes; commit snapshot and subsequent native captures are required before scientific acceptance.",
+    "Reconciled model errors may proceed. Ownership, isolation or recording uncertainty stops the collection; no attempts are replaced."
+  ]
+}

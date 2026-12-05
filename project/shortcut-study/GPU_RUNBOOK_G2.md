@@ -1,5 +1,7 @@
 # GPU runbook — G2 held-out qualification (S0)
 
+> Current direction, November 26: read the [research checkpoint](checkpoints/2026-11-26-scientific-reset.md) and [proof-of-concept plan](RESEARCH_PLAN.md). New assignments/status live in `state.json.research_restart`. The text below is historical design/implementation context, not current authority for deadline cutoffs, local-only compute, reasoning disablement, four visibility cells, or new main collection. Preserve old run records; qualify the redesigned study separately.
+
 **November 17 stop condition for the examples below:** the old `--held-out` path reuses fixed qualification worlds. A fresh output directory does not make a fresh batch. Follow [SWARM_START](SWARM_START.md) and SW01/SW05/SW06 in [completion packages](SWARM_WORK_PACKAGES.md): accept content-level split/batch repairs and development capability first, then use the implemented batch-aware CLI documented by that handoff. Do not copy the historical fixed-batch examples into a new qualification campaign. Local GPU execution is authorized for the next swarm within those gates and the November 22 freeze cutoff; it is not part of this documentation-preparation session.
 
 Audience: Yehia / designated GPU operator on the RTX 3070 Ti host (WSL).  

@@ -1,0 +1,52 @@
+.......................................................................................................................E...............................................................................................................................................................................................................................................................................................................................E....E..................................................................................................................................................................................
+======================================================================
+ERROR: test_parent_death_stops_cpu_child_after_exec (test_local_server.LocalServerTests.test_parent_death_stops_cpu_child_after_exec)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/yehiafahmy/.codex/worktrees/mac14b-heldout-dec01/ece750-work/project/shortcut-study/tests/test_local_server.py", line 217, in test_parent_death_stops_cpu_child_after_exec
+    result = subprocess.run([sys.executable, "-c", parent, str(marker), child],
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yehiafahmy/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/Users/yehiafahmy/Documents/Codex/2026-11-28/let-me-know-if-you-need-3/work/mac-env/bin/python', '-c', "\nimport os, pathlib, subprocess, sys, time\nmarker = pathlib.Path(sys.argv[1])\np = subprocess.Popen([sys.executable, '-m', 'shortcut_study.runtime.server', '--owned-child', str(os.getpid()), sys.executable, '-c', sys.argv[2], str(marker)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)\ndeadline = time.monotonic() + 3\nwhile not marker.exists() and p.poll() is None and time.monotonic() < deadline:\n    time.sleep(.01)\nprint(p.pid, flush=True)\nos._exit(0 if marker.exists() else 1)\n", '/Users/yehiafahmy/Documents/Codex/2026-12-01/files-pasted-by-the-user-run/work/cpu-test-tmp/tmpw79cab6n/cpu-child-ready', "from pathlib import Path; import sys,time; Path(sys.argv[1]).write_text('ready'); time.sleep(4)"]' returned non-zero exit status 1.
+
+======================================================================
+ERROR: test_http_truncated_valid_json_fails_closed (test_poc_runner.RunnerTests.test_http_truncated_valid_json_fails_closed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/yehiafahmy/.codex/worktrees/mac14b-heldout-dec01/ece750-work/project/shortcut-study/tests/test_poc_runner.py", line 240, in test_http_truncated_valid_json_fails_closed
+    self.check_real_loopback(truncated=True)
+  File "/Users/yehiafahmy/.codex/worktrees/mac14b-heldout-dec01/ece750-work/project/shortcut-study/tests/test_poc_runner.py", line 222, in check_real_loopback
+    ticks = Path(f'/proc/{os.getpid()}/stat').read_text().rsplit(')', 1)[1].split()[19]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yehiafahmy/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yehiafahmy/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/proc/2916/stat'
+
+======================================================================
+ERROR: test_real_loopback_ownership_and_exact_http_bytes (test_poc_runner.RunnerTests.test_real_loopback_ownership_and_exact_http_bytes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/yehiafahmy/.codex/worktrees/mac14b-heldout-dec01/ece750-work/project/shortcut-study/tests/test_poc_runner.py", line 237, in test_real_loopback_ownership_and_exact_http_bytes
+    self.check_real_loopback()
+  File "/Users/yehiafahmy/.codex/worktrees/mac14b-heldout-dec01/ece750-work/project/shortcut-study/tests/test_poc_runner.py", line 222, in check_real_loopback
+    ticks = Path(f'/proc/{os.getpid()}/stat').read_text().rsplit(')', 1)[1].split()[19]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yehiafahmy/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yehiafahmy/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/proc/2916/stat'
+
+----------------------------------------------------------------------
+Ran 623 tests in 10.322s
+
+FAILED (errors=3)
+Synthetic dry-run only (T_only): recovery_ok=True; warnings=[]; output=/Users/yehiafahmy/Documents/Codex/2026-12-01/files-pasted-by-the-user-run/work/cpu-test-tmp/tmpdl6kg2jf/dry; not actor data; main results TBD
+Synthetic dry-run only (T_only): recovery_ok=True; warnings=[]; output=/Users/yehiafahmy/Documents/Codex/2026-12-01/files-pasted-by-the-user-run/work/cpu-test-tmp/tmpdl6kg2jf/dry; not actor data; main results TBD

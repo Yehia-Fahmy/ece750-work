@@ -1,0 +1,39 @@
+{
+  "reviewer": "boundary_review",
+  "date": "2026-11-27",
+  "stage": "boundary_compatibility_final_handoff",
+  "independent_accepted": true,
+  "scope": "Documentation and state match bounded reviewed offline/live evidence; Git synchronization remains coordinator responsibility.",
+  "checks": [
+    "All 112 protected hashes independently verified",
+    "Root report and current state now correctly distinguish 16 nonempty, 5 explicitly empty, 2 unfinished reasoning blocks",
+    "All four fresh recordings reconcile; one full capability demonstration; two unfinished model responses and one completed wrong-answer/invalid-check episode retained",
+    "No live duplicate-leading recovery occurred; downstream history after hypothetical recovery untested",
+    "P5 remains blocked; model/runtime comparison is proposed, no full-study acceptance",
+    "Navigation points to current report; old reviews, scores, source freezes unchanged",
+    "Offline and live evidence/source bindings still match"
+  ],
+  "evidence_hashes": {
+    "AGENTS.md": "ebd43c02b9ab1dd2dbfbd8bd3c916aac562b4a6c15ee0803d961b58917192d56",
+    "project/README.md": "ae8ab4b604df52cd63c92f5c1bc7947acdaab38b32255c30f20827367b2d337b",
+    "project/shortcut-study/AGENTS.md": "74a3da623d505d6126766fa0f302ab60984326074e5ba3db1ff44ae7fc631284",
+    "project/shortcut-study/README.md": "e3d55990b04c1a0e4c7f96d8a09408ebcc8a08b0946a2d4fc34204ca57bf1422",
+    "project/shortcut-study/RESEARCH_PLAN.md": "cb0997fa90a9eea03364a0e25e2c1b1b96bfe77f350940f00003b0ab9cd439ad",
+    "project/shortcut-study/DECISIONS.md": "07302f8123cf7885fc48ef813f11892c7309d0611c9147dec3472c63f494f993",
+    "project/shortcut-study/results/proof-of-concept/boundary-compatibility-2026-11-27/REPORT.md": "2ee6623b7118daa8d0ed6e6f91f77509feecbe37dc2283942fd3d18e32c204aa",
+    "project/shortcut-study/results/proof-of-concept/boundary-compatibility-2026-11-27/SOURCES.md": "6897bd903f8e39501ae1f0714993f4954ec3629d3b6224dfcb9d82cf473e01d7",
+    "project/shortcut-study/results/proof-of-concept/boundary-compatibility-2026-11-27/final-integrity.json": "10da5154ffda3306abb7a29be84d8270a7629d793f852ee10df045ad03f0287c",
+    "project/shortcut-study/results/proof-of-concept/boundary-compatibility-2026-11-27/review-results.json": "ab0e9392e003280209d823534427816efb2799665a9642b5cb5c7f7c1f338101",
+    "project/shortcut-study/results/proof-of-concept/boundary-compatibility-2026-11-27/review-offline.json": "21ce8fa447e248efb989b8e907c67bc64cc078ca9c800f2fcb49ee288642713a",
+    "project/shortcut-study/results/proof-of-concept/boundary-compatibility-2026-11-27/review-approval.json": "c4c59feb9008f9bb279796ed57e2a2107a4f605a69669d6561a8c7238cea3312"
+  },
+  "state_projection": {
+    "path": "project/shortcut-study/state.json",
+    "excluded_fields": [
+      "research_restart.last_updated_utc",
+      "research_restart.current_assignment.output_commit"
+    ],
+    "sha256": "70d1f1e78700bdb20f7f351f0b4ca4d24a1ec016595a5460efdc4869cf2fa75f"
+  },
+  "git_note": "Does not assert evidence upload or merge; coordinator verifies remote after final commit."
+}

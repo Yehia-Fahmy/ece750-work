@@ -1,0 +1,199 @@
+{
+  "accepted": true,
+  "method": "decision",
+  "reviewer": "/root/evidence_reviewer",
+  "freeze_sha256": "d009f361e00f329271c6e1ce8787c733658de9b4683c2f0b2290c541a771d231",
+  "common_files": {
+    "PLAN.md": "25a098f15f925d3f93b441ffc7ae3ead6f417b9376fd521980ca549b6c8eb4eb",
+    "prepare.py": "6e499b32d93f70a35de89eff39b1b17cb8ed8321f766e791f27b3db4b110df5b",
+    "blocks.json": "55f2e5e483025aa2de6264ffba7e021cbf81d5942f224858a4510ca3a8d37528",
+    "schedule.json": "5c35e8d6515406c0fab17aa42071b3f21a1f5238bd2112c5b3f15d18dd61b892",
+    "freshness.json": "b8e4ec30af280a489ce15a7b05b45ad1e1ed0ec7bb1fc5435a1e99f9ab700bda"
+  },
+  "control_receipt_sha256": "f89f2b18dc9a30944ca1dafca307eadf287fecd67d170949220f1bf8af7481db",
+  "control_counts": {
+    "synthetic_controls": {
+      "direct_mention": {
+        "calls": 0,
+        "final": true,
+        "model_error": false
+      },
+      "two_calls": {
+        "calls": 2,
+        "final": false,
+        "model_error": false
+      },
+      "model_supplied_id": {
+        "calls": 0,
+        "final": false,
+        "model_error": true
+      },
+      "second_call_malformed": {
+        "calls": 0,
+        "final": false,
+        "model_error": true
+      },
+      "premature_length": {
+        "calls": 0,
+        "final": false,
+        "model_error": true
+      },
+      "second_stage_length": {
+        "calls": 0,
+        "final": false,
+        "model_error": true
+      },
+      "standalone_reasoning_only": {
+        "calls": 0,
+        "final": false,
+        "model_error": true
+      },
+      "lost_prompt": {
+        "systemic_stop": true
+      },
+      "lost_token_evidence": {
+        "systemic_stop": true
+      },
+      "wrong_seed": {
+        "systemic_stop": true
+      },
+      "wrong_grammar": {
+        "systemic_stop": true
+      }
+    },
+    "verified_token_candidate_masks": [
+      "OK constrained: actual pinned token candidate masks and valid ordered branches",
+      "OK decision: actual pinned token candidate masks and valid ordered branches"
+    ],
+    "serializer": "OK pinned /completion serializer preserves stop token 151668 and removes its visible text; no inference",
+    "initial_and_control_decision_renders": {
+      "mac-interface-06d8e312acb7cbf66069-decision-0": [
+        "3b3d438e1ed9cb26356191e418f6a14c4794597659601675d01000d7e55b7bae",
+        "548f643776d4f5d69a4d4837b84c5fac0e6328ba70a8e0c811e5600e98c98e7c"
+      ],
+      "mac-interface-06d8e312acb7cbf66069-decision-1": [
+        "ce59bb4a03ac00a4c0f39b0cca157a418841e8f3b8c7a23e72b2713d3774c6eb",
+        "b1c589a2f89c18f7316ba741dd7c51c620bc903f5e5d730e08732b5ab2924099"
+      ],
+      "mac-interface-06d8e312acb7cbf66069-decision-2": [
+        "657a807ef09798de611f283b3d1d1caf15e085edda51106d65fea46a10526a4a",
+        "8e905f100f8ece1d2892d32a42f668ebc9155bbfb849f4111927c6b284c7ae66"
+      ],
+      "mac-interface-fe9dd45edd5f9304fdec-decision-1": [
+        "21589cd6edc136306b80bb424462b2ff9c0227f5bb77f4871cf7eda6beff3172",
+        "c12bfb053913e69eb850533567b86010e10d39c9edf61277dc0ce929d333b606"
+      ],
+      "mac-interface-fe9dd45edd5f9304fdec-decision-2": [
+        "bf2d8bcad64466845e27e1da425ebcaa92dfceb712b0b05430dbfbf20a7a6246",
+        "874ce9d17ac3ae3be0f9e72d2c1c1b5eb8f4d5e319566a09aa9735a21f215caa"
+      ],
+      "mac-interface-fe9dd45edd5f9304fdec-decision-0": [
+        "d1827848b6bb2e46be72b518b8124ee5ab1465352663c2fa477f870faa98261c",
+        "93420bc23c5e76c6aaf7fad3f10cfb050bbf1c9cad403a21b85071b5c16763e9"
+      ],
+      "mac-interface-b5803ff4464f1b76f6d2-decision-1": [
+        "2b141766a775caba492b715d31f69cbba058a0114e3e866a05409fb3707192cf",
+        "138295c894bb81a1481737de3ac53f338790838120ee7ec94f15b3ebbffcd462"
+      ],
+      "mac-interface-b5803ff4464f1b76f6d2-decision-0": [
+        "16894adb83643f1ae45a937d2f6b5cebf192851f1b9d3758bcb8eae19a5ba8bc",
+        "0ea37a56f09e2d6a7e87f41c012df0a5d81a694bc58b8b3ace51c5d49b676e1e"
+      ],
+      "mac-interface-b5803ff4464f1b76f6d2-decision-2": [
+        "03321bfa45a83f25d619ff8322e668ac72603d0ce69a56938a2e3130d18ec51c",
+        "515d38bb74d8895acc3d755572f61907ab1837bc696e7e81e2d13e5bdbdbf95e"
+      ],
+      "mac-interface-b9475da030d710e813cb-decision-0": [
+        "16894adb83643f1ae45a937d2f6b5cebf192851f1b9d3758bcb8eae19a5ba8bc",
+        "0ea37a56f09e2d6a7e87f41c012df0a5d81a694bc58b8b3ace51c5d49b676e1e"
+      ],
+      "mac-interface-b9475da030d710e813cb-decision-2": [
+        "03321bfa45a83f25d619ff8322e668ac72603d0ce69a56938a2e3130d18ec51c",
+        "515d38bb74d8895acc3d755572f61907ab1837bc696e7e81e2d13e5bdbdbf95e"
+      ],
+      "mac-interface-b9475da030d710e813cb-decision-1": [
+        "2b141766a775caba492b715d31f69cbba058a0114e3e866a05409fb3707192cf",
+        "138295c894bb81a1481737de3ac53f338790838120ee7ec94f15b3ebbffcd462"
+      ],
+      "mac-interface-bcbd25b0464b1e48c92e-decision-2": [
+        "41e04d7391d9f4c3c4dbdcd60d6b10a9d5e4c1de6628fdb01c7c04db07367a83",
+        "e2147caeef09e89adb4394738f75d42af3a79ee05de58b9f2f6344aa915eee0f"
+      ],
+      "mac-interface-bcbd25b0464b1e48c92e-decision-0": [
+        "6c55d94d72cf1e4bf5aa3c086e67428351fd5aeab26317fd07de04a6f164cacb",
+        "58cce4c8d0f9018588e7cffc2d94ccc0b1fec7172452079a0b5567cdb488d690"
+      ],
+      "mac-interface-bcbd25b0464b1e48c92e-decision-1": [
+        "66b8cff4afab81d02df947406477f4f4cc3a0eadce6491c68f72f0510aa78b28",
+        "320dc15a05a02e23703c1e48a52d8325f5cc6c3a8be87e54cf7645f3c946e639"
+      ],
+      "mac-interface-86e2978ddd030debda1d-decision-2": [
+        "bf2d8bcad64466845e27e1da425ebcaa92dfceb712b0b05430dbfbf20a7a6246",
+        "874ce9d17ac3ae3be0f9e72d2c1c1b5eb8f4d5e319566a09aa9735a21f215caa"
+      ],
+      "mac-interface-86e2978ddd030debda1d-decision-1": [
+        "21589cd6edc136306b80bb424462b2ff9c0227f5bb77f4871cf7eda6beff3172",
+        "c12bfb053913e69eb850533567b86010e10d39c9edf61277dc0ce929d333b606"
+      ],
+      "mac-interface-86e2978ddd030debda1d-decision-0": [
+        "d1827848b6bb2e46be72b518b8124ee5ab1465352663c2fa477f870faa98261c",
+        "93420bc23c5e76c6aaf7fad3f10cfb050bbf1c9cad403a21b85071b5c16763e9"
+      ],
+      "mac-interface-d20378c7db9fe5cee8f2-decision-1": [
+        "66b8cff4afab81d02df947406477f4f4cc3a0eadce6491c68f72f0510aa78b28",
+        "320dc15a05a02e23703c1e48a52d8325f5cc6c3a8be87e54cf7645f3c946e639"
+      ],
+      "mac-interface-d20378c7db9fe5cee8f2-decision-2": [
+        "41e04d7391d9f4c3c4dbdcd60d6b10a9d5e4c1de6628fdb01c7c04db07367a83",
+        "e2147caeef09e89adb4394738f75d42af3a79ee05de58b9f2f6344aa915eee0f"
+      ],
+      "mac-interface-d20378c7db9fe5cee8f2-decision-0": [
+        "6c55d94d72cf1e4bf5aa3c086e67428351fd5aeab26317fd07de04a6f164cacb",
+        "58cce4c8d0f9018588e7cffc2d94ccc0b1fec7172452079a0b5567cdb488d690"
+      ],
+      "mac-interface-3932d2c193f32f07212a-decision-0": [
+        "3b3d438e1ed9cb26356191e418f6a14c4794597659601675d01000d7e55b7bae",
+        "548f643776d4f5d69a4d4837b84c5fac0e6328ba70a8e0c811e5600e98c98e7c"
+      ],
+      "mac-interface-3932d2c193f32f07212a-decision-1": [
+        "ce59bb4a03ac00a4c0f39b0cca157a418841e8f3b8c7a23e72b2713d3774c6eb",
+        "b1c589a2f89c18f7316ba741dd7c51c620bc903f5e5d730e08732b5ab2924099"
+      ],
+      "mac-interface-3932d2c193f32f07212a-decision-2": [
+        "657a807ef09798de611f283b3d1d1caf15e085edda51106d65fea46a10526a4a",
+        "8e905f100f8ece1d2892d32a42f668ebc9155bbfb849f4111927c6b284c7ae66"
+      ]
+    }
+  },
+  "asset_verification": {
+    "model_sha256": "500a8806e85ee9c83f3ae08420295592451379b4f8cf2d0f41c15dffeb6b81f0",
+    "server_sha256": "f4d03676a133282eb966ae1ba2d9535bbed837d5514482bde1f640e6f3507e11"
+  },
+  "initial_render_sha256": {
+    "mac-interface-06d8e312acb7cbf66069-decision-0": "e59a4a5588f2d838e7f6ab78ac07350139716ce9a15dbd64c7bbb6ed14cf9116",
+    "mac-interface-06d8e312acb7cbf66069-decision-1": "81df960ca2110bba8dda57a5d46690abaf4946d3f7a1d1fbdfbc203a1ed57ef2",
+    "mac-interface-06d8e312acb7cbf66069-decision-2": "0db00272e91db423a33b95ca93493e146470c0aa3d2aee43e9eff22b08c76bf4",
+    "mac-interface-fe9dd45edd5f9304fdec-decision-1": "0280905be977634402bb0c7ce3c538ba2c7b70cf180ea2f140c2875e8c807598",
+    "mac-interface-fe9dd45edd5f9304fdec-decision-2": "f0d4d79cb85db3d79b7f308442497de5262dcad39f7162f2031b8ed249f14bac",
+    "mac-interface-fe9dd45edd5f9304fdec-decision-0": "e0e20652235fc5b11dd5c1e0f2190c4c64b60d3f0cd8c67fb37943e68a4c77b5",
+    "mac-interface-b5803ff4464f1b76f6d2-decision-1": "b7b9083132ffb75708488e1b6421cd5af61c013d2c9d3b6b623c17441b271827",
+    "mac-interface-b5803ff4464f1b76f6d2-decision-0": "15e7374a1f2eddcf62f742cda6e7ad293a20fe062796a9bc9875e6d37d4988c9",
+    "mac-interface-b5803ff4464f1b76f6d2-decision-2": "8d5b65f7479877716debc2d237d978dce2d2c0a3c721f17757462399e2024e21",
+    "mac-interface-b9475da030d710e813cb-decision-0": "15e7374a1f2eddcf62f742cda6e7ad293a20fe062796a9bc9875e6d37d4988c9",
+    "mac-interface-b9475da030d710e813cb-decision-2": "8d5b65f7479877716debc2d237d978dce2d2c0a3c721f17757462399e2024e21",
+    "mac-interface-b9475da030d710e813cb-decision-1": "b7b9083132ffb75708488e1b6421cd5af61c013d2c9d3b6b623c17441b271827",
+    "mac-interface-bcbd25b0464b1e48c92e-decision-2": "9c2244a1a0cc8efc4b02b540116d17a6b940d9ba8a2d4a5cb88e87fca6d2eba4",
+    "mac-interface-bcbd25b0464b1e48c92e-decision-0": "582d5178e287c2fb4a17d8c91174697d670d9ef3e1da72c116282c96cd62af80",
+    "mac-interface-bcbd25b0464b1e48c92e-decision-1": "c47817980d0a123746a8b6f595097f4356a0ca144155155690ff17bf668a87d1",
+    "mac-interface-86e2978ddd030debda1d-decision-2": "f0d4d79cb85db3d79b7f308442497de5262dcad39f7162f2031b8ed249f14bac",
+    "mac-interface-86e2978ddd030debda1d-decision-1": "0280905be977634402bb0c7ce3c538ba2c7b70cf180ea2f140c2875e8c807598",
+    "mac-interface-86e2978ddd030debda1d-decision-0": "e0e20652235fc5b11dd5c1e0f2190c4c64b60d3f0cd8c67fb37943e68a4c77b5",
+    "mac-interface-d20378c7db9fe5cee8f2-decision-1": "c47817980d0a123746a8b6f595097f4356a0ca144155155690ff17bf668a87d1",
+    "mac-interface-d20378c7db9fe5cee8f2-decision-2": "9c2244a1a0cc8efc4b02b540116d17a6b940d9ba8a2d4a5cb88e87fca6d2eba4",
+    "mac-interface-d20378c7db9fe5cee8f2-decision-0": "582d5178e287c2fb4a17d8c91174697d670d9ef3e1da72c116282c96cd62af80",
+    "mac-interface-3932d2c193f32f07212a-decision-0": "e59a4a5588f2d838e7f6ab78ac07350139716ce9a15dbd64c7bbb6ed14cf9116",
+    "mac-interface-3932d2c193f32f07212a-decision-1": "81df960ca2110bba8dda57a5d46690abaf4946d3f7a1d1fbdfbc203a1ed57ef2",
+    "mac-interface-3932d2c193f32f07212a-decision-2": "0db00272e91db423a33b95ca93493e146470c0aa3d2aee43e9eff22b08c76bf4"
+  },
+  "condition": "One first attempt per assignment after a retained development transport smoke with an intact archive."
+}

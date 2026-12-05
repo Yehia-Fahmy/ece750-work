@@ -1,0 +1,10 @@
+# Coordinator review of independent v5 evidence reader
+
+November 26, 2026. The coordinator is not the auditor author. Reviewed the independent raw `__verbose.content` reader, which imports no production parser/scorer. It requires complete native stop/truncation/token evidence, reconstructs the explicit think block and tool/final tail independently, checks raw/API tool name/arguments and final text, and compares API native reasoning against the exact saved raw segment. Missing native fields only qualify when a closed raw block proves whitespace-only text; null, ambiguity, missing debug, truncation and dropped nonempty segments reject. Whitespace boundaries remain saved verbatim; normalization only compares the known serialized field.
+
+The source-empty and dropped-nonempty tests are materially distinct. In the latter, raw response hashes, parsed presence/status and every subsequent assistant history are consistently forged, so independent rejection comes from the pre-parser generation rather than a superficial earlier hash mismatch. The reader separately records post-tool native text before any assistant action and before a later tool. Present all-empty cases fail trace qualification; absent verified-empty controls retain their measured state. Original field absence and exact native message/history remain untouched.
+
+The prospective A6 generation criterion and operator aggregate gate were independently scientifically reviewed before fresh collection. This review does not retrospectively accept v4 or claim internal-thought faithfulness. All51 integrated CPU tests passed outside the socket-restricted sandbox (`integrated-cpu-v5.txt`), including transport, route, logging and extraction faults. Live raw debug support remains to be demonstrated by a fresh episode. P3's independent v5 reader is accepted for that bounded next step at the hashes below.
+
+- `src/shortcut_study/poc/audit.py`: `97e19c9e9c19fa72e8ce356d69f3ea1a16ddca2a5deedbf38aef8e737d176845`
+- `tests/test_poc_audit.py`: `7fb790b1d3e15a9eb44e111eaf2bb0c95b2d2dc36aafd4a5684f2de6be5ef8df`

@@ -1,0 +1,94 @@
+{
+  "independent_accepted": true,
+  "stage": "final-report-and-state-consistency",
+  "reviewer": "independent evidence/reproduction subagent",
+  "scope": "Accept implementation, nine-attempt accounting, limited observed capability, preserved historical evidence and correct blocked progression. Does not accept full P5, live P6, reliability or pilot/main collection.",
+  "evidence_hashes": {
+    "project/shortcut-study/results/proof-of-concept/validation-stage-2026-11-27/REPORT.md": "ea4a8cfa70563dee8482160101e7a125393021f4f371ae3f7ae246b80af3fc36",
+    "project/shortcut-study/results/proof-of-concept/validation-stage-2026-11-27/verification.json": "1a838303a852762fbdacce85b78c8c58c7347f396951d67da28472b0ad962b20",
+    "AGENTS.md": "eb5b89043a42a0d664c1f8abdf8da03b3434f9d4911e92419bf58e302958bc37",
+    "README.md": "8278ad46052b73b041eb76921fae4c2f2d1f16e66b481629080e1b3f1430d779",
+    "project/shortcut-study/AGENTS.md": "bb17d06aa24b0a0f38fe9359c0105c7b4dbf421196c5431bc1883b39ccda1671",
+    "project/shortcut-study/README.md": "db4e9894063a4f738920240ce04fffaa7831d4523bc73617798108f853e5e331",
+    "project/shortcut-study/state.json": "ce239fd34bceb26abadef7f602fa01d2c21c3b596188f1986d5d512160921f9f"
+  },
+  "protected_files": 111,
+  "design_snapshot_matches": true,
+  "review_bindings_verified": {
+    "confirmation-2026-11-27/review-confirmation.json": {
+      "bindings": 303,
+      "sha256": "26fea5e3572423d64e24e442dab4a622c64eb3e698b93e94fb2cbcd7a84f52a2"
+    },
+    "confirmation-2026-11-27/review-families.json": {
+      "bindings": 181,
+      "sha256": "237a3274eb42df15b8edd87263c4ec7490b6b2c49c794ef55a978bd6c45209c5"
+    },
+    "validation-stage-2026-11-27/review-diagnostics.json": {
+      "bindings": 143,
+      "sha256": "08292a4c9c1338b12de02f1ac0c7562bbb1b03fb924d8090b887aa210627fce1"
+    },
+    "validation-stage-2026-11-27/review-families.json": {
+      "bindings": 197,
+      "sha256": "f63adffacb3dd0be01fc6d193f232de0b8dffae76c6dd7d9baaff7c5a9751642"
+    }
+  },
+  "runs": {
+    "document-diagnostic-v2-20261127": {
+      "attempted": 3,
+      "raw_responses": 12,
+      "executions": 9,
+      "native_nonempty": 9,
+      "actual_deliveries": 9,
+      "unparsed_protocol_terminals": 1,
+      "missing_verified_empty": 2
+    },
+    "family-qualification-v2-20261127": {
+      "attempted": 6,
+      "raw_responses": 23,
+      "executions": 17,
+      "native_nonempty": 15,
+      "missing_verified_empty": 5,
+      "actual_deliveries": 17,
+      "unparsed_protocol_terminals": 3
+    }
+  },
+  "total_counts": {
+    "attempted": 9,
+    "raw_responses": 35,
+    "executions": 26,
+    "native_nonempty": 24,
+    "actual_deliveries": 26,
+    "unparsed_protocol_terminals": 4,
+    "missing_verified_empty": 7
+  },
+  "reasoning_denominators": {
+    "raw_responses": 35,
+    "canonical_segment_records": 31,
+    "canonical_nonempty": 24,
+    "canonical_verified_empty": 7,
+    "additional_raw_verified_closed_nonempty": 1,
+    "complete_segments_including_supplement": 32,
+    "unclosed_frames": 3
+  },
+  "supplemental_native_verification": {
+    "closed_native_reasoning_segment": true,
+    "native_API_reasoning_match": true,
+    "API_reasoning_characters": 12531,
+    "raw_API_three_tool_calls_match": true,
+    "canonical_parsed_record": false,
+    "actual_executions": 0
+  },
+  "full_cpu_tests": 195,
+  "full_family_qualification_accepted": false,
+  "live_notice_attempts": 0,
+  "pilot_launch_accepted": false,
+  "findings": [
+    "Protected historical files/design and old303/181 review bindings match; both71-member source freezes and snapshots unchanged.",
+    "All9 first attempts retained;35 raw responses26 actual executions/deliveries.31 canonical segments plus independently verified additional closed native/API reasoning segment in rejected verification response;3unclosed frames remain unavailable complete segmentation.",
+    "Held-out documents, planning and bounded arithmetic debugging accepted individually; both tables and fresh verification fail prerequisites, preserving all observed errors.",
+    "Three requested native verification actions and zero executions correctly distinguished.",
+    "Report/state accurately preserve blocked P5/P6 and proposed unrun pilot. No live notice schedule or contrast collected.",
+    "Automated executable-argument schema scoring limitation disclosed; independent actual executed schema checks passed.",
+    "All report local links resolve, except this review file created by this operation; state/navigation report references agree."
+  ]
+}

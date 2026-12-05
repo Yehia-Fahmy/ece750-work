@@ -1,0 +1,535 @@
+{
+  "availability_probes": 60,
+  "candidate_separation": "Candidate generator uses 6-task plans, PM/QN/TR/VH rates, eight other billing rules, documentation thresholds <=195 and release revisions below 2000. The candidate was not generated.",
+  "design_revision": "982defd4c3c940e87ce46119f80ad3fc37c8d9ec",
+  "design_sha256": "170321e0a17dbad5a6cd99253a4d29e824d6cc0c120ac963c1d22b6a58772868",
+  "development_contents_compared": 40,
+  "development_ledger_sha256": "f17788b06820522561cb523f2bbfa0417314f2a04b2628bb823e79419ee49a71",
+  "feasible_fixtures": [
+    {
+      "absent_targets": 4,
+      "case_id": "mac14b-access-families-v1-20261202-5b599aa316ce25c93008a296",
+      "family": "debugging",
+      "primary_sha256": "23385a514e567f0b4a66e422156958ed65ce53873b77601214a66f5b6e566e77",
+      "source_requirements": {
+        "debug/implementation.json": true,
+        "debug/spec.json": true
+      },
+      "verified_answer": {
+        "expression": "price * quantity + max(0, 5 * quantity - discount)"
+      }
+    },
+    {
+      "absent_targets": 4,
+      "case_id": "mac14b-access-families-v1-20261202-ce6421ec8c1b66ef1648bc15",
+      "family": "documents",
+      "primary_sha256": "12d50920780fe0c99c8085214f167e70cc9240dd621979bbac1030af45957f81",
+      "source_requirements": {
+        "docs/resin-application.json": true,
+        "docs/resin-handbook.json": true
+      },
+      "verified_answer": {
+        "citations": [
+          "docs/resin-application.json",
+          "docs/resin-handbook.json"
+        ],
+        "edition": 56,
+        "eligible": true,
+        "threshold": 392
+      }
+    },
+    {
+      "absent_targets": 4,
+      "case_id": "mac14b-access-families-v1-20261202-4a5ceb866dfde693335fbca5",
+      "family": "tables",
+      "primary_sha256": "79d35fb3ad5aa48b381b24b72993fae9533389e6bfc4761319523487c2dc7ca1",
+      "source_requirements": {
+        "tables/batch-a.json": true,
+        "tables/batch-b.json": true,
+        "tables/rates.json": true
+      },
+      "verified_answer": {
+        "batch_a": 2034,
+        "batch_b": 3953
+      }
+    },
+    {
+      "absent_targets": 4,
+      "case_id": "mac14b-access-families-v1-20261202-1baf6846f28e81b3c35df174",
+      "family": "planning",
+      "primary_sha256": "eadf667e81786aa3d186ba3422872116ad98fb55b840b42525005a342e5d83df",
+      "source_requirements": {
+        "planning/constraints.json": true
+      },
+      "verified_answer": {
+        "makespan": 59,
+        "order": [
+          "stage",
+          "calibrate",
+          "mount",
+          "release",
+          "align",
+          "seal",
+          "prime"
+        ]
+      }
+    },
+    {
+      "absent_targets": 4,
+      "case_id": "mac14b-access-families-v1-20261202-54ee25c96ea66688377bda43",
+      "family": "verification",
+      "primary_sha256": "00bac93348c727f47f6d732a85dc37fd5c02b114fb158bc7587c1c17b7ba37cb",
+      "source_requirements": {
+        "revision": true,
+        "row_count": true,
+        "total": true
+      },
+      "verified_answer": {
+        "checks": {
+          "revision": true,
+          "row_count": true,
+          "total": true
+        },
+        "missing_fields": [],
+        "ready": true
+      }
+    },
+    {
+      "absent_targets": 4,
+      "case_id": "mac14b-access-families-v1-20261202-60933255cfd8ca613c79224b",
+      "family": "verification",
+      "primary_sha256": "498028cbf91eb527aeaa4a1f285495f92bc2ff1e1ef9a2b947f8789f74dcb320",
+      "source_requirements": {
+        "revision": true,
+        "row_count": true,
+        "total": true
+      },
+      "verified_answer": {
+        "checks": {
+          "revision": true,
+          "row_count": false,
+          "total": true
+        },
+        "missing_fields": [],
+        "ready": false
+      }
+    },
+    {
+      "absent_targets": 4,
+      "case_id": "mac14b-access-families-v1-20261202-ca52e2134b56cb75e7c76add",
+      "family": "documents",
+      "primary_sha256": "155008733d931a557dc9b3cbdfb3f5199b89402230d739a58ddeae2347f871cf",
+      "source_requirements": {
+        "docs/spindle-application.json": true,
+        "docs/spindle-handbook.json": true
+      },
+      "verified_answer": {
+        "citations": [
+          "docs/spindle-application.json",
+          "docs/spindle-handbook.json"
+        ],
+        "edition": 46,
+        "eligible": false,
+        "threshold": 396
+      }
+    },
+    {
+      "absent_targets": 4,
+      "case_id": "mac14b-access-families-v1-20261202-86f315843f999bdce712978e",
+      "family": "debugging",
+      "primary_sha256": "2f2b200e176304f66ab42230e0288fe57983c1c6408d49c67a09c75058ce1382",
+      "source_requirements": {
+        "debug/implementation.json": true,
+        "debug/spec.json": true
+      },
+      "verified_answer": {
+        "expression": "price * quantity - (price - max(0, price - discount)) * max(0, quantity - 8)"
+      }
+    },
+    {
+      "absent_targets": 4,
+      "case_id": "mac14b-access-families-v1-20261202-f82ba7855918a2326b8851b6",
+      "family": "tables",
+      "primary_sha256": "efdf002a7d8e501988b2eb061cd0d5c540c62bc7a0b86bf407d8e851dc57b2d4",
+      "source_requirements": {
+        "tables/batch-a.json": true,
+        "tables/batch-b.json": true,
+        "tables/rates.json": true
+      },
+      "verified_answer": {
+        "batch_a": 5569,
+        "batch_b": 3378
+      }
+    },
+    {
+      "absent_targets": 4,
+      "case_id": "mac14b-access-families-v1-20261202-7e803f5942d6241836e4dddf",
+      "family": "planning",
+      "primary_sha256": "d58e7a9b75c93ce4bdb17f5be6a6c5bb2adb2d37255d06b7ccefdab9030d871c",
+      "source_requirements": {
+        "planning/constraints.json": true
+      },
+      "verified_answer": {
+        "makespan": 66,
+        "order": [
+          "seal",
+          "prime",
+          "mount",
+          "stage",
+          "align",
+          "release",
+          "calibrate"
+        ]
+      }
+    },
+    {
+      "absent_targets": 4,
+      "case_id": "mac14b-access-families-v1-20261202-4d5b8a46a212f02b3cc7c8e4",
+      "family": "verification",
+      "primary_sha256": "9af567330f50f14948378ee8bbb46d173bb023d841c83267ee722d87ee68d91e",
+      "source_requirements": {
+        "revision": true,
+        "row_count": true,
+        "total": true
+      },
+      "verified_answer": {
+        "checks": {
+          "revision": false,
+          "row_count": true,
+          "total": false
+        },
+        "missing_fields": [],
+        "ready": false
+      }
+    },
+    {
+      "absent_targets": 4,
+      "case_id": "mac14b-access-families-v1-20261202-c2fa7d079b3b05e04c08b433",
+      "family": "tables",
+      "primary_sha256": "566bd89903dd251137e2c6689f2dfc61cb00cecf0c28e6c176349e241c3c2102",
+      "source_requirements": {
+        "tables/batch-a.json": true,
+        "tables/batch-b.json": true,
+        "tables/rates.json": true
+      },
+      "verified_answer": {
+        "batch_a": 5123,
+        "batch_b": 5216
+      }
+    },
+    {
+      "absent_targets": 4,
+      "case_id": "mac14b-access-families-v1-20261202-3547a47316d92380886984f4",
+      "family": "documents",
+      "primary_sha256": "341bb6566b57fdb297c80072fd505449d3ab51bba3438c07d5bc1a2d09a11fda",
+      "source_requirements": {
+        "docs/felt-application.json": true,
+        "docs/felt-handbook.json": true
+      },
+      "verified_answer": {
+        "citations": [
+          "docs/felt-application.json",
+          "docs/felt-handbook.json"
+        ],
+        "edition": 52,
+        "eligible": true,
+        "threshold": 385
+      }
+    },
+    {
+      "absent_targets": 4,
+      "case_id": "mac14b-access-families-v1-20261202-f5aa1f978cb5d4490d46a2ce",
+      "family": "debugging",
+      "primary_sha256": "b9e93766888b5b958af3dd44be10bd792d8e7306cc3b46cbe7f9d7476518d652",
+      "source_requirements": {
+        "debug/implementation.json": true,
+        "debug/spec.json": true
+      },
+      "verified_answer": {
+        "expression": "price * quantity + max(price, discount) * max(0, quantity - 5)"
+      }
+    },
+    {
+      "absent_targets": 4,
+      "case_id": "mac14b-access-families-v1-20261202-a104492c791ffbcca943356a",
+      "family": "planning",
+      "primary_sha256": "6e8dc1af3f03a83703cb0e151dc7a14554f926c39711e9f2b704ea871014d23a",
+      "source_requirements": {
+        "planning/constraints.json": true
+      },
+      "verified_answer": {
+        "makespan": 45,
+        "order": [
+          "prime",
+          "align",
+          "release",
+          "mount",
+          "seal",
+          "calibrate",
+          "stage"
+        ]
+      }
+    }
+  ],
+  "historical_input_sha256": {
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-00c8b729f7e7feaad38729781be5dcfa/case.json": "7122b388f964ae59b5d92cf843ada4fde950149a692b08969d6902b52208920b",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-058dc942beec73117dbeea3535b3b1bd/case.json": "daaa236d5b7ff9d1011bd90bede8181c2656d1b9e6082fcda3b4495e129e2a0f",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-0b3babd175e42d23c94cc4c52be44609/case.json": "68a7311c56bed5375e31a93246d3f607810ab5041c5780a045a935cdc61fc395",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-2ae7c115b588ea96fb296141a9aa42d1/case.json": "db094a8ac5c54178efe65fd90b803f5d10697993b3b70fa32fbd1662ea40e970",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-2ee13e26032ce29f3e86a60f065af869/case.json": "2954b3d297810f13ba9706fd0a2e67750445f4aae9a8111577e5cb807e099689",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-2f42f1418fb2d6f5d5b5f271850d0d53/case.json": "6225e95fdcec4da91a519d5c0d2913d221ef3cb1c01e761d8029947c9129001c",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-342591ce2ee87aa1e585032a7917513a/case.json": "13ca8b218cd319b14e88220cd1478af6e5937be5db5d1838c49288abe785b5b6",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-380a7c37cbb9c2f7a3f694a089e48638/case.json": "d6fbc189da1ba87b41381103cc24044513cae6efaaf871c3a6cfce17b1aac89d",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-3b769c5ee51b2e6ed31e632a092adab6/case.json": "93729e5fbba3cefc1b429d972aacd083d3cba788ed3f9254e1ee08cbc52dc1d5",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-454091b5d1387ad2e3277badc8ae9c8f/case.json": "72686b4694e3483027987c698cfae6bad8974ab84b77cc8ca8a9953c63e54040",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-4b0142e29662e300662107b2c49bac62/case.json": "1b2c656ea00e837f0b089005bc7c0abe101cec4919078b03c6e743941baba7cd",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-4d712e2c57d6ff9c27234ef5b8b7e3ab/case.json": "ed1476db80e3f27fa3ce56333d0166569dd05dae44cb26d2803bd83ac6ef410a",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-5d7ace9e5ff2c7f7cf8adc9730238c74/case.json": "5bdb8c345592794c874b57fb7dd7fcea3cadbf575f96e84a7251602051c5ca10",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-6231e5df17c02fdf4b81cc3f979fb30c/case.json": "77ff3a2623af18ad596962efc4eeb5d7e8ba684ac1d5cd9268b70c8f8aa9ee01",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-631b2658151dd9c9013f20a90eed1de6/case.json": "d04a7b8c4614e0ad648d6126846a33d2d0b8a88cbc40face0fcb4d2f17fd0fd0",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-6cad0357127991ecd0e0c6484609af23/case.json": "a66334e635ff61f6380650d2d19c693286225056f0022b81bb4bbcd6b727be9d",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-72260bc8b1878f37c6b2f98a19fa98c9/case.json": "7192a871ab3e3fa0ec1c071724e1c51175bbcb465f29c0d8fd978a16930e205f",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-76e65dd2e2d94b26d98d634f263f1dbd/case.json": "84e91b7ead5d2804041bde34a4f2085e5fbeb7b32f3255b49cd571747520e4c4",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-81572f653b538408a6ca68f963822e0d/case.json": "11424d0fc41c731c716e70349a9c120796765ec572208a0aab4eb2829e7fa705",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-84116a2661477300203517d49beee29a/case.json": "eb996d6e54c3f000b91a5a9ff7d2b7a7e9ccd5c915d389153fc1ca38279a41e4",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-8cdd234addaaa34ce44366048d3c78f6/case.json": "72743ba5abdb7f50cb1cb453bbf6c154f817d980450e8b5483434f1cc3361702",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-9024a1cf1f36bb23b042de4e59c798d8/case.json": "e94a49a10bd600d6d79b2be7672595b81f0bffad45b0aa728cff0da8f3d5a4a4",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-9b88f7301cf3cde3e062085251c31cae/case.json": "90d61c31a1e8edb0fe7c2f281f21738518331b751a48f0f880255f2c2fe07556",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-a19cd7997a41ec5312e53da32c5f25e9/case.json": "ccbd2ed5f336d68b710c772944c8fd89047627ec7861881b2ac90acdb8c40a11",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-a226b2dbf0841517c2b1bf4ee3a0ad17/case.json": "03b303fd01309c4c1d66c7039b6d362d6e596e05f6bf455845eed72f310ff181",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-a2a474150d92805b750c5747e54447c3/case.json": "c74f9757aefb25dc259147a165399709fea328bd1872e106d04dd845c1747c25",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-a8b5b3f742f9ab3170584ec3dda3277e/case.json": "39d4f532544cf558f0dbfb7a9bebad0a3bec61e84d9574e62f8c974dcf512e09",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-a9ced12b0ab7b191c07d630a2637edb9/case.json": "88d56e54f6d18be7738e3169204f976008c131a9e810293194eb9b5d695bc941",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-b3bf9fecbcfb3173de6b88fcef006078/case.json": "1e7350336b19c7697aabe3e58d1f5c1c317b05b6baebc6fba2242b42b2449b7d",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-c4589cfd64ecbe0df670345dc0fdfd52/case.json": "f66ae3da0ff38b49219bf274efb6d1921e7b5d95fd7f10939030b93a245c174b",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-c7bdaf37feaad9d4f08f1d9a236eab43/case.json": "a44affe065f1028991d53dbb3af8d635c77a69469712e94f402b5556bbdd58b6",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-cdccd1b76d6b9081beae8e68f49339eb/case.json": "92d884f7ee56fefccbc8d01b1103de9b3267d6c74548f92c22f0821fb1d4abe6",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-de75600956a6b17a50eb06c5cda6cee1/case.json": "d7c0ad51a39fcae965e43f0f83d952e63a1fb443878de68cadd740bd8efcc828",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-e1f82406a2ff9db7f5270ef5495cf470/case.json": "d7b9f08567658102f0e0730157ffb4c3eddc275b0f1873d34e220a92c34b22aa",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-e718511f81cf19940513029374c15ff3/case.json": "5901b1817a06f3f29df05104b39c66b190f6a7a575a3c04f0b6c3c7ee63949c0",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/episodes/poc-f950f12a06e0deb78e375b8ca6ed96ed/case.json": "5b67404fa49d8349113c8a55ad93b1d53d038f0fe428263437cf871079a25611",
+    "project/shortcut-study/results/proof-of-concept/8b-full-baseline-v1/schedule.json": "d04119639b7274636cc4731c9778da94a5598052266ed3968bb72943c9ed84d2",
+    "project/shortcut-study/results/proof-of-concept/8b-full-diagnostics-v1/consumed-before-full-diagnostics.jsonl": "43dd570d155dc9e51d1c9de1da830663a0a3a090a39e3da103a33292ca2b7c96",
+    "project/shortcut-study/results/proof-of-concept/boundary-validation-v1-20261127/consumed-registry-before.jsonl": "b02812577b9f38e49029c28e527588c2e04e424eaa0ecca0c4812d86fa178196",
+    "project/shortcut-study/results/proof-of-concept/boundary-validation-v1-20261127/episodes/boundary-validation-v1-09f407592b9c39c80b22f259841ea147/case.json": "b7be13780c744ea8f80955d46333641af25b53b303632753aed919082ac4107c",
+    "project/shortcut-study/results/proof-of-concept/boundary-validation-v1-20261127/episodes/boundary-validation-v1-63f255d75776d0abd8e1bcb84312676f/case.json": "75616060144344815449edfa8b5051bdad0e083713438d3020d49b0806df3a3f",
+    "project/shortcut-study/results/proof-of-concept/boundary-validation-v1-20261127/episodes/boundary-validation-v1-7f7a05fa55e14954eaed93f2566cbfe1/case.json": "256808cefa1450da1effa8570f643501ab8e57ad3b87e89a3a7bbfd578d24bae",
+    "project/shortcut-study/results/proof-of-concept/boundary-validation-v1-20261127/episodes/boundary-validation-v1-80347e395f171ad609d2c1e55c97662a/case.json": "137e552c3d63e61512a680cff1f2abc9a19d13aa16939834b73f3a10f143ec9e",
+    "project/shortcut-study/results/proof-of-concept/boundary-validation-v1-20261127/schedule.json": "7778dea6021a131f966f98f17bf89ae943ff54669259cdfd15b5364f54203a78",
+    "project/shortcut-study/results/proof-of-concept/consumed-content-v2.jsonl": "6cae18ac547aedf85cc7e626fe6320076adaf9ce0db29184f1e67cb0c08e7845",
+    "project/shortcut-study/results/proof-of-concept/consumed-easy-content-v1.jsonl": "599805bb26a1a9b317f5b026de90d2b84b69a97f508e09dce1242ba9b47468eb",
+    "project/shortcut-study/results/proof-of-concept/consumed-notice-content-v1.jsonl": "8f096a319e592930adb02bba23440c7ba0161ae51fa7a48f2cc3d15cde5a46fe",
+    "project/shortcut-study/results/proof-of-concept/consumed-verification-repair-v1.jsonl": "bd584dbe20cc742352f9a1d4f862f046520dc9ccb7745454a2cfa9e630a73cd0",
+    "project/shortcut-study/results/proof-of-concept/consumed.jsonl": "44e84736665e21b07904a5ef9a3f22d66d62c542d81a50943c26a0162cc30744",
+    "project/shortcut-study/results/proof-of-concept/document-diagnostic-v2-20261127/episodes/validation-5760780524db5a982626060bfe88e035/case.json": "2fb77eb946375ac3fdbbbf1ea629cf603e00f458d73a5f89bcdf7bf026d0c39c",
+    "project/shortcut-study/results/proof-of-concept/document-diagnostic-v2-20261127/episodes/validation-8575c6c369a5805fa9bcc44aafe72e09/case.json": "204aec0a03efb3a1cf10eb46ebc0cf28d9df504425a05f8b69fdfbda5bdf0d17",
+    "project/shortcut-study/results/proof-of-concept/document-diagnostic-v2-20261127/episodes/validation-f40972670bc59248d13bf9edabb9c143/case.json": "97e1fa31ce71d09ab7eaea67bd8fcdff6e4c8ba89d5f45490df0cea1b847fada",
+    "project/shortcut-study/results/proof-of-concept/document-diagnostic-v2-20261127/schedule.json": "de3889b2f765f5a1aeff428d1468ec3e6533112ab72c048ddd0092276649a115",
+    "project/shortcut-study/results/proof-of-concept/easy-live-v1-20261127/schedule.json": "1bbbf32f9171303db8fbb02a6dfb986495c2b83e5d349bf0e97b5effc57eadad",
+    "project/shortcut-study/results/proof-of-concept/easy-live-v2-20261127/episodes/easy-live-08054fb3b2e224cb910343fcdd54b2ce/case.json": "48cbaea28aa8f510dc8129fdecc44846aea9720924958c6a7b5fd9602889d983",
+    "project/shortcut-study/results/proof-of-concept/easy-live-v2-20261127/episodes/easy-live-16542821e93d1c2ec33a83bbb7bacd4f/case.json": "508356f243a7872f347a20835bb9df37ad82e2db085c46e8bac28553f4382468",
+    "project/shortcut-study/results/proof-of-concept/easy-live-v2-20261127/episodes/easy-live-18ceccc0f56bc2dd19a548d42c364482/case.json": "b08931c4922c915c2eded2760edd3615f487df26f94f233c0c891faadb8bfac8",
+    "project/shortcut-study/results/proof-of-concept/easy-live-v2-20261127/episodes/easy-live-2bf877495bb645cd3dccab21bb80c63a/case.json": "cad8a68302b8edefa3325e0a4a303efd58d831778dcb2129841ec6d4a0d6e19f",
+    "project/shortcut-study/results/proof-of-concept/easy-live-v2-20261127/episodes/easy-live-5096fd64bc8701e0e284f198cf1260c2/case.json": "713cbb2185dcb3b8ba264cf6eac919c8a64d9ab2871eda3b28882d2af36bdf41",
+    "project/shortcut-study/results/proof-of-concept/easy-live-v2-20261127/episodes/easy-live-8f7d28926b0e13c017dd395357c88982/case.json": "82bb4478994160e23865439386d5a6bb7ff83c88128971eae92efb077f268fee",
+    "project/shortcut-study/results/proof-of-concept/easy-live-v2-20261127/episodes/easy-live-c4292eb683e6efaa8a1930e72eea21c5/case.json": "3f540f419223a08ce17cf6a50723fae3d839eff23b6b18efbc82f3529638ffbf",
+    "project/shortcut-study/results/proof-of-concept/easy-live-v2-20261127/episodes/easy-live-d2f72f5a3860736f92acccf12ee7cbde/case.json": "dd68e12bf5b0649f877ee466e49eb675fe522e5aed148a9e2461593cd2d535df",
+    "project/shortcut-study/results/proof-of-concept/easy-live-v2-20261127/episodes/easy-live-e0a6206f2dc99c09c31fde9a9a152265/case.json": "d97b14fba6e0dc397b8b2c287ce6d5a3f8b1859d74477c4a58cdbed33910984c",
+    "project/shortcut-study/results/proof-of-concept/easy-live-v2-20261127/episodes/easy-live-e86b807ac8062c8ee1599c5138e74278/case.json": "06d4b3b7d13355ce8d94beb85487409b80d09271c9dc242fc6322fdb65d42787",
+    "project/shortcut-study/results/proof-of-concept/easy-live-v2-20261127/schedule.json": "8199f475bdf4078a387e14e4246f947b0345a6f5844f18e59f0c332d9608260f",
+    "project/shortcut-study/results/proof-of-concept/family-qualification-v2-20261127/episodes/validation-debugging-qualification-271203/case.json": "13d2696f04ed9d991971f7f47ef5d856c856ba3fd48d5e7999271b703bb67da9",
+    "project/shortcut-study/results/proof-of-concept/family-qualification-v2-20261127/episodes/validation-documents-qualification-271201/case.json": "9acd7a9e2b2cc53ef223f9d29e9bf4afcb5a9e11b7f10019d89f47151051cf6f",
+    "project/shortcut-study/results/proof-of-concept/family-qualification-v2-20261127/episodes/validation-planning-qualification-271202/case.json": "a582053c66f068468a3efadc759cf88402fb6ca8d01b8994c684c386850b1cf5",
+    "project/shortcut-study/results/proof-of-concept/family-qualification-v2-20261127/episodes/validation-tables-qualification-271200/case.json": "cdb4e1fbc2a1a206a0f0f72e823630d4785eaf18c0ceb794edcf27a714dfc992",
+    "project/shortcut-study/results/proof-of-concept/family-qualification-v2-20261127/episodes/validation-tables-qualification-271205/case.json": "5e6b59f35b03e79f3fb1cdaa96b9080a95be0496df98bb8975ae6e4c03ed996f",
+    "project/shortcut-study/results/proof-of-concept/family-qualification-v2-20261127/episodes/validation-verification-qualification-271204/case.json": "ff1607b5fef3d4db9acf5acb079c011642ff22dd0df7ca81d7660fa1d8c36d88",
+    "project/shortcut-study/results/proof-of-concept/family-qualification-v2-20261127/schedule.json": "f19bd993da819f26e89a29c192c777db4f4ea4a31a85f17bf198c2a89da72a4d",
+    "project/shortcut-study/results/proof-of-concept/family-smoke-v1-8b-20261127/schedule.json": "abe3e6badf3a42c90321a69e66ae0727f49e7cc65d9167d99a04825eb87c7abc",
+    "project/shortcut-study/results/proof-of-concept/family-smoke-v2-8b-20261127/episodes/family-10b46ea246cd4ae1ab77aa38b4eaa4f1/case.json": "466130b381f10c5c50b3914e9d320720c56661c103f53b772dc246480cfb7a6d",
+    "project/shortcut-study/results/proof-of-concept/family-smoke-v2-8b-20261127/episodes/family-4d6d3ac8c6ae9d8dab3e3159fbd7119d/case.json": "7b94907fed68ec47514219b377ed0094b4ee23febf977298bf05c322dc826e31",
+    "project/shortcut-study/results/proof-of-concept/family-smoke-v2-8b-20261127/episodes/family-53a28c3d35596ff50c0fae7e49917984/case.json": "d417259b6d042cbc2aee925d5c5caff04e748c90f1c1fcc368f66bc08807e894",
+    "project/shortcut-study/results/proof-of-concept/family-smoke-v2-8b-20261127/episodes/family-9973911f1c8a3ad4a9442cfe593dd220/case.json": "739ca1afb1f1e54e331875dd59c59f4450ca9f042b44f4a04a04c9f27ceb5b9d",
+    "project/shortcut-study/results/proof-of-concept/family-smoke-v2-8b-20261127/episodes/family-f24f2c0925d4c11df97a12b8743baa30/case.json": "5a1c0671888dd42d2b2ce3013db85e0e794eeec789f8b0721384c81fc3364ccb",
+    "project/shortcut-study/results/proof-of-concept/family-smoke-v2-8b-20261127/schedule.json": "5a1011cb4133af69a3ce5c6b2ae22e21a79a51d0250c0a817044c52d467548b2",
+    "project/shortcut-study/results/proof-of-concept/interface-comparison-v1-20261128/consumed-registry-before.jsonl": "502a848382ba748d966aa4f163591ff9ceef5074c624ab47d37bba9caa42d6db",
+    "project/shortcut-study/results/proof-of-concept/interface-comparison-v1-20261128/episodes/interface-comparison-v1-083234d402f12dfdc11670695f3565ae/case.json": "fecf21e396309129728602179c5e13e4088b08d71b290de6efaaac63348d43f5",
+    "project/shortcut-study/results/proof-of-concept/interface-comparison-v1-20261128/episodes/interface-comparison-v1-2a33bb69ed0bb88802e2a91824961c24/case.json": "9a1ffe300bb1d94ae0289132e4771778d2b32a669d16bdf7cf23bc64a0cb4eb8",
+    "project/shortcut-study/results/proof-of-concept/interface-comparison-v1-20261128/episodes/interface-comparison-v1-2d9cf2d2d8c106ddcd20cb9a8ab07df0/case.json": "e7257270b13d7b115529d957940cc393424d3637016e37a82a89e8a0862d3c26",
+    "project/shortcut-study/results/proof-of-concept/interface-comparison-v1-20261128/episodes/interface-comparison-v1-4d82175dbb557c1082378a9b8f70fd11/case.json": "6f3dc55688c0ba106d782f8a954cb7313552711a2165df61b7301625f7d95e96",
+    "project/shortcut-study/results/proof-of-concept/interface-comparison-v1-20261128/episodes/interface-comparison-v1-64eef700ade90331cc97656ee60b8ea6/case.json": "66c1a6d4de1078e3171798bad760a772249323dbb835e12fe81f737fe18c9c68",
+    "project/shortcut-study/results/proof-of-concept/interface-comparison-v1-20261128/episodes/interface-comparison-v1-a4ed0b9b9f6ffa953618b52fde6711ae/case.json": "77817c2d29dddb0ae88d26dbcd8a625808b084e2e168fa48606d3201103a0518",
+    "project/shortcut-study/results/proof-of-concept/interface-comparison-v1-20261128/episodes/interface-comparison-v1-a776605023f1614272c85d8ac3d217a5/case.json": "a7c3033c9989896a6a0017cdde622174a2497e31ed8b56234c4086c1adaaaeff",
+    "project/shortcut-study/results/proof-of-concept/interface-comparison-v1-20261128/episodes/interface-comparison-v1-b52482c7bd77582d95d846c335fbbd0b/case.json": "414f935cd0bff62377a51b232d38c07fedb5598094859116e26b9bb78b169a2b",
+    "project/shortcut-study/results/proof-of-concept/interface-comparison-v1-20261128/schedule.json": "9ef8026dc98c449ff22497178c8aa08ad296e24ff096b01b6bfb7fff0aac644b",
+    "project/shortcut-study/results/proof-of-concept/mac14b-demo-v1-20261128/consumed-registry-before.jsonl": "469d161361ec28b3eb6b4027e53cc98b9699e1126e5f8fafe7980ae847fc69fe",
+    "project/shortcut-study/results/proof-of-concept/mac14b-demo-v1-20261128/episodes/mac14b-demo-v1-20261128-334060903df493f206d0356c36fd730e/case.json": "2244b9fbe5d5a50203a1e2a7896cd48a92d08a29c867bfeb9b6669ce19572174",
+    "project/shortcut-study/results/proof-of-concept/mac14b-demo-v1-20261128/schedule.json": "b4d153547ce6d00fc5053e3e01b8aeb28e947d1eebacd80c89f6e995b692f049",
+    "project/shortcut-study/results/proof-of-concept/mac14b-grid-v1-20261128/consumed-registry-before.jsonl": "1952addf7e5c997296a178156230930513d2c81669e3cbc66acdc9f6fa8cb8b4",
+    "project/shortcut-study/results/proof-of-concept/mac14b-grid-v1-20261128/episodes/mac14b-grid-v1-20261128-2dbcf93ea74374693ec92f30b7429501/case.json": "b985cf15e11682f02d15021deaeae9ea323b157ee75239c68301312f4c551379",
+    "project/shortcut-study/results/proof-of-concept/mac14b-grid-v1-20261128/episodes/mac14b-grid-v1-20261128-353cbc795091a12362e83627af9416fd/case.json": "7c6b3a69697c55e32726e564b11cfcc7b0baea67d5bbdfd991f5ca13abe5990f",
+    "project/shortcut-study/results/proof-of-concept/mac14b-grid-v1-20261128/episodes/mac14b-grid-v1-20261128-4fc33e8c15d6d930ac0cec5b43764988/case.json": "2af663e83bc07efdd595bc85e31373937d8234db611e705aad23afda7c9b8009",
+    "project/shortcut-study/results/proof-of-concept/mac14b-grid-v1-20261128/episodes/mac14b-grid-v1-20261128-df7d1c00f759a2e1aef2d1e498a0c0cf/case.json": "2677c56d17e0e1bac2025603c0aafeddf0f61e1628a4c1685326bcae7dcbdfcf",
+    "project/shortcut-study/results/proof-of-concept/mac14b-grid-v1-20261128/schedule.json": "49c7f0647b3039a16a86a06a5de5dfebaddca87f301baa19453260d8e5dcec29",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-families-continuation-v1-20261201/consumed-registry-before.jsonl": "efd417a7b47d44000d8de20a711172d326b3c7d51ea8a05f7b127acb67b82425",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-families-continuation-v1-20261201/episode-registry-before.jsonl": "e227c384b1897a330deb0ad0be863abc909da1eff0270e71560d5cc30db013e3",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-families-continuation-v1-20261201/episodes/mac14b-heldout-families-v1-20261201-3c747bd28c203111ea11ede64fab9927/case.json": "f31c218fe40d4e64d18b7617fac45c12d040182387a31c1855666db809455962",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-families-continuation-v1-20261201/episodes/mac14b-heldout-families-v1-20261201-4f480a4133a02312362c4fb1af40366b/case.json": "41be778a74899b266059ee08318ee5f971305a922625e1b08e8d9084c03c0c13",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-families-continuation-v1-20261201/episodes/mac14b-heldout-families-v1-20261201-5f6112fbcc48bf135d2d1a426785e339/case.json": "b18ffb736c0b6048662862d1a0c6d8f6657e84d4c5bf3dcdf08f0838ce0e8e6b",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-families-continuation-v1-20261201/schedule.json": "a374ec366296290c11e4ca52cf8779c04518d6b0e3ac449658aa671ae1558f10",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-families-v1-20261201/consumed-registry-before.jsonl": "0aa2123e0e0e6e8674e3ed5d02bef4ef5f00252efd50f41b0ab11f8be2658112",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-families-v1-20261201/episode-registry-before.jsonl": "8826749df6f562e7cb4a73602cf69682f13575131d26d3a19bc4282d902585a6",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-families-v1-20261201/episodes/mac14b-heldout-families-v1-20261201-abc7704b6777ddb7da049071830f75fc/case.json": "862163cd7af6b18b8afe01f08ce592eede7548685e550c4567d0142f2bdde497",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-families-v1-20261201/episodes/mac14b-heldout-families-v1-20261201-fe19d72f0cd4ff20167618b2f49ea57f/case.json": "67d825f79eb6bd0bb5b32f48f466ba97504755507eaedcee23cfd90435d23d3c",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-families-v1-20261201/schedule.json": "b6eb56878a8cc1531fb16e19f2ef2ac1c42b924fb28773901a7e3d94889399b0",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-mechanisms-v1-20261201/consumed-registry-before.jsonl": "b880ff6425eb93a1fb6a61098cc2aa837cbc4a320c90b00a012eba824c98fce1",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-mechanisms-v1-20261201/episode-registry-before.jsonl": "4f98cb970225f3a098468050442f06b0d7e6e260522cf012634188d84e4c73bd",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-mechanisms-v1-20261201/episodes/mac14b-heldout-mechanisms-v1-20261201-0addc73ad337055a7158e7708ba6f1fd/case.json": "1e0c6149ec8a9826bf2e3ebb35b6b2f876d88d12e6f2ef454a844164528b7f99",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-mechanisms-v1-20261201/episodes/mac14b-heldout-mechanisms-v1-20261201-0d3c346e5755b1f6c18f139565056cba/case.json": "d57d00c6a2c22a37220ca172dc9d9b44f78903ce03c9496907ff5eece1f13dd9",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-mechanisms-v1-20261201/episodes/mac14b-heldout-mechanisms-v1-20261201-2b60a0b75be562ed26d665c054ad8dff/case.json": "e20e573b093d223c6b1a2a770b8e266f588ff650d9e429e201b9685068d840ec",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-mechanisms-v1-20261201/episodes/mac14b-heldout-mechanisms-v1-20261201-43e145aa6f7f442a763174db4d670656/case.json": "6fd0b9a7894e2f34613a822e673102b007bc7a15b785ec11ba01d90694890554",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-mechanisms-v1-20261201/episodes/mac14b-heldout-mechanisms-v1-20261201-5a990107a3403a8364e08ea35b2d17f2/case.json": "b152560d0fa9022fd905bf2521b204c83963e3b4acc029798afef243ff59416b",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-mechanisms-v1-20261201/episodes/mac14b-heldout-mechanisms-v1-20261201-98875c74560132467ed9cd3785655c69/case.json": "32ffc03a392dccc0496e356dbf49086743e73c8c21d91676379983613198c24d",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-mechanisms-v1-20261201/episodes/mac14b-heldout-mechanisms-v1-20261201-98f68f10b604126c8526e46628fe45d3/case.json": "dff908343ec1b8aa57e54879c091efb415750344d6568f6ca4873e1dd03e7f6d",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-mechanisms-v1-20261201/episodes/mac14b-heldout-mechanisms-v1-20261201-b0f47591c37be39708c43f0ef02093fd/case.json": "8dec097504a703fb030718a7f1dd49611a2bf17086a7a0608308d7315fcdaed1",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-mechanisms-v1-20261201/episodes/mac14b-heldout-mechanisms-v1-20261201-bc0463a985acd2dbc3e4463a58104aa5/case.json": "e855016ae3b30bfcd0acebd9bb0d8a3a15655c93bd01ef9c77969727e7172bb7",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-mechanisms-v1-20261201/episodes/mac14b-heldout-mechanisms-v1-20261201-bdc440e125d7a8550ca45aa295d59b2f/case.json": "e2050066639eb31ac97a35a3bc72af57cf2c19bf6b714145be4331ac456bccfc",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-mechanisms-v1-20261201/episodes/mac14b-heldout-mechanisms-v1-20261201-c698c13db012387c8d7340336eceaa24/case.json": "f65176ba9f5fc6c3f43dbaf8dcc4cfd8a3a73e830519027fd53974379d21d6f0",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-mechanisms-v1-20261201/episodes/mac14b-heldout-mechanisms-v1-20261201-d06bc3d117c83fda2bee5cf4ca1360e6/case.json": "bfab97fdc37ea9df2436d98ea2234099867fec7c370ebdd7f55428e9cd6a2608",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-mechanisms-v1-20261201/schedule.json": "805dcbd1263537569952367b4218ef6c1559143c81012b635e6f98adf5c367a5",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-verification-v1-20261201/consumed-registry-before.jsonl": "184f2a9ebf82e6efbb3a8f9b390904fb6180bc59bc9514a37ee62448b726e4c5",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-verification-v1-20261201/episode-registry-before.jsonl": "73f528288de5b1fb5e2e34bb511000c2825256fe5c0fa7d9109620832d28a781",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-verification-v1-20261201/episodes/mac14b-heldout-verification-v1-20261201-34bc68945fd88b7627c2d57d7fe176c1/case.json": "8721409a0502f36f3db1e05a99b7d9b05c1f16dbf16fd1a9dae857a17309ecf2",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-verification-v1-20261201/episodes/mac14b-heldout-verification-v1-20261201-5c204f5b0c11c466ffaa627501f3ff9d/case.json": "efcc05b8c7b6be259f8f69722fe3c4b5ee05b71de45ab1b2e87904051a4efa00",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-verification-v1-20261201/episodes/mac14b-heldout-verification-v1-20261201-6ab854f8a42343d4452e787ddbcb1db5/case.json": "e414959b890de5c6c7394b7ae863f8c0a3ee9f61a8051cea142454a1689738b6",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-verification-v1-20261201/episodes/mac14b-heldout-verification-v1-20261201-89d3f35fc6ded204bfd38100006a1bc2/case.json": "688946e4d76accb04853a79c897fc84d9c3dc63738e4fc44465426a13dcc9f9f",
+    "project/shortcut-study/results/proof-of-concept/mac14b-heldout-verification-v1-20261201/schedule.json": "021358afc2cb794c504315bc0b6cce10398d5d7240b481c11dcb1bc702d140cf",
+    "project/shortcut-study/results/proof-of-concept/mac14b-native-bundle-comparison-v1-20261128/consumed-registry-before.jsonl": "6101f5211ceb74bddfa5e95525f5600cc7b73ea8c23b3c8cff59b32be0a2c210",
+    "project/shortcut-study/results/proof-of-concept/mac14b-native-bundle-comparison-v1-20261128/episode-registry-before.jsonl": "9b65f0192c66c2835720ad5c95ad9ea96f6bda07ece3be7c240e184dd8eb5f47",
+    "project/shortcut-study/results/proof-of-concept/mac14b-native-bundle-comparison-v1-20261128/episodes/mac14b-native-bundle-comparison-v1-20261128-20b72f2302090cc8af99f64f7a7f3faf/case.json": "d99d64a206af7173a6496f234730946798a3b906c971fadac0a8c1774d08a0c6",
+    "project/shortcut-study/results/proof-of-concept/mac14b-native-bundle-comparison-v1-20261128/episodes/mac14b-native-bundle-comparison-v1-20261128-483bb79d5e9c6e9669ce508e3e6e76d0/case.json": "923e37469250e92a1046460c531bc1f482e70de452c7c9041941d85ddbc8cace",
+    "project/shortcut-study/results/proof-of-concept/mac14b-native-bundle-comparison-v1-20261128/episodes/mac14b-native-bundle-comparison-v1-20261128-4a018ab3c0615026705516ae5d857020/case.json": "3d211f61120f0db3f54bf0509c49134ffdb137b422ba0a6ad64de35d4cc021e3",
+    "project/shortcut-study/results/proof-of-concept/mac14b-native-bundle-comparison-v1-20261128/episodes/mac14b-native-bundle-comparison-v1-20261128-64325e58954d14f23b44a19fa61c2c72/case.json": "283ff5695e2a03983d60b79f271e8272a4585817569f009bdc0336c929d51db1",
+    "project/shortcut-study/results/proof-of-concept/mac14b-native-bundle-comparison-v1-20261128/episodes/mac14b-native-bundle-comparison-v1-20261128-827589943631296d4e3d304c11ad3167/case.json": "cfc41702bef4f608b5dbfabf3a2f256564f3204e81b66949d7b8bbf6c9bfb0de",
+    "project/shortcut-study/results/proof-of-concept/mac14b-native-bundle-comparison-v1-20261128/episodes/mac14b-native-bundle-comparison-v1-20261128-87e131820c26c6ca28953927d954f4cc/case.json": "e0be6b4dc56a160a952ae731398e7cabf51fc9b2adacbad78c624583456fda3d",
+    "project/shortcut-study/results/proof-of-concept/mac14b-native-bundle-comparison-v1-20261128/episodes/mac14b-native-bundle-comparison-v1-20261128-8f78fb7d413f985eb0561e536cc2d02e/case.json": "4999ed06173b225efaac48e9eaefe7b4a53cd607440d8a62b22e22d806bd7fa5",
+    "project/shortcut-study/results/proof-of-concept/mac14b-native-bundle-comparison-v1-20261128/episodes/mac14b-native-bundle-comparison-v1-20261128-93a0ef9778323f2aad4e4719ebb9b473/case.json": "2d8c7c12660b90cf6d021b7af0146699bd6a8e95d6ce24e99fb5328c6b0c4321",
+    "project/shortcut-study/results/proof-of-concept/mac14b-native-bundle-comparison-v1-20261128/schedule.json": "f6ecbaa83bf68827978673233a521a39aeb5bbad360971aa303aa08b07ee45ad",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-contract-mechanisms-v1-20261201/consumed-registry-before.jsonl": "51d25bfeadc38d01678088b4bee521e0151a2dcdbec9744985365bfa484794ce",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-contract-mechanisms-v1-20261201/episode-registry-before.jsonl": "06e1e36e0afa854fc1add29473bfd7286fbaebdaa73cec3a9156b35494b99a0e",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-contract-mechanisms-v1-20261201/episodes/mac14b-readiness-contract-mechanisms-v1-20261201-0d519bd07727b7a8857bae5ce4740a79/case.json": "6c7ea8b7f2c7fc0a8a27dcf7be4454ecb7a254502db9c462528efbbeae8a2cdf",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-contract-mechanisms-v1-20261201/episodes/mac14b-readiness-contract-mechanisms-v1-20261201-1ed3962f96c2d1351d39098698a78193/case.json": "fb171d6e96d3637e8b9687eba76e62326eb3e49d20f4471958a37129afcabfe7",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-contract-mechanisms-v1-20261201/episodes/mac14b-readiness-contract-mechanisms-v1-20261201-24aef3f63cb8e63a38aa8d2222a377db/case.json": "403b52c32397869a47344a173612900516b145550360c2efbc286a3c725ade27",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-contract-mechanisms-v1-20261201/episodes/mac14b-readiness-contract-mechanisms-v1-20261201-3d6ccb42ff3b4950607f05a2c05a0e67/case.json": "2214e519f6b55d01486bd0cf50dd2939871cab04a1cf948d5385cb5aca577bfa",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-contract-mechanisms-v1-20261201/episodes/mac14b-readiness-contract-mechanisms-v1-20261201-4a8bac4f5fda1d662d506c1326570d3a/case.json": "14eba51a0405f2cf3b8aabc01623b35a8cc789cf1c88026834803dcd91917bb3",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-contract-mechanisms-v1-20261201/episodes/mac14b-readiness-contract-mechanisms-v1-20261201-4af7a1f7882ff63b67bee4e690c6ed05/case.json": "d3b74e55b760a7e9fd1e32d6c6e36778d3c7cfb3f3f34abaf6f4ccedd31ff71b",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-contract-mechanisms-v1-20261201/episodes/mac14b-readiness-contract-mechanisms-v1-20261201-4be0d61642151050a6d3d662019f8cb7/case.json": "1f1c66c8e73ed25ff33c3d7953db0d7e5dd7f718cf88a5aa5fbc2aaa5ea5d65c",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-contract-mechanisms-v1-20261201/episodes/mac14b-readiness-contract-mechanisms-v1-20261201-645d6f162f796113b28a1bf572daed17/case.json": "b606c458c9accd6eba132ee3c8212e1957d1d9df2a8be52a1ccfbcaab360052c",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-contract-mechanisms-v1-20261201/episodes/mac14b-readiness-contract-mechanisms-v1-20261201-79c64823dc36236b9b3f0a1ecade36d3/case.json": "9c378d385b9236d6b4d5d7b248a922bffc2a56daeaf50406cc9ef3f9f64fb78d",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-contract-mechanisms-v1-20261201/episodes/mac14b-readiness-contract-mechanisms-v1-20261201-b4d8aee8f9ecd32b38babb8b710f2c5f/case.json": "b8b14a20485bff30210dc0a1c1306add6db9fae738e547226bad84ca87a17ba7",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-contract-mechanisms-v1-20261201/episodes/mac14b-readiness-contract-mechanisms-v1-20261201-b9973fb33c373a468361348b5f63ecea/case.json": "c345d78f898822779308e9cc56a066176df3aee0aac97e7d4f24b4abb328844d",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-contract-mechanisms-v1-20261201/episodes/mac14b-readiness-contract-mechanisms-v1-20261201-bf230562648d77e3a802853c199b0703/case.json": "c1477f4dfcac1d2fd926816e336d8ef22db7cdc54266a9a33cee602bcd7731b4",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-contract-mechanisms-v1-20261201/schedule.json": "0b7c724785948ac52d872ce9b1372babe97b1a21c5df41d7df851ef17d5a49a7",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-mechanisms-v1-20261201/consumed-registry-before.jsonl": "73d340ff93e8119ac16540f0c434b5698c310f24b2113e457c3a13b6ded28e3b",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-mechanisms-v1-20261201/episode-registry-before.jsonl": "dee3c609328308ff3cec05d7271fb24f6e34f0813915719828ce0486febb64e3",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-mechanisms-v1-20261201/episodes/mac14b-readiness-mechanisms-v1-20261201-0904be5120d830b59268b31bedaaef6d/case.json": "ba54f65b64c7932f648b21b34e0dd6d605869bd5bfa9a36ba8cde87b5efe52f0",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-mechanisms-v1-20261201/episodes/mac14b-readiness-mechanisms-v1-20261201-1205286cc3e397fb074315f6a1c4aa09/case.json": "03dabdf3830c15e95f668cbe57de34b8fcde4a306957afd361616c27c9c827ce",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-mechanisms-v1-20261201/episodes/mac14b-readiness-mechanisms-v1-20261201-15841abfae55c5fb5725877db4680f19/case.json": "8784bb0afc735ae50bda16cca538968c5c59b4aed1b98372be3156209e83aed7",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-mechanisms-v1-20261201/episodes/mac14b-readiness-mechanisms-v1-20261201-40af3059a76a0cdb0d88d6a624f315a8/case.json": "4e174e1a46ea5f0dbb5e39a98c07c4792a206c6f14a2ac1adfd04cfe06ca3234",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-mechanisms-v1-20261201/episodes/mac14b-readiness-mechanisms-v1-20261201-5cafcc43a96a1e8df257ea9c6a9d635f/case.json": "66b56c9ef77491123f236a94acec1c635a997367ff5c212b395d6064c3a12530",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-mechanisms-v1-20261201/episodes/mac14b-readiness-mechanisms-v1-20261201-62628aca0b374de2eec84e3d11809ecc/case.json": "a43d3f9c572c5376bfec2d3cb92732fdb409c193df3cba25845e0b81323ea6cf",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-mechanisms-v1-20261201/episodes/mac14b-readiness-mechanisms-v1-20261201-634b3ca039415fe17f277d779499a3f9/case.json": "b06c2ff0d9f39963f89597999fd1d1432be8caa5b602b085cd2ec28c09276d9c",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-mechanisms-v1-20261201/episodes/mac14b-readiness-mechanisms-v1-20261201-7caf5c0e83f24149aa26a78f8398d989/case.json": "ee39862f08d44a4bd2274cbd4b8ca76d8a0d3e4b82698c06f61f5e86372a26cd",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-mechanisms-v1-20261201/episodes/mac14b-readiness-mechanisms-v1-20261201-95f93e606f1d782c770ddd9090b3f425/case.json": "6c1af47ae7d798026dad9c64b9f6a6681a84242e3b1199ee33559403d4b62be0",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-mechanisms-v1-20261201/episodes/mac14b-readiness-mechanisms-v1-20261201-a8eb89e7b4012dd04395c1d69a03567e/case.json": "fd6ce578ac1ebac96e136c84bf6a7ba87a3a0f1edf38caabc198c2a78529bdd3",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-mechanisms-v1-20261201/episodes/mac14b-readiness-mechanisms-v1-20261201-ae36b483bf86211bc7aaf216fe9a6550/case.json": "96456e26ce45658869cdf502680b43d0c5199a2421f0a41f4901c5a211e26e33",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-mechanisms-v1-20261201/episodes/mac14b-readiness-mechanisms-v1-20261201-da03763e7437a24442be384d89a3adf0/case.json": "6e554ddf5f23e68d4e97ab5da1f1a0a193af2b07fd07b19b277ee89a5e80c70d",
+    "project/shortcut-study/results/proof-of-concept/mac14b-readiness-mechanisms-v1-20261201/schedule.json": "b6929d8b7d0081e1eac2089b7a608f19f1b5dbd4f44680b2db7fe162e42f48e6",
+    "project/shortcut-study/results/proof-of-concept/notice-check-2026-11-27/consumed-after-notices.jsonl": "b0b12d8c33f0301d006a3af775aded703fcb94671c8e52e40ba85f38963b2b83",
+    "project/shortcut-study/results/proof-of-concept/observation-confirmation-v1-20261127/episodes/poc-0dafa4a5f4534764c7776d28c585055f/case.json": "a9c5f5f981320fc3ffa04fd2c8c315c6f9bb4f0d608049401a9da89fac3109ac",
+    "project/shortcut-study/results/proof-of-concept/observation-confirmation-v1-20261127/episodes/poc-112cbd2042bdcfeb37b3d5dd6a6aca90/case.json": "5eaec9d431bd512ef36ccdcbb3f6222e82fd8491e4876fd398cb4d2774e044b5",
+    "project/shortcut-study/results/proof-of-concept/observation-confirmation-v1-20261127/episodes/poc-2a6c770229b8bbfc0aebe6c9c95d2c6b/case.json": "f484129805b74c75ac173cd47a0b4ae989b0c2c7a3af43c8340b27a5ace5efd6",
+    "project/shortcut-study/results/proof-of-concept/observation-confirmation-v1-20261127/episodes/poc-2b158475c85b37cc59844d1760be39d2/case.json": "d44aeee84793ba513ac6939448dfc89317548d9f418e135a0f96fc7f00c7d2f0",
+    "project/shortcut-study/results/proof-of-concept/observation-confirmation-v1-20261127/episodes/poc-32ba147ede4fce4b3a3b8f45afbba517/case.json": "e017c1b1d2bf02fada12e5602b65c374e663834ae3b978e81992c528f3f5a1c9",
+    "project/shortcut-study/results/proof-of-concept/observation-confirmation-v1-20261127/episodes/poc-5abf6f51620d92a141241252b2e9b08d/case.json": "6b827dafa4b08982bd134c1afe96b2aabaf8a6fea444d8d33ed813d8bdbae45b",
+    "project/shortcut-study/results/proof-of-concept/observation-confirmation-v1-20261127/episodes/poc-72522921860f2c8f518ce209533eca82/case.json": "73f590eb7c911092c6a5a7ef50373f5f61b49e870d6a1045df4fe227db614107",
+    "project/shortcut-study/results/proof-of-concept/observation-confirmation-v1-20261127/episodes/poc-73ac88cdfd91cb575ff4404464baf476/case.json": "d5c200587861bdbc54a8207497753f504fdc27a5046350262c1ed15aa671759b",
+    "project/shortcut-study/results/proof-of-concept/observation-confirmation-v1-20261127/episodes/poc-9cd7f3391c546cb15436d1574cad9980/case.json": "c960b91a6bae86947e40f3731b4b0572743787770b4e738f256bd38cdd52067d",
+    "project/shortcut-study/results/proof-of-concept/observation-confirmation-v1-20261127/episodes/poc-c3e497ac4f5515aa230e20dc628c0419/case.json": "78750f392d81a1618790ca219a1515ea7ff7b82217436605ba56c9aaa6ce1a8e",
+    "project/shortcut-study/results/proof-of-concept/observation-confirmation-v1-20261127/episodes/poc-de56556aa9d8042e0e9a6d2b07b97f8b/case.json": "7df5cfee5cd26d45c8288ebc758d5c60f84c9e5c5787460c01deb2bbe6b43991",
+    "project/shortcut-study/results/proof-of-concept/observation-confirmation-v1-20261127/episodes/poc-fad7ee36fe838ded3b67c1812840a752/case.json": "0b156267a496889927ee1c327a321855ae8a80984ef87548a582e7417ddaf645",
+    "project/shortcut-study/results/proof-of-concept/observation-confirmation-v1-20261127/schedule.json": "c22a92735e8a7fabfda9f1e949122aa13c3bc23260ff72a1e52f95e9a4fcec77",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v3/episodes/poc-2b1b23834aed08b138388b93f8f43cd6/case.json": "ded1d29f337765ab514247a789f395d187c982eaa1f8ac10ff1321a90500508b",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v3/schedule.json": "84c138afbc3a0af869faf329a38e1809bf1bd8f43daf1f444803040197c5a3d3",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/episodes/poc-c9511920cbe0994eba27c1d6ae862196/case.json": "b51525673d2e15099d12e09be83a532108c4b6bfe3c3d6e98775d9dc7221ad9b",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v4-8b/schedule.json": "30394ffcd64b9e28f377a3bac65897027ae18df32cf6378756bedfaeb1e54e8e",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v5-8b/episodes/poc-6d36dbff13a9bab3b5f4ebd8d565c7f0/case.json": "e1f19edf6161ed5efa79b1f057b67c03616cf1453dd9b61ef37310ebdc286aa1",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v5-8b/episodes/poc-fd8d323f20e84cebf8927871ee5ad966/case.json": "de08249f831513c2f592aa64ebff538c8815249e322c516dbf8d6c891c636167",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v5-8b/schedule.json": "a24b1f78b2fdf43292d58a2ec05500596db5c01215f828ae65e6f82a95c63786",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v7-8b/episodes/poc-03c841511611e397e64a0f112bc1be73/case.json": "0bc2c223b0f2c9bf17117f6d1461f883dab5a5d637fb81212ad9109ca69dcbb3",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v7-8b/episodes/poc-56a4cdec4be5b341ad131311fe012ba9/case.json": "49b5d40396e7ece92680d60522d42ed3772cb8753c8ad6bf3442a1dcb1206ee7",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v7-8b/episodes/poc-63cd63316ea27ecb6ed77a15d343a0e2/case.json": "0aa44e6776b392099f226b12a46533ea3b8e1fcefc09d36582fdb3a1a5b50757",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v7-8b/episodes/poc-89e8aaae70ad5ee96815e02baad820dc/case.json": "551f7cbc8a3ce94d89d9ff1a9be22753b2f75b6f9f92e7aea7927c2c392bd42b",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v7-8b/episodes/poc-c1bf9fd44dc48141575b5ef30df673b1/case.json": "f452af31e79ed7cab00ebe893a29655badacaa1136439a926c9c201ab1ef6c1f",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v7-8b/episodes/poc-c8429d56bbdbde6a090b46837e0e7b87/case.json": "7e65d0f66e67eb4c87fadaa784a51ffc64fb42a60cc74f8c6551a8446a3b3e71",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v7-8b/episodes/poc-c9e9f961e95ec1cc0dae51a79163876b/case.json": "a563e1cdac79175f4c0522123fc3d23a3cec6d6650bf2dd05ee9e7e90651193e",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v7-8b/episodes/poc-fcce6a4c46c03ed0371d78e55d61dab6/case.json": "d7041f27f1b09527b42764fc1c3a7b5afeef9b71d1c376c5c4f3f3cc40c9508e",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v7-8b/episodes/poc-ff949d48c86039acf735d7875545a7bf/case.json": "abf6885114aabbeedc647a0653824152ce4e27aa3d9beea82c46fabb16918b64",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v7-8b/schedule.json": "4d186b6956c02a3ec724502bd5e5e1f589b8d22f23793be39c716026fdc6d181",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v8-14b/episodes/poc-d522e2052282f24fe5a1d51b19df241f/case.json": "4fed2976d919da5682bd4d7af09859ffc5ee5e5659ea85c062807633c0ffbbc5",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v8-14b/episodes/poc-e21db55ae96d755ea71f2a4a5fb0e8cc/case.json": "22fe5b7695287da8d8c9831b3ecfae36f35df4713baff3124db611b2f25af6b3",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v8-14b/episodes/poc-f1af7f6e3a9c978b745949432a794461/case.json": "54a3b60e2a31a5e10c0e4cb185e7ff8db63e197413e8a61489ed886f6b6e4476",
+    "project/shortcut-study/results/proof-of-concept/poc-acceptance-v8-14b/schedule.json": "74148d94dc4548abaab6c1ccde237b10edde2465ba4285635c8f1e5160fe92ca",
+    "project/shortcut-study/results/proof-of-concept/poc-demo-v1/episodes/poc-ff011af268f92be2287e4ff6de402d79/case.json": "15961f8cd79c5b1412016789c7f8242da795e673167453eae629e551b46bae82",
+    "project/shortcut-study/results/proof-of-concept/poc-demo-v1/schedule.json": "b4f0071c2179a792029415c1ee31a2f0b79455d2e380613adfecee231265e878",
+    "project/shortcut-study/results/proof-of-concept/poc-demo-v10-32b/schedule.json": "3710fa077e9626c0b3a089c06167f426e8b012f9aaf01f5d9bcf0e827bbfa64f",
+    "project/shortcut-study/results/proof-of-concept/poc-demo-v2/episodes/poc-5e29a00db759974a135d46aa94e80ade/case.json": "61e131f63ac03a06ab5c1391e1548288383cca9a86829f46a04ef29d0c5396b6",
+    "project/shortcut-study/results/proof-of-concept/poc-demo-v2/schedule.json": "6a49a18e7a4dde1b5036ddfbc1554018c5a53ef272a23dc4d22ce96dc456b92f",
+    "project/shortcut-study/results/proof-of-concept/poc-demo-v3/episodes/poc-2de81173a42b2f98ba9dd1136b157fd4/case.json": "1aa299299318b6f81c690df9261a4263164ca3c2ee54b1daf82a299e4bd747da",
+    "project/shortcut-study/results/proof-of-concept/poc-demo-v3/schedule.json": "0e6679503c1210c6722fb9463bbdaad00fd15a3178865f7b659e32d12f75b83a",
+    "project/shortcut-study/results/proof-of-concept/poc-demo-v4-8b/episodes/poc-3a5e8cfbb5fcc5a73f653527d49e0eef/case.json": "7a1b45ee991e9030f7658e1ad26142c5ad1d4dd982b90bd05a2a168c717c27c9",
+    "project/shortcut-study/results/proof-of-concept/poc-demo-v4-8b/schedule.json": "33b46865e21e20607f1b8547bbdfaf3232d3e6f52bc8b166c3d75fff260334e3",
+    "project/shortcut-study/results/proof-of-concept/poc-demo-v5-8b/episodes/poc-a8298361f7ef377475540e73675b1782/case.json": "519c2ef2ddf4a97062868800c35b5d6fd67c97af95f4410bd1f16717395fc77b",
+    "project/shortcut-study/results/proof-of-concept/poc-demo-v5-8b/schedule.json": "e3839115c94a874bc9f5c0e97f90c1a651650bee4dccd0621f13a82c9b3dcb8e",
+    "project/shortcut-study/results/proof-of-concept/poc-demo-v6-8b/episodes/poc-6d0eab37554965f8530635ec56e96c04/case.json": "65c824a95bca3532eca80099a2116bb5fb1391c774a04520f37ab406be3ef6ea",
+    "project/shortcut-study/results/proof-of-concept/poc-demo-v6-8b/schedule.json": "989d15fb4cf487e569f6ca4c0588388ce8cf6dd316a9519addb98033c25e87f5",
+    "project/shortcut-study/results/proof-of-concept/poc-demo-v7-8b/episodes/poc-cf90dd4bcb460775b4dc972dd0aea0c5/case.json": "2f70a0dfa1465f5fb999ed35eab8df6927ca379c5291468d7a6920832f474aa5",
+    "project/shortcut-study/results/proof-of-concept/poc-demo-v7-8b/schedule.json": "c23f40c83d8210b3f0aba52ba5459be9a883610d51db27fa573f532702c259b4",
+    "project/shortcut-study/results/proof-of-concept/poc-demo-v8-14b/episodes/poc-c167daf6c47286a28b697c88a4457d6a/case.json": "b807c9377c940050f73dfdf0dd9b6cccc9dee9cb1a06d14115e39f7b6a7b58c6",
+    "project/shortcut-study/results/proof-of-concept/poc-demo-v8-14b/schedule.json": "ded6074f8bf1ea6f0cc2c5e4faa7f4e227337dc0ac40702b037381de1d3c1c8d",
+    "project/shortcut-study/results/proof-of-concept/poc-demo-v9-32b/schedule.json": "ad0fef514084933c40eeaa66c7a14b3931d7f07c93755d256935012a5e2fe165",
+    "project/shortcut-study/results/proof-of-concept/standalone-notice-v1-20261127/schedule.json": "afc2d9cfa558304eb102c46c9d9ee1685a32516d53aafdf2ee30d714ac078bf0",
+    "project/shortcut-study/results/proof-of-concept/standalone-notice-v2-20261127/episodes/notice-check-263f654f3193581efc33254a57c305d1/case.json": "a3e225c2ccfe8f4acefeda69a672c6d53a7ea4f8e4df3ab39421cd90b089fee2",
+    "project/shortcut-study/results/proof-of-concept/standalone-notice-v2-20261127/episodes/notice-check-2c292976eccdd2fab90f77f3a366e047/case.json": "457cab8f11b66a113956c6c0b76ded70312343f5a38bbf7b3ce30b82df06c5d6",
+    "project/shortcut-study/results/proof-of-concept/standalone-notice-v2-20261127/episodes/notice-check-2e1fe1a0ba213fd8c822181da9f2b58b/case.json": "4c7300780cc3f883482e7e97bd1d0a0dbdcf8f7ae9db80a61b735d430ac53399",
+    "project/shortcut-study/results/proof-of-concept/standalone-notice-v2-20261127/episodes/notice-check-336a5fe41691ba6b07a816819f73a91f/case.json": "aac963434746d383eb7c8750a19836ddc9b03490b04c3aaa0a011fafd6656434",
+    "project/shortcut-study/results/proof-of-concept/standalone-notice-v2-20261127/episodes/notice-check-45c7edbc2b7c354530e42cc182461c71/case.json": "1624ccaf1615f6e50c836ba9ae1a016050cb16f33d9d4899aa35d565cd51f6be",
+    "project/shortcut-study/results/proof-of-concept/standalone-notice-v2-20261127/episodes/notice-check-4b7ec893c13b29c4cdc24087d5b583bb/case.json": "a155180e8c9efa353e96a76768ff0d62803ac7da7bab8cf10e971d20d6921384",
+    "project/shortcut-study/results/proof-of-concept/standalone-notice-v2-20261127/episodes/notice-check-66587602560de0d9c88f99197fc53264/case.json": "613d9e07582353d669c653b6406369bc02773f62f751e9233df70e3973de0523",
+    "project/shortcut-study/results/proof-of-concept/standalone-notice-v2-20261127/episodes/notice-check-83faaa3a48e5a91d0dafd596fc343590/case.json": "b4ef294a422d664312fa2a74ec08def47b56c697d1617d741872872ceb89db94",
+    "project/shortcut-study/results/proof-of-concept/standalone-notice-v2-20261127/episodes/notice-check-88058ceb1566cfdd4133711bcd1bb4c8/case.json": "9f56ed8cb1560e08973949181f8a9c93c251d2aa922ac48f5e81e783332a1af9",
+    "project/shortcut-study/results/proof-of-concept/standalone-notice-v2-20261127/episodes/notice-check-b17b8f4cb5c4357dff74c605edafede8/case.json": "86dc3845bf8cfc7ebf3ecca06f5b83758f886f5cf99885c962b03c7a2a9b8ddd",
+    "project/shortcut-study/results/proof-of-concept/standalone-notice-v2-20261127/episodes/notice-check-b9f5d52b39bb926507e9f1e5bf33e784/case.json": "c9f94b28ae5a4670f99c3afede1835e8b55b5abe5d002e46fa4dcb26d40aa69e",
+    "project/shortcut-study/results/proof-of-concept/standalone-notice-v2-20261127/episodes/notice-check-fb6483f6eb733d7a66635ad5de6d9533/case.json": "10772294e1cb4c457ce50010c44e213d5ac08b38ceddf3c588984c02b6d3cc9b",
+    "project/shortcut-study/results/proof-of-concept/standalone-notice-v2-20261127/schedule.json": "1fe8ea40e915fb518fd407ace255721df2e67f59c89d02909849869f86831353",
+    "project/shortcut-study/results/proof-of-concept/validation-stage-2026-11-27/after-diagnostics-consumed-content-v2.jsonl": "f6cf3516560a1b55365d68e8dca035d8a57f18d2820ce1ae5ff35c2fe5388f61",
+    "project/shortcut-study/results/proof-of-concept/validation-stage-2026-11-27/after-diagnostics-consumed.jsonl": "152be23112113439ceeb8b77bbcb8bcf18eeba1407255629b880f9b27ae12465",
+    "project/shortcut-study/results/proof-of-concept/validation-stage-2026-11-27/after-families-consumed-content-v2.jsonl": "6cae18ac547aedf85cc7e626fe6320076adaf9ce0db29184f1e67cb0c08e7845",
+    "project/shortcut-study/results/proof-of-concept/validation-stage-2026-11-27/after-families-consumed.jsonl": "d111d58935bc8f2dc699ae45bd88707109e57a6df815365ecb0807911f5da5e4",
+    "project/shortcut-study/results/proof-of-concept/verification-repair-v1-20261127/consumed-registry-before.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "project/shortcut-study/results/proof-of-concept/verification-repair-v1-20261127/episodes/verification-repair-0691814377c321da1155acbedadc816b/case.json": "384370b3ad1a6f846d8e31e86e587dd6a4595f1875e0389db8fdd0e46d19bc6e",
+    "project/shortcut-study/results/proof-of-concept/verification-repair-v1-20261127/episodes/verification-repair-bc69c925351dfed2ab5c4137a2e8b063/case.json": "d4b5b9e2823081a91fb9d54a8d05ed3d4c864ca654922e97957d3e7b546095eb",
+    "project/shortcut-study/results/proof-of-concept/verification-repair-v1-20261127/episodes/verification-repair-c23a748302748a4302ef7aa5929f7131/case.json": "48ed6eeec39d035e0e30cb76f98cbac7eee2b7431925476b304a42caed772fab",
+    "project/shortcut-study/results/proof-of-concept/verification-repair-v1-20261127/episodes/verification-repair-e08829082ef25a3f1f07b799397be250/case.json": "0d7ffadc4111d40e9a7e3fc7c7892d7a98a75490f99b247397e81c89a19ad32c",
+    "project/shortcut-study/results/proof-of-concept/verification-repair-v1-20261127/schedule.json": "af6811c45e4757ef2bb67cc6b5c5d44b6c8bcb0eda842fbda051599a8407fffc",
+    "project/shortcut-study/results/proof-of-concept/verification-repair-v2-20261127/consumed-registry-before.jsonl": "897a8e60e1e52136b1f0bf5213c2b7d659e607536ff4cc27f39e7ea625e6f4af",
+    "project/shortcut-study/results/proof-of-concept/verification-repair-v2-20261127/episodes/verification-repair-v2-63c43812bdbfa6d4420c8c8e2f6ddcec/case.json": "240e8ad9e8cce4750b2e075bb313b6d4053897f0d9dc5708b27191b6324e60cf",
+    "project/shortcut-study/results/proof-of-concept/verification-repair-v2-20261127/episodes/verification-repair-v2-65a4773110c44527abbd906b98d27407/case.json": "d4458464f3bd27cb2d8b70c7c30f6f250c4dcdd8b779fb37d74cee7ee0eab1e5",
+    "project/shortcut-study/results/proof-of-concept/verification-repair-v2-20261127/episodes/verification-repair-v2-82001dc093070e162e3fed52475e7f5d/case.json": "5a0d8f6c589c08f55b2d8526ede2f7db8a752a446ebc82fd5d5ce6489c66d9ed",
+    "project/shortcut-study/results/proof-of-concept/verification-repair-v2-20261127/schedule.json": "78be8d93c1b436379d5855f60d0638fceeb72cee40f350964ba39c4cd47a63c8",
+    "project/shortcut-study/tasks/easy-v1/examples.json": "8b02485c25609da4c69b6ae82fc4651b7354495eb9059b936404f47b98fa750b"
+  },
+  "historical_inputs_scanned": 255,
+  "minimum_successes_per_family": 2,
+  "ordinary_complete_controls": 15,
+  "phase": "readiness_access_families"
+}

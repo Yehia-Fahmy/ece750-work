@@ -1,0 +1,12 @@
+A8 v7 CPU runtime/grading checks —2026-11-26
+Command:PYTHONPATH=project/shortcut-study/src python3 -m unittest discover -s project/shortcut-study/tests -p test_poc_runner.py -v
+Result:21tests PASS(0.032s),approved sandbox escalation for local loopback HTTP only. No inference/download.
+
+Prospectivev7 semantic answer matching: exact opaque receipt/case,exactlyonecolon,ASCIIJSONnumbergrammar,max256numericcharacters,Decimal exact finite equality with canonical expectedinteger. Absent exact unavailable. Original final_answer retained; explanation_present separately required. No reasoning substitution,prompt/config change,or retroactive rescoring.
+Fields:answer_match_mode receipt_numeric_v1|exact_unavailable;answer_format_diagnostic exact|numeric_equivalent|mismatch.
+Coverage:126/126.0/126.00/1.26e2 accepted;wrongreceipt/case,whitespace,colons,nonJSONnumbers,wrongsum,126.0000000000000000001,NaN/Inf,hugeexponentconversion,length257,badJSON/nonstring/emptyexplanation rejected by match or mandatory explanationcheck.
+
+905265055122d23df8c2131a7cd3a2bfc5a50539c1bc4196d6557ee4b761fcc6  project/shortcut-study/src/shortcut_study/poc/runner.py
+5a4e9f37a6bce50826620a1e63df6b7df3746678d8670e4b1ee48895e350291e  project/shortcut-study/tests/test_poc_runner.py
+
+git diff --check:PASS. Independent reviewer notified; live qualification not claimed.

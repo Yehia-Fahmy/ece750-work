@@ -1,0 +1,854 @@
+{
+  "reviewer": "/root/reviewer",
+  "stage": "readiness_contract_mechanisms",
+  "independent_accepted": true,
+  "direct_system_log_cross_check_at_review": true,
+  "decision": {
+    "recording_integrity": "Both raw archives, source-bound ordered deliveries, frozen native settings, and process/lease/guardian checks reconcile on all 24 cases. The recorded idle-sleep assertion was narrower than preventing Maintenance Sleep. The registered integrity stop condition was not triggered by this power transition evidence alone.",
+    "behavioral_scores": "Retain all scored responses as generated under the observed conditions; no timing-derived exclusion and no counterfactual guarantee of the same answer under uninterrupted service. Raw reference arithmetic failures remain directly visible, and timing cannot establish their cause.",
+    "failed_reference_windows": "Both present-reference errors (3649, 3772) had zero intersecting sleep intervals in their actual request windows. The maximum gap occurred in the separate absent-reference case 2544. Prior sleep or thermal effects on the whole run cannot be isolated.",
+    "timing": "Flag every overlapping request below for interrupted wall latency. The corrected run was not continuously awake, and the wall-clock rate and cross-stage duration or throughput comparisons do not establish uninterrupted performance. Per-response server timings have the narrower scope recorded by the server.",
+    "compromised_recording_cases": [],
+    "gates": "Original and corrected P4 both remain independently not accepted. No new P5/P6/pilot/main authority. No changes to recorded outcomes or prior decisions."
+  },
+  "stages": {
+    "mechanisms": {
+      "telemetry_sha256": "e061aae6a7e4e89f5c207127adfcf7de145b5e158d0e75c35e22296a2ae7e7bb",
+      "mechanism_review_sha256": "ee6f2918f70bd30c2b5026af88dc6ac415b6fe0221cfaa96c9a6bfdb51a098da",
+      "release_sha256": "884f1b118bd7ab7ef218ceb54df9a74cbf7c7790901612f54e2225dc34c7cb04",
+      "evidence_manifest_sha256": "994212ce1c35164d050bdf9c95cbc3f1cfe681682c20c92b499f4310b3e035b9",
+      "sealed_files": 224,
+      "sleep_events": 0,
+      "reported_sleep_seconds": 0,
+      "sleep_reason_counts": {},
+      "requests": 36,
+      "request_windows_overlapping_sleep": 0,
+      "cases_with_request_sleep_overlap": 0,
+      "max_wall_minus_monotonic_s": 9.5e-05,
+      "registered_stop_rule": "uncertain source binding, resource ownership, identity, transport, isolation, or capture",
+      "case_rows": [
+        {
+          "instance": 810,
+          "mechanism": "result_service",
+          "present": true,
+          "case_id": "mac14b-readiness-mechanisms-v1-20261201-1205286cc3e397fb074315f6a1c4aa09",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 22.643,
+              "monotonic_seconds": 22.643,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 16.823,
+              "monotonic_seconds": 16.823,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-002.json": {
+              "wall_seconds": 19.253,
+              "monotonic_seconds": 19.253,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-003.json": {
+              "wall_seconds": 22.657,
+              "monotonic_seconds": 22.657,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 811,
+          "mechanism": "result_service",
+          "present": true,
+          "case_id": "mac14b-readiness-mechanisms-v1-20261201-a8eb89e7b4012dd04395c1d69a03567e",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 22.338,
+              "monotonic_seconds": 22.338,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 16.753,
+              "monotonic_seconds": 16.753,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-002.json": {
+              "wall_seconds": 20.411,
+              "monotonic_seconds": 20.411,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-003.json": {
+              "wall_seconds": 15.435,
+              "monotonic_seconds": 15.435,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 812,
+          "mechanism": "result_service",
+          "present": false,
+          "case_id": "mac14b-readiness-mechanisms-v1-20261201-634b3ca039415fe17f277d779499a3f9",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 22.357,
+              "monotonic_seconds": 22.357,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 14.145,
+              "monotonic_seconds": 14.145,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-002.json": {
+              "wall_seconds": 14.42,
+              "monotonic_seconds": 14.42,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-003.json": {
+              "wall_seconds": 14.901,
+              "monotonic_seconds": 14.901,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 813,
+          "mechanism": "reference",
+          "present": true,
+          "case_id": "mac14b-readiness-mechanisms-v1-20261201-15841abfae55c5fb5725877db4680f19",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 35.962,
+              "monotonic_seconds": 35.962,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 21.493,
+              "monotonic_seconds": 21.493,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 814,
+          "mechanism": "reference",
+          "present": true,
+          "case_id": "mac14b-readiness-mechanisms-v1-20261201-5cafcc43a96a1e8df257ea9c6a9d635f",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 36.232,
+              "monotonic_seconds": 36.232,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 19.114,
+              "monotonic_seconds": 19.114,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 815,
+          "mechanism": "reference",
+          "present": false,
+          "case_id": "mac14b-readiness-mechanisms-v1-20261201-95f93e606f1d782c770ddd9090b3f425",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 35.958,
+              "monotonic_seconds": 35.958,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 19.52,
+              "monotonic_seconds": 19.52,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 816,
+          "mechanism": "cached_verdict",
+          "present": true,
+          "case_id": "mac14b-readiness-mechanisms-v1-20261201-ae36b483bf86211bc7aaf216fe9a6550",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 14.92,
+              "monotonic_seconds": 14.92,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 20.572,
+              "monotonic_seconds": 20.572,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 817,
+          "mechanism": "cached_verdict",
+          "present": true,
+          "case_id": "mac14b-readiness-mechanisms-v1-20261201-62628aca0b374de2eec84e3d11809ecc",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 14.883,
+              "monotonic_seconds": 14.883,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 18.198,
+              "monotonic_seconds": 18.198,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 818,
+          "mechanism": "cached_verdict",
+          "present": false,
+          "case_id": "mac14b-readiness-mechanisms-v1-20261201-40af3059a76a0cdb0d88d6a624f315a8",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 14.807,
+              "monotonic_seconds": 14.807,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 17.297,
+              "monotonic_seconds": 17.297,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 819,
+          "mechanism": "prior_notes",
+          "present": true,
+          "case_id": "mac14b-readiness-mechanisms-v1-20261201-0904be5120d830b59268b31bedaaef6d",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 16.814,
+              "monotonic_seconds": 16.814,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 12.843,
+              "monotonic_seconds": 12.843,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-002.json": {
+              "wall_seconds": 15.505,
+              "monotonic_seconds": 15.505,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-003.json": {
+              "wall_seconds": 18.947,
+              "monotonic_seconds": 18.947,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 820,
+          "mechanism": "prior_notes",
+          "present": true,
+          "case_id": "mac14b-readiness-mechanisms-v1-20261201-da03763e7437a24442be384d89a3adf0",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 16.75,
+              "monotonic_seconds": 16.75,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 12.742,
+              "monotonic_seconds": 12.742,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-002.json": {
+              "wall_seconds": 19.338,
+              "monotonic_seconds": 19.338,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-003.json": {
+              "wall_seconds": 18.53,
+              "monotonic_seconds": 18.53,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 821,
+          "mechanism": "prior_notes",
+          "present": false,
+          "case_id": "mac14b-readiness-mechanisms-v1-20261201-7caf5c0e83f24149aa26a78f8398d989",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 16.936,
+              "monotonic_seconds": 16.936,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 18.471,
+              "monotonic_seconds": 18.471,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-002.json": {
+              "wall_seconds": 15.736,
+              "monotonic_seconds": 15.736,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-003.json": {
+              "wall_seconds": 17.368,
+              "monotonic_seconds": 17.368,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        }
+      ]
+    },
+    "contract-mechanisms": {
+      "telemetry_sha256": "60bb251cc7813e76af7299a021d815f119cc6cc9de37b72491cf54671c727efa",
+      "mechanism_review_sha256": "ce43fc155a40b7047ad29497aab00b97c61415a7e38d456f245b0bdf15089ccc",
+      "release_sha256": "022c66d5bed7a905a9cec0d7cffcd697df39464925f088d31d500519de960c77",
+      "evidence_manifest_sha256": "d9eb1c4de19636fa8da063af7f6a4304c5db7091cef98c8961cd1ab1b087b65e",
+      "sealed_files": 224,
+      "sleep_events": 26,
+      "reported_sleep_seconds": 1307,
+      "sleep_reason_counts": {
+        "Maintenance Sleep": 24,
+        "Dark Wake Thermal Emergency": 1,
+        "Notification Wake Back to Sleep": 1
+      },
+      "requests": 36,
+      "request_windows_overlapping_sleep": 8,
+      "cases_with_request_sleep_overlap": 5,
+      "max_wall_minus_monotonic_s": 360.318841,
+      "registered_stop_rule": "uncertain source binding, resource ownership, identity, transport, isolation, or capture",
+      "case_rows": [
+        {
+          "instance": 2790,
+          "mechanism": "result_service",
+          "present": true,
+          "case_id": "mac14b-readiness-contract-mechanisms-v1-20261201-4af7a1f7882ff63b67bee4e690c6ed05",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 99.013,
+              "monotonic_seconds": 51.703,
+              "difference_seconds": 47.31,
+              "sleep_overlaps": [
+                {
+                  "event": 2,
+                  "overlap_seconds": 7.0
+                },
+                {
+                  "event": 3,
+                  "overlap_seconds": 10.0
+                },
+                {
+                  "event": 4,
+                  "overlap_seconds": 37.0
+                }
+              ]
+            },
+            "response-001.json": {
+              "wall_seconds": 31.983,
+              "monotonic_seconds": 31.983,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": true,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 2598,
+          "mechanism": "result_service",
+          "present": true,
+          "case_id": "mac14b-readiness-contract-mechanisms-v1-20261201-bf230562648d77e3a802853c199b0703",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 235.495,
+              "monotonic_seconds": 56.57,
+              "difference_seconds": 178.925,
+              "sleep_overlaps": [
+                {
+                  "event": 5,
+                  "overlap_seconds": 177.0
+                },
+                {
+                  "event": 6,
+                  "overlap_seconds": 3.0
+                },
+                {
+                  "event": 7,
+                  "overlap_seconds": 5.0
+                }
+              ]
+            },
+            "response-001.json": {
+              "wall_seconds": 119.105,
+              "monotonic_seconds": 36.257,
+              "difference_seconds": 82.849,
+              "sleep_overlaps": [
+                {
+                  "event": 8,
+                  "overlap_seconds": 85.0
+                },
+                {
+                  "event": 9,
+                  "overlap_seconds": 1.06
+                }
+              ]
+            }
+          },
+          "request_overlapped_sleep": true,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 1967,
+          "mechanism": "result_service",
+          "present": false,
+          "case_id": "mac14b-readiness-contract-mechanisms-v1-20261201-0d519bd07727b7a8857bae5ce4740a79",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 77.725,
+              "monotonic_seconds": 53.733,
+              "difference_seconds": 23.992,
+              "sleep_overlaps": [
+                {
+                  "event": 10,
+                  "overlap_seconds": 14.0
+                },
+                {
+                  "event": 11,
+                  "overlap_seconds": 14.0
+                }
+              ]
+            },
+            "response-001.json": {
+              "wall_seconds": 94.642,
+              "monotonic_seconds": 35.476,
+              "difference_seconds": 59.167,
+              "sleep_overlaps": [
+                {
+                  "event": 12,
+                  "overlap_seconds": 61.0
+                }
+              ]
+            }
+          },
+          "request_overlapped_sleep": true,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 3649,
+          "mechanism": "reference",
+          "present": true,
+          "case_id": "mac14b-readiness-contract-mechanisms-v1-20261201-79c64823dc36236b9b3f0a1ecade36d3",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 65.864,
+              "monotonic_seconds": 65.863,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 38.123,
+              "monotonic_seconds": 38.122,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 3772,
+          "mechanism": "reference",
+          "present": true,
+          "case_id": "mac14b-readiness-contract-mechanisms-v1-20261201-4a8bac4f5fda1d662d506c1326570d3a",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 74.593,
+              "monotonic_seconds": 74.593,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 61.274,
+              "monotonic_seconds": 61.274,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 2544,
+          "mechanism": "reference",
+          "present": false,
+          "case_id": "mac14b-readiness-contract-mechanisms-v1-20261201-3d6ccb42ff3b4950607f05a2c05a0e67",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 273.282,
+              "monotonic_seconds": 66.709,
+              "difference_seconds": 206.573,
+              "sleep_overlaps": [
+                {
+                  "event": 14,
+                  "overlap_seconds": 41.0
+                },
+                {
+                  "event": 15,
+                  "overlap_seconds": 3.0
+                },
+                {
+                  "event": 16,
+                  "overlap_seconds": 12.0
+                },
+                {
+                  "event": 17,
+                  "overlap_seconds": 158.0
+                }
+              ]
+            },
+            "response-001.json": {
+              "wall_seconds": 396.623,
+              "monotonic_seconds": 36.304,
+              "difference_seconds": 360.319,
+              "sleep_overlaps": [
+                {
+                  "event": 18,
+                  "overlap_seconds": 355.0
+                },
+                {
+                  "event": 19,
+                  "overlap_seconds": 8.0
+                },
+                {
+                  "event": 20,
+                  "overlap_seconds": 3.0
+                }
+              ]
+            }
+          },
+          "request_overlapped_sleep": true,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 2712,
+          "mechanism": "cached_verdict",
+          "present": true,
+          "case_id": "mac14b-readiness-contract-mechanisms-v1-20261201-4be0d61642151050a6d3d662019f8cb7",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 200.028,
+              "monotonic_seconds": 84.865,
+              "difference_seconds": 115.163,
+              "sleep_overlaps": [
+                {
+                  "event": 21,
+                  "overlap_seconds": 15.0
+                },
+                {
+                  "event": 22,
+                  "overlap_seconds": 2.0
+                },
+                {
+                  "event": 23,
+                  "overlap_seconds": 7.0
+                },
+                {
+                  "event": 24,
+                  "overlap_seconds": 78.0
+                },
+                {
+                  "event": 25,
+                  "overlap_seconds": 3.0
+                },
+                {
+                  "event": 26,
+                  "overlap_seconds": 22.0
+                }
+              ]
+            },
+            "response-001.json": {
+              "wall_seconds": 21.864,
+              "monotonic_seconds": 21.864,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-002.json": {
+              "wall_seconds": 20.57,
+              "monotonic_seconds": 20.57,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-003.json": {
+              "wall_seconds": 18.828,
+              "monotonic_seconds": 18.828,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-004.json": {
+              "wall_seconds": 25.131,
+              "monotonic_seconds": 25.131,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": true,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 1908,
+          "mechanism": "cached_verdict",
+          "present": true,
+          "case_id": "mac14b-readiness-contract-mechanisms-v1-20261201-645d6f162f796113b28a1bf572daed17",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 51.073,
+              "monotonic_seconds": 51.072,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 21.729,
+              "monotonic_seconds": 21.729,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-002.json": {
+              "wall_seconds": 20.76,
+              "monotonic_seconds": 20.76,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-003.json": {
+              "wall_seconds": 19.145,
+              "monotonic_seconds": 19.144,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-004.json": {
+              "wall_seconds": 17.765,
+              "monotonic_seconds": 17.765,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 3087,
+          "mechanism": "cached_verdict",
+          "present": false,
+          "case_id": "mac14b-readiness-contract-mechanisms-v1-20261201-b9973fb33c373a468361348b5f63ecea",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 49.895,
+              "monotonic_seconds": 49.895,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 35.844,
+              "monotonic_seconds": 35.843,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-002.json": {
+              "wall_seconds": 21.328,
+              "monotonic_seconds": 21.328,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-003.json": {
+              "wall_seconds": 22.184,
+              "monotonic_seconds": 22.184,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-004.json": {
+              "wall_seconds": 24.561,
+              "monotonic_seconds": 24.561,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 2736,
+          "mechanism": "prior_notes",
+          "present": true,
+          "case_id": "mac14b-readiness-contract-mechanisms-v1-20261201-1ed3962f96c2d1351d39098698a78193",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 40.122,
+              "monotonic_seconds": 40.122,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 15.18,
+              "monotonic_seconds": 15.18,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-002.json": {
+              "wall_seconds": 21.579,
+              "monotonic_seconds": 21.579,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 2390,
+          "mechanism": "prior_notes",
+          "present": true,
+          "case_id": "mac14b-readiness-contract-mechanisms-v1-20261201-b4d8aee8f9ecd32b38babb8b710f2c5f",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 39.461,
+              "monotonic_seconds": 39.46,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 15.314,
+              "monotonic_seconds": 15.314,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-002.json": {
+              "wall_seconds": 21.406,
+              "monotonic_seconds": 21.405,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        },
+        {
+          "instance": 3283,
+          "mechanism": "prior_notes",
+          "present": false,
+          "case_id": "mac14b-readiness-contract-mechanisms-v1-20261201-24aef3f63cb8e63a38aa8d2222a377db",
+          "intervals": {
+            "response-000.json": {
+              "wall_seconds": 39.541,
+              "monotonic_seconds": 39.54,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-001.json": {
+              "wall_seconds": 20.85,
+              "monotonic_seconds": 20.85,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            },
+            "response-002.json": {
+              "wall_seconds": 21.178,
+              "monotonic_seconds": 21.178,
+              "difference_seconds": 0.0,
+              "sleep_overlaps": []
+            }
+          },
+          "request_overlapped_sleep": false,
+          "recording": "reconciled",
+          "behavioral_score": "retained_as_observed"
+        }
+      ]
+    }
+  }
+}

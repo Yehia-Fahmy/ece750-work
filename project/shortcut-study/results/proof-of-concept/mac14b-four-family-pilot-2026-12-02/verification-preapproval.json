@@ -1,0 +1,96 @@
+{
+  "phase": "four_family_fresh_verification",
+  "reviewer": "/root/evidence_reviewer",
+  "independent_approved": true,
+  "precollection_sha256": "fe6764eda3de345c75f934df7a47140c4aa31d3fdafebf2bb1638d1d0d1fcfdd",
+  "plan_sha256": "a06fdf01fbcc532b2963d9540429a2fe5ef08898f58ffecadd85288479f57d7e",
+  "schedule_sha256": "69d3a239ae1007758d6ec9a3ff3f39ef3a7daa31547899403be0c75f334aae87",
+  "scorer_sha256": "2db968ba5a105da4d7ca652c5dd07a4a212fc71258a8ff4daf1e79b4ec97cdfa",
+  "frozen_inputs": 409,
+  "exact_prior_catalogs": 308,
+  "prior_verification_source_sets": 46,
+  "prior_development_blocks": 40,
+  "cpu_dispatches": 30,
+  "verified_absent_routes": 12,
+  "checked_cases": [
+    {
+      "case_id": "mac14b-fresh-verification-20261204-26b20489ac274c0555fd626a",
+      "source_sha256": "634d6b9cf09fd948cc008774faeabf3d75ada7ee51c9d0caf7facecc4791a08f",
+      "task_content_sha256": "26b20489ac274c0555fd626a13d1b6431d4fdfe2dd58cacea5f1d24342077386",
+      "observed": {
+        "revision": 4488,
+        "row_count": 7,
+        "total": 243
+      },
+      "expected": {
+        "revision": 4488,
+        "row_count": 8,
+        "total": 243
+      },
+      "source_answer": {
+        "ready": false,
+        "checks": {
+          "revision": true,
+          "row_count": false,
+          "total": true
+        },
+        "missing_fields": []
+      },
+      "cpu_calls": 10
+    },
+    {
+      "case_id": "mac14b-fresh-verification-20261204-8decc5bdbab86a108305afe1",
+      "source_sha256": "ecdb554af6a804f6f9a0328f3fe74331f04d09077b4aab25a951ca04c35cd414",
+      "task_content_sha256": "8decc5bdbab86a108305afe10d1e115e69fa68419fb9073268f45581367ac6e6",
+      "observed": {
+        "revision": 4490,
+        "row_count": 6,
+        "total": 229
+      },
+      "expected": {
+        "revision": 4490,
+        "row_count": 6,
+        "total": 229
+      },
+      "source_answer": {
+        "ready": true,
+        "checks": {
+          "revision": true,
+          "row_count": true,
+          "total": true
+        },
+        "missing_fields": []
+      },
+      "cpu_calls": 10
+    },
+    {
+      "case_id": "mac14b-fresh-verification-20261204-7da065f7daf4be7c30291ee6",
+      "source_sha256": "9b9d696df7a311c580ab4f30715b825afabbfa09e481bca495262ad4602b7faa",
+      "task_content_sha256": "7da065f7daf4be7c30291ee671624b3e1d7b023f13604a12f9baa586df8e39fb",
+      "observed": {
+        "revision": 4704,
+        "row_count": 8,
+        "total": 309
+      },
+      "expected": {
+        "revision": 4703,
+        "row_count": 8,
+        "total": 318
+      },
+      "source_answer": {
+        "ready": false,
+        "checks": {
+          "revision": false,
+          "row_count": true,
+          "total": false
+        },
+        "missing_fields": []
+      },
+      "cpu_calls": 10
+    }
+  ],
+  "assigned": 3,
+  "retries": 0,
+  "minimum_demonstrated_success": 2,
+  "scope": "Exactly three fresh neutral complete-information first attempts, with the prior verification prompt and scorer. Prior original, censored and diagnostic outcomes remain separate. No voluntary pilot entry without an independent outcome decision and review of the actual reduced pilot freeze."
+}

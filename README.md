@@ -2,7 +2,7 @@
 
 Course work for ECE 750T at the University of Waterloo, Fall 2026.
 
-**Research completion agents:** start with the [swarm handoff](project/shortcut-study/SWARM_START.md), [prioritized packages](project/shortcut-study/SWARM_WORK_PACKAGES.md), and [dated review](project/shortcut-study/reviews/2026-11-17/README.md). The active goal is a repaired, qualified shortcut-study attempt with a firm fallback and complete report/delivery artifacts.
+**Research agents:** start with the [November 26 checkpoint](project/shortcut-study/checkpoints/2026-11-26-scientific-reset.md), [current research plan](project/shortcut-study/RESEARCH_PLAN.md), and [assignment state](project/shortcut-study/state.json). The [latest notice check and easy task report](project/shortcut-study/results/proof-of-concept/notice-check-2026-11-27/REPORT.md) records accepted directed observation checks and the remaining live task-validation work. Scientific validity takes priority; earlier deadline-driven fallback instructions are historical.
 
 Instructor: Prof. Elliot Creager. TAs: Chenghao Tan and Ambreesh Parthasarathy.
 

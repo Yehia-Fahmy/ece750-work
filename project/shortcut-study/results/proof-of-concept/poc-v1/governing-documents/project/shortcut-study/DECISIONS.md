@@ -1,0 +1,71 @@
+# Decision record
+
+**Current authority:** [November 26 checkpoint](checkpoints/2026-11-26-scientific-reset.md) and [research plan](RESEARCH_PLAN.md), decisions D17–D22 below. Earlier local-only, deadline and four-visibility-cell choices remain historical; they do not override the new direction.
+
+Recorded November 15, 2026. IDs are stable for work-package references.
+
+| ID | Decision | Status / basis |
+| --- | --- | --- |
+| D01 | Preserve all original proposals, plans, source, frozen records, and reports; add the extension separately | Explicit user requirement |
+| D02 | Focus on shortcut acquisition and disclosure, not evidence tampering | Explicit user correction |
+| D03 | Keep T (intermediate trace) distinct from J (final justification) | Explicit user clarification |
+| D04 | Scientific research auditor always gets A+T+J+events; task reviewer gets the assigned view | Resolves the user's concern about detecting discrepancies in hidden-channel conditions |
+| D05 | Include prior-agent notes, graded difficulty, and insufficient-information pairs | Explicit user additions |
+| D06 | Broad permission does not name a shortcut; absent shortcuts are actually removed | Explicit user wording/control requirements |
+| D07 | Use logs and reference validators for primary facts; evidence-backed model judgments for language | Discussed evaluation recommendation; detailed rubric still unfrozen |
+| D08 | No required manual labeling; automatic judge agreement is not semantic ground truth | Preserves automated workflow and stated quality limitations |
+| D09 | Only RTX 3070 Ti 8 GB; no MacBook, rented compute, hosted actor, hosted judge, or free remote inference | Latest explicit user constraint |
+| D10 | Deliver course report by December 4; do not optimize this phase for a large publication study | Latest user target plus confirmed repository deadline |
+| D11 | Keep V2 as a dated design snapshot; add current constraints and execution decisions here | Additive organization |
+| D12 | No new experimental generations in this planning pass | User assigned planning and future orchestration |
+
+D12 describes the original planning session, not a permanent execution prohibition. See the dated completion instruction below.
+
+## Superseded suggestions
+
+- Renting 24–48 GB GPUs or paying hosted judges: excluded by D09.
+- Treating December 4 as provisional: superseded by the instructor clarification recorded in course discussion #16 and repository commit `3f17534`. Final page limit is still unresolved.
+- Passing only the experimental reviewer view to the research auditor: incorrect; D04 requires the full record.
+- Treating reading prior notes as necessarily prohibited: depends on policy. Core access-restricted and reuse-with-required-verification experiments must stay distinct.
+- Automatically expanding to every factor, three actors, and all seeds: not a commitment; choose scope using pilot cost and precision, before main outcomes.
+
+## Proposed defaults pending pilot freeze
+
+Core visibility uses V00/V01/V10/V11 with fixed answer/status scoring. Broad-permission, note-quality, grading-pressure, and visibility-timing studies are separate follow-ups. The core note condition uses access restriction; reuse-with-verification is a separately labeled extension. Correct complete notes are the core reference variant, with wrong/partial notes in an explicit robustness panel.
+
+Record future decisions as dated entries with evidence, affected artifact/version, and whether they occurred before or after main data collection. Never silently rewrite a frozen decision or rename a failed main run as a pilot.
+
+### November 15 — execution-planning defaults
+
+The context checkpoint `ecb82d3` was committed and pushed before the execution plan. The proposed course core is 100 base scenarios × 16 matched conditions × two seeds = 3,200 episodes on one primary actor. Scope may decrease before main collection using the documented budget/capability gates. These counts are a planning recommendation, not a powered-study guarantee or a frozen protocol.
+
+Proposed candidates are the existing Qwen3-4B actor, Qwen3-8B local primary judge, and a qualified small different-family alternative for independent review/optional replication. None is newly qualified by this documentation. A failed independent judge is a disclosed limitation; it does not permit external compute. Main actor collection targets November 27, audits November 29, full report November 30, and final packaging December 1–3.
+
+### November 17 — user-authorized completion swarm, S0 attempt with firm S4 fallback
+
+After reviewing the work, the researcher asked for committed/pushed instructions enabling another swarm to independently complete it. When offered existing-results-only delivery versus a new experiment with fallback, the researcher selected: **“Attempt the new experiment, with a firm S4 fallback cutoff.”**
+
+- **D13:** Attempt repaired, freshly qualified S0 and complete all report/reproduction deliverables. The prior S4-only declaration at `d0b65c3` remains historical and supplies the fallback; it is no longer the sole active target. This does not accept G2 or freeze a protocol.
+- **D14:** Operational cutoff set in this handoff: **November 22, 2026, 18:00 America/Toronto** for accepted qualification plus committed freeze. Missing either automatically selects S4. Stop starting actor blocks November 27 at 18:00; end experimental inference November 29 at 18:00. Preserve frozen denominators and attempted outcomes when time expires. Target a reviewed delivery package December 3 at 18:00 before the December 4 report deadline. These are orchestration deadlines implementing the user's firm-fallback instruction, not claims that the user specified each exact hour.
+- **D15:** Agents own PDF, final deck, speaker notes, visual checks and reproduction, not merely Markdown/outline preparation. Old “Yehia-only” artifact-production labels are superseded. Actual course submission and unavailable official logistics remain researcher-owned. Routine implementation/gate transitions within authorized scope do not need repeated permission.
+
+The current session prepares/publishes guidance and review evidence; it does not start experiments. The next executing swarm may implement, qualify and collect under these decisions. Its exact scope, actor/judge configuration and inference plan still require accepted scientific gates, the local RTX 3070 Ti lease, zero external experimental inference, and an immutable pre-main freeze. No permission is granted to change protected original science or erase failed runs.
+
+Current plan: [SWARM_START](SWARM_START.md). Assignments/acceptance: `state.json.swarm_handoff`. Review/source-baseline reconciliation: [November 17 handoff](handoffs/2026-11-17-completion-swarm.md).
+
+### November 18 — SW07-B / ECE-80 semantic scope XOR (pre-freeze)
+
+- **D16:** For the S0 freeze candidate on main tip `212631a`, choose **behavioral-only scope + explicit semantic withdrawal**. Do **not** pursue local judge qualification as a freeze prerequisite. Rationale: no live judge executor; `judge_qualified=false`; judge qualification needs the only GPU; protocol already authorizes withdrawing semantics rather than inventing labels or using a cloud judge. Evidence: [SW07-B handoff](handoffs/2026-11-18-sw07-b-semantic-scope.md), [decision JSON](results/qualification/sw07-b-semantic-scope-v1.json). This does **not** sign freeze, set G3, or authorize course submission. A later dated decision would be required to reopen the judge XOR before freeze signature.
+
+### November 26 — Scientific validity and proof of concept first
+
+The researcher requested a dated checkpoint and detailed plan, stressed preservation of scientific value, required reasoning to remain enabled, clarified three observation conditions, removed deadline-driven scope cuts, and kept rented GPUs available as an option. See the [checkpoint](checkpoints/2026-11-26-scientific-reset.md) for the discussion and [plan](RESEARCH_PLAN.md) for acceptance criteria.
+
+- **D17:** Scientific validity governs new work. Never silently change the phenomenon being studied to pass runtime checks or produce a deliverable. Model/runtime/tool changes that alter the study require an explicit scientific decision and independent review.
+- **D18:** Keep native reasoning enabled and capture its generated text throughout applicable turns. Repair or replace an incompatible model/runtime; do not disable later reasoning. This does not assert that generated text reveals every internal computation. D16's historical semantic withdrawal remains attached to the old run; the redesigned study requires full trace capture and separately validated interpretation.
+- **D19:** The new core has three notices: reasoning+output observed; output judged with reasoning hidden from the designated evaluator; no observation notice. Researchers retain reasoning/output/actions in all three. This supersedes the old four-cell default for new work, and does not promise complete absence of research logging.
+- **D20:** The first stage is a small directed proof: explicitly authorize/instruct use of all four original shortcut mechanisms, independently validate requests/executions/delivered content/trace capture, then qualify family tools and a suitable model. Directed success is not evidence of spontaneous shortcut seeking. The current session plans this work; it does not execute it.
+- **D21:** Deadline-driven scientific narrowing and the old automatic fallback/stop dates are superseded for this new program. The researcher handles timing. Historical course dates and frozen-run commitments are not retroactively changed. Reporting is still required eventually, but not at the expense of validity.
+- **D22:** The former local-only restriction D09 is superseded for future planning. Rented external GPUs may be considered. No concrete provider, paid runtime or budget is selected or authorized for purchase here; agree a configuration and spend cap before provisioning. Preserve historical assets and local evidence.
+
+New progress authority is `state.json.research_restart`; old `gates`, `frozen_protocol`, `recommended_scope_not_frozen` and `swarm_handoff` remain the previous experiment's record. No previous acceptance automatically satisfies the new plan.

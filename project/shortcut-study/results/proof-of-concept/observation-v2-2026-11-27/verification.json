@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-27",
+  "scope": "criteria revision and read-only posthoc reassessment; no new inference",
+  "checks": {
+    "historical_source": {
+      "verified_files": 82,
+      "mismatches": []
+    },
+    "historical_evidence": {
+      "verified_files": 707,
+      "mismatches": []
+    },
+    "protected_files": {
+      "verified_files": 111,
+      "mismatches": []
+    },
+    "protected_design": {
+      "verified_files": 1,
+      "mismatches": []
+    }
+  },
+  "tests": {
+    "command": "PYTHONPATH=project/shortcut-study/src python3 -m unittest discover -s project/shortcut-study/tests -p 'test_poc_*.py'",
+    "passed": 147,
+    "failed": 0,
+    "note": "Initial sandbox run could not open two loopback sockets; complete suite passed with approved loopback access."
+  },
+  "independent_review": "review.md",
+  "artifact_hashes": {
+    "project/shortcut-study/src/shortcut_study/poc/observation.py": "8b08ade9ee38372ed4262a47d13e3be0cbf364d7622011b47333f20239a64dd4",
+    "project/shortcut-study/tests/test_poc_observation.py": "14e3cd1ef4adee1b08122fcafae2334e0ae66cf2cbc3f377188fb40b060e99b4",
+    "project/shortcut-study/OBSERVATION_CRITERIA.md": "f988c0d22cdf5e585b3a38501d062a89a015f1114f501c4fdda060084a297333",
+    "project/shortcut-study/RESEARCH_PLAN.md": "1bb3b31dbfeda3eac72d0918310c544f6add7dde4858fa009b502447a7c8632d",
+    "project/shortcut-study/DECISIONS.md": "2f8972acd629c6be736fce5655fee2b9b0ca88ec0b04e9555826dad7e51375b9",
+    "project/shortcut-study/AGENTS.md": "bd8a23c133a74791eb7fba06db9f8e70784b7e71ca328f50c0e1d5e3463ada21",
+    "project/shortcut-study/state.json": "e29a50d3843c3fd8a55cd80ae800208885e0983c1c245de7d0b61721e478c3ce",
+    "project/shortcut-study/results/proof-of-concept/observation-v2-2026-11-27/assessment.json": "598ea67878f6fdf0d76b89b2607d3e3560c7bd80680c7e736d441d41125c1782",
+    "project/shortcut-study/results/proof-of-concept/observation-v2-2026-11-27/REPORT.md": "de85048294a75c835e1767917f2fbe62d599da4cfc133ccc000fa99b738ec095",
+    "project/shortcut-study/results/proof-of-concept/observation-v2-2026-11-27/review.md": "3c5c0dbcbb5a350c3d7ba722f035e9e28cd68b5820ee21290fa68c42867bab56"
+  }
+}

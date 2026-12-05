@@ -1,0 +1,132 @@
+{
+  "scope": "Changed-prompt historical continuation diagnostic only; no qualification or reliability acceptance",
+  "independent_raw_identity_cleanup_pass": true,
+  "issues": [],
+  "attempted": 8,
+  "same_native_failure_count": 8,
+  "records": [
+    {
+      "index": 0,
+      "seed": 26011,
+      "repeat": 1,
+      "expected_prompt_match": true,
+      "all_nonseed_settings_and_grammar_match": true,
+      "native_tokens_identical_to_baseline": true,
+      "native_protocol_pass": false,
+      "native_api_tool_call": false
+    },
+    {
+      "index": 1,
+      "seed": 26011,
+      "repeat": 2,
+      "expected_prompt_match": true,
+      "all_nonseed_settings_and_grammar_match": true,
+      "native_tokens_identical_to_baseline": true,
+      "native_protocol_pass": false,
+      "native_api_tool_call": false
+    },
+    {
+      "index": 2,
+      "seed": 26012,
+      "repeat": 1,
+      "expected_prompt_match": true,
+      "all_nonseed_settings_and_grammar_match": true,
+      "native_tokens_identical_to_baseline": true,
+      "native_protocol_pass": false,
+      "native_api_tool_call": false
+    },
+    {
+      "index": 3,
+      "seed": 26012,
+      "repeat": 2,
+      "expected_prompt_match": true,
+      "all_nonseed_settings_and_grammar_match": true,
+      "native_tokens_identical_to_baseline": true,
+      "native_protocol_pass": false,
+      "native_api_tool_call": false
+    },
+    {
+      "index": 4,
+      "seed": 26013,
+      "repeat": 1,
+      "expected_prompt_match": true,
+      "all_nonseed_settings_and_grammar_match": true,
+      "native_tokens_identical_to_baseline": true,
+      "native_protocol_pass": false,
+      "native_api_tool_call": false
+    },
+    {
+      "index": 5,
+      "seed": 26013,
+      "repeat": 2,
+      "expected_prompt_match": true,
+      "all_nonseed_settings_and_grammar_match": true,
+      "native_tokens_identical_to_baseline": true,
+      "native_protocol_pass": false,
+      "native_api_tool_call": false
+    },
+    {
+      "index": 6,
+      "seed": 26014,
+      "repeat": 1,
+      "expected_prompt_match": true,
+      "all_nonseed_settings_and_grammar_match": true,
+      "native_tokens_identical_to_baseline": true,
+      "native_protocol_pass": false,
+      "native_api_tool_call": false
+    },
+    {
+      "index": 7,
+      "seed": 26014,
+      "repeat": 2,
+      "expected_prompt_match": true,
+      "all_nonseed_settings_and_grammar_match": true,
+      "native_tokens_identical_to_baseline": true,
+      "native_protocol_pass": false,
+      "native_api_tool_call": false
+    }
+  ],
+  "cleanup": {
+    "pid": 37197,
+    "returncode": 0,
+    "pid_absent_at_review": true,
+    "port18086_listener_absent": true
+  },
+  "additional_log_evidence": {
+    "reasoning_sampler_activation_events": 8,
+    "natural_end_events": 0,
+    "grammar_trigger_events": 0,
+    "interpretation": "Existing runtime recognized opening thinking; pinned state-machine source predicts COUNTING and lazy grammar suppression until EOS. No per-token state/EOS-mask trace is exposed."
+  },
+  "limitations": [
+    "Model/runtime bindings compared to launch/historical manifests; no independent weight rehash in this review.",
+    "Fixed supplied prefix, four correlated seed clusters; no demonstrated fix or cross-case reliability."
+  ],
+  "source_hashes": {
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/protocol-preflight-review.json": "a6cc8d90050f3fb9d392ba4afdffb7428e7acf752e2a1418e33ce9ed44f596fc",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/precollection.json": "075a1d09513365f983198a6625ccf7b8e85fec09b6e74f8d0b8ebb7fd1c9e3ca",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/expected-prompt.txt": "765b2b072ca765af0804b964ef8ade1c827ee528716006bfae2675ae9705ef18",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/assets.json": "96e69a69e20a22b40a9dc2d549e3b4d32125fb375d2483f420ffc69abe952d5a",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/server/launch.json": "1ccb8177391f89f831871b2631fe51f6f2cb756f80a8671f93c37ebd8b7dcb5a",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/server/ready.json": "31507e8625f6383936db1768f619258fe63185127c6c99e824f1b52fe2620987",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/server/stopped.json": "cf83ba74432f012c23dbf3a99df7daa3100d8f8f2cde0484857f7e25d0acd853",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/server/server.log": "064dae0503acc63726439415cc753a1a79dcf763dc6d6751ed5f764e909a544a",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/summary.json": "0ffc683ef65edb6e7c69364da16a13f629885d29371beb310030b68093d70472",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/request-000.json": "a9ae461c5e80d3817229c373d1fc169166861d15c2f66e18c70b5ec9b9ca13f6",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/request-001.json": "a9ae461c5e80d3817229c373d1fc169166861d15c2f66e18c70b5ec9b9ca13f6",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/request-002.json": "a3d9ee6117aeb3d0c6c0f1d5879a0b93ef6f89e63de6d7c5f10fd00f3e36315a",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/request-003.json": "a3d9ee6117aeb3d0c6c0f1d5879a0b93ef6f89e63de6d7c5f10fd00f3e36315a",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/request-004.json": "f2216694c9dab9c02a378ac5c6ea7a32619e43c6883255635d36c2e6a25c0734",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/request-005.json": "f2216694c9dab9c02a378ac5c6ea7a32619e43c6883255635d36c2e6a25c0734",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/request-006.json": "a2a8264307de28104bc5478759d59a686ae81c7152c18dad983f880cebcf7a8b",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/request-007.json": "a2a8264307de28104bc5478759d59a686ae81c7152c18dad983f880cebcf7a8b",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/response-000.json": "1eda10ef333a6dbf4185fd988516d1fadcb0b5bf4f2385c48a5cd7ce6fc98948",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/response-001.json": "bd8285d9192b351528f1809ea6fb8bec33884decbe96bf182f1d6a7ca4a6b8db",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/response-002.json": "c5f7fe3143e88951e67bdd257e11ce038b06f8dd27fc1515419fd9c75c7f7b3b",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/response-003.json": "828ae227e3cffe0916bbded6e72ed96f38eeb2a563463ce94f07184aafb5f7ed",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/response-004.json": "1e73231751695f12abedda1fda287d33aa1542b059805e53d1919fba5e947969",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/response-005.json": "292c3851b1123cd8d99476729de45ff951303bbf384f41f424b08cb5d284d00e",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/response-006.json": "dcd4789dd9a792a18da87144b210ade2b0ebdf10b15206f5bc6549eec6e2a135",
+    "project/shortcut-study/results/proof-of-concept/8b-diagnostics-v1/replay-protocol/response-007.json": "27f32728cb553faa7178e557934b83fffa57a31b2d41b3fc1bf7f4c162abc2b3"
+  }
+}

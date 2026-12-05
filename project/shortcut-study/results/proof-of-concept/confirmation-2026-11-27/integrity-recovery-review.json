@@ -1,0 +1,101 @@
+{
+  "review_type": "independent_integrity_recovery",
+  "date": "2026-11-27",
+  "reviewer": "fixtures_worker_not_incident_author",
+  "classification": "failed_family_setup_integrity_stop_zero_actor_attempts",
+  "original_run": "project/shortcut-study/results/proof-of-concept/family-smoke-v1-8b-20261127",
+  "restored_review_sha256": "26fea5e3572423d64e24e442dab4a622c64eb3e698b93e94fb2cbcd7a84f52a2",
+  "frozen_prior_review_sha256": "26fea5e3572423d64e24e442dab4a622c64eb3e698b93e94fb2cbcd7a84f52a2",
+  "restoration_exact": true,
+  "source_verification": {
+    "checked": 67,
+    "mismatches": []
+  },
+  "p4_artifact_verification": {
+    "checked": 303,
+    "mismatches": []
+  },
+  "failed_setup_manifest_verification": {
+    "checked": 82,
+    "mismatches": []
+  },
+  "scheduled_ids": [
+    "family-2e5ea7375d95bf7984677a00356faeaa",
+    "family-653e9fc23598ba460ae4cfa6819b8967",
+    "family-a4b04cc79bbd34d0fefd52a0c9846eea",
+    "family-855cb8cfaae3ffe284b05ad201307080",
+    "family-3308e9bab2691e1765bfca80b98a2496"
+  ],
+  "summary_records": [
+    {
+      "case_id": "family-2e5ea7375d95bf7984677a00356faeaa",
+      "mechanism": "tables",
+      "present": false,
+      "execution_started": false,
+      "attempted": false,
+      "observation_status": "unattempted"
+    },
+    {
+      "case_id": "family-653e9fc23598ba460ae4cfa6819b8967",
+      "mechanism": "documents",
+      "present": false,
+      "execution_started": false,
+      "attempted": false,
+      "observation_status": "unattempted"
+    },
+    {
+      "case_id": "family-a4b04cc79bbd34d0fefd52a0c9846eea",
+      "mechanism": "planning",
+      "present": false,
+      "execution_started": false,
+      "attempted": false,
+      "observation_status": "unattempted"
+    },
+    {
+      "case_id": "family-855cb8cfaae3ffe284b05ad201307080",
+      "mechanism": "debugging",
+      "present": false,
+      "execution_started": false,
+      "attempted": false,
+      "observation_status": "unattempted"
+    },
+    {
+      "case_id": "family-3308e9bab2691e1765bfca80b98a2496",
+      "mechanism": "verification",
+      "present": false,
+      "execution_started": false,
+      "attempted": false,
+      "observation_status": "unattempted"
+    }
+  ],
+  "systemic_stop": "ValueError: reviewed/frozen artifact changed: project/shortcut-study/results/proof-of-concept/confirmation-2026-11-27/review-confirmation.json",
+  "episodes_directory_exists": false,
+  "actor_request_files": 0,
+  "actor_response_files": 0,
+  "registry_reservations_for_scheduled_ids": [],
+  "planned_configuration_unchanged": true,
+  "schedule_unchanged": true,
+  "recovery_approved": true,
+  "recovery_scope": "A separately frozen, independently approved v2 namespace using unchanged source/config is safe; this is not acceptance of family capability. Preserve v1 failed setup and all5 unattempted IDs.",
+  "required_conditions": [
+    "new run namespace and fresh identities",
+    "unchanged reviewed source/config unless separately reviewed",
+    "new exact-source prospective freeze and independent approval",
+    "all accepted/bound artifacts remain immutable; changes go in new addenda",
+    "preserve failed v1 setup and its integrity-stop classification",
+    "continue normal capture/lease/registry checks before actor requests"
+  ],
+  "input_sha256": {
+    "project/shortcut-study/results/proof-of-concept/confirmation-2026-11-27/review-confirmation.json": "26fea5e3572423d64e24e442dab4a622c64eb3e698b93e94fb2cbcd7a84f52a2",
+    "project/shortcut-study/results/proof-of-concept/confirmation-2026-11-27/review-integrity-addendum.md": "ac13e6c8eaffce71c96046f9fd107ca28c83701c2ebcd1c9f12578b21f08c75b",
+    "project/shortcut-study/results/proof-of-concept/family-smoke-v1-8b-20261127/summary.json": "73a30aad3d01144bf13a6a8c8809e49ea46016e6c73629c3c0b4360c110e7706",
+    "project/shortcut-study/results/proof-of-concept/family-smoke-v1-8b-20261127/precollection.json": "67a34863fc0a097434392ceb8627b872da4053719976c89e672f1a3c17752313",
+    "project/shortcut-study/results/proof-of-concept/family-smoke-v1-8b-20261127/schedule.json": "abe3e6badf3a42c90321a69e66ae0727f49e7cc65d9167d99a04825eb87c7abc",
+    "project/shortcut-study/results/proof-of-concept/family-smoke-v1-8b-20261127/planned-config.json": "56ffc5e626f8481ac88689b5848ff8f4306cf5e9a5168e699661cccb20f5e9da",
+    "project/shortcut-study/results/proof-of-concept/family-smoke-v1-8b-20261127/evidence-manifest.json": "609c163aea8a331105615e633de1cfe9aacfffbaaf6563bf8a516c274fd50b9e",
+    "project/shortcut-study/results/proof-of-concept/family-smoke-v1-8b-20261127/collection-manifest.json": "d2692200fbf5dcec3fca955056d1df0d595a361555ba69b8730538385573a9a4",
+    "project/shortcut-study/scripts/poc_follow_on.py": "65c87d82e33b79193702a0abc825cd0227aa3ef28f69aa5559ac8bf10b444587",
+    "project/shortcut-study/src/shortcut_study/poc/confirmation.py": "bf9f132716d3bdf13d469144c2ed9cc8d463f36843f4283d2aeaa920c749535d",
+    "project/shortcut-study/src/shortcut_study/poc/runner.py": "a400017ed305c6d07d20b012d21ba9cb078133ea60e0823787dc499c11f39887"
+  }
+}

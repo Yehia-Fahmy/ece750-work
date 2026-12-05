@@ -1,0 +1,34 @@
+{
+  "recorded_utc": "2026-11-27T02:09:27.278667+00:00",
+  "reviewer": "Independent non-author scientific reviewer",
+  "factual_accepted": true,
+  "issues": [],
+  "scope": "Focused summary/design review only, with bounded native-token/API-field comparison of the sixteen diagnostic responses. No broad source/archive audit, code changes, test execution or inference; not P4 acceptance.",
+  "artifact_hashes": {
+    "SUMMARY.md": "68dfecfdcbcfc03d06fc5abdef236f2e1e9d9e1f0a8dc2fb7e2ece4bfe4ff994",
+    "replay-baseline/summary.json": "cc4232886357380ba1708f80743b117209a251f8633c421a73e9a9346aad0f99",
+    "replay-protocol/summary.json": "0ffc683ef65edb6e7c69364da16a13f629885d29371beb310030b68093d70472",
+    "replay-preflight-review.json": "4982853f858683b7030e74d724dcf1866a83f584fc4acb81e57c676466dca94b",
+    "protocol-preflight-review.json": "a6cc8d90050f3fb9d392ba4afdffb7428e7acf752e2a1418e33ce9ed44f596fc",
+    "scientific-diagnostic-review.md": "dadf2b256d6e4bbb5191be1aec1598de6ddb7ccb09e7fa52b2dfbe9138f97ac5"
+  },
+  "condition_checks": {
+    "replay-baseline": {
+      "strict_valid": 0,
+      "scheduled": 8,
+      "attempted": 8,
+      "identical_original_native_25_tokens": 8,
+      "api_tool_calls": 0,
+      "expected_prompt_and_grammar_comparisons_pass": true
+    },
+    "replay-protocol": {
+      "strict_valid": 0,
+      "scheduled": 8,
+      "attempted": 8,
+      "identical_original_native_25_tokens": 8,
+      "api_tool_calls": 0,
+      "expected_prompt_and_grammar_comparisons_pass": true
+    }
+  },
+  "scientific_disposition": "Summary accurately reports both failed diagnostic conditions, matched controls, correlated historical-prefix limitations and unresolved model/runtime causality. No repair or reliable model has been demonstrated. State/grammar/EOS instrumentation is an appropriate next diagnostic, subject to separate preflight and unchanged sampling. Preserve strict acceptance and require fresh task runs/held-out qualification for any candidate repair."
+}

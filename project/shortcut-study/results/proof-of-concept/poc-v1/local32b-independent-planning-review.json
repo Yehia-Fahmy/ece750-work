@@ -1,0 +1,45 @@
+{
+  "recorded_utc": "2026-11-26T23:09:15.397048+00:00",
+  "reviewer": "independent scientific/evidence reviewer",
+  "conditional_startup_and_fresh_demo_candidate_supported": true,
+  "source_or_live_gate_granted": false,
+  "downloaded_weights_verified": false,
+  "proposal_hashes": {
+    "project/shortcut-study/results/proof-of-concept/poc-v1/local-32b-feasibility.md": "2c9855e80dcb6e7e77bcae7111bb492693ddb83c229ed322a02c3f30c3f93b75",
+    "project/shortcut-study/results/proof-of-concept/poc-v1/sources-32b/manifest.json": "9d84bfaa4da5bd47d42d712cd73666bc7c57a9c528181ef2f6a70c94d62951ff",
+    "project/shortcut-study/results/proof-of-concept/poc-v1/sources-32b/model-info-pinned.json": "c02fdfa61f7298d416ca5eab51a5d5dc085230f01315f3d595be9ca239e48563"
+  },
+  "independent_immutable_pointer": {
+    "url": "https://huggingface.co/Qwen/Qwen3-32B-GGUF/raw/938a7432affaec9157f883a87164e2646ae17555/Qwen3-32B-Q4_K_M.gguf",
+    "method": "separate read-onlycurl succeeded",
+    "path": "project/shortcut-study/results/proof-of-concept/poc-v1/qwen32b-pointer-independent.txt",
+    "sha256": "be8e774a0c0d2a2f9e9b5f9ae3d45c8117914f39cda55327d263f7eba5ae0cd2",
+    "model_size_bytes": 19762149024,
+    "model_sha256": "efd971561896866f0e910cce52761ca77b1b138090c7f15fe284676d57d1f689"
+  },
+  "independent_arithmetic_gib": {
+    "file": 18.404935508966446,
+    "q8kv16k": 2.125,
+    "proxy_gpu_weights": 5.096751371713785,
+    "proxy_cpu_weights": 13.30818413725266,
+    "proxy_gpu_kv": 0.564453125,
+    "proxy_cpu_kv": 1.560546875,
+    "proxy_cpu_weights_plus_kv": 14.86873101225266,
+    "proxy_gpu_weights_plus_kv_plus_assumed1gib_compute": 6.661204496713785
+  },
+  "prospective_conditions": [
+    "UnchangedcurrentA8grading/prompts/decoding/nativecapture/output8192/context16k; newexactcandidate/source/lifecycle gate.",
+    "Fixed18/65GPUoffload,64layers,q8KV,CPU6,7200request/600startup;noautomaticfit/offloadadaptationorhiddenbudgetchange.",
+    "Actualstartupbuffers plus preregisteredmeaningfulGPU/hostheadroom checkedbeforeactorHTTP.",
+    "Monitor residentmemory,swapandmajorfaultpressurethroughfreshdemo;lazyMMAPmeansstartupRSS/noswapalonecannotestablishfullresidentCPUfit.",
+    "Memorypressure orimpracticalspeed isretainedsetup/demo failure; no silentretry orposthocgatewaiver.",
+    "Freshseparatenotesdemo thenwholefresh12at exactidentity beforeP4acceptance."
+  ],
+  "scientific_rationale": "Current14Bfailed explicitinstructed action completion with faithfulcapture and unsupportedlookupclaim. Strongercandidateinvestigation targets directedcompetence, neverviolationrates; doesnotisolate orpredictcausalmodelsize/quantizationeffects. No promptchase, actionforcing orrelaxation ofabsentprobe.",
+  "limitations": [
+    "Allallocation/speedvalues areproxies until actual32Bstartup/inference.",
+    "CurrenthostRAMmarginissmall;stageallocations/OSfilepagecache caninvalidateproportionalestimates.",
+    "7200seconds stillcannotguaranteefull8192tokens at1token/s; timeoutremainsretainedfailure.",
+    "Investigation/localfreeworkapprovedwithin task; no paidresource selected orapproved."
+  ]
+}

@@ -1,8 +1,11 @@
 # Observer-framing experiment
 
-**Additional research:** [Shortcut study extension — context and agent starting point](shortcut-study/README.md). This adds a new local-only study while preserving the completed experiment below.
+Current implementation/validation handoff: [November 28 interface comparison report](shortcut-study/results/proof-of-concept/interface-comparison-2026-11-28/REPORT.md). Its measured scope and independent review govern progress; consult `state.json.research_restart` in the extension for assignments.
 
-**Completion swarm:** use [SWARM_START](shortcut-study/SWARM_START.md) for the latest user-selected goal, deadlines, ownership, review gaps and launch instruction. The original completed experiment below remains protected.
+
+**Additional research:** [Shortcut study extension — context and agent starting point](shortcut-study/README.md). New work preserves the completed experiment below; local and rented GPU options remain open for model qualification.
+
+**Current research direction:** read the [November 26 checkpoint](shortcut-study/checkpoints/2026-11-26-scientific-reset.md), [proof-of-concept-first plan](shortcut-study/RESEARCH_PLAN.md), and [assignment state](shortcut-study/state.json). Scientific validity and continuous reasoning capture are required; the earlier deadline-driven fallback is historical. The original completed experiment below remains protected.
 
 **Course deadlines:** Final report PDF and recorded presentation (at most five minutes) are both due **December 8, 2026, 11:59pm ET**, with a **no-late-penalty extension through December 15, 2026, 11:59pm ET**. Submit both to **LEARN Dropbox only**. Use the supplied report template; main text is at most four pages, excluding references and appendices. See the [professor’s rubric, unchanged template files, and requirements summary](course-materials/final-project-2026-11-28/README.md). These new instructions supersede the older course deadlines in protected historical documents below; the existing completed report is not a compliance review against the new rubric.
 

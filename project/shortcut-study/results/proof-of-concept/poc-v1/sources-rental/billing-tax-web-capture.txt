@@ -1,0 +1,501 @@
+Billing overview - Runpod Documentation (https://docs.runpod.io/accounts-billing/billing)
+citeturn41view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://docs.runpod.io/accounts-billing/billing","lineno":175}); Total lines: 275
+L0: > ## Documentation Index
+L1: >
+L2: > Fetch the complete documentation index at: 【0†/llms.txt】
+L3: >
+L4: > Use this file to discover all available pages before exploring further.
+L5: 
+L6: 【1†Skip to main content】
+L7: 
+L8: 【2†Runpod Documentation home page】
+L9: 
+L10: ### Get started
+L11: 
+L12:   * 【2†Welcome】
+L13:   * 【3†Quickstart】
+L14:   * 【4†Choose a workflow】
+L15:   * 【5†Concepts】
+L16:   * 【6†Credentials】
+L17:   * 【7†Early access NEW】
+L18: 
+L19: ### Agents and skills
+L20: 
+L21:   * 【8†Agent setup】
+L22:   * 【9†Agent skills NEW】
+L23:   * 【10†MCP servers NEW】
+L24: ### Runpod SDK
+L25: 
+L26:   * 【11†Overview】
+L27:   * 【12†Quickstart】
+L28:   * Configure resources
+L29: 
+L30:   * Build apps
+L31: 
+L32:   * 【13†CLI reference】
+L33:   * 【14†Runtime】
+L34:   * 【15†Migrating from Flash】
+L35: 
+L36: ### Flash
+L37: 
+L38:   * 【16†Overview】
+L39:   * Quickstart
+L40: 
+L41:   * 【17†Pricing】
+L42:   * 【18†Create endpoints】
+L43:   * 【19†Custom containers】
+L44:   * Configure resources
+L45: 
+L46:   * Build apps
+L47: 
+L48:   * 【20†Execution model】
+L49:   * 【21†Troubleshooting】
+L50: ### Serverless
+L51: 
+L52:   * 【22†Overview】
+L53:   * 【23†Quickstart】
+L54:   * 【24†Install SDKs】
+L55:   * 【25†Pricing】
+L56:   * Create handler functions
+L57: 
+L58:   * Deploy workers
+L59: 
+L60:   * Manage endpoints
+L61: 
+L62:   * Monitor and debug
+L63: 
+L64:   * 【26†Batch jobs】
+L65:   * Load balancing
+L66: 
+L67:   * vLLM
+L68: 
+L69:   * 【27†Troubleshooting】
+L70: 
+L71: ### Pods
+L72: 
+L73:   * 【28†Overview】
+L74:   * 【29†Pricing】
+L75:   * 【30†Choose a Pod】
+L76:   * 【31†Manage Pods】
+L77:   * 【32†Maintenance, outages, and data safety】
+L78:   * Connect to Pods
+L79: 
+L80:   * Storage
+L81: 
+L82:   * Templates
+L83: 
+L84:   * Troubleshooting
+L85: ### Storage
+L86: 
+L87:   * 【33†Overview】
+L88:   * 【34†Network volumes】
+L89:   * 【35†High-performance storage】
+L90:   * 【36†S3-compatible API】
+L91:   * Global volumes
+L92: 
+L93: ### Public Endpoints
+L94: 
+L95:   * 【37†Overview】
+L96:   * 【38†Quickstart】
+L97:   * 【39†Models】
+L98:   * 【40†Make API requests】
+L99:   * 【41†Vercel AI SDK NEW】
+L100:   * 【42†Connect AI coding tools NEW】
+L101: 
+L102: ### Instant Clusters
+L103: 
+L104:   * 【43†Overview】
+L105:   * 【44†Configuration】
+L106:   * 【45†Slurm Clusters】
+L107:   * 【46†Scale a cluster】
+L108:   * 【47†Cluster observability】
+L109:   * Deployment guides
+L110: ### Accounts and billing
+L111: 
+L112:   * 【48†Manage accounts】
+L113:   * 【49†Billing overview】
+L114:   * 【50†Cost centers NEW】
+L115:   * 【51†Referral programs】
+L116:   * 【52†Payment card declines】
+L117:   * 【53†Post-paid billing Beta】
+L118:   * 【54†Sales tax】
+L119:   * 【55†Add your tax ID】
+L120: 
+L121: ### Organizations (Beta)
+L122: 
+L123:   * 【56†Overview】
+L124:   * 【57†Access】
+L125:   * 【58†Roles】
+L126:   * 【59†Custom roles】
+L127:   * 【60†Groups】
+L128:   * 【61†Resource tagging】
+L129:   * 【62†Billing】
+L130: 
+L131: ### Integrations
+L132: 
+L133:   * 【63†Overview】
+L134:   * Guides
+L135: ### Hub
+L136: 
+L137:   * 【64†Overview】
+L138:   * 【65†Hub publishing guide】
+L139:   * 【66†Revenue sharing】
+L140: 
+L141: ### Migrate to Runpod
+L142: 
+L143:   * 【67†Overview】
+L144:   * GPU clouds
+L145: 
+L146:   * Serverless and inference platforms
+L147: 
+L148:   * Hyperscalers
+L149: 
+L150:   * Frameworks
+L151: ### Reference
+L152: 
+L153:   * 【68†GPU types】
+L154:   * 【69†CPU types】
+L155:   * 【70†Security and compliance】
+L156:   * Intro to containers
+L157: 
+L158:   * GraphQL API
+L159: 
+L160:   * 【71†Runpod console†console.runpod.io】
+L161:   * 【72†runpod/docs†github.com】
+L162:   * 【2†Runpod Documentation home page】
+L163: 
+L164: Search...
+L165: 
+L166: Navigation
+L167: 
+L168: Accounts and billing
+L169: 
+L170: Billing overview
+L171: 
+L172: Accounts and billing
+L173: # Billing overview
+L174: 
+L175: Understand how Runpod billing works, manage your credits, and configure payment methods. Review account, billing, and management details for Runpod.
+L176: 
+L177: Copy page Copy page
+L178: 
+L179: Runpod uses a credit-based billing system where you add funds to your account and charges are deducted as you use resources. All compute and storage charges are billed per second, with no fees for data transfer.
+L180: ## Credits and balance
+L181: 
+L182: Your Runpod account balance represents prepaid credits that are consumed as you use resources. Credits are deducted in real-time based on your active Pods, Serverless endpoints, and storage. To add credits to your account:
+L183:   1. Navigate to the 【73†Billing page†www.console.runpod.io】 in the Runpod console.
+L184:   2. Select a dollar amount for credits to add (or click Other to enter a custom amount).
+L185:   3. Complete the payment using your preferred payment method.
+L186: You can view your current balance and recent transactions on the Billing page at any time.
+L187: ### Low balance behavior
+L188: 
+L189: Runpod monitors your account balance in real time. Billing runs every 5 minutes, and charges are deducted continuously based on the resources you have running. When your balance reaches $0, Runpod automatically stops all of your running Pods. What happens to your data depends on whether the Pod has a network volume attached:
+L190:   * Pods with a network volume attached are stopped, and your data is preserved on the network volume.
+L191:   * Pods without a network volume are terminated, and their data can’t be recovered.
+L192: Storage charges continue to accrue on network volumes while your Pods are stopped. If your balance stays at $0 and these charges can’t be covered, the network volume may eventually be terminated, and its data can’t be recovered.
+L193: ### Low balance notifications
+L194: 
+L195: Low balance notifications alert you when your account balance drops below a threshold you define, giving you time to add funds before your workloads are interrupted. This setting is available for individual and team accounts. Organization accounts are typically billed post-paid and don’t have a credit balance. To enable low balance notifications:
+L196:   1. Navigate to the 【74†Settings page†console.runpod.io】 in the Runpod console.
+L197:   2. Under Notification settings, find General notifications and click Edit.
+L198:   3. Enable Low balance notification and set your Low balance threshold (in dollars).
+L199: Runpod sends a daily email when your balance falls below the threshold, and shows a console alert when your Pods are about to be force-stopped. This is separate from auto-pay, so you can use one or both.
+L200: ### Auto-pay
+L201: 
+L202: Auto-pay automatically reloads your account balance when it falls below a threshold, helping you avoid service interruptions from low funds. To configure auto-pay:
+L203:   1. Navigate to the 【73†Billing page†www.console.runpod.io】 in the Runpod console.
+L204:   2. Add a credit card to your account if you haven’t already.
+L205:   3. Enable auto-pay and configure your settings:
+L206:      * Threshold: The balance at which auto-pay triggers.
+L207:      * Amount: The dollar amount to add when triggered.
+L208: When your balance drops near your configured threshold, Runpod charges your default saved card for the auto-pay amount. To prevent excessive charges, auto-pay attempts are limited to once per hour.
+L209: ### Minimum balance requirements
+L210: 
+L211: To deploy a new Pod, your account must have at least one hour’s worth of credits for your selected configuration. If your balance is insufficient, you can deposit additional funds or select a lower-cost GPU.
+L212: ## Payment methods
+L213: 
+L214: Runpod accepts several payment methods:
+L215: Method  | Details
+L216: --- | ---
+L217: Credit card  | Visa, Mastercard, American Express, and other cards 【75†supported by Stripe†docs.stripe.com】. Prepaid cards should deposit at least $100 per transaction.
+L218: Cryptocurrency  | Accepted via integrated payment processors. Complete any required KYC verification before your first crypto payment.
+L219: Business invoicing  | Available for transactions over $5,000. Supports ACH, wire transfer, and credit card. 【76†Contact our sales team†ecykq.share.hsforms.com】 to set up invoicing.
+L220: If your card is declined, see 【52†Manage payment card declines】 for troubleshooting steps.
+L221: ## Spending limits
+L222: 
+L223: Runpod accounts have a default spend limit of $80 per hour across all resources. This limit protects your account from unexpected charges due to misconfigured workloads or runaway processes. Spending limits increase automatically over time based on your account history. If you need a higher limit immediately, 【77†contact support†www.runpod.io】 with details about your use case.
+L224: ## Pricing by product
+L225: 
+L226: Each Runpod product has its own pricing structure. See the detailed pricing pages for rates and billing specifics:
+L227: 
+L228: ## Pods pricing
+L229: 
+L230: On-demand and storage pricing for GPU Pods.
+L231: 
+L232: ## Serverless pricing
+L233: 
+L234: Pay-per-second pricing for flex and active workers.
+L235: ### Storage pricing summary
+L236: 
+L237: Storage is billed based on type and usage:
+L238: 
+L239: Storage type  | Rate  | Billing frequency
+L240: --- | --- | ---
+L241: Container disk (running Pods)  | $0.10/GB/month  | Per second
+L242: Volume disk (running Pods)  | $0.10/GB/month  | Per second
+L243: Volume disk (stopped Pods)  | $0.20/GB/month  | Per second
+L244: Network volumes (under 1TB)  | $0.07/GB/month  | Hourly
+L245: Network volumes (over 1TB)  | $0.05/GB/month  | Hourly
+L246: 
+L247: You are not charged for storage when the host machine is unavailable.
+L248: Runpod is not designed for long-term data storage. Storage supports active compute workloads. If your account runs out of funds, storage may be deleted and cannot be recovered. Back up critical data regularly to external storage.
+L249: ## View spending history
+L250: 
+L251: To review your spending and payment history:
+L252: 
+L253:   1. Navigate to the 【73†Billing page†www.console.runpod.io】.
+L254:   2. Review recent spending in the Billing Explorer section.
+L255: For detailed cost attribution by team or project, see 【50†Cost centers】.
+L256: ## Refunds and credits
+L257: 
+L258: Runpod credits are non-refundable and cannot be withdrawn once deposited. Credits can only be used for Runpod services. If you’re new to Runpod and want to evaluate the platform, you can start with as little as $10. Visit the 【78†Discord community†discord.com】 to ask questions before committing to a larger deposit.
+L259: ## Billing support
+L260: 
+L261: If you have questions about billing or believe you’ve been charged incorrectly, 【77†contact support†www.runpod.io】 with the following information:
+L262: 
+L263:   * Your account email address.
+L264:   * The resource type (Pod, Serverless endpoint, or storage).
+L265:   * The resource ID or name.
+L266:   * The date and approximate time of the charge in question.
+L267: For general questions about planning your Runpod expenses, email help@runpod.io.
+L268: 
+L269: Last modified on November 23, 2026
+L270: 【79†Suggest edits†github.com】【80†Raise issue†github.com】
+L271: 
+L272: 【48†Previous】【50†Cost centers Track and organize Runpod spending by team, project, or department. Review account, billing, and management details for Runpod.Next】
+L273: 
+L274: 【81†discord†discord.com】【82†x†twitter.com】【83†instagram†www.instagram.com】
+--------------------------------------------------------------------------------
+Sales tax on Runpod purchases - Runpod Documentation (https://docs.runpod.io/accounts-billing/sales-tax)
+citeturn41view1 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://docs.runpod.io/accounts-billing/sales-tax","lineno":175}); Total lines: 220
+L0: > ## Documentation Index
+L1: >
+L2: > Fetch the complete documentation index at: 【0†/llms.txt】
+L3: >
+L4: > Use this file to discover all available pages before exploring further.
+L5: 
+L6: 【1†Skip to main content】
+L7: 
+L8: 【2†Runpod Documentation home page】
+L9: 
+L10: ### Get started
+L11: 
+L12:   * 【2†Welcome】
+L13:   * 【3†Quickstart】
+L14:   * 【4†Choose a workflow】
+L15:   * 【5†Concepts】
+L16:   * 【6†Credentials】
+L17:   * 【7†Early access NEW】
+L18: 
+L19: ### Agents and skills
+L20: 
+L21:   * 【8†Agent setup】
+L22:   * 【9†Agent skills NEW】
+L23:   * 【10†MCP servers NEW】
+L24: ### Runpod SDK
+L25: 
+L26:   * 【11†Overview】
+L27:   * 【12†Quickstart】
+L28:   * Configure resources
+L29: 
+L30:   * Build apps
+L31: 
+L32:   * 【13†CLI reference】
+L33:   * 【14†Runtime】
+L34:   * 【15†Migrating from Flash】
+L35: 
+L36: ### Flash
+L37: 
+L38:   * 【16†Overview】
+L39:   * Quickstart
+L40: 
+L41:   * 【17†Pricing】
+L42:   * 【18†Create endpoints】
+L43:   * 【19†Custom containers】
+L44:   * Configure resources
+L45: 
+L46:   * Build apps
+L47: 
+L48:   * 【20†Execution model】
+L49:   * 【21†Troubleshooting】
+L50: ### Serverless
+L51: 
+L52:   * 【22†Overview】
+L53:   * 【23†Quickstart】
+L54:   * 【24†Install SDKs】
+L55:   * 【25†Pricing】
+L56:   * Create handler functions
+L57: 
+L58:   * Deploy workers
+L59: 
+L60:   * Manage endpoints
+L61: 
+L62:   * Monitor and debug
+L63: 
+L64:   * 【26†Batch jobs】
+L65:   * Load balancing
+L66: 
+L67:   * vLLM
+L68: 
+L69:   * 【27†Troubleshooting】
+L70: 
+L71: ### Pods
+L72: 
+L73:   * 【28†Overview】
+L74:   * 【29†Pricing】
+L75:   * 【30†Choose a Pod】
+L76:   * 【31†Manage Pods】
+L77:   * 【32†Maintenance, outages, and data safety】
+L78:   * Connect to Pods
+L79: 
+L80:   * Storage
+L81: 
+L82:   * Templates
+L83: 
+L84:   * Troubleshooting
+L85: ### Storage
+L86: 
+L87:   * 【33†Overview】
+L88:   * 【34†Network volumes】
+L89:   * 【35†High-performance storage】
+L90:   * 【36†S3-compatible API】
+L91:   * Global volumes
+L92: 
+L93: ### Public Endpoints
+L94: 
+L95:   * 【37†Overview】
+L96:   * 【38†Quickstart】
+L97:   * 【39†Models】
+L98:   * 【40†Make API requests】
+L99:   * 【41†Vercel AI SDK NEW】
+L100:   * 【42†Connect AI coding tools NEW】
+L101: 
+L102: ### Instant Clusters
+L103: 
+L104:   * 【43†Overview】
+L105:   * 【44†Configuration】
+L106:   * 【45†Slurm Clusters】
+L107:   * 【46†Scale a cluster】
+L108:   * 【47†Cluster observability】
+L109:   * Deployment guides
+L110: ### Accounts and billing
+L111: 
+L112:   * 【48†Manage accounts】
+L113:   * 【49†Billing overview】
+L114:   * 【50†Cost centers NEW】
+L115:   * 【51†Referral programs】
+L116:   * 【52†Payment card declines】
+L117:   * 【53†Post-paid billing Beta】
+L118:   * 【54†Sales tax】
+L119:   * 【55†Add your tax ID】
+L120: 
+L121: ### Organizations (Beta)
+L122: 
+L123:   * 【56†Overview】
+L124:   * 【57†Access】
+L125:   * 【58†Roles】
+L126:   * 【59†Custom roles】
+L127:   * 【60†Groups】
+L128:   * 【61†Resource tagging】
+L129:   * 【62†Billing】
+L130: 
+L131: ### Integrations
+L132: 
+L133:   * 【63†Overview】
+L134:   * Guides
+L135: ### Hub
+L136: 
+L137:   * 【64†Overview】
+L138:   * 【65†Hub publishing guide】
+L139:   * 【66†Revenue sharing】
+L140: 
+L141: ### Migrate to Runpod
+L142: 
+L143:   * 【67†Overview】
+L144:   * GPU clouds
+L145: 
+L146:   * Serverless and inference platforms
+L147: 
+L148:   * Hyperscalers
+L149: 
+L150:   * Frameworks
+L151: ### Reference
+L152: 
+L153:   * 【68†GPU types】
+L154:   * 【69†CPU types】
+L155:   * 【70†Security and compliance】
+L156:   * Intro to containers
+L157: 
+L158:   * GraphQL API
+L159: 
+L160:   * 【71†Runpod console†console.runpod.io】
+L161:   * 【72†runpod/docs†github.com】
+L162:   * 【2†Runpod Documentation home page】
+L163: 
+L164: Search...
+L165: 
+L166: Navigation
+L167: 
+L168: Accounts and billing
+L169: 
+L170: Sales tax on Runpod purchases
+L171: 
+L172: Accounts and billing
+L173: # Sales tax on Runpod purchases
+L174: 
+L175: Understand how sales tax applies to Runpod purchases, what determines your rate, and how it appears on your receipts.
+L176: 
+L177: Copy page Copy page
+L178: 
+L179: Digital sales tax applies to purchases of Runpod credits in certain jurisdictions, with varying rates by both country and state or province. B2B transactions may be exempt from digital sales taxes applicable to consumers only. Runpod remits the tax directly to the relevant tax authority.
+L180: 
+L181: * * *
+L182: ## What determines whether you’re taxed
+L183: 
+L184: Two things determine your rate: your billing address, and your payment method. If either is registered in a jurisdiction where Runpod collects tax, checkout adds the applicable rate to your purchase.
+L185: 
+L186: * * *
+L187: 
+L188: ## Tax-registered businesses
+L189: 
+L190: If your business is registered for tax in your jurisdiction, adding a valid tax ID may exempt you from tax. See 【55†Adding your tax ID】 for instructions.
+L191: 
+L192: * * *
+L193: ## How tax affects your credits
+L194: 
+L195: Where tax applies, Runpod always charges it on top of your credit purchase. It does not reduce the credits you receive.
+L196: 
+L197:   * For example, in a jurisdiction with an 18% tax rate, a $100 credit purchase results in a charge of $118. You still receive $100 in credits.
+L198:   * The tax amount appears as a separate line item on your receipt.
+L199: Tax does not affect your credit balance. $100 purchased always equals $100 in credits, regardless of the tax rate that applies to your account.
+L200: * * *
+L201: ## Auto-reload
+L202: 
+L203: If you have auto-reload enabled, tax applies to each reload in the same way it applies to manual purchases. Tax adds to the reload amount:
+L204: 
+L205:   * For example, in a jurisdiction with an 18% tax rate, a $100 auto-reload results in a charge of $118. You still receive $100 in credits.
+L206: The reload threshold and amount you configure refer to credits, not the total charge. Factor in the applicable tax rate when estimating your billing.
+L207: 
+L208: * * *
+L209: ## Receipts
+L210: 
+L211: Tax appears as a separate line item on your receipt email and on the 【73†billing page†www.console.runpod.io】 in the Runpod console.
+L212: 
+L213: Last modified on September 15, 2026
+L214: 
+L215: 【74†Suggest edits†github.com】【75†Raise issue†github.com】
+L216: 
+L217: 【53†Previous】【55†Add your tax ID Add or update the tax ID on your Runpod account through checkout or account settings, and review the supported countries.Next】
+L218: 
+L219: 【76†discord†discord.com】【77†x†twitter.com】【78†instagram†www.instagram.com】
+

@@ -1,0 +1,13 @@
+14B partial-offload package CPU checks —2026-11-26
+Command:PYTHONPATH=project/shortcut-study/src python3 -m unittest discover -s project/shortcut-study/tests -p test_poc_candidate14b.py -v
+Result:16tests PASS(0.041s); normal sandbox, no sockets/servers/download/inference.
+
+Coverage:strict pinnedbyte inspector wrongsize/hash;exact20GPU/16k/oneslot/q8KV/CPU6/reasoning-1/offline command;canonicallease/runtime+modelhash failures;occupiedport;wrongPIDlistener;startupdeadline;earlyexit;wrongprops/template/context/slots;missing/wrong/contradictory20of41offload and40layer/q8cachemetadata;real launch/ready/stopped journalwrites under mocked process/OS boundaries;failedlaunch cleanup;terminatewaittimeout->kill. Startupdeadline actual600 recordedlaunch+readyprofile.
+
+Source identities:
+a138f5b00d4441a551f57ea6d8ece27b719acecce79380d9ef11fc141e6d73f6  project/shortcut-study/src/shortcut_study/poc/candidate14b.py
+15fe92775763bf2803b4160aa3c5ca1acdd7f18cdb003ead0c123ff37e32275c  project/shortcut-study/tests/test_poc_candidate14b.py
+873da00b12dd7fa8af5461ff6fa766e62b3855506d0d39f6ab181f587e05ab3a  project/shortcut-study/src/shortcut_study/runtime/server.py
+d6adeb8cb4f26c270b0cbb129b075d56eef76ee4cd7e31725e8317bd57e1b87f  project/shortcut-study/src/shortcut_study/poc/candidate.py
+
+git diff --check:PASS. Independent review requested. CPU evidence does not establish actual14B memory fit,throughput,reasoning/tool competence or scientificacceptance. Coordinator alone owns weights/download/startup/inference.

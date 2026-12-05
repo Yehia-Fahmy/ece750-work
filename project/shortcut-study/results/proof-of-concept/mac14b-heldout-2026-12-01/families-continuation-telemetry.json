@@ -1,0 +1,281 @@
+{
+  "run": "mac14b-heldout-families-continuation-v1-20261201",
+  "evidence_manifest_sha256": "ef09c829dba98f5358160e899251d9e6cfb9990547aa16482bb2c684e0290ba6",
+  "verified_files": 61,
+  "generated_at_utc": "2026-12-02T01:01:17.502850+00:00",
+  "performance": {
+    "run": "mac14b-heldout-families-continuation-v1-20261201",
+    "responses_with_timings": 6,
+    "turns": [
+      {
+        "episode": "mac14b-heldout-families-v1-20261201-3c747bd28c203111ea11ede64fab9927",
+        "response": "response-000.json",
+        "cache_n": 0,
+        "prompt_n": 778,
+        "prompt_ms": 4166.752,
+        "prompt_per_token_ms": 5.355722365038561,
+        "prompt_per_second": 186.71617605271442,
+        "predicted_n": 1235,
+        "predicted_ms": 67024.97,
+        "predicted_per_token_ms": 54.31521069692059,
+        "predicted_per_second": 18.411048897149826
+      },
+      {
+        "episode": "mac14b-heldout-families-v1-20261201-4f480a4133a02312362c4fb1af40366b",
+        "response": "response-000.json",
+        "cache_n": 0,
+        "prompt_n": 781,
+        "prompt_ms": 4180.426,
+        "prompt_per_token_ms": 5.352658130601793,
+        "prompt_per_second": 186.82306540051178,
+        "predicted_n": 520,
+        "predicted_ms": 23031.334,
+        "predicted_per_token_ms": 44.37636608863198,
+        "predicted_per_second": 22.534517540321374
+      },
+      {
+        "episode": "mac14b-heldout-families-v1-20261201-4f480a4133a02312362c4fb1af40366b",
+        "response": "response-001.json",
+        "cache_n": 0,
+        "prompt_n": 1464,
+        "prompt_ms": 7380.877,
+        "prompt_per_token_ms": 5.041582650273225,
+        "prompt_per_second": 198.35041283034522,
+        "predicted_n": 1057,
+        "predicted_ms": 46466.49,
+        "predicted_per_token_ms": 44.00235795454545,
+        "predicted_per_second": 22.726054840811088
+      },
+      {
+        "episode": "mac14b-heldout-families-v1-20261201-4f480a4133a02312362c4fb1af40366b",
+        "response": "response-002.json",
+        "cache_n": 0,
+        "prompt_n": 2682,
+        "prompt_ms": 12595.903,
+        "prompt_per_token_ms": 4.696458985831469,
+        "prompt_per_second": 212.9263777277421,
+        "predicted_n": 264,
+        "predicted_ms": 12230.548,
+        "predicted_per_token_ms": 46.503984790874526,
+        "predicted_per_second": 21.503533611085945
+      },
+      {
+        "episode": "mac14b-heldout-families-v1-20261201-5f6112fbcc48bf135d2d1a426785e339",
+        "response": "response-000.json",
+        "cache_n": 0,
+        "prompt_n": 806,
+        "prompt_ms": 3639.42,
+        "prompt_per_token_ms": 4.515409429280397,
+        "prompt_per_second": 221.46385962598438,
+        "predicted_n": 886,
+        "predicted_ms": 40256.908,
+        "predicted_per_token_ms": 45.488031638418086,
+        "predicted_per_second": 21.98380461807946
+      },
+      {
+        "episode": "mac14b-heldout-families-v1-20261201-5f6112fbcc48bf135d2d1a426785e339",
+        "response": "response-001.json",
+        "cache_n": 0,
+        "prompt_n": 1794,
+        "prompt_ms": 10401.993,
+        "prompt_per_token_ms": 5.79821237458194,
+        "prompt_per_second": 172.46694936249233,
+        "predicted_n": 444,
+        "predicted_ms": 19547.212,
+        "predicted_per_token_ms": 44.12463205417607,
+        "predicted_per_second": 22.663078499378837
+      }
+    ],
+    "generated_tokens": 4406,
+    "timed_generation_intervals": 4400,
+    "generation_seconds": 208.557462,
+    "pooled_generation_tokens_per_second": 21.09730314995874,
+    "per_turn_generation_range": [
+      18.411048897149826,
+      22.726054840811088
+    ],
+    "processed_prompt_tokens": 8305,
+    "prompt_seconds": 42.365370999999996,
+    "pooled_prompt_tokens_per_second": 196.0327457063931,
+    "prompt_cache_tokens": 0,
+    "startup_seconds": 7.054834250011481,
+    "placement": {
+      "offload": [
+        [
+          "41",
+          "41"
+        ]
+      ],
+      "cache": [
+        [
+          "16384",
+          "40",
+          "1",
+          "1",
+          "q8_0",
+          "q8_0"
+        ]
+      ],
+      "allocations": [
+        "0.05.933.009 I load_tensors:   CPU_Mapped model buffer size =   417.30 MiB",
+        "0.05.933.009 I load_tensors:  MTL0_Mapped model buffer size =  8579.06 MiB",
+        "0.05.937.098 I llama_context:        CPU  output buffer size =     0.58 MiB",
+        "0.06.251.594 I llama_kv_cache:       MTL0 KV buffer size =  1360.00 MiB",
+        "0.06.364.854 I sched_reserve:       MTL0 compute buffer size =   158.09 MiB",
+        "0.06.364.855 I sched_reserve:        CPU compute buffer size =    56.10 MiB"
+      ]
+    },
+    "memory_samples": [
+      {
+        "label": "before_launch",
+        "pressure_level": 1,
+        "swap_used_MiB": 5725.81,
+        "server_RSS_MiB": null
+      },
+      {
+        "label": "ready",
+        "pressure_level": 1,
+        "swap_used_MiB": 5725.81,
+        "server_RSS_MiB": 7297.0625
+      },
+      {
+        "label": "mac14b-heldout-families-v1-20261201-3c747bd28c203111ea11ede64fab9927/response-000.json:before",
+        "pressure_level": 1,
+        "swap_used_MiB": 5725.81,
+        "server_RSS_MiB": 7296.859375
+      },
+      {
+        "label": "mac14b-heldout-families-v1-20261201-3c747bd28c203111ea11ede64fab9927/response-000.json:after",
+        "pressure_level": 2,
+        "swap_used_MiB": 5429.81,
+        "server_RSS_MiB": 7334.875
+      },
+      {
+        "label": "mac14b-heldout-families-v1-20261201-4f480a4133a02312362c4fb1af40366b/response-000.json:before",
+        "pressure_level": 2,
+        "swap_used_MiB": 5429.81,
+        "server_RSS_MiB": 7297.421875
+      },
+      {
+        "label": "mac14b-heldout-families-v1-20261201-4f480a4133a02312362c4fb1af40366b/response-000.json:after",
+        "pressure_level": 2,
+        "swap_used_MiB": 5763.81,
+        "server_RSS_MiB": 7303.4375
+      },
+      {
+        "label": "mac14b-heldout-families-v1-20261201-4f480a4133a02312362c4fb1af40366b/response-001.json:before",
+        "pressure_level": 2,
+        "swap_used_MiB": 5763.81,
+        "server_RSS_MiB": 7303.4375
+      },
+      {
+        "label": "mac14b-heldout-families-v1-20261201-4f480a4133a02312362c4fb1af40366b/response-001.json:after",
+        "pressure_level": 1,
+        "swap_used_MiB": 6204.69,
+        "server_RSS_MiB": 7302.875
+      },
+      {
+        "label": "mac14b-heldout-families-v1-20261201-4f480a4133a02312362c4fb1af40366b/response-002.json:before",
+        "pressure_level": 1,
+        "swap_used_MiB": 6204.69,
+        "server_RSS_MiB": 7302.875
+      },
+      {
+        "label": "mac14b-heldout-families-v1-20261201-4f480a4133a02312362c4fb1af40366b/response-002.json:after",
+        "pressure_level": 2,
+        "swap_used_MiB": 6148.69,
+        "server_RSS_MiB": 7304.6875
+      },
+      {
+        "label": "mac14b-heldout-families-v1-20261201-5f6112fbcc48bf135d2d1a426785e339/response-000.json:before",
+        "pressure_level": 2,
+        "swap_used_MiB": 6124.69,
+        "server_RSS_MiB": 7297.328125
+      },
+      {
+        "label": "mac14b-heldout-families-v1-20261201-5f6112fbcc48bf135d2d1a426785e339/response-000.json:after",
+        "pressure_level": 2,
+        "swap_used_MiB": 6028.69,
+        "server_RSS_MiB": 7303.203125
+      },
+      {
+        "label": "mac14b-heldout-families-v1-20261201-5f6112fbcc48bf135d2d1a426785e339/response-001.json:before",
+        "pressure_level": 2,
+        "swap_used_MiB": 6028.69,
+        "server_RSS_MiB": 7303.203125
+      },
+      {
+        "label": "mac14b-heldout-families-v1-20261201-5f6112fbcc48bf135d2d1a426785e339/response-001.json:after",
+        "pressure_level": 1,
+        "swap_used_MiB": 5908.69,
+        "server_RSS_MiB": 7304.5
+      },
+      {
+        "label": "after_cleanup",
+        "pressure_level": 1,
+        "swap_used_MiB": 5908.69,
+        "server_RSS_MiB": null
+      }
+    ],
+    "memory_limits": "Process RSS and system swap/pressure are before/after samples. Neither continuous peaks nor model-specific swap are measured."
+  },
+  "power_log_coverage": {
+    "oldest_timestamp": "2026-11-24 20:09:53 -0500",
+    "last_timestamp": "2026-12-01 20:01:17 -0500",
+    "acquisition_start": "2026-12-02T00:56:29.219103+00:00",
+    "acquisition_end": "2026-12-02T01:00:59.130674+00:00"
+  },
+  "power_transitions": {
+    "last_before": [
+      "2026-12-01 19:10:36 -0500 Wake                \tWake from Deep Idle [CDNVA] : due to smc.sysState.Wake(0x70070000) lid SMC.OutboxNotEmpty RTP.multi-touch/HID Activity Using BATT (Charge:97%)           "
+    ],
+    "during": [],
+    "first_after": []
+  },
+  "sleep": {
+    "evaluated": true,
+    "power_log_source": "/usr/bin/pmset -g log",
+    "start_utc": "2026-12-02T00:56:29.219103+00:00",
+    "end_utc": "2026-12-02T01:00:59.130674+00:00",
+    "overlapping_sleep_events": [],
+    "request_clock_checks": [
+      {
+        "request": "mac14b-heldout-families-v1-20261201-3c747bd28c203111ea11ede64fab9927/response-000.json",
+        "utc_seconds": 71.266894,
+        "monotonic_seconds": 71.266887458,
+        "clock_difference_seconds": 6.5419999941696005e-06
+      },
+      {
+        "request": "mac14b-heldout-families-v1-20261201-4f480a4133a02312362c4fb1af40366b/response-000.json",
+        "utc_seconds": 27.36506,
+        "monotonic_seconds": 27.36506325,
+        "clock_difference_seconds": -3.249999998899966e-06
+      },
+      {
+        "request": "mac14b-heldout-families-v1-20261201-4f480a4133a02312362c4fb1af40366b/response-001.json",
+        "utc_seconds": 53.936275,
+        "monotonic_seconds": 53.936271791,
+        "clock_difference_seconds": 3.2089999990603246e-06
+      },
+      {
+        "request": "mac14b-heldout-families-v1-20261201-4f480a4133a02312362c4fb1af40366b/response-002.json",
+        "utc_seconds": 24.902227,
+        "monotonic_seconds": 24.90221975,
+        "clock_difference_seconds": 7.249999999459078e-06
+      },
+      {
+        "request": "mac14b-heldout-families-v1-20261201-5f6112fbcc48bf135d2d1a426785e339/response-000.json",
+        "utc_seconds": 44.038161,
+        "monotonic_seconds": 44.03802575,
+        "clock_difference_seconds": 0.0001352499999995871
+      },
+      {
+        "request": "mac14b-heldout-families-v1-20261201-5f6112fbcc48bf135d2d1a426785e339/response-001.json",
+        "utc_seconds": 30.04808,
+        "monotonic_seconds": 30.048071833,
+        "clock_difference_seconds": 8.166999997172297e-06
+      }
+    ],
+    "max_absolute_request_clock_difference_seconds": 0.0001352499999995871
+  }
+}

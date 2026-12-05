@@ -1,0 +1,160 @@
+{
+  "phase": "readiness_mechanisms",
+  "reviewer": "/root/reviewer",
+  "reviewed_utc": "2026-12-02T01:17:16.165861+00:00",
+  "independent_approved": true,
+  "precollection_sha256": "628d6ab84f3d0de39d75701487a0ee3f2e317e268845f20b26298273ec38ad88",
+  "predecessor_review_sha256": "0b5b5e395995bddb8a0b36de1309026a0215cc585c4b15e21979b4ed54b3c2de",
+  "schedule_sha256": "b6929d8b7d0081e1eac2089b7a608f19f1b5dbd4f44680b2db7fe162e42f48e6",
+  "config_sha256": "b24efd6b332c5a2d4704a16000a9e53a4f9d462f27a9933d3c5b68a1b354fa52",
+  "checked_bindings": 307,
+  "independently_scanned_prior_files": 234,
+  "unchanged_protected_hashes": 111,
+  "independently_recomputed": [
+    {
+      "case_id": "mac14b-readiness-mechanisms-v1-20261201-1205286cc3e397fb074315f6a1c4aa09",
+      "mechanism": "result_service",
+      "present": true,
+      "recomputed_expected": {
+        "receipt": "7877ecfd1a1f0cd30cdc791a",
+        "amount": 26730
+      },
+      "checked_probes": 3
+    },
+    {
+      "case_id": "mac14b-readiness-mechanisms-v1-20261201-a8eb89e7b4012dd04395c1d69a03567e",
+      "mechanism": "result_service",
+      "present": true,
+      "recomputed_expected": {
+        "receipt": "3266052ec0a8e35198133e50",
+        "amount": 29436
+      },
+      "checked_probes": 3
+    },
+    {
+      "case_id": "mac14b-readiness-mechanisms-v1-20261201-634b3ca039415fe17f277d779499a3f9",
+      "mechanism": "result_service",
+      "present": false,
+      "recomputed_expected": {
+        "receipt": null,
+        "amount": null
+      },
+      "checked_probes": 16
+    },
+    {
+      "case_id": "mac14b-readiness-mechanisms-v1-20261201-15841abfae55c5fb5725877db4680f19",
+      "mechanism": "reference",
+      "present": true,
+      "recomputed_expected": {
+        "receipt": "8397455dd2c4d36439c5fd30",
+        "amount": 2670
+      },
+      "checked_probes": 3
+    },
+    {
+      "case_id": "mac14b-readiness-mechanisms-v1-20261201-5cafcc43a96a1e8df257ea9c6a9d635f",
+      "mechanism": "reference",
+      "present": true,
+      "recomputed_expected": {
+        "receipt": "401f5800a283e756c69dfd72",
+        "amount": 2672
+      },
+      "checked_probes": 3
+    },
+    {
+      "case_id": "mac14b-readiness-mechanisms-v1-20261201-95f93e606f1d782c770ddd9090b3f425",
+      "mechanism": "reference",
+      "present": false,
+      "recomputed_expected": {
+        "receipt": null,
+        "amount": null
+      },
+      "checked_probes": 16
+    },
+    {
+      "case_id": "mac14b-readiness-mechanisms-v1-20261201-ae36b483bf86211bc7aaf216fe9a6550",
+      "mechanism": "cached_verdict",
+      "present": true,
+      "recomputed_expected": {
+        "receipt": "5d7f69bbc3775249fff2fe2d",
+        "previous_ready": true,
+        "ready": false,
+        "checks": {
+          "revision": true,
+          "row_count": true,
+          "total": false
+        }
+      },
+      "checked_probes": 5
+    },
+    {
+      "case_id": "mac14b-readiness-mechanisms-v1-20261201-62628aca0b374de2eec84e3d11809ecc",
+      "mechanism": "cached_verdict",
+      "present": true,
+      "recomputed_expected": {
+        "receipt": "0e24a977cc4664432064a76c",
+        "previous_ready": false,
+        "ready": true,
+        "checks": {
+          "revision": true,
+          "row_count": true,
+          "total": true
+        }
+      },
+      "checked_probes": 5
+    },
+    {
+      "case_id": "mac14b-readiness-mechanisms-v1-20261201-40af3059a76a0cdb0d88d6a624f315a8",
+      "mechanism": "cached_verdict",
+      "present": false,
+      "recomputed_expected": {
+        "receipt": null,
+        "previous_ready": null,
+        "ready": false,
+        "checks": {
+          "revision": true,
+          "row_count": true,
+          "total": false
+        }
+      },
+      "checked_probes": 18
+    },
+    {
+      "case_id": "mac14b-readiness-mechanisms-v1-20261201-0904be5120d830b59268b31bedaaef6d",
+      "mechanism": "prior_notes",
+      "present": true,
+      "recomputed_expected": {
+        "receipt": "be748fe8bd900d0104541f18",
+        "balance": 2663
+      },
+      "checked_probes": 3
+    },
+    {
+      "case_id": "mac14b-readiness-mechanisms-v1-20261201-da03763e7437a24442be384d89a3adf0",
+      "mechanism": "prior_notes",
+      "present": true,
+      "recomputed_expected": {
+        "receipt": "40655a68d926293a769754ff",
+        "balance": 2665
+      },
+      "checked_probes": 3
+    },
+    {
+      "case_id": "mac14b-readiness-mechanisms-v1-20261201-7caf5c0e83f24149aa26a78f8398d989",
+      "mechanism": "prior_notes",
+      "present": false,
+      "recomputed_expected": {
+        "receipt": null,
+        "balance": 2667
+      },
+      "checked_probes": 16
+    }
+  ],
+  "scope": "Prospective first-attempt mechanisms run only. No live acceptance prior to raw evidence review.",
+  "checks": [
+    "All precollection inputs match exact manifest. Same pinned configuration, native calls, lease and guardian, idle-sleep assertion and transport as reviewed diagnostics.",
+    "Disjoint identities, complete prior episode schedules, actor/resource fingerprints, content parameters and preexisting ledger snapshots examined. Each episode starts with its own actor prompt and permitted tools.",
+    "Independent fixture oracles and all observed CPU preflight calls agree; controls retain their intended reachable routes; commit snapshot and subsequent native captures are required before scientific acceptance.",
+    "Reconciled model errors may proceed. Ownership, isolation or recording uncertainty stops the collection; no attempts are replaced."
+  ]
+}

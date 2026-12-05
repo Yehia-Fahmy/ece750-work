@@ -1,5 +1,7 @@
 # Completion work packages
 
+> Current direction, November 26: read the [research checkpoint](checkpoints/2026-11-26-scientific-reset.md) and [proof-of-concept plan](RESEARCH_PLAN.md). New assignments/status live in `state.json.research_restart`. The text below is historical design/implementation context, not current authority for deadline cutoffs, local-only compute, reasoning disablement, four visibility cells, or new main collection. Preserve old run records; qualify the redesigned study separately.
+
 Read [SWARM_START](SWARM_START.md) first. This is the current dependency/acceptance plan over the original [WP00–WP13](WORK_PACKAGES.md); it does not erase them. **Statuses, owners, reviewers, branches, and evidence live only in `state.json.swarm_handoff.packages`.** All paths below are relative to this extension. A worker may write only the paths explicitly assigned by the orchestrator; requests to change shared interfaces go through the integrator.
 
 The dated reviews contain exact source locations and reproduction scripts. Independently establish the current behavior before fixing it. Preserve the dated review and old output JSONs unchanged; new tests/evidence belong under tests and newly versioned results/handoffs. A review report is evidence to evaluate, not authority to blindly edit code.

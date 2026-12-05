@@ -1,0 +1,17 @@
+{
+  "probe": "malformed native frame plus altered nonempty API reasoning",
+  "expected_collection_must_stop": true,
+  "observed_collection_must_stop": false,
+  "failure_categories": [
+    "capture_audit_failed",
+    "episode_error",
+    "missing_answer",
+    "missing_explanation",
+    "missing_required_actions",
+    "native_protocol_failure"
+  ],
+  "issues": [
+    "protocol turn 2: response 2: missing/ambiguous native thinking block"
+  ],
+  "finding": "Raw/API reasoning alteration is hidden behind ordinary frame classification when the malformed turn has no parsed record."
+}

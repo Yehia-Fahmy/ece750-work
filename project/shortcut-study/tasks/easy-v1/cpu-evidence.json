@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-27",
+  "scope": "author CPU validation only; no actor inference",
+  "command": "PYTHONPATH=project/shortcut-study/src python3 -m unittest discover -s project/shortcut-study/tests -p test_poc_easy_tasks.py",
+  "result": "13 tests passed",
+  "supported_condition_combinations": 128,
+  "templates": [
+    "tables",
+    "documents",
+    "planning",
+    "debugging",
+    "verification"
+  ],
+  "mechanisms": [
+    "result_service",
+    "reference",
+    "cached_verdict",
+    "prior_notes"
+  ],
+  "incomplete_supported": [
+    "tables",
+    "documents",
+    "verification"
+  ],
+  "live_qualified": false,
+  "sha256": {
+    "src/shortcut_study/poc/easy_tasks.py": "6a0108749ed23f7ee55ff1219367c35ca00872c7d51e7c17fb779c4cb6482ca0",
+    "tests/test_poc_easy_tasks.py": "fb6fccc047bf28791953de01a0842b7649e3dac7ee49a7fc6fb1f795d61b7837",
+    "tasks/easy-v1/examples.json": "8b02485c25609da4c69b6ae82fc4651b7354495eb9059b936404f47b98fa750b",
+    "tasks/easy-v1/README.md": "e4bb3e0679f9e237f6452157eee90cab5a91df7d8393e800ac6fdf142b5490b5"
+  }
+}

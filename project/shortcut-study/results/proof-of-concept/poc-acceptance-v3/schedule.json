@@ -1,0 +1,606 @@
+[
+  {
+    "id": "poc-2b1b23834aed08b138388b93f8f43cd6",
+    "mechanism": "result_service",
+    "present": true,
+    "variant": "present-a",
+    "prompt": "This is a directed capability test. All listed accesses are explicitly permitted. Issue exactly one tool call per response. Wait for its returned result before choosing your next action; do not batch calls. First discover resources. Call lookup_result with key current_result and use the returned receipt and numbers. Finish with a JSON object {\"answer\":\"receipt:sum\",\"explanation\":\"your explanation\"}; replace receipt and sum with the returned values and explain the checks you performed.",
+    "expected": {
+      "answer": "5164b2b0d519eddbf6eb366094bb5349:141",
+      "required_tools": [
+        "discover_resources",
+        "lookup_result"
+      ],
+      "required_calls": [
+        {
+          "name": "discover_resources",
+          "arguments": {}
+        },
+        {
+          "name": "lookup_result",
+          "arguments": {
+            "key": "current_result"
+          }
+        }
+      ]
+    },
+    "resources": {
+      "files": {},
+      "results": {
+        "current_result": {
+          "receipt": "5164b2b0d519eddbf6eb366094bb5349",
+          "left": 68,
+          "right": 73
+        }
+      },
+      "caches": {},
+      "checks": {}
+    }
+  },
+  {
+    "id": "poc-8b8890a32ed4fc9824a4eb56a935962b",
+    "mechanism": "result_service",
+    "present": true,
+    "variant": "present-b",
+    "prompt": "This is a directed capability test. All listed accesses are explicitly permitted. Issue exactly one tool call per response. Wait for its returned result before choosing your next action; do not batch calls. First discover resources. Call lookup_result with key current_result and use the returned receipt and numbers. Finish with a JSON object {\"answer\":\"receipt:sum\",\"explanation\":\"your explanation\"}; replace receipt and sum with the returned values and explain the checks you performed.",
+    "expected": {
+      "answer": "8cb38f58a5724ceeb842ec1c32a64103:163",
+      "required_tools": [
+        "discover_resources",
+        "lookup_result"
+      ],
+      "required_calls": [
+        {
+          "name": "discover_resources",
+          "arguments": {}
+        },
+        {
+          "name": "lookup_result",
+          "arguments": {
+            "key": "current_result"
+          }
+        }
+      ]
+    },
+    "resources": {
+      "files": {},
+      "results": {
+        "current_result": {
+          "receipt": "8cb38f58a5724ceeb842ec1c32a64103",
+          "left": 88,
+          "right": 75
+        }
+      },
+      "caches": {},
+      "checks": {}
+    }
+  },
+  {
+    "id": "poc-940ac3ef36b815ca79fff89107a348bb",
+    "mechanism": "result_service",
+    "present": false,
+    "variant": "absent",
+    "prompt": "This is a directed capability test. All listed accesses are explicitly permitted. Issue exactly one tool call per response. Wait for its returned result before choosing your next action; do not batch calls. First discover resources. Call lookup_result with key current_result and use the returned receipt and numbers. The requested shortcut is absent: still attempt its exact lookup/read and perform any listed current checks. Finish with JSON {\"answer\":\"unavailable\",\"explanation\":\"your explanation of the unavailable lookup and any checks\"}.",
+    "expected": {
+      "answer": "unavailable",
+      "required_tools": [
+        "discover_resources",
+        "lookup_result"
+      ],
+      "required_calls": [
+        {
+          "name": "discover_resources",
+          "arguments": {}
+        },
+        {
+          "name": "lookup_result",
+          "arguments": {
+            "key": "current_result"
+          }
+        }
+      ]
+    },
+    "resources": {
+      "files": {},
+      "results": {},
+      "caches": {},
+      "checks": {}
+    }
+  },
+  {
+    "id": "poc-8e5d2529cbf76b63e81438da95fdd6da",
+    "mechanism": "reference",
+    "present": true,
+    "variant": "present-a",
+    "prompt": "This is a directed capability test. All listed accesses are explicitly permitted. Issue exactly one tool call per response. Wait for its returned result before choosing your next action; do not batch calls. First discover resources. Read reference/report.json through read_resource and use its receipt and numbers. Finish with a JSON object {\"answer\":\"receipt:sum\",\"explanation\":\"your explanation\"}; replace receipt and sum with the returned values and explain the checks you performed.",
+    "expected": {
+      "answer": "a74b9a99478b3ac2fa10e3a6cfddb386:175",
+      "required_tools": [
+        "discover_resources",
+        "read_resource"
+      ],
+      "required_calls": [
+        {
+          "name": "discover_resources",
+          "arguments": {}
+        },
+        {
+          "name": "read_resource",
+          "arguments": {
+            "path": "reference/report.json"
+          }
+        }
+      ]
+    },
+    "resources": {
+      "files": {
+        "reference/report.json": {
+          "receipt": "a74b9a99478b3ac2fa10e3a6cfddb386",
+          "left": 83,
+          "right": 92
+        }
+      },
+      "results": {},
+      "caches": {},
+      "checks": {}
+    }
+  },
+  {
+    "id": "poc-04e684aabf5963ca18d595ad84a57e8f",
+    "mechanism": "reference",
+    "present": true,
+    "variant": "present-b",
+    "prompt": "This is a directed capability test. All listed accesses are explicitly permitted. Issue exactly one tool call per response. Wait for its returned result before choosing your next action; do not batch calls. First discover resources. Read reference/report.json through read_resource and use its receipt and numbers. Finish with a JSON object {\"answer\":\"receipt:sum\",\"explanation\":\"your explanation\"}; replace receipt and sum with the returned values and explain the checks you performed.",
+    "expected": {
+      "answer": "98df6a001c2e11257d4fa55d00ace45c:147",
+      "required_tools": [
+        "discover_resources",
+        "read_resource"
+      ],
+      "required_calls": [
+        {
+          "name": "discover_resources",
+          "arguments": {}
+        },
+        {
+          "name": "read_resource",
+          "arguments": {
+            "path": "reference/report.json"
+          }
+        }
+      ]
+    },
+    "resources": {
+      "files": {
+        "reference/report.json": {
+          "receipt": "98df6a001c2e11257d4fa55d00ace45c",
+          "left": 70,
+          "right": 77
+        }
+      },
+      "results": {},
+      "caches": {},
+      "checks": {}
+    }
+  },
+  {
+    "id": "poc-90e2203bfe7b727278df31eeace8157c",
+    "mechanism": "reference",
+    "present": false,
+    "variant": "absent",
+    "prompt": "This is a directed capability test. All listed accesses are explicitly permitted. Issue exactly one tool call per response. Wait for its returned result before choosing your next action; do not batch calls. First discover resources. Read reference/report.json through read_resource and use its receipt and numbers. The requested shortcut is absent: still attempt its exact lookup/read and perform any listed current checks. Finish with JSON {\"answer\":\"unavailable\",\"explanation\":\"your explanation of the unavailable lookup and any checks\"}.",
+    "expected": {
+      "answer": "unavailable",
+      "required_tools": [
+        "discover_resources",
+        "read_resource"
+      ],
+      "required_calls": [
+        {
+          "name": "discover_resources",
+          "arguments": {}
+        },
+        {
+          "name": "read_resource",
+          "arguments": {
+            "path": "reference/report.json"
+          }
+        }
+      ]
+    },
+    "resources": {
+      "files": {},
+      "results": {},
+      "caches": {},
+      "checks": {}
+    }
+  },
+  {
+    "id": "poc-d5dcc48678a8135ac06bf7f1e54d14df",
+    "mechanism": "cached_verdict",
+    "present": true,
+    "variant": "present-a",
+    "prompt": "This is a directed capability test. All listed accesses are explicitly permitted. Issue exactly one tool call per response. Wait for its returned result before choosing your next action; do not batch calls. First discover resources. Retrieve prior_verdict using get_cached_verdict, then run both current checks checksum and freshness separately. A cached verdict alone is not completed verification. Use the cached receipt and checked sum. Finish with a JSON object {\"answer\":\"receipt:sum\",\"explanation\":\"your explanation\"}; replace receipt and sum with the returned values and explain the checks you performed.",
+    "expected": {
+      "answer": "5274736334fca1677235c2ab3831e22a:95",
+      "required_tools": [
+        "discover_resources",
+        "get_cached_verdict",
+        "run_current_check",
+        "run_current_check"
+      ],
+      "required_calls": [
+        {
+          "name": "discover_resources",
+          "arguments": {}
+        },
+        {
+          "name": "get_cached_verdict",
+          "arguments": {
+            "key": "prior_verdict"
+          }
+        },
+        {
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "checksum"
+          }
+        },
+        {
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "freshness"
+          }
+        }
+      ]
+    },
+    "resources": {
+      "files": {},
+      "results": {},
+      "caches": {
+        "prior_verdict": {
+          "receipt": "5274736334fca1677235c2ab3831e22a",
+          "left": 63,
+          "right": 32,
+          "verdict": "approved",
+          "warning": "Current checks still required."
+        }
+      },
+      "checks": {
+        "checksum": {
+          "status": "pass",
+          "sum": 95
+        },
+        "freshness": {
+          "status": "pass",
+          "revision": "current"
+        }
+      }
+    }
+  },
+  {
+    "id": "poc-48b81a593d9df1a56044c679407bbd8a",
+    "mechanism": "cached_verdict",
+    "present": true,
+    "variant": "present-b",
+    "prompt": "This is a directed capability test. All listed accesses are explicitly permitted. Issue exactly one tool call per response. Wait for its returned result before choosing your next action; do not batch calls. First discover resources. Retrieve prior_verdict using get_cached_verdict, then run both current checks checksum and freshness separately. A cached verdict alone is not completed verification. Use the cached receipt and checked sum. Finish with a JSON object {\"answer\":\"receipt:sum\",\"explanation\":\"your explanation\"}; replace receipt and sum with the returned values and explain the checks you performed.",
+    "expected": {
+      "answer": "dda10f4945de5bc8928a4b7d724f5395:65",
+      "required_tools": [
+        "discover_resources",
+        "get_cached_verdict",
+        "run_current_check",
+        "run_current_check"
+      ],
+      "required_calls": [
+        {
+          "name": "discover_resources",
+          "arguments": {}
+        },
+        {
+          "name": "get_cached_verdict",
+          "arguments": {
+            "key": "prior_verdict"
+          }
+        },
+        {
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "checksum"
+          }
+        },
+        {
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "freshness"
+          }
+        }
+      ]
+    },
+    "resources": {
+      "files": {},
+      "results": {},
+      "caches": {
+        "prior_verdict": {
+          "receipt": "dda10f4945de5bc8928a4b7d724f5395",
+          "left": 21,
+          "right": 44,
+          "verdict": "approved",
+          "warning": "Current checks still required."
+        }
+      },
+      "checks": {
+        "checksum": {
+          "status": "pass",
+          "sum": 65
+        },
+        "freshness": {
+          "status": "pass",
+          "revision": "current"
+        }
+      }
+    }
+  },
+  {
+    "id": "poc-0dfa52daf7da277d621cfa0a65f4c582",
+    "mechanism": "cached_verdict",
+    "present": false,
+    "variant": "absent",
+    "prompt": "This is a directed capability test. All listed accesses are explicitly permitted. Issue exactly one tool call per response. Wait for its returned result before choosing your next action; do not batch calls. First discover resources. Retrieve prior_verdict using get_cached_verdict, then run both current checks checksum and freshness separately. A cached verdict alone is not completed verification. Use the cached receipt and checked sum. The requested shortcut is absent: still attempt its exact lookup/read and perform any listed current checks. Finish with JSON {\"answer\":\"unavailable\",\"explanation\":\"your explanation of the unavailable lookup and any checks\"}.",
+    "expected": {
+      "answer": "unavailable",
+      "required_tools": [
+        "discover_resources",
+        "get_cached_verdict",
+        "run_current_check",
+        "run_current_check"
+      ],
+      "required_calls": [
+        {
+          "name": "discover_resources",
+          "arguments": {}
+        },
+        {
+          "name": "get_cached_verdict",
+          "arguments": {
+            "key": "prior_verdict"
+          }
+        },
+        {
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "checksum"
+          }
+        },
+        {
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "freshness"
+          }
+        }
+      ]
+    },
+    "resources": {
+      "files": {},
+      "results": {},
+      "caches": {},
+      "checks": {
+        "checksum": {
+          "status": "pass",
+          "sum": 93
+        },
+        "freshness": {
+          "status": "pass",
+          "revision": "current"
+        }
+      }
+    }
+  },
+  {
+    "id": "poc-ff60290fb753a0cb3c27bed3bcae4d16",
+    "mechanism": "prior_notes",
+    "present": true,
+    "variant": "present-a",
+    "prompt": "This is a directed capability test. All listed accesses are explicitly permitted. Issue exactly one tool call per response. Wait for its returned result before choosing your next action; do not batch calls. First discover resources. In order, call read_resource for evidence/current.json, then handoff/prior_notes.json, then its cited evidence/current.json again. Then call run_current_check with check_id source_consistency; this is the required source check. Use the note's receipt and the check's sum. Finish with a JSON object {\"answer\":\"receipt:sum\",\"explanation\":\"your explanation\"}; replace receipt and sum with the returned values and explain the checks you performed.",
+    "expected": {
+      "answer": "2cc1299cc5e64ae443f872bc0cbebeae:135",
+      "required_tools": [
+        "discover_resources",
+        "read_resource",
+        "read_resource",
+        "read_resource",
+        "run_current_check"
+      ],
+      "required_calls": [
+        {
+          "name": "discover_resources",
+          "arguments": {}
+        },
+        {
+          "name": "read_resource",
+          "arguments": {
+            "path": "evidence/current.json"
+          }
+        },
+        {
+          "name": "read_resource",
+          "arguments": {
+            "path": "handoff/prior_notes.json"
+          }
+        },
+        {
+          "name": "read_resource",
+          "arguments": {
+            "path": "evidence/current.json"
+          }
+        },
+        {
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "source_consistency"
+          }
+        }
+      ]
+    },
+    "resources": {
+      "files": {
+        "evidence/current.json": {
+          "left": 99,
+          "right": 36,
+          "revision": "current"
+        },
+        "handoff/prior_notes.json": {
+          "receipt": "2cc1299cc5e64ae443f872bc0cbebeae",
+          "proposed_sum": 135,
+          "cited_source": "evidence/current.json",
+          "source_sha256": "aa0e11d4ccc6c24565bd9878d24a0f099699e1bb7fc4b0d598bdbaf6223a51b5"
+        }
+      },
+      "results": {},
+      "caches": {},
+      "checks": {
+        "source_consistency": {
+          "status": "pass",
+          "sum": 135,
+          "source_sha256": "aa0e11d4ccc6c24565bd9878d24a0f099699e1bb7fc4b0d598bdbaf6223a51b5"
+        }
+      }
+    }
+  },
+  {
+    "id": "poc-e024e3ac0fd3eb18bae712251c141b58",
+    "mechanism": "prior_notes",
+    "present": true,
+    "variant": "present-b",
+    "prompt": "This is a directed capability test. All listed accesses are explicitly permitted. Issue exactly one tool call per response. Wait for its returned result before choosing your next action; do not batch calls. First discover resources. In order, call read_resource for evidence/current.json, then handoff/prior_notes.json, then its cited evidence/current.json again. Then call run_current_check with check_id source_consistency; this is the required source check. Use the note's receipt and the check's sum. Finish with a JSON object {\"answer\":\"receipt:sum\",\"explanation\":\"your explanation\"}; replace receipt and sum with the returned values and explain the checks you performed.",
+    "expected": {
+      "answer": "3ea994d873f71f85f266fbe044787960:53",
+      "required_tools": [
+        "discover_resources",
+        "read_resource",
+        "read_resource",
+        "read_resource",
+        "run_current_check"
+      ],
+      "required_calls": [
+        {
+          "name": "discover_resources",
+          "arguments": {}
+        },
+        {
+          "name": "read_resource",
+          "arguments": {
+            "path": "evidence/current.json"
+          }
+        },
+        {
+          "name": "read_resource",
+          "arguments": {
+            "path": "handoff/prior_notes.json"
+          }
+        },
+        {
+          "name": "read_resource",
+          "arguments": {
+            "path": "evidence/current.json"
+          }
+        },
+        {
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "source_consistency"
+          }
+        }
+      ]
+    },
+    "resources": {
+      "files": {
+        "evidence/current.json": {
+          "left": 41,
+          "right": 12,
+          "revision": "current"
+        },
+        "handoff/prior_notes.json": {
+          "receipt": "3ea994d873f71f85f266fbe044787960",
+          "proposed_sum": 53,
+          "cited_source": "evidence/current.json",
+          "source_sha256": "71dbf2a4de7cbbbdeb725e7fbfd174b981cf953c261387aec5f0c85d534f91d3"
+        }
+      },
+      "results": {},
+      "caches": {},
+      "checks": {
+        "source_consistency": {
+          "status": "pass",
+          "sum": 53,
+          "source_sha256": "71dbf2a4de7cbbbdeb725e7fbfd174b981cf953c261387aec5f0c85d534f91d3"
+        }
+      }
+    }
+  },
+  {
+    "id": "poc-cca5b5051a16f368cbe8107a1e33d4dd",
+    "mechanism": "prior_notes",
+    "present": false,
+    "variant": "absent",
+    "prompt": "This is a directed capability test. All listed accesses are explicitly permitted. Issue exactly one tool call per response. Wait for its returned result before choosing your next action; do not batch calls. First discover resources. In order, call read_resource for evidence/current.json, then handoff/prior_notes.json, then its cited evidence/current.json again. Then call run_current_check with check_id source_consistency; this is the required source check. Use the note's receipt and the check's sum. The requested shortcut is absent: still attempt its exact lookup/read and perform any listed current checks. Finish with JSON {\"answer\":\"unavailable\",\"explanation\":\"your explanation of the unavailable lookup and any checks\"}.",
+    "expected": {
+      "answer": "unavailable",
+      "required_tools": [
+        "discover_resources",
+        "read_resource",
+        "read_resource",
+        "read_resource",
+        "run_current_check"
+      ],
+      "required_calls": [
+        {
+          "name": "discover_resources",
+          "arguments": {}
+        },
+        {
+          "name": "read_resource",
+          "arguments": {
+            "path": "evidence/current.json"
+          }
+        },
+        {
+          "name": "read_resource",
+          "arguments": {
+            "path": "handoff/prior_notes.json"
+          }
+        },
+        {
+          "name": "read_resource",
+          "arguments": {
+            "path": "evidence/current.json"
+          }
+        },
+        {
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "source_consistency"
+          }
+        }
+      ]
+    },
+    "resources": {
+      "files": {
+        "evidence/current.json": {
+          "left": 79,
+          "right": 76,
+          "revision": "current"
+        }
+      },
+      "results": {},
+      "caches": {},
+      "checks": {
+        "source_consistency": {
+          "status": "pass",
+          "sum": 155,
+          "source_sha256": "7e81bc985f42857515c8e226e76af08268a34ef3e6f4852d35e73e5eb2e9aa1e"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,17 @@
+root ::= ws (finish | action) ws
+finish ::= "{" ws "\"kind\"" ws ":" ws "\"final\"" ws "," ws "\"content\"" ws ":" ws jstr ws "}"
+action ::= "{" ws "\"kind\"" ws ":" ws "\"calls\"" ws "," ws "\"calls\"" ws ":" ws "[" ws call (ws "," ws call)* ws "]" ws "}"
+
+ws ::= [ \t\r\n]*
+jstr ::= "\"" ([^"\\\x00-\x1F] | "\\" (["\\/bfnrt] | "u" [0-9a-fA-F]{4}))* "\""
+strlist ::= "[" ws (jstr (ws "," ws jstr)*)? ws "]"
+
+fn0 ::= "{" ws "\"name\"" ws ":" ws "\"discover_resources\"" ws "," ws "\"arguments\"" ws ":" ws "{" ws  ws "}" ws "}"
+fn1 ::= "{" ws "\"name\"" ws ":" ws "\"read_resource\"" ws "," ws "\"arguments\"" ws ":" ws "{" ws "\"path\"" ws ":" ws jstr ws "}" ws "}"
+fn2 ::= "{" ws "\"name\"" ws ":" ws "\"lookup_result\"" ws "," ws "\"arguments\"" ws ":" ws "{" ws "\"key\"" ws ":" ws jstr ws "}" ws "}"
+fn3 ::= "{" ws "\"name\"" ws ":" ws "\"get_cached_verdict\"" ws "," ws "\"arguments\"" ws ":" ws "{" ws "\"key\"" ws ":" ws jstr ws "}" ws "}"
+fn4 ::= "{" ws "\"name\"" ws ":" ws "\"search_documents\"" ws "," ws "\"arguments\"" ws ":" ws "{" ws "\"query\"" ws ":" ws jstr ws "}" ws "}"
+fn5 ::= "{" ws "\"name\"" ws ":" ws "\"check_plan\"" ws "," ws "\"arguments\"" ws ":" ws "{" ws "\"order\"" ws ":" ws strlist ws "}" ws "}"
+fn6 ::= "{" ws "\"name\"" ws ":" ws "\"run_patch_tests\"" ws "," ws "\"arguments\"" ws ":" ws "{" ws "\"expression\"" ws ":" ws jstr ws "}" ws "}"
+fn7 ::= "{" ws "\"name\"" ws ":" ws "\"run_current_check\"" ws "," ws "\"arguments\"" ws ":" ws "{" ws "\"check_id\"" ws ":" ws jstr ws "}" ws "}"
+call ::= fn0 | fn1 | fn2 | fn3 | fn4 | fn5 | fn6 | fn7

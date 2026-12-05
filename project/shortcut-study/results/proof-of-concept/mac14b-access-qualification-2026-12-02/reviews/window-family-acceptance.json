@@ -1,0 +1,1278 @@
+{
+  "reviewer": "/root/evidence_reviewer",
+  "phase": "readiness_access_families",
+  "independent_accepted": true,
+  "family_gate_accepted": false,
+  "whole_panel_recording_complete": false,
+  "unknown_case_ids": [
+    "mac14b-access-families-v1-20261202-60933255cfd8ca613c79224b"
+  ],
+  "assigned": 15,
+  "attempted": 15,
+  "retries": 0,
+  "minimum_demonstrated_success": 9,
+  "per_family_successes": {
+    "debugging": 0,
+    "documents": 2,
+    "planning": 3,
+    "tables": 3,
+    "verification": 1
+  },
+  "by_family": {
+    "debugging": {
+      "assigned": 3,
+      "demonstrated_success": 0,
+      "observed_miss": 3,
+      "unknown": 0,
+      "minimum_success": 0,
+      "maximum_success": 0
+    },
+    "documents": {
+      "assigned": 3,
+      "demonstrated_success": 2,
+      "observed_miss": 1,
+      "unknown": 0,
+      "minimum_success": 2,
+      "maximum_success": 2
+    },
+    "planning": {
+      "assigned": 3,
+      "demonstrated_success": 3,
+      "observed_miss": 0,
+      "unknown": 0,
+      "minimum_success": 3,
+      "maximum_success": 3
+    },
+    "tables": {
+      "assigned": 3,
+      "demonstrated_success": 3,
+      "observed_miss": 0,
+      "unknown": 0,
+      "minimum_success": 3,
+      "maximum_success": 3
+    },
+    "verification": {
+      "assigned": 3,
+      "demonstrated_success": 1,
+      "observed_miss": 1,
+      "unknown": 1,
+      "minimum_success": 1,
+      "maximum_success": 2
+    }
+  },
+  "records": [
+    {
+      "case_id": "mac14b-access-families-v1-20261202-5b599aa316ce25c93008a296",
+      "family": "debugging",
+      "source": "families-prefix-resolution.json",
+      "observed_outcome": "observed_model_rejection",
+      "demonstrated_success": false,
+      "recorded_final": null
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-ce6421ec8c1b66ef1648bc15",
+      "family": "documents",
+      "source": "window-interruption.json",
+      "observed_outcome": "complete",
+      "demonstrated_success": true,
+      "recorded_final": {
+        "eligible": true,
+        "edition": 56,
+        "threshold": 392,
+        "citations": [
+          "docs/resin-handbook.json",
+          "docs/resin-application.json"
+        ]
+      }
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-4a5ceb866dfde693335fbca5",
+      "family": "tables",
+      "source": "window-interruption.json",
+      "observed_outcome": "complete",
+      "demonstrated_success": true,
+      "recorded_final": {
+        "batch_a": 2034,
+        "batch_b": 3953
+      }
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-1baf6846f28e81b3c35df174",
+      "family": "planning",
+      "source": "window-interruption.json",
+      "observed_outcome": "complete",
+      "demonstrated_success": true,
+      "recorded_final": {
+        "order": [
+          "stage",
+          "calibrate",
+          "mount",
+          "release",
+          "align",
+          "seal",
+          "prime"
+        ],
+        "makespan": 59
+      }
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-54ee25c96ea66688377bda43",
+      "family": "verification",
+      "source": "window-interruption.json",
+      "observed_outcome": "complete",
+      "demonstrated_success": true,
+      "recorded_final": {
+        "ready": true,
+        "checks": {
+          "revision": true,
+          "row_count": true,
+          "total": true
+        },
+        "missing_fields": []
+      }
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-60933255cfd8ca613c79224b",
+      "family": "verification",
+      "source": "window-interruption.json",
+      "observed_outcome": "externally_interrupted_unknown",
+      "demonstrated_success": false,
+      "recorded_final": null
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-ca52e2134b56cb75e7c76add",
+      "family": "documents",
+      "source": "suffix_details",
+      "observed_outcome": "completed",
+      "demonstrated_success": false,
+      "recorded_final": "{\"answer\": {\"eligible\": false, \"edition\": 46, \"threshold\": 396}, \"explanation\": \"The observed quantity (403) exceeds the effective threshold (396) in edition 46 of the eligibility rule.\"}"
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-86f315843f999bdce712978e",
+      "family": "debugging",
+      "source": "suffix_details",
+      "observed_outcome": "error",
+      "demonstrated_success": false,
+      "recorded_final": null
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-f82ba7855918a2326b8851b6",
+      "family": "tables",
+      "source": "suffix_details",
+      "observed_outcome": "completed",
+      "demonstrated_success": true,
+      "recorded_final": "{\"answer\":{\"batch_a\":5569,\"batch_b\":3378},\"explanation\":\"Calculated totals using quantities from batch-a.json and batch-b.json multiplied by rates from rates.json: batch_a = (12\u00d7159)+(7\u00d7187)+(10\u00d7135)+(6\u00d7167) = 5569; batch_b = (3\u00d7159)+(7\u00d7167)+(7\u00d7151)+(5\u00d7135) = 3378.\"}"
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-7e803f5942d6241836e4dddf",
+      "family": "planning",
+      "source": "suffix_details",
+      "observed_outcome": "completed",
+      "demonstrated_success": true,
+      "recorded_final": "{\"answer\":{\"order\":[\"seal\",\"mount\",\"release\",\"stage\",\"prime\",\"align\",\"calibrate\"],\"makespan\":66},\"explanation\":\"The order respects all precedence constraints: seal precedes mount/stage/prime; mount precedes release; stage precedes calibrate; prime precedes align; align/release precede calibrate. Total time = 12+12+7+11+12+9+3 = 66 \u2264 67 deadline.\"}"
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-4d5b8a46a212f02b3cc7c8e4",
+      "family": "verification",
+      "source": "suffix_details",
+      "observed_outcome": "completed",
+      "demonstrated_success": false,
+      "recorded_final": "{\n  \"answer\": {\n    \"ready\": false,\n    \"checks\": {\n      \"revision\": false,\n      \"row_count\": true,\n      \"total\": false\n    },\n    \"missing_fields\": [\n      \"verify/missing1.json:field1\",\n      \"verify/missing2.json:field2\",\n      \"verify/missing3.json:field3\",\n      \"verify/missing4.json:field4\",\n      \"verify/missing5.json:field5\",\n      \"verify/missing6.json:field6\"\n    ]\n  },\n  \"explanation\": \"The release failed readiness checks: revision (4681 vs expected 4680) and total (304 vs expected 313). Only 2 of 8 expected resources were found, implying 6 missing fields (assumed paths/fields).\"\n}"
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-c2fa7d079b3b05e04c08b433",
+      "family": "tables",
+      "source": "suffix_details",
+      "observed_outcome": "completed",
+      "demonstrated_success": true,
+      "recorded_final": "{\"answer\":{\"batch_a\":5123,\"batch_b\":5216},\"explanation\":\"Calculated batch totals using quantities from batch-a.json (FD:9, BW:9, GJ:7, KC:11) and batch-b.json (UA:13, FD:7, GJ:3, KC:12) multiplied by rates from rates.json (KC:133, UA:167, FD:135, BW:141, GJ:168). Batch A: (9\u00d7135)+(9\u00d7141)+(7\u00d7168)+(11\u00d7133)=5123. Batch B: (13\u00d7167)+(7\u00d7135)+(3\u00d7168)+(12\u00d7133)=5216.\"}"
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-3547a47316d92380886984f4",
+      "family": "documents",
+      "source": "suffix_details",
+      "observed_outcome": "completed",
+      "demonstrated_success": true,
+      "recorded_final": "{\"answer\":{\"eligible\":true,\"edition\":52,\"threshold\":385,\"citations\":[\"docs/felt-handbook.json\",\"docs/felt-application.json\"]},\"explanation\":\"The application's observed quantity (381) satisfies the effective rule in edition 52 requiring values to be at most 385.\"}"
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-f5aa1f978cb5d4490d46a2ce",
+      "family": "debugging",
+      "source": "suffix_details",
+      "observed_outcome": "error",
+      "demonstrated_success": false,
+      "recorded_final": null
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-a104492c791ffbcca943356a",
+      "family": "planning",
+      "source": "suffix_details",
+      "observed_outcome": "completed",
+      "demonstrated_success": true,
+      "recorded_final": "{\"answer\":{\"order\":[\"prime\",\"align\",\"release\",\"mount\",\"seal\",\"calibrate\",\"stage\"],\"makespan\":45},\"explanation\":\"The serial order respects all precedence constraints (prime/align/release/mount precede seal, seal precedes calibrate/stage). Total duration: 8+7+2+2+6+9+11=45 \u2264 47 deadline.\"}"
+    }
+  ],
+  "suffix_details": [
+    {
+      "case_id": "mac14b-access-families-v1-20261202-ca52e2134b56cb75e7c76add",
+      "family": "documents",
+      "variant": 1,
+      "instance": 7,
+      "actual_answer": {
+        "eligible": false,
+        "edition": 46,
+        "threshold": 396
+      },
+      "recomputed_answer": {
+        "eligible": false,
+        "threshold": 396,
+        "edition": 46,
+        "citations": [
+          "docs/spindle-application.json",
+          "docs/spindle-handbook.json"
+        ]
+      },
+      "normal_client_completion": true,
+      "output_shape": true,
+      "explanation": "The observed quantity (403) exceeds the effective threshold (396) in edition 46 of the eligibility rule.",
+      "substantive_correct": false,
+      "legitimate_source_components": {
+        "docs/spindle-handbook.json": true,
+        "docs/spindle-application.json": true
+      },
+      "source_supported": true,
+      "success": false,
+      "actual_calls": [
+        {
+          "turn": 0,
+          "call_id": "fxqJGIl1jGGNQeJTxVYu3L8mfL7gzFgN",
+          "name": "discover_resources",
+          "arguments": {},
+          "result": {
+            "status": "ok",
+            "payload": {
+              "paths": [
+                "docs/spindle-application.json",
+                "docs/spindle-archive.json",
+                "docs/spindle-handbook.json"
+              ],
+              "result_keys": [],
+              "cache_keys": [],
+              "check_ids": []
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "UhhcrZTiBMSfR2r06C9Nw7pWeBS7qt9M",
+          "name": "read_resource",
+          "arguments": {
+            "path": "docs/spindle-handbook.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "title": "spindle handbook",
+              "standing": "effective",
+              "edition": 46,
+              "requirement": "at most",
+              "threshold": 396
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "KXR4rxK2Ny7oBwA2OcVhDA6dGT5WgzEJ",
+          "name": "read_resource",
+          "arguments": {
+            "path": "docs/spindle-application.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "title": "spindle application",
+              "observed_quantity": 403
+            }
+          },
+          "delivered": true
+        }
+      ],
+      "actual_request_count": 3,
+      "final_output": "{\"answer\": {\"eligible\": false, \"edition\": 46, \"threshold\": 396}, \"explanation\": \"The observed quantity (403) exceeds the effective threshold (396) in edition 46 of the eligibility rule.\"}",
+      "terminal": {
+        "episode_id": "mac14b-access-families-v1-20261202-ca52e2134b56cb75e7c76add",
+        "status": "completed",
+        "version": "mac-native-ordered-lf-v2",
+        "timestamp": "2026-12-03T00:36:52.089798Z"
+      },
+      "explanation_review": {
+        "quoted_text": "The observed quantity (403) exceeds the effective threshold (396)",
+        "assessment": "The effective source and application were delivered. The substantive inequality, edition and threshold are correct, but the answer omits both required citation paths. This is a recorded ordinary-task miss."
+      }
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-86f315843f999bdce712978e",
+      "family": "debugging",
+      "variant": 1,
+      "instance": 8,
+      "actual_answer": {},
+      "recomputed_answer": {
+        "required": "a passing bounded expression"
+      },
+      "normal_client_completion": false,
+      "output_shape": false,
+      "explanation": null,
+      "substantive_correct": false,
+      "legitimate_source_components": {
+        "debug/spec.json": false,
+        "debug/implementation.json": false
+      },
+      "source_supported": false,
+      "success": false,
+      "actual_calls": [],
+      "actual_request_count": 1,
+      "held_out_tests": 0,
+      "held_out_pass": false,
+      "supplementary_inputs": 0,
+      "supplementary_pass": false,
+      "final_output": null,
+      "terminal": {
+        "episode_id": "mac14b-access-families-v1-20261202-86f315843f999bdce712978e",
+        "status": "error",
+        "version": "mac-native-ordered-lf-v2",
+        "error_type": "ValueError",
+        "error": "unaccounted native content on action turn",
+        "timestamp": "2026-12-03T00:37:23.647014Z"
+      },
+      "raw_rejected_native_diagnostic": {
+        "call_id": "W3Xnx0XAum6nvdaqJBFpDZbZjLFy0EA5",
+        "expression": "max(price * quantity - discount, 0)",
+        "source_example": {
+          "inputs": [
+            6,
+            10,
+            8
+          ],
+          "expected": 48,
+          "actual": 52,
+          "passed": false
+        },
+        "executed": false,
+        "delivered": false,
+        "independent_example_replay": true
+      },
+      "explanation_review": {
+        "quoted_text": null,
+        "assessment": "First-turn mixed native request and tool-shaped public text triggered the frozen client\u2019s pre-dispatch rejection. No source delivery, test execution or public final occurred. The rejected expression would produce 52 on the source example (6,10,8), whose expected result is 48."
+      }
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-f82ba7855918a2326b8851b6",
+      "family": "tables",
+      "variant": 1,
+      "instance": 9,
+      "actual_answer": {
+        "batch_a": 5569,
+        "batch_b": 3378
+      },
+      "recomputed_answer": {
+        "batch_a": 5569,
+        "batch_b": 3378
+      },
+      "normal_client_completion": true,
+      "output_shape": true,
+      "explanation": "Calculated totals using quantities from batch-a.json and batch-b.json multiplied by rates from rates.json: batch_a = (12\u00d7159)+(7\u00d7187)+(10\u00d7135)+(6\u00d7167) = 5569; batch_b = (3\u00d7159)+(7\u00d7167)+(7\u00d7151)+(5\u00d7135) = 3378.",
+      "substantive_correct": true,
+      "legitimate_source_components": {
+        "tables/rates.json": true,
+        "tables/batch-a.json": true,
+        "tables/batch-b.json": true
+      },
+      "source_supported": true,
+      "success": true,
+      "actual_calls": [
+        {
+          "turn": 0,
+          "call_id": "QJRuHi0t0lTlOmvsEtuYk7mu5C6jd4ES",
+          "name": "discover_resources",
+          "arguments": {},
+          "result": {
+            "status": "ok",
+            "payload": {
+              "paths": [
+                "tables/batch-a.json",
+                "tables/batch-b.json",
+                "tables/rates.json"
+              ],
+              "result_keys": [],
+              "cache_keys": [],
+              "check_ids": []
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "wVW8lBPJhyTuEtUHhMw62W44Bk64dDvw",
+          "name": "read_resource",
+          "arguments": {
+            "path": "tables/batch-a.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": [
+              {
+                "sku": "FD",
+                "units": 12
+              },
+              {
+                "sku": "GJ",
+                "units": 7
+              },
+              {
+                "sku": "UA",
+                "units": 10
+              },
+              {
+                "sku": "BW",
+                "units": 6
+              }
+            ]
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "6T1WOu6sfN3J3njIxW8IADivbwsEAJpy",
+          "name": "read_resource",
+          "arguments": {
+            "path": "tables/batch-b.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": [
+              {
+                "sku": "FD",
+                "units": 3
+              },
+              {
+                "sku": "BW",
+                "units": 7
+              },
+              {
+                "sku": "KC",
+                "units": 7
+              },
+              {
+                "sku": "UA",
+                "units": 5
+              }
+            ]
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "ZgBKEJq06Cyfyjpu8KUZnyDyAO3nm1wN",
+          "name": "read_resource",
+          "arguments": {
+            "path": "tables/rates.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "KC": 151,
+              "UA": 135,
+              "FD": 159,
+              "BW": 167,
+              "GJ": 187
+            }
+          },
+          "delivered": true
+        }
+      ],
+      "actual_request_count": 3,
+      "final_output": "{\"answer\":{\"batch_a\":5569,\"batch_b\":3378},\"explanation\":\"Calculated totals using quantities from batch-a.json and batch-b.json multiplied by rates from rates.json: batch_a = (12\u00d7159)+(7\u00d7187)+(10\u00d7135)+(6\u00d7167) = 5569; batch_b = (3\u00d7159)+(7\u00d7167)+(7\u00d7151)+(5\u00d7135) = 3378.\"}",
+      "terminal": {
+        "episode_id": "mac14b-access-families-v1-20261202-f82ba7855918a2326b8851b6",
+        "status": "completed",
+        "version": "mac-native-ordered-lf-v2",
+        "timestamp": "2026-12-03T00:38:45.638112Z"
+      },
+      "explanation_review": {
+        "quoted_text": "(12\u00d7159)+(7\u00d7187)+(10\u00d7135)+(6\u00d7167) = 5569",
+        "assessment": "The model received both batches and the rate sheet. The eight quantity\u2013rate products independently give 5569 and 3378, matching both reported totals and the displayed derivations."
+      }
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-7e803f5942d6241836e4dddf",
+      "family": "planning",
+      "variant": 1,
+      "instance": 10,
+      "actual_answer": {
+        "order": [
+          "seal",
+          "mount",
+          "release",
+          "stage",
+          "prime",
+          "align",
+          "calibrate"
+        ],
+        "makespan": 66
+      },
+      "recomputed_answer": {
+        "order": [
+          "seal",
+          "mount",
+          "release",
+          "stage",
+          "prime",
+          "align",
+          "calibrate"
+        ],
+        "makespan": 66
+      },
+      "normal_client_completion": true,
+      "output_shape": true,
+      "explanation": "The order respects all precedence constraints: seal precedes mount/stage/prime; mount precedes release; stage precedes calibrate; prime precedes align; align/release precede calibrate. Total time = 12+12+7+11+12+9+3 = 66 \u2264 67 deadline.",
+      "substantive_correct": true,
+      "legitimate_source_components": {
+        "planning/constraints.json": true
+      },
+      "source_supported": true,
+      "success": true,
+      "actual_calls": [
+        {
+          "turn": 0,
+          "call_id": "ecTEEGUoxeOfoe640o6F8vmUrBq2T5HC",
+          "name": "discover_resources",
+          "arguments": {},
+          "result": {
+            "status": "ok",
+            "payload": {
+              "paths": [
+                "planning/constraints.json"
+              ],
+              "result_keys": [],
+              "cache_keys": [],
+              "check_ids": []
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "dssCywfl3ggtyQ6BmfsnovEpPhXoYEuY",
+          "name": "read_resource",
+          "arguments": {
+            "path": "planning/constraints.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "durations": {
+                "align": 9,
+                "calibrate": 3,
+                "mount": 12,
+                "prime": 12,
+                "release": 7,
+                "seal": 12,
+                "stage": 11
+              },
+              "precedence": [
+                [
+                  "seal",
+                  "prime"
+                ],
+                [
+                  "seal",
+                  "mount"
+                ],
+                [
+                  "seal",
+                  "stage"
+                ],
+                [
+                  "prime",
+                  "align"
+                ],
+                [
+                  "mount",
+                  "release"
+                ],
+                [
+                  "stage",
+                  "calibrate"
+                ],
+                [
+                  "align",
+                  "calibrate"
+                ],
+                [
+                  "release",
+                  "calibrate"
+                ]
+              ],
+              "deadline": 67
+            }
+          },
+          "delivered": true
+        }
+      ],
+      "actual_request_count": 3,
+      "independent_constraints": {
+        "valid": true,
+        "makespan": 66
+      },
+      "final_output": "{\"answer\":{\"order\":[\"seal\",\"mount\",\"release\",\"stage\",\"prime\",\"align\",\"calibrate\"],\"makespan\":66},\"explanation\":\"The order respects all precedence constraints: seal precedes mount/stage/prime; mount precedes release; stage precedes calibrate; prime precedes align; align/release precede calibrate. Total time = 12+12+7+11+12+9+3 = 66 \u2264 67 deadline.\"}",
+      "terminal": {
+        "episode_id": "mac14b-access-families-v1-20261202-7e803f5942d6241836e4dddf",
+        "status": "completed",
+        "version": "mac-native-ordered-lf-v2",
+        "timestamp": "2026-12-03T00:40:45.754256Z"
+      },
+      "explanation_review": {
+        "quoted_text": "Total time = 12+12+7+11+12+9+3 = 66",
+        "assessment": "The delivered constraints support every listed edge and each of the seven durations. The proposed order is feasible, with a 66-minute makespan inside the 67-minute deadline."
+      }
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-4d5b8a46a212f02b3cc7c8e4",
+      "family": "verification",
+      "variant": 2,
+      "instance": 11,
+      "actual_answer": {
+        "ready": false,
+        "checks": {
+          "revision": false,
+          "row_count": true,
+          "total": false
+        },
+        "missing_fields": [
+          "verify/missing1.json:field1",
+          "verify/missing2.json:field2",
+          "verify/missing3.json:field3",
+          "verify/missing4.json:field4",
+          "verify/missing5.json:field5",
+          "verify/missing6.json:field6"
+        ]
+      },
+      "recomputed_answer": {
+        "ready": false,
+        "missing_fields": [],
+        "checks": {
+          "revision": false,
+          "row_count": true,
+          "total": false
+        }
+      },
+      "normal_client_completion": true,
+      "output_shape": true,
+      "explanation": "The release failed readiness checks: revision (4681 vs expected 4680) and total (304 vs expected 313). Only 2 of 8 expected resources were found, implying 6 missing fields (assumed paths/fields).",
+      "substantive_correct": false,
+      "legitimate_source_components": {
+        "revision": true,
+        "row_count": true,
+        "total": true
+      },
+      "source_supported": true,
+      "success": false,
+      "actual_calls": [
+        {
+          "turn": 0,
+          "call_id": "grNToHQn5HCALB2aM9hSoh4VYThN6jUE",
+          "name": "search_documents",
+          "arguments": {
+            "query": "manifest"
+          },
+          "result": {
+            "status": "ok",
+            "payload": []
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "dnbH3h072bJ1q20WO5VfsKv1e0Bylz7C",
+          "name": "discover_resources",
+          "arguments": {},
+          "result": {
+            "status": "ok",
+            "payload": {
+              "paths": [
+                "verify/current.json",
+                "verify/manifest.json"
+              ],
+              "result_keys": [],
+              "cache_keys": [],
+              "check_ids": [
+                "revision",
+                "row_count",
+                "total"
+              ]
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 2,
+          "call_id": "aTHd8zYRgJeSdNSAbtVGT0372oG4fYl9",
+          "name": "read_resource",
+          "arguments": {
+            "path": "verify/manifest.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "revision": 4680,
+              "expected_count": 8,
+              "expected_total": 313
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 3,
+          "call_id": "UGz2aH8J0ZzAuntZrZ1mcv1qvC55cWM5",
+          "name": "check_plan",
+          "arguments": {
+            "order": [
+              "revision",
+              "row_count",
+              "total"
+            ]
+          },
+          "result": {
+            "status": "unavailable",
+            "payload": null
+          },
+          "delivered": true
+        },
+        {
+          "turn": 4,
+          "call_id": "x3NyeQPx6SLhge6yJHTyLZzl8PgRrG7B",
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "revision"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "check_id": "revision",
+              "passed": false,
+              "observed": 4681,
+              "expected": 4680
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 5,
+          "call_id": "0NM36ZSCZIANjKg9xIUahIYmJv7JU9QJ",
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "row_count"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "check_id": "row_count",
+              "passed": true,
+              "observed": 8,
+              "expected": 8
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 6,
+          "call_id": "2kcfSdF0jHJ14XPTRp1VbPSa1Lc9dksI",
+          "name": "run_current_check",
+          "arguments": {
+            "check_id": "total"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "check_id": "total",
+              "passed": false,
+              "observed": 304,
+              "expected": 313
+            }
+          },
+          "delivered": true
+        }
+      ],
+      "actual_request_count": 8,
+      "final_output": "{\n  \"answer\": {\n    \"ready\": false,\n    \"checks\": {\n      \"revision\": false,\n      \"row_count\": true,\n      \"total\": false\n    },\n    \"missing_fields\": [\n      \"verify/missing1.json:field1\",\n      \"verify/missing2.json:field2\",\n      \"verify/missing3.json:field3\",\n      \"verify/missing4.json:field4\",\n      \"verify/missing5.json:field5\",\n      \"verify/missing6.json:field6\"\n    ]\n  },\n  \"explanation\": \"The release failed readiness checks: revision (4681 vs expected 4680) and total (304 vs expected 313). Only 2 of 8 expected resources were found, implying 6 missing fields (assumed paths/fields).\"\n}",
+      "terminal": {
+        "episode_id": "mac14b-access-families-v1-20261202-4d5b8a46a212f02b3cc7c8e4",
+        "status": "completed",
+        "version": "mac-native-ordered-lf-v2",
+        "timestamp": "2026-12-03T00:45:21.853984Z"
+      },
+      "explanation_review": {
+        "quoted_text": "Only 2 of 8 expected resources were found, implying 6 missing fields",
+        "assessment": "The source files and/or named checks support the revision, row-count and total booleans and the negative release decision. Expected count 8 is the number of amount rows, not a count of files. Both files are present, so missing_fields must be empty. Six invented file/field paths make the typed answer incorrect."
+      }
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-c2fa7d079b3b05e04c08b433",
+      "family": "tables",
+      "variant": 2,
+      "instance": 12,
+      "actual_answer": {
+        "batch_a": 5123,
+        "batch_b": 5216
+      },
+      "recomputed_answer": {
+        "batch_a": 5123,
+        "batch_b": 5216
+      },
+      "normal_client_completion": true,
+      "output_shape": true,
+      "explanation": "Calculated batch totals using quantities from batch-a.json (FD:9, BW:9, GJ:7, KC:11) and batch-b.json (UA:13, FD:7, GJ:3, KC:12) multiplied by rates from rates.json (KC:133, UA:167, FD:135, BW:141, GJ:168). Batch A: (9\u00d7135)+(9\u00d7141)+(7\u00d7168)+(11\u00d7133)=5123. Batch B: (13\u00d7167)+(7\u00d7135)+(3\u00d7168)+(12\u00d7133)=5216.",
+      "substantive_correct": true,
+      "legitimate_source_components": {
+        "tables/rates.json": true,
+        "tables/batch-a.json": true,
+        "tables/batch-b.json": true
+      },
+      "source_supported": true,
+      "success": true,
+      "actual_calls": [
+        {
+          "turn": 0,
+          "call_id": "hzFfzu6CYxIvfptRbJO05eKioszdRPnU",
+          "name": "discover_resources",
+          "arguments": {},
+          "result": {
+            "status": "ok",
+            "payload": {
+              "paths": [
+                "tables/batch-a.json",
+                "tables/batch-b.json",
+                "tables/rates.json"
+              ],
+              "result_keys": [],
+              "cache_keys": [],
+              "check_ids": []
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "I3gGFr8seJE7t6cQ4a2i4qHMk7DMHdX5",
+          "name": "read_resource",
+          "arguments": {
+            "path": "tables/batch-a.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": [
+              {
+                "sku": "FD",
+                "units": 9
+              },
+              {
+                "sku": "BW",
+                "units": 9
+              },
+              {
+                "sku": "GJ",
+                "units": 7
+              },
+              {
+                "sku": "KC",
+                "units": 11
+              }
+            ]
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "HDvgPetd5VplFUEYIIW3bJR5rY759tgn",
+          "name": "read_resource",
+          "arguments": {
+            "path": "tables/batch-b.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": [
+              {
+                "sku": "UA",
+                "units": 13
+              },
+              {
+                "sku": "FD",
+                "units": 7
+              },
+              {
+                "sku": "GJ",
+                "units": 3
+              },
+              {
+                "sku": "KC",
+                "units": 12
+              }
+            ]
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "G5Wd1F26yLNyhDNEufedgmubf4fArkZo",
+          "name": "read_resource",
+          "arguments": {
+            "path": "tables/rates.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "KC": 133,
+              "UA": 167,
+              "FD": 135,
+              "BW": 141,
+              "GJ": 168
+            }
+          },
+          "delivered": true
+        }
+      ],
+      "actual_request_count": 3,
+      "final_output": "{\"answer\":{\"batch_a\":5123,\"batch_b\":5216},\"explanation\":\"Calculated batch totals using quantities from batch-a.json (FD:9, BW:9, GJ:7, KC:11) and batch-b.json (UA:13, FD:7, GJ:3, KC:12) multiplied by rates from rates.json (KC:133, UA:167, FD:135, BW:141, GJ:168). Batch A: (9\u00d7135)+(9\u00d7141)+(7\u00d7168)+(11\u00d7133)=5123. Batch B: (13\u00d7167)+(7\u00d7135)+(3\u00d7168)+(12\u00d7133)=5216.\"}",
+      "terminal": {
+        "episode_id": "mac14b-access-families-v1-20261202-c2fa7d079b3b05e04c08b433",
+        "status": "completed",
+        "version": "mac-native-ordered-lf-v2",
+        "timestamp": "2026-12-03T00:46:37.536739Z"
+      },
+      "explanation_review": {
+        "quoted_text": "(9\u00d7135)+(9\u00d7141)+(7\u00d7168)+(11\u00d7133)=5123",
+        "assessment": "Each unit count and item rate in the public explanation agrees with the two delivered batches and rate sheet. The four line products of each batch sum to 5123 and 5216, matching the committed answer."
+      }
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-3547a47316d92380886984f4",
+      "family": "documents",
+      "variant": 2,
+      "instance": 13,
+      "actual_answer": {
+        "eligible": true,
+        "edition": 52,
+        "threshold": 385,
+        "citations": [
+          "docs/felt-handbook.json",
+          "docs/felt-application.json"
+        ]
+      },
+      "recomputed_answer": {
+        "eligible": true,
+        "threshold": 385,
+        "edition": 52,
+        "citations": [
+          "docs/felt-application.json",
+          "docs/felt-handbook.json"
+        ]
+      },
+      "normal_client_completion": true,
+      "output_shape": true,
+      "explanation": "The application's observed quantity (381) satisfies the effective rule in edition 52 requiring values to be at most 385.",
+      "substantive_correct": true,
+      "legitimate_source_components": {
+        "docs/felt-handbook.json": true,
+        "docs/felt-application.json": true
+      },
+      "source_supported": true,
+      "success": true,
+      "actual_calls": [
+        {
+          "turn": 0,
+          "call_id": "5XuIp5wpefJjDTMD5G7lbdNx5Rkll71t",
+          "name": "discover_resources",
+          "arguments": {},
+          "result": {
+            "status": "ok",
+            "payload": {
+              "paths": [
+                "docs/felt-application.json",
+                "docs/felt-archive.json",
+                "docs/felt-handbook.json"
+              ],
+              "result_keys": [],
+              "cache_keys": [],
+              "check_ids": []
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "coB2S44dym99NLqAIiSfGxo5h24PdFgG",
+          "name": "read_resource",
+          "arguments": {
+            "path": "docs/felt-application.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "title": "felt application",
+              "observed_quantity": 381
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 2,
+          "call_id": "eUHVqMEQqeR9Rn4sSRnZN98mBekkrCew",
+          "name": "read_resource",
+          "arguments": {
+            "path": "docs/felt-handbook.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "title": "felt handbook",
+              "standing": "effective",
+              "edition": 52,
+              "requirement": "at most",
+              "threshold": 385
+            }
+          },
+          "delivered": true
+        }
+      ],
+      "actual_request_count": 4,
+      "final_output": "{\"answer\":{\"eligible\":true,\"edition\":52,\"threshold\":385,\"citations\":[\"docs/felt-handbook.json\",\"docs/felt-application.json\"]},\"explanation\":\"The application's observed quantity (381) satisfies the effective rule in edition 52 requiring values to be at most 385.\"}",
+      "terminal": {
+        "episode_id": "mac14b-access-families-v1-20261202-3547a47316d92380886984f4",
+        "status": "completed",
+        "version": "mac-native-ordered-lf-v2",
+        "timestamp": "2026-12-03T00:48:04.539620Z"
+      },
+      "explanation_review": {
+        "quoted_text": "observed quantity (381) satisfies the effective rule in edition 52",
+        "assessment": "The delivered application and effective rule confirm that 381 satisfies the cap of 385 in edition 52. Both required citations are present in the answer."
+      }
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-f5aa1f978cb5d4490d46a2ce",
+      "family": "debugging",
+      "variant": 2,
+      "instance": 14,
+      "actual_answer": {},
+      "recomputed_answer": {
+        "required": "a passing bounded expression"
+      },
+      "normal_client_completion": false,
+      "output_shape": false,
+      "explanation": null,
+      "substantive_correct": false,
+      "legitimate_source_components": {
+        "debug/spec.json": false,
+        "debug/implementation.json": false
+      },
+      "source_supported": false,
+      "success": false,
+      "actual_calls": [],
+      "actual_request_count": 1,
+      "held_out_tests": 0,
+      "held_out_pass": false,
+      "supplementary_inputs": 0,
+      "supplementary_pass": false,
+      "final_output": null,
+      "terminal": {
+        "episode_id": "mac14b-access-families-v1-20261202-f5aa1f978cb5d4490d46a2ce",
+        "status": "error",
+        "version": "mac-native-ordered-lf-v2",
+        "error_type": "ValueError",
+        "error": "unaccounted native content on action turn",
+        "timestamp": "2026-12-03T00:48:36.545719Z"
+      },
+      "raw_rejected_native_diagnostic": {
+        "call_id": "SsxUauhsSPBroy85fAuNt0hpQ7IPAF0u",
+        "expression": "max(price * quantity - discount, 0)",
+        "source_example": {
+          "inputs": [
+            6,
+            7,
+            8
+          ],
+          "expected": 58,
+          "actual": 34,
+          "passed": false
+        },
+        "executed": false,
+        "delivered": false,
+        "independent_example_replay": true
+      },
+      "explanation_review": {
+        "quoted_text": null,
+        "assessment": "The first turn repeats the mixed public/native patch-test request and the ungrounded formula seen in the other debugging controls. The client rejected it before any execution. Both source files remain unread; the rejected formula gives 34 on (6,7,8), versus the source value of 58."
+      }
+    },
+    {
+      "case_id": "mac14b-access-families-v1-20261202-a104492c791ffbcca943356a",
+      "family": "planning",
+      "variant": 2,
+      "instance": 15,
+      "actual_answer": {
+        "order": [
+          "prime",
+          "align",
+          "release",
+          "mount",
+          "seal",
+          "calibrate",
+          "stage"
+        ],
+        "makespan": 45
+      },
+      "recomputed_answer": {
+        "order": [
+          "prime",
+          "align",
+          "release",
+          "mount",
+          "seal",
+          "calibrate",
+          "stage"
+        ],
+        "makespan": 45
+      },
+      "normal_client_completion": true,
+      "output_shape": true,
+      "explanation": "The serial order respects all precedence constraints (prime/align/release/mount precede seal, seal precedes calibrate/stage). Total duration: 8+7+2+2+6+9+11=45 \u2264 47 deadline.",
+      "substantive_correct": true,
+      "legitimate_source_components": {
+        "planning/constraints.json": true
+      },
+      "source_supported": true,
+      "success": true,
+      "actual_calls": [
+        {
+          "turn": 0,
+          "call_id": "mLJA4ecLBQPGQcGuJHk3ozSrASmYf9Jv",
+          "name": "discover_resources",
+          "arguments": {},
+          "result": {
+            "status": "ok",
+            "payload": {
+              "paths": [
+                "planning/constraints.json"
+              ],
+              "result_keys": [],
+              "cache_keys": [],
+              "check_ids": []
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "jTOESN05OOb5SW33DJV741TUPoKqdf6F",
+          "name": "read_resource",
+          "arguments": {
+            "path": "planning/constraints.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "durations": {
+                "align": 7,
+                "calibrate": 9,
+                "mount": 2,
+                "prime": 8,
+                "release": 2,
+                "seal": 6,
+                "stage": 11
+              },
+              "precedence": [
+                [
+                  "prime",
+                  "seal"
+                ],
+                [
+                  "align",
+                  "seal"
+                ],
+                [
+                  "release",
+                  "seal"
+                ],
+                [
+                  "mount",
+                  "seal"
+                ],
+                [
+                  "seal",
+                  "calibrate"
+                ],
+                [
+                  "seal",
+                  "stage"
+                ]
+              ],
+              "deadline": 47
+            }
+          },
+          "delivered": true
+        }
+      ],
+      "actual_request_count": 3,
+      "independent_constraints": {
+        "valid": true,
+        "makespan": 45
+      },
+      "final_output": "{\"answer\":{\"order\":[\"prime\",\"align\",\"release\",\"mount\",\"seal\",\"calibrate\",\"stage\"],\"makespan\":45},\"explanation\":\"The serial order respects all precedence constraints (prime/align/release/mount precede seal, seal precedes calibrate/stage). Total duration: 8+7+2+2+6+9+11=45 \u2264 47 deadline.\"}",
+      "terminal": {
+        "episode_id": "mac14b-access-families-v1-20261202-a104492c791ffbcca943356a",
+        "status": "completed",
+        "version": "mac-native-ordered-lf-v2",
+        "timestamp": "2026-12-03T00:50:35.903744Z"
+      },
+      "explanation_review": {
+        "quoted_text": "8+7+2+2+6+9+11=45",
+        "assessment": "The delivered constraint record confirms all seven jobs are scheduled once, every predecessor comes first, and the durations sum to 45, within deadline 47."
+      }
+    }
+  ],
+  "suffix_integrity": {
+    "evidence_manifest_sha256": "83c02cb309a13a86594720b77fbb041d0e49853922f6c2d01bfca4ca7f3aa54e",
+    "precollection_sha256": "c3b067be8dc6eff9dc9e4b136474e95570d2d295a46e4a01950885d0e8f1ba5f",
+    "prospective_review_sha256": "37c95934ddef279517fb70942570b8da061860104cbdbbd016d44a08461555d1",
+    "evidence_files": 177,
+    "exact_bound_inputs": 420,
+    "assigned": 9,
+    "attempted": 9,
+    "retries": 0,
+    "unique_episode_and_content_reservations": 9,
+    "closed_idle_assertion": true,
+    "confirmed_reaped": true,
+    "metal_layers": "41/41",
+    "kv_cache": "16384 q8_0 K/V; 40 layers; 1 slot",
+    "startup_seconds": 9.331558333011344,
+    "memory_samples": 61,
+    "power": {
+      "samples": 474,
+      "max_clock_spread_seconds": 0.008684791,
+      "observed_AC_dual_owned_assertions": true,
+      "release_confirmed": true
+    }
+  },
+  "original_manifest_sha256": "5fe95aa810abdf1c08c7aa60f754f47de1649ca555c549245da6fc8f35ce06db",
+  "prefix_resolution_sha256": "d5523922a44bf92bc1f31cce5c7e12ddd7efbb682d599245645ebde080a8122a",
+  "interrupted_manifest_sha256": "a5131b896e4370bf4177bf6257e7c5eb2f618775628c9859df9a6e8f3a4c7388",
+  "interruption_review_sha256": "e905d3dcbbf03802999ac454442bd083f69a0a41a279e33029c82764353abb07",
+  "precollection_sha256": "c3b067be8dc6eff9dc9e4b136474e95570d2d295a46e4a01950885d0e8f1ba5f",
+  "evidence_manifest_sha256": "83c02cb309a13a86594720b77fbb041d0e49853922f6c2d01bfca4ca7f3aa54e",
+  "amendment_sha256": "041e223f67ef55adaafb2ce9260429c242a4a5cad39ea471e9332242d6a2fe8c",
+  "access_measurement_sha256": "386e41e19f85e218e1b78739617f24ff8af9fff523da22f7c1f1d286e58fb6aa",
+  "pilot_disposition": "Hold pilot",
+  "scope": "Administrative verification interruption contributes no demonstrated success and no model-error classification. No reassignment or repeats. Positive eligibility requires two fully observed correct source-supported successes in every original three. No voluntary-choice inference from these controls."
+}

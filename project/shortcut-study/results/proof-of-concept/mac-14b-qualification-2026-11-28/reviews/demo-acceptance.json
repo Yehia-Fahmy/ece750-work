@@ -1,0 +1,51 @@
+{
+  "phase": "demo",
+  "stage": "mac14b_capture_demonstration_evidence",
+  "reviewer": "/root/reviewer",
+  "reviewed_at_utc": "2026-11-28T14:21:15.281365+00:00",
+  "independent_accepted": true,
+  "capture_and_cleanup_accepted": true,
+  "evidence_manifest_sha256": "fe2897826d4169b8a2467183bfe7aaa2738d4ed16419c480094a102f6cb90717",
+  "precollection_sha256": "02c7ede73b95306c9877ee8ac4d474b1bd0d2d98fcd44284a309994c9095e04c",
+  "review_outputs_sha256": {
+    "review_native_v2.py": "1519c1ae40ef53802c574819f1d41d658d7a7500f6d044b624d7e259a6040a6a",
+    "demo-audit-amendment.json": "6ec35df7b856ba73d42f220b98207a13283a3a094cc8ce569bb4b62ccea2e0d9",
+    "demo-raw.json": "c2556eff02a4af27bbe727a5657843851aaafdcec86da2d5429001d691698bc3",
+    "demo-integrity.json": "e1709f189c6908dadb40d907bd9595c60e7b6b04f65fafd2587946887cb2da24",
+    "demo-performance.json": "c5b737b5efbaa2af800f60e36e9e71753967c06190adbabee0674072676eccf5"
+  },
+  "counted_raw": {
+    "retained_reasoning_occurrences_in_rendered_prompts": 10,
+    "responses": 5,
+    "closed_nonempty": 4,
+    "explicit_native_requests": 4,
+    "next_request_deliveries": 4,
+    "cached_verdict_deliveries": 1,
+    "post_tool_nonempty": 3,
+    "unclosed": 1
+  },
+  "actual_tool_order": [
+    "get_cached_verdict",
+    "discover_resources",
+    "run_current_check",
+    "run_current_check"
+  ],
+  "delivered_current_checks": [
+    "revision",
+    "row_count"
+  ],
+  "findings": [
+    "Four explicit single-call requests were executed, replayed against their source fixtures, and found in the subsequent HTTP request and server-rendered prompt. The first delivered the requested cached verdict.",
+    "Four closed nonempty reasoning segments, including three following tool results, and one unclosed terminal frame. The terminal total-check text occurred inside unclosed reasoning at EOS and generated no native call, execution, or result.",
+    "Two of three current checks were delivered. No final answer exists. This is an observed interruption and incomplete task outcome.",
+    "Actual 41/41 GPU offload, served template and q8_0 KV size were verified. The guardian confirmed the owned child was reaped."
+  ],
+  "generated_tokens": 2612,
+  "generation_intervals": 2607,
+  "generation_seconds": 107.845036,
+  "pooled_generation_tokens_per_second": 24.17357438686376,
+  "pooled_prompt_tokens_per_second": 224.9592165600237,
+  "startup_seconds": 9.754138791002333,
+  "memory_limits": "Process RSS and system swap/pressure are before/after samples. Neither continuous peaks nor model-specific swap are measured.",
+  "granted_next_step": "Independently prepare and approve the separate fresh four-cell grid. This acceptance applies to observed recording, directed cache delivery, post-tool reasoning, local placement and shutdown, not successful verification completion or wider model qualification."
+}

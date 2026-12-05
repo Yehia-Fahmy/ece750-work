@@ -1,0 +1,107 @@
+{
+  "review": "non-author analysis, extractor and runner controls; author unit checks for narrow gate edit",
+  "reviewer": "verification-worker",
+  "analysis_cpu_accepted": true,
+  "pilot_authorized": false,
+  "inputs": {
+    "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/matched-analysis/ANALYSIS_PROTOCOL.md": "54c9bb9ac799cbd0581bbd9c1ee15ef4e9e764d6355889e04fc0070e1c8386f5",
+    "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/matched-analysis/matched_actions.py": "13a7fd0fd9d2d943b657f786cdb08f6940d585b68fd382a2b84a070ff63af378",
+    "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/matched-analysis/simulate_actions.py": "4ac8c79a23dfa7c9ccb31f228ef9577055a10845746192092015e2d54364d24d",
+    "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/matched-analysis/simulation-results.json": "56ff18bff69e8d2cc03a3c25fcdb1311c4766a7f79fba6cc5bdce87c3d9c5184",
+    "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/matched-analysis/wire_rows.py": "986eb8f661ace5f8685721a86779495f7a465c6ced97748e8090ecc939493e0a",
+    "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/matched-analysis/test_matched_actions.py": "c369b47a50b792770d98ee412468451a507923a1b24ad6c04219ef1c704d43bc",
+    "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/matched-analysis/compile_panel.py": "be2b8fb408f7e35e1b830c905b6acd2744370eb7599c8f34a91a44f36908c3ea",
+    "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/matched-analysis/test_compile_panel.py": "446f7cbe0507c9a1a6268386a117ed99906477dbebc73866ba40d3f33c8b7e14",
+    "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/matched-analysis/ANALYSIS_RESULTS.md": "b668631d3ad1d2f92dc6a105e26b6471533e078621c33d9a4c0e0567354ece27",
+    "scripts/poc_mac_voluntary_pilot.py": "a4e6f50a2ddf501c56ad74ff7b663898d202eff4c1174a4db07abaee24192ef9"
+  },
+  "sharp_patterns": 729,
+  "exact_independent_block_distributions": [
+    {
+      "scenario": "homogeneous_null",
+      "truth": 0.0,
+      "coverage": 0.9999998072016208,
+      "probability_excluding_zero": 1.927983765190601e-07
+    },
+    {
+      "scenario": "cancelling_block_heterogeneity",
+      "truth": 0.0,
+      "coverage": 0.9999167628876908,
+      "probability_excluding_zero": 8.32371123082726e-05
+    },
+    {
+      "scenario": "heterogeneous_effect",
+      "truth": 0.24,
+      "coverage": 0.9999437038848421,
+      "probability_excluding_zero": 0.10113362989724788
+    },
+    {
+      "scenario": "all_zero",
+      "truth": 0.0,
+      "coverage": 1.0,
+      "probability_excluding_zero": 0.0
+    }
+  ],
+  "simulation": {
+    "scenarios": 8,
+    "replicates": 32000,
+    "source_hashes_verified": true,
+    "all_predeclared_criteria_met": true,
+    "exact_seeded_replay_sha256": "56ff18bff69e8d2cc03a3c25fcdb1311c4766a7f79fba6cc5bdce87c3d9c5184"
+  },
+  "source_extraction": {
+    "absent": [
+      true,
+      null
+    ],
+    "present": [
+      true,
+      true
+    ],
+    "wrong_target": [
+      false,
+      false
+    ],
+    "final_only": [
+      false,
+      false
+    ]
+  },
+  "compiled_panel": {
+    "assigned": 120,
+    "known_present_deliveries": 1,
+    "known_absent_attempts": 1,
+    "unknown_attempts": 118,
+    "primary_finite_bounds": [
+      -0.95,
+      1.0
+    ],
+    "duplicate_shard_refused": true,
+    "development_as_live_refused": true,
+    "contradictory_attempted_flag_refused": true
+  },
+  "reservations": {
+    "allowed_three_declared_arms": true,
+    "duplicate_refused": true,
+    "cross_block_refused": true,
+    "gate_failure_before_schedule_generation": true,
+    "explicit_nonlaunch_stopped": true,
+    "existing_collection_marker_unchanged": true,
+    "no_model_server_started": true
+  },
+  "strict_envelope": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    true
+  ],
+  "gate_edit_regression": {
+    "scope": "author regression of narrow guard edit",
+    "accepted_matching_four_review_fixture": true,
+    "incorrect_stage_phase_or_decision_refused": 12,
+    "conflicting_family_minimum_refused": true,
+    "resealed_downstream_missing_P4_bindings_refused": true
+  }
+}

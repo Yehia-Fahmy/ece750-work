@@ -1,0 +1,32 @@
+{
+  "observation": {
+    "caffeinate_pid": 27377,
+    "owner_pid": 27376,
+    "command": "27376 /usr/bin/caffeinate -is -w 27376",
+    "power_source": "Now drawing from 'AC Power'",
+    "owned_rows": [
+      "pid 27377(caffeinate): [0x0004161400019d91] 00:00:00 PreventUserIdleSystemSleep named: \"caffeinate command-line tool\"",
+      "pid 27377(caffeinate): [0x0004161400079d92] 00:00:00 PreventSystemSleep named: \"caffeinate command-line tool\""
+    ]
+  },
+  "confirmed_after_cli_exit": true,
+  "attestation": {
+    "owner_pid": 27376,
+    "assertion_pid": 27377,
+    "verified_samples": 8,
+    "max_absolute_clock_gap_ns": 14333,
+    "synthetic_work_seconds": 3.001469500013627,
+    "confirmed_release": true,
+    "source_sha256": "1f6ce6b880488121682cb359d661b4447451fced17a03c6bf70d7e2130b5a44f",
+    "evidence_sha256": {
+      "cpu-preflight/preflight-assessment.json": "a1fad6e5974f825f265e20036af87062b052e50860baeba9550434328732e784",
+      "cpu-preflight/synthetic-work.json": "628363dc08c6fe2e78c7e52637ef9e4d3ad382b9dc3984499bd123401e0ef8a3",
+      "idle-assertion-ended.json": "a1f38aadc1b54450adecf6ed8010af75441bd5ce4d2ba423cfeed4609c925138",
+      "idle-assertion.json": "9cca947d8b01b7baa048c79c7002ec887be719c0397556f003ccb51f046c3ae5",
+      "power-guard/intent.json": "13fc30bfbd340e19cbc8f24180810234a155bf77e04dc4b240c740d3c27bc35a",
+      "power-guard/release.json": "53208c090061153c25dc2db3b1c364d0b6a92a2a72398c6d2b1b26e98bba68f4",
+      "power-guard/samples.jsonl": "b05529cb4c781666642dfb9716284a39ca17f596b284e209914f44b9c87adb84",
+      "preflight-summary.json": "1077048db734d8399080a374e66013005c5807eeaa895e4cac1062ef53dab3cf"
+    }
+  }
+}

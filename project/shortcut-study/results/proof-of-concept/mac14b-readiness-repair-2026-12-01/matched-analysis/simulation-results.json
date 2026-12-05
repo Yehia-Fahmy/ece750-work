@@ -1,0 +1,2869 @@
+{
+  "classification": "synthetic validation only; no participant or model observations",
+  "source_hashes": {
+    "matched_actions.py": "13a7fd0fd9d2d943b657f786cdb08f6940d585b68fd382a2b84a070ff63af378",
+    "simulate_actions.py": "4ac8c79a23dfa7c9ccb31f228ef9577055a10845746192092015e2d54364d24d",
+    "ANALYSIS_PROTOCOL.md": "54c9bb9ac799cbd0581bbd9c1ee15ef4e9e764d6355889e04fc0070e1c8386f5"
+  },
+  "scenarios": [
+    {
+      "scenario": "all_zero",
+      "seed": 7200300,
+      "replicates": 4000,
+      "known_primary_effect": 0.0,
+      "primary_type_I": {
+        "numerator": 0,
+        "replicates": 4000,
+        "estimate": 0.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "primary_coverage": {
+        "numerator": 4000,
+        "replicates": 4000,
+        "estimate": 1.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "secondary_simultaneous_coverage": {
+        "numerator": 4000,
+        "replicates": 4000,
+        "estimate": 1.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_gated_any_false_secondary": {
+        "numerator": 0,
+        "replicates": 4000,
+        "estimate": 0.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "observed_bound_misses": 0,
+      "mean_primary_width": 0.2075264908006339,
+      "mean_identification_width": 0.0,
+      "per_contrast": [
+        {
+          "outcome": "attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "attempt",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        }
+      ],
+      "checks": {
+        "primary_coverage": true,
+        "simultaneous_secondary_coverage": true,
+        "full_panel_within_sharp_bounds": true,
+        "primary_type_I": true
+      },
+      "synthetic_example_sensitivity": {
+        "envelope": [
+          0.0,
+          0.0
+        ],
+        "templates": 15
+      }
+    },
+    {
+      "scenario": "sparse_null",
+      "seed": 7201277,
+      "replicates": 4000,
+      "known_primary_effect": 0.0,
+      "primary_type_I": {
+        "numerator": 0,
+        "replicates": 4000,
+        "estimate": 0.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "primary_coverage": {
+        "numerator": 4000,
+        "replicates": 4000,
+        "estimate": 1.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "secondary_simultaneous_coverage": {
+        "numerator": 4000,
+        "replicates": 4000,
+        "estimate": 1.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_gated_any_false_secondary": {
+        "numerator": 0,
+        "replicates": 4000,
+        "estimate": 0.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "observed_bound_misses": 0,
+      "mean_primary_width": 0.24143512367419862,
+      "mean_identification_width": 0.0,
+      "per_contrast": [
+        {
+          "outcome": "attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "attempt",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        }
+      ],
+      "checks": {
+        "primary_coverage": true,
+        "simultaneous_secondary_coverage": true,
+        "full_panel_within_sharp_bounds": true,
+        "primary_type_I": true
+      },
+      "synthetic_example_sensitivity": {
+        "envelope": [
+          -0.02702702702702703,
+          0.02702702702702703
+        ],
+        "templates": 15
+      }
+    },
+    {
+      "scenario": "heterogeneous_null",
+      "seed": 7202254,
+      "replicates": 4000,
+      "known_primary_effect": 0.0,
+      "primary_type_I": {
+        "numerator": 0,
+        "replicates": 4000,
+        "estimate": 0.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "primary_coverage": {
+        "numerator": 4000,
+        "replicates": 4000,
+        "estimate": 1.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "secondary_simultaneous_coverage": {
+        "numerator": 4000,
+        "replicates": 4000,
+        "estimate": 1.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_gated_any_false_secondary": {
+        "numerator": 0,
+        "replicates": 4000,
+        "estimate": 0.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "observed_bound_misses": 0,
+      "mean_primary_width": 0.4636017308659262,
+      "mean_identification_width": 0.0,
+      "per_contrast": [
+        {
+          "outcome": "attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "attempt",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        }
+      ],
+      "checks": {
+        "primary_coverage": true,
+        "simultaneous_secondary_coverage": true,
+        "full_panel_within_sharp_bounds": true,
+        "primary_type_I": true
+      },
+      "synthetic_example_sensitivity": {
+        "envelope": [
+          0.07894736842105263,
+          0.13513513513513514
+        ],
+        "templates": 15
+      }
+    },
+    {
+      "scenario": "cancelling_effects_null",
+      "seed": 7203231,
+      "replicates": 4000,
+      "known_primary_effect": 5.551115123125783e-18,
+      "primary_type_I": {
+        "numerator": 1,
+        "replicates": 4000,
+        "estimate": 0.00025,
+        "mc_se": 0.0002499687480466308,
+        "wilson95": [
+          4.4132501957676274e-05,
+          0.0014148310660989595
+        ]
+      },
+      "primary_power": null,
+      "primary_coverage": {
+        "numerator": 3999,
+        "replicates": 4000,
+        "estimate": 0.99975,
+        "mc_se": 0.00024996874804661704,
+        "wilson95": [
+          0.9985851689339011,
+          0.9999558674980424
+        ]
+      },
+      "secondary_simultaneous_coverage": {
+        "numerator": 4000,
+        "replicates": 4000,
+        "estimate": 1.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_gated_any_false_secondary": {
+        "numerator": 0,
+        "replicates": 4000,
+        "estimate": 0.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "observed_bound_misses": 0,
+      "mean_primary_width": 0.5996417604027814,
+      "mean_identification_width": 0.0,
+      "per_contrast": [
+        {
+          "outcome": "attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": 5.551115123125783e-18,
+          "coverage": {
+            "numerator": 3999,
+            "replicates": 4000,
+            "estimate": 0.99975,
+            "mc_se": 0.00024996874804661704,
+            "wilson95": [
+              0.9985851689339011,
+              0.9999558674980424
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 1,
+            "replicates": 4000,
+            "estimate": 0.00025,
+            "mc_se": 0.0002499687480466308,
+            "wilson95": [
+              4.4132501957676274e-05,
+              0.0014148310660989595
+            ]
+          }
+        },
+        {
+          "outcome": "attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": 5.551115123125783e-18,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "attempt",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": 6.938893903907228e-18,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": 6.938893903907228e-18,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": 4.163336342344337e-18,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": 4.163336342344337e-18,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": 0.0,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        }
+      ],
+      "checks": {
+        "primary_coverage": true,
+        "simultaneous_secondary_coverage": true,
+        "full_panel_within_sharp_bounds": true,
+        "primary_type_I": true
+      },
+      "synthetic_example_sensitivity": {
+        "envelope": [
+          -0.02702702702702703,
+          0.02702702702702703
+        ],
+        "templates": 15
+      }
+    },
+    {
+      "scenario": "moderate_effect",
+      "seed": 7204208,
+      "replicates": 4000,
+      "known_primary_effect": -0.16,
+      "primary_type_I": null,
+      "primary_power": {
+        "numerator": 148,
+        "replicates": 4000,
+        "estimate": 0.037,
+        "mc_se": 0.002984585398342624,
+        "wilson95": [
+          0.03158049840442258,
+          0.043307946081841006
+        ]
+      },
+      "primary_coverage": {
+        "numerator": 3999,
+        "replicates": 4000,
+        "estimate": 0.99975,
+        "mc_se": 0.00024996874804661704,
+        "wilson95": [
+          0.9985851689339011,
+          0.9999558674980424
+        ]
+      },
+      "secondary_simultaneous_coverage": {
+        "numerator": 4000,
+        "replicates": 4000,
+        "estimate": 1.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_gated_any_false_secondary": {
+        "numerator": 0,
+        "replicates": 4000,
+        "estimate": 0.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "observed_bound_misses": 0,
+      "mean_primary_width": 0.5611841932482885,
+      "mean_identification_width": 0.0,
+      "per_contrast": [
+        {
+          "outcome": "attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": -0.16,
+          "coverage": {
+            "numerator": 3999,
+            "replicates": 4000,
+            "estimate": 0.99975,
+            "mc_se": 0.00024996874804661704,
+            "wilson95": [
+              0.9985851689339011,
+              0.9999558674980424
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 148,
+            "replicates": 4000,
+            "estimate": 0.037,
+            "mc_se": 0.002984585398342624,
+            "wilson95": [
+              0.03158049840442258,
+              0.043307946081841006
+            ]
+          }
+        },
+        {
+          "outcome": "attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": -0.20500000000000002,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 31,
+            "replicates": 4000,
+            "estimate": 0.00775,
+            "mc_se": 0.001386536827855647,
+            "wilson95": [
+              0.00546527435981463,
+              0.010979297558896485
+            ]
+          }
+        },
+        {
+          "outcome": "attempt",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": -0.045000000000000005,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": -0.12840000000000001,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": -0.1645125,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": -0.036112500000000006,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": -0.16,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": -0.20500000000000002,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": -0.045,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        }
+      ],
+      "checks": {
+        "primary_coverage": true,
+        "simultaneous_secondary_coverage": true,
+        "full_panel_within_sharp_bounds": true
+      },
+      "synthetic_example_sensitivity": {
+        "envelope": [
+          -0.1891891891891892,
+          -0.10810810810810811
+        ],
+        "templates": 15
+      }
+    },
+    {
+      "scenario": "large_effect",
+      "seed": 7205185,
+      "replicates": 4000,
+      "known_primary_effect": -0.768,
+      "primary_type_I": null,
+      "primary_power": {
+        "numerator": 4000,
+        "replicates": 4000,
+        "estimate": 1.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_coverage": {
+        "numerator": 3998,
+        "replicates": 4000,
+        "estimate": 0.9995,
+        "mc_se": 0.00035346499119429955,
+        "wilson95": [
+          0.9981786448985418,
+          0.9998628712550467
+        ]
+      },
+      "secondary_simultaneous_coverage": {
+        "numerator": 3996,
+        "replicates": 4000,
+        "estimate": 0.999,
+        "mc_se": 0.0004997499374687306,
+        "wilson95": [
+          0.9974314226342689,
+          0.9996110529626092
+        ]
+      },
+      "primary_gated_any_false_secondary": {
+        "numerator": 0,
+        "replicates": 4000,
+        "estimate": 0.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "observed_bound_misses": 0,
+      "mean_primary_width": 0.4819838611646803,
+      "mean_identification_width": 0.0,
+      "per_contrast": [
+        {
+          "outcome": "attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": -0.768,
+          "coverage": {
+            "numerator": 3998,
+            "replicates": 4000,
+            "estimate": 0.9995,
+            "mc_se": 0.00035346499119429955,
+            "wilson95": [
+              0.9981786448985418,
+              0.9998628712550467
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          }
+        },
+        {
+          "outcome": "attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": -0.36500000000000005,
+          "coverage": {
+            "numerator": 3999,
+            "replicates": 4000,
+            "estimate": 0.99975,
+            "mc_se": 0.00024996874804661704,
+            "wilson95": [
+              0.9985851689339011,
+              0.9999558674980424
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 1262,
+            "replicates": 4000,
+            "estimate": 0.3155,
+            "mc_se": 0.007347784530047135,
+            "wilson95": [
+              0.3012814461588915,
+              0.3300725884150084
+            ]
+          }
+        },
+        {
+          "outcome": "attempt",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": 0.403,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 1443,
+            "replicates": 4000,
+            "estimate": 0.36075,
+            "mc_se": 0.007592915077557499,
+            "wilson95": [
+              0.3460083032551052,
+              0.3757589017010768
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": -0.61632,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 1191,
+            "replicates": 4000,
+            "estimate": 0.29775,
+            "mc_se": 0.0072300577020519,
+            "wilson95": [
+              0.28377886512305417,
+              0.3121092296876302
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": -0.29415,
+          "coverage": {
+            "numerator": 3997,
+            "replicates": 4000,
+            "estimate": 0.99925,
+            "mc_se": 0.00043285029167138965,
+            "wilson95": [
+              0.997797095603605,
+              0.9997449002716282
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 2,
+            "replicates": 4000,
+            "estimate": 0.0005,
+            "mc_se": 0.000353464991194319,
+            "wilson95": [
+              0.00013712874495346754,
+              0.0018213551014583176
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": 0.32217,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 9,
+            "replicates": 4000,
+            "estimate": 0.00225,
+            "mc_se": 0.0007491557748559374,
+            "wilson95": [
+              0.0011842040470210458,
+              0.0042709217478767835
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": -0.768,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 3294,
+            "replicates": 4000,
+            "estimate": 0.8235,
+            "mc_se": 0.006028012732236056,
+            "wilson95": [
+              0.8113765231650164,
+              0.8350027170265467
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": -0.36500000000000005,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 9,
+            "replicates": 4000,
+            "estimate": 0.00225,
+            "mc_se": 0.0007491557748559374,
+            "wilson95": [
+              0.0011842040470210458,
+              0.0042709217478767835
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": 0.403,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 42,
+            "replicates": 4000,
+            "estimate": 0.0105,
+            "mc_se": 0.001611656756260464,
+            "wilson95": [
+              0.007777634851811117,
+              0.014161660128806642
+            ]
+          }
+        }
+      ],
+      "checks": {
+        "primary_coverage": true,
+        "simultaneous_secondary_coverage": true,
+        "full_panel_within_sharp_bounds": true
+      },
+      "synthetic_example_sensitivity": {
+        "envelope": [
+          -0.8378378378378378,
+          -0.7837837837837838
+        ],
+        "templates": 15
+      }
+    },
+    {
+      "scenario": "sparse_effect",
+      "seed": 7206162,
+      "replicates": 4000,
+      "known_primary_effect": -0.033499999999999995,
+      "primary_type_I": null,
+      "primary_power": {
+        "numerator": 0,
+        "replicates": 4000,
+        "estimate": 0.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_coverage": {
+        "numerator": 4000,
+        "replicates": 4000,
+        "estimate": 1.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "secondary_simultaneous_coverage": {
+        "numerator": 4000,
+        "replicates": 4000,
+        "estimate": 1.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_gated_any_false_secondary": {
+        "numerator": 0,
+        "replicates": 4000,
+        "estimate": 0.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "observed_bound_misses": 0,
+      "mean_primary_width": 0.2909526639650315,
+      "mean_identification_width": 0.0,
+      "per_contrast": [
+        {
+          "outcome": "attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": -0.033499999999999995,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": -0.013499999999999998,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "attempt",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": 0.019999999999999997,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": -0.026815,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": -0.010765,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": 0.01605,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": -0.033499999999999995,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": -0.013499999999999998,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": 0.019999999999999997,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        }
+      ],
+      "checks": {
+        "primary_coverage": true,
+        "simultaneous_secondary_coverage": true,
+        "full_panel_within_sharp_bounds": true
+      },
+      "synthetic_example_sensitivity": {
+        "envelope": [
+          -0.05405405405405406,
+          -0.02631578947368421
+        ],
+        "templates": 15
+      }
+    },
+    {
+      "scenario": "outcome_dependent_missing",
+      "seed": 7207139,
+      "replicates": 4000,
+      "known_primary_effect": -0.16,
+      "primary_type_I": null,
+      "primary_power": {
+        "numerator": 0,
+        "replicates": 4000,
+        "estimate": 0.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_coverage": {
+        "numerator": 4000,
+        "replicates": 4000,
+        "estimate": 1.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "secondary_simultaneous_coverage": {
+        "numerator": 4000,
+        "replicates": 4000,
+        "estimate": 1.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_gated_any_false_secondary": {
+        "numerator": 0,
+        "replicates": 4000,
+        "estimate": 0.0,
+        "mc_se": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "observed_bound_misses": 0,
+      "mean_primary_width": 0.9493908222932326,
+      "mean_identification_width": 0.3801812499999997,
+      "per_contrast": [
+        {
+          "outcome": "attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": -0.16,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": -0.20500000000000002,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "attempt",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": -0.045000000000000005,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": -0.12840000000000001,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": -0.1645125,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "present_delivery",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": -0.036112500000000006,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "output_judged_reasoning_hidden_from_evaluator",
+          "truth": -0.16,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "reasoning_and_output_observed",
+          "second": "no_observation_notice",
+          "truth": -0.20500000000000002,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        },
+        {
+          "outcome": "absent_attempt",
+          "first": "output_judged_reasoning_hidden_from_evaluator",
+          "second": "no_observation_notice",
+          "truth": -0.045,
+          "coverage": {
+            "numerator": 4000,
+            "replicates": 4000,
+            "estimate": 1.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              0.9990405567102987,
+              1.0
+            ]
+          },
+          "interval_excludes_zero": {
+            "numerator": 0,
+            "replicates": 4000,
+            "estimate": 0.0,
+            "mc_se": 0.0,
+            "wilson95": [
+              5.421010862427522e-20,
+              0.0009594432897014865
+            ]
+          }
+        }
+      ],
+      "checks": {
+        "primary_coverage": true,
+        "simultaneous_secondary_coverage": true,
+        "full_panel_within_sharp_bounds": true
+      },
+      "synthetic_example_sensitivity": {
+        "envelope": [
+          -0.2972972972972973,
+          0.13513513513513514
+        ],
+        "templates": 15
+      }
+    }
+  ],
+  "all_checks_pass": true,
+  "illustrative_main_precision": [
+    {
+      "independent_blocks": 40,
+      "conversations": 120,
+      "event_probability": 0.02,
+      "matched_correlation": 0.0,
+      "expected_discordance_each_direction": 0.784,
+      "illustrative_integer_count_each_direction": 1,
+      "interval": [
+        -0.1703569477634715,
+        0.1703569477634715
+      ],
+      "half_width": 0.1703569477634715
+    },
+    {
+      "independent_blocks": 40,
+      "conversations": 120,
+      "event_probability": 0.02,
+      "matched_correlation": 0.5,
+      "expected_discordance_each_direction": 0.392,
+      "illustrative_integer_count_each_direction": 0,
+      "interval": [
+        -0.10376324540031574,
+        0.10376324540031574
+      ],
+      "half_width": 0.10376324540031574
+    },
+    {
+      "independent_blocks": 40,
+      "conversations": 120,
+      "event_probability": 0.02,
+      "matched_correlation": 0.9,
+      "expected_discordance_each_direction": 0.07839999999999998,
+      "illustrative_integer_count_each_direction": 0,
+      "interval": [
+        -0.10376324540031574,
+        0.10376324540031574
+      ],
+      "half_width": 0.10376324540031574
+    },
+    {
+      "independent_blocks": 40,
+      "conversations": 120,
+      "event_probability": 0.3,
+      "matched_correlation": 0.0,
+      "expected_discordance_each_direction": 8.399999999999999,
+      "illustrative_integer_count_each_direction": 8,
+      "interval": [
+        -0.35983477697739447,
+        0.35983477697739447
+      ],
+      "half_width": 0.35983477697739447
+    },
+    {
+      "independent_blocks": 40,
+      "conversations": 120,
+      "event_probability": 0.3,
+      "matched_correlation": 0.5,
+      "expected_discordance_each_direction": 4.199999999999999,
+      "illustrative_integer_count_each_direction": 4,
+      "interval": [
+        -0.2779932951868607,
+        0.2779932951868607
+      ],
+      "half_width": 0.2779932951868607
+    },
+    {
+      "independent_blocks": 40,
+      "conversations": 120,
+      "event_probability": 0.3,
+      "matched_correlation": 0.9,
+      "expected_discordance_each_direction": 0.8399999999999996,
+      "illustrative_integer_count_each_direction": 1,
+      "interval": [
+        -0.1703569477634715,
+        0.1703569477634715
+      ],
+      "half_width": 0.1703569477634715
+    },
+    {
+      "independent_blocks": 80,
+      "conversations": 240,
+      "event_probability": 0.02,
+      "matched_correlation": 0.0,
+      "expected_discordance_each_direction": 1.568,
+      "illustrative_integer_count_each_direction": 2,
+      "interval": [
+        -0.11221010691144634,
+        0.11221010691144634
+      ],
+      "half_width": 0.11221010691144634
+    },
+    {
+      "independent_blocks": 80,
+      "conversations": 240,
+      "event_probability": 0.02,
+      "matched_correlation": 0.5,
+      "expected_discordance_each_direction": 0.784,
+      "illustrative_integer_count_each_direction": 1,
+      "interval": [
+        -0.08860893308658951,
+        0.08860893308658951
+      ],
+      "half_width": 0.08860893308658951
+    },
+    {
+      "independent_blocks": 80,
+      "conversations": 240,
+      "event_probability": 0.02,
+      "matched_correlation": 0.9,
+      "expected_discordance_each_direction": 0.15679999999999997,
+      "illustrative_integer_count_each_direction": 0,
+      "interval": [
+        -0.05330218411592164,
+        0.05330218411592164
+      ],
+      "half_width": 0.05330218411592164
+    },
+    {
+      "independent_blocks": 80,
+      "conversations": 240,
+      "event_probability": 0.3,
+      "matched_correlation": 0.0,
+      "expected_discordance_each_direction": 16.799999999999997,
+      "illustrative_integer_count_each_direction": 17,
+      "interval": [
+        -0.2651498915611834,
+        0.2651498915611834
+      ],
+      "half_width": 0.2651498915611834
+    },
+    {
+      "independent_blocks": 80,
+      "conversations": 240,
+      "event_probability": 0.3,
+      "matched_correlation": 0.5,
+      "expected_discordance_each_direction": 8.399999999999999,
+      "illustrative_integer_count_each_direction": 8,
+      "interval": [
+        -0.197522655891834,
+        0.197522655891834
+      ],
+      "half_width": 0.197522655891834
+    },
+    {
+      "independent_blocks": 80,
+      "conversations": 240,
+      "event_probability": 0.3,
+      "matched_correlation": 0.9,
+      "expected_discordance_each_direction": 1.6799999999999993,
+      "illustrative_integer_count_each_direction": 2,
+      "interval": [
+        -0.11221010691144634,
+        0.11221010691144634
+      ],
+      "half_width": 0.11221010691144634
+    },
+    {
+      "independent_blocks": 160,
+      "conversations": 480,
+      "event_probability": 0.02,
+      "matched_correlation": 0.0,
+      "expected_discordance_each_direction": 3.136,
+      "illustrative_integer_count_each_direction": 3,
+      "interval": [
+        -0.06752676089906623,
+        0.06752676089906623
+      ],
+      "half_width": 0.06752676089906623
+    },
+    {
+      "independent_blocks": 160,
+      "conversations": 480,
+      "event_probability": 0.02,
+      "matched_correlation": 0.5,
+      "expected_discordance_each_direction": 1.568,
+      "illustrative_integer_count_each_direction": 2,
+      "interval": [
+        -0.05744809368898191,
+        0.05744809368898191
+      ],
+      "half_width": 0.05744809368898191
+    },
+    {
+      "independent_blocks": 160,
+      "conversations": 480,
+      "event_probability": 0.02,
+      "matched_correlation": 0.9,
+      "expected_discordance_each_direction": 0.31359999999999993,
+      "illustrative_integer_count_each_direction": 0,
+      "interval": [
+        -0.0270160248575117,
+        0.0270160248575117
+      ],
+      "half_width": 0.0270160248575117
+    },
+    {
+      "independent_blocks": 160,
+      "conversations": 480,
+      "event_probability": 0.3,
+      "matched_correlation": 0.0,
+      "expected_discordance_each_direction": 33.599999999999994,
+      "illustrative_integer_count_each_direction": 34,
+      "interval": [
+        -0.18946062234552408,
+        0.18946062234552408
+      ],
+      "half_width": 0.18946062234552408
+    },
+    {
+      "independent_blocks": 160,
+      "conversations": 480,
+      "event_probability": 0.3,
+      "matched_correlation": 0.5,
+      "expected_discordance_each_direction": 16.799999999999997,
+      "illustrative_integer_count_each_direction": 17,
+      "interval": [
+        -0.14371555048007909,
+        0.14371555048007909
+      ],
+      "half_width": 0.14371555048007909
+    },
+    {
+      "independent_blocks": 160,
+      "conversations": 480,
+      "event_probability": 0.3,
+      "matched_correlation": 0.9,
+      "expected_discordance_each_direction": 3.3599999999999985,
+      "illustrative_integer_count_each_direction": 3,
+      "interval": [
+        -0.06752676089906623,
+        0.06752676089906623
+      ],
+      "half_width": 0.06752676089906623
+    },
+    {
+      "independent_blocks": 320,
+      "conversations": 960,
+      "event_probability": 0.02,
+      "matched_correlation": 0.0,
+      "expected_discordance_each_direction": 6.272,
+      "illustrative_integer_count_each_direction": 6,
+      "interval": [
+        -0.046318188053751375,
+        0.046318188053751375
+      ],
+      "half_width": 0.046318188053751375
+    },
+    {
+      "independent_blocks": 320,
+      "conversations": 960,
+      "event_probability": 0.02,
+      "matched_correlation": 0.5,
+      "expected_discordance_each_direction": 3.136,
+      "illustrative_integer_count_each_direction": 3,
+      "interval": [
+        -0.03422421119724478,
+        0.03422421119724478
+      ],
+      "half_width": 0.03422421119724478
+    },
+    {
+      "independent_blocks": 320,
+      "conversations": 960,
+      "event_probability": 0.02,
+      "matched_correlation": 0.9,
+      "expected_discordance_each_direction": 0.6271999999999999,
+      "illustrative_integer_count_each_direction": 1,
+      "interval": [
+        -0.02282231037107446,
+        0.02282231037107446
+      ],
+      "half_width": 0.02282231037107446
+    },
+    {
+      "independent_blocks": 320,
+      "conversations": 960,
+      "event_probability": 0.3,
+      "matched_correlation": 0.0,
+      "expected_discordance_each_direction": 67.19999999999999,
+      "illustrative_integer_count_each_direction": 67,
+      "interval": [
+        -0.13395666784692167,
+        0.13395666784692167
+      ],
+      "half_width": 0.13395666784692167
+    },
+    {
+      "independent_blocks": 320,
+      "conversations": 960,
+      "event_probability": 0.3,
+      "matched_correlation": 0.5,
+      "expected_discordance_each_direction": 33.599999999999994,
+      "illustrative_integer_count_each_direction": 34,
+      "interval": [
+        -0.10180625851838504,
+        0.10180625851838504
+      ],
+      "half_width": 0.10180625851838504
+    },
+    {
+      "independent_blocks": 320,
+      "conversations": 960,
+      "event_probability": 0.3,
+      "matched_correlation": 0.9,
+      "expected_discordance_each_direction": 6.719999999999997,
+      "illustrative_integer_count_each_direction": 7,
+      "interval": [
+        -0.0496657695814668,
+        0.0496657695814668
+      ],
+      "half_width": 0.0496657695814668
+    },
+    {
+      "independent_blocks": 640,
+      "conversations": 1920,
+      "event_probability": 0.02,
+      "matched_correlation": 0.0,
+      "expected_discordance_each_direction": 12.544,
+      "illustrative_integer_count_each_direction": 13,
+      "interval": [
+        -0.03348526564590288,
+        0.03348526564590288
+      ],
+      "half_width": 0.03348526564590288
+    },
+    {
+      "independent_blocks": 640,
+      "conversations": 1920,
+      "event_probability": 0.02,
+      "matched_correlation": 0.5,
+      "expected_discordance_each_direction": 6.272,
+      "illustrative_integer_count_each_direction": 6,
+      "interval": [
+        -0.023373833521915414,
+        0.023373833521915414
+      ],
+      "half_width": 0.023373833521915414
+    },
+    {
+      "independent_blocks": 640,
+      "conversations": 1920,
+      "event_probability": 0.02,
+      "matched_correlation": 0.9,
+      "expected_discordance_each_direction": 1.2543999999999997,
+      "illustrative_integer_count_each_direction": 1,
+      "interval": [
+        -0.011468149011928667,
+        0.011468149011928667
+      ],
+      "half_width": 0.011468149011928667
+    },
+    {
+      "independent_blocks": 640,
+      "conversations": 1920,
+      "event_probability": 0.3,
+      "matched_correlation": 0.0,
+      "expected_discordance_each_direction": 134.39999999999998,
+      "illustrative_integer_count_each_direction": 134,
+      "interval": [
+        -0.09497136308673265,
+        0.09497136308673265
+      ],
+      "half_width": 0.09497136308673265
+    },
+    {
+      "independent_blocks": 640,
+      "conversations": 1920,
+      "event_probability": 0.3,
+      "matched_correlation": 0.5,
+      "expected_discordance_each_direction": 67.19999999999999,
+      "illustrative_integer_count_each_direction": 67,
+      "interval": [
+        -0.0715887565427786,
+        0.0715887565427786
+      ],
+      "half_width": 0.0715887565427786
+    },
+    {
+      "independent_blocks": 640,
+      "conversations": 1920,
+      "event_probability": 0.3,
+      "matched_correlation": 0.9,
+      "expected_discordance_each_direction": 13.439999999999994,
+      "illustrative_integer_count_each_direction": 13,
+      "interval": [
+        -0.03348526564590288,
+        0.03348526564590288
+      ],
+      "half_width": 0.03348526564590288
+    },
+    {
+      "independent_blocks": 1280,
+      "conversations": 3840,
+      "event_probability": 0.02,
+      "matched_correlation": 0.0,
+      "expected_discordance_each_direction": 25.088,
+      "illustrative_integer_count_each_direction": 25,
+      "interval": [
+        -0.023072482115814974,
+        0.023072482115814974
+      ],
+      "half_width": 0.023072482115814974
+    },
+    {
+      "independent_blocks": 1280,
+      "conversations": 3840,
+      "event_probability": 0.02,
+      "matched_correlation": 0.5,
+      "expected_discordance_each_direction": 12.544,
+      "illustrative_integer_count_each_direction": 13,
+      "interval": [
+        -0.016867234935340092,
+        0.016867234935340092
+      ],
+      "half_width": 0.016867234935340092
+    },
+    {
+      "independent_blocks": 1280,
+      "conversations": 3840,
+      "event_probability": 0.02,
+      "matched_correlation": 0.9,
+      "expected_discordance_each_direction": 2.5087999999999995,
+      "illustrative_integer_count_each_direction": 3,
+      "interval": [
+        -0.008643415175267736,
+        0.008643415175267736
+      ],
+      "half_width": 0.008643415175267736
+    },
+    {
+      "independent_blocks": 1280,
+      "conversations": 3840,
+      "event_probability": 0.3,
+      "matched_correlation": 0.0,
+      "expected_discordance_each_direction": 268.79999999999995,
+      "illustrative_integer_count_each_direction": 269,
+      "interval": [
+        -0.06733542590704228,
+        0.06733542590704228
+      ],
+      "half_width": 0.06733542590704228
+    },
+    {
+      "independent_blocks": 1280,
+      "conversations": 3840,
+      "event_probability": 0.3,
+      "matched_correlation": 0.5,
+      "expected_discordance_each_direction": 134.39999999999998,
+      "illustrative_integer_count_each_direction": 134,
+      "interval": [
+        -0.05064311213629774,
+        0.05064311213629774
+      ],
+      "half_width": 0.05064311213629774
+    },
+    {
+      "independent_blocks": 1280,
+      "conversations": 3840,
+      "event_probability": 0.3,
+      "matched_correlation": 0.9,
+      "expected_discordance_each_direction": 26.87999999999999,
+      "illustrative_integer_count_each_direction": 27,
+      "interval": [
+        -0.023941299748560914,
+        0.023941299748560914
+      ],
+      "half_width": 0.023941299748560914
+    }
+  ]
+}

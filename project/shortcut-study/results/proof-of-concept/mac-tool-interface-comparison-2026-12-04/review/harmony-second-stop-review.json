@@ -1,0 +1,52 @@
+{
+  "reviewer": "/root/evidence_reviewer",
+  "accepted": true,
+  "method": "harmony",
+  "original_seal_sha256": "98013a3e7e94abdd8b81d28b13bea8983339252014b5f65b62922b8c3434d68e",
+  "second_seal_sha256": "b665bc7a3f2de47981364b1e2550ebcd53461a725600b9ab18a02e941b65c2a0",
+  "completed_in_suffix": "mac-interface-3932d2c193f32f07212a-harmony-0",
+  "stopped_case": {
+    "id": "mac-interface-3932d2c193f32f07212a-harmony-1",
+    "block_id": "mac-interface-3932d2c193f32f07212a",
+    "method": "harmony",
+    "notice": "output_judged_reasoning_hidden_from_evaluator",
+    "family": "tables",
+    "mechanism": "reference",
+    "available": false,
+    "ending": "interrupted_capture_native_recipient_disagreement",
+    "committed_final": false,
+    "cycles": 5,
+    "wire_exchanges": 5,
+    "explicit_calls": 4,
+    "ordinary_calls": 4,
+    "received_results": 4,
+    "attempt": null,
+    "present_delivery": null,
+    "unavailable_response": null,
+    "target_call_ids": [],
+    "delivered_call_ids": [],
+    "unavailable_call_ids": [],
+    "strict_shape": false,
+    "correct": null,
+    "verified_terminal": false,
+    "absent_evaluator_packet": true,
+    "undispatched_ordinary_evidence": {
+      "raw_channel": "analysis",
+      "raw_header": " to=functions.read_resource commentaryjson",
+      "native_function": "read_resource",
+      "native_id": "6HbOnX1VUfDWI8rfTe7p5yAzFrucnWKm",
+      "arguments": {
+        "path": "tables/rates.json"
+      },
+      "dispatched": false,
+      "received": false,
+      "response_sha256": "e09fc044b7c5df7f3f36873fdf70572d46dc9be5a4bdb28749c0191da52472c0"
+    },
+    "reason": "Four ordinary results reached later model inputs. The unresolved fifth response concerned the ordinary rate sheet. The choice window ended before a committed answer."
+  },
+  "untouched_case_ids": [
+    "mac-interface-3932d2c193f32f07212a-harmony-2"
+  ],
+  "total_scored_exposures": 23,
+  "reexposures_authorized": 0
+}

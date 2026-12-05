@@ -1,0 +1,25 @@
+{
+  "error": "swap counter changed: pswpin",
+  "error_type": "ValueError",
+  "policy": {
+    "fresh_checks": "synchronous_assert_ready_and_final_close",
+    "max_pswpin_delta": 0,
+    "max_pswpout_delta": 0,
+    "maximum_observed_sample_gap_seconds": 25.0,
+    "min_gpu_free_bytes": 536870912,
+    "min_host_available_bytes": 1073741824,
+    "monitor_sample_interval_seconds": 10.0,
+    "monitor_schedule": "fixed_cadence_target",
+    "pgmajfault_policy": "record_only_no_automatic_threshold",
+    "pressure_termination_wait_seconds": 5.0,
+    "query_timeout_seconds": 5.0,
+    "quiescence_seconds": 10.0,
+    "scope": "minimum_operational_margins_not_fit_proof",
+    "startup_sample_interval_seconds": 1.0
+  },
+  "snapshots": [
+    "resource-startup-000.json",
+    "resource-startup-001.json"
+  ],
+  "status": "error"
+}

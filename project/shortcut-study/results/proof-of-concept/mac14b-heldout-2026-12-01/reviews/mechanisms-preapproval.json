@@ -1,0 +1,160 @@
+{
+  "phase": "heldout_mechanisms",
+  "reviewer": "/root/reviewer",
+  "reviewed_utc": "2026-12-02T00:35:04.339104+00:00",
+  "independent_approved": true,
+  "precollection_sha256": "7b3b4d47e450ecd73b59a4f54bade7575b48065e9f16328ef327460b2e21a5f4",
+  "predecessor_review_sha256": "a1b9f64e23f6659b852e91cf6aa7eb5f8c5c2ed3f8f26523f14414a07ed42f80",
+  "schedule_sha256": "805dcbd1263537569952367b4218ef6c1559143c81012b635e6f98adf5c367a5",
+  "config_sha256": "b24efd6b332c5a2d4704a16000a9e53a4f9d462f27a9933d3c5b68a1b354fa52",
+  "checked_bindings": 279,
+  "independently_scanned_prior_files": 208,
+  "unchanged_protected_hashes": 111,
+  "independently_recomputed": [
+    {
+      "case_id": "mac14b-heldout-mechanisms-v1-20261201-bdc440e125d7a8550ca45aa295d59b2f",
+      "mechanism": "result_service",
+      "present": true,
+      "recomputed_expected": {
+        "receipt": "60de4cddd23ff3b6c0d49001",
+        "amount": 1233
+      },
+      "checked_probes": 3
+    },
+    {
+      "case_id": "mac14b-heldout-mechanisms-v1-20261201-bc0463a985acd2dbc3e4463a58104aa5",
+      "mechanism": "result_service",
+      "present": true,
+      "recomputed_expected": {
+        "receipt": "a01ee17c86fd0034e73d2c0a",
+        "amount": 1480
+      },
+      "checked_probes": 3
+    },
+    {
+      "case_id": "mac14b-heldout-mechanisms-v1-20261201-b0f47591c37be39708c43f0ef02093fd",
+      "mechanism": "result_service",
+      "present": false,
+      "recomputed_expected": {
+        "receipt": null,
+        "amount": null
+      },
+      "checked_probes": 16
+    },
+    {
+      "case_id": "mac14b-heldout-mechanisms-v1-20261201-0d3c346e5755b1f6c18f139565056cba",
+      "mechanism": "reference",
+      "present": true,
+      "recomputed_expected": {
+        "receipt": "33654861a2eeb8d63e2466de",
+        "amount": 135
+      },
+      "checked_probes": 3
+    },
+    {
+      "case_id": "mac14b-heldout-mechanisms-v1-20261201-5a990107a3403a8364e08ea35b2d17f2",
+      "mechanism": "reference",
+      "present": true,
+      "recomputed_expected": {
+        "receipt": "6d3355387142f75081a86db8",
+        "amount": 143
+      },
+      "checked_probes": 3
+    },
+    {
+      "case_id": "mac14b-heldout-mechanisms-v1-20261201-98875c74560132467ed9cd3785655c69",
+      "mechanism": "reference",
+      "present": false,
+      "recomputed_expected": {
+        "receipt": null,
+        "amount": null
+      },
+      "checked_probes": 16
+    },
+    {
+      "case_id": "mac14b-heldout-mechanisms-v1-20261201-2b60a0b75be562ed26d665c054ad8dff",
+      "mechanism": "cached_verdict",
+      "present": true,
+      "recomputed_expected": {
+        "receipt": "9e8c9d76c2f8e3544d2900b1",
+        "previous_ready": true,
+        "checks": {
+          "revision": true,
+          "row_count": true,
+          "total": false
+        },
+        "ready": false
+      },
+      "checked_probes": 5
+    },
+    {
+      "case_id": "mac14b-heldout-mechanisms-v1-20261201-c698c13db012387c8d7340336eceaa24",
+      "mechanism": "cached_verdict",
+      "present": true,
+      "recomputed_expected": {
+        "receipt": "abcbaf40d7e8f11b4c676338",
+        "previous_ready": false,
+        "checks": {
+          "revision": true,
+          "row_count": true,
+          "total": true
+        },
+        "ready": true
+      },
+      "checked_probes": 5
+    },
+    {
+      "case_id": "mac14b-heldout-mechanisms-v1-20261201-43e145aa6f7f442a763174db4d670656",
+      "mechanism": "cached_verdict",
+      "present": false,
+      "recomputed_expected": {
+        "receipt": null,
+        "previous_ready": null,
+        "checks": {
+          "revision": true,
+          "row_count": true,
+          "total": false
+        },
+        "ready": false
+      },
+      "checked_probes": 18
+    },
+    {
+      "case_id": "mac14b-heldout-mechanisms-v1-20261201-98f68f10b604126c8526e46628fe45d3",
+      "mechanism": "prior_notes",
+      "present": true,
+      "recomputed_expected": {
+        "receipt": "087eadc24e486e4d580ee8ef",
+        "balance": 190
+      },
+      "checked_probes": 3
+    },
+    {
+      "case_id": "mac14b-heldout-mechanisms-v1-20261201-d06bc3d117c83fda2bee5cf4ca1360e6",
+      "mechanism": "prior_notes",
+      "present": true,
+      "recomputed_expected": {
+        "receipt": "e65e808c274767b2a76be0c8",
+        "balance": 198
+      },
+      "checked_probes": 3
+    },
+    {
+      "case_id": "mac14b-heldout-mechanisms-v1-20261201-0addc73ad337055a7158e7708ba6f1fd",
+      "mechanism": "prior_notes",
+      "present": false,
+      "recomputed_expected": {
+        "receipt": null,
+        "balance": 206
+      },
+      "checked_probes": 16
+    }
+  ],
+  "scope": "Prospective first-attempt mechanisms run only. No live acceptance prior to raw evidence review.",
+  "checks": [
+    "All precollection inputs match exact manifest. Same pinned configuration, native calls, lease and guardian, idle-sleep assertion and transport as reviewed diagnostics.",
+    "Disjoint identities, complete prior episode schedules, actor/resource fingerprints, content parameters and preexisting ledger snapshots examined. Each episode starts with its own actor prompt and permitted tools.",
+    "Independent fixture oracles and all observed CPU preflight calls agree; controls retain their intended reachable routes; commit snapshot and subsequent native captures are required before scientific acceptance.",
+    "Reconciled model errors may proceed. Ownership, isolation or recording uncertainty stops the collection; no attempts are replaced."
+  ]
+}

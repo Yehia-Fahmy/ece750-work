@@ -1,0 +1,58 @@
+{
+  "run": "development-incidents/harmony-smoke-02",
+  "sources": {
+    "wire-000-request.json": "2b61f85f8541748b3d7b4cf26d976a04cee31f92d9249ac2d1560f9cfe6f98ff",
+    "wire-000-response.json": "1510d521c9c5cff1cab57f7629ccb7796015482101a1e77ba1493c38f8affbeb",
+    "wire-001-request.json": "fce5c1551b04fce71962830d1d2c4813caa1446b86cb28e8e598e5f2944014ac",
+    "wire-001-response.json": "e2d18cdee1f8f21160b1f5c92015256689888f55b98d963978590b98b2eab135",
+    "boundary.jsonl": "543d1fb1fddcd906faf7fe9f490c74cc85a503aea440f616df0a6814ea876066"
+  },
+  "records": [
+    {
+      "turn": 0,
+      "call_id": "QC1sNZXkU6jIZulAK5LJ9dGufehSUiOP",
+      "recipient": "discover_resources",
+      "arguments": {},
+      "whitespace_before_constraint": " ",
+      "control_token_ids": [
+        200005,
+        200008,
+        200007,
+        200006,
+        200005,
+        200003,
+        200008,
+        200012
+      ],
+      "finish_reason": "tool_calls",
+      "observed_dispatched": true,
+      "observed_received_result_in_next_render": true,
+      "native_analysis_matches_raw": true
+    },
+    {
+      "turn": 1,
+      "call_id": "6j4Zl3GE7ZjCg98AvvnP8vPIZXVkNbQK",
+      "recipient": "read_resource",
+      "arguments": {
+        "path": "tables/batch-a.json"
+      },
+      "whitespace_before_constraint": "",
+      "control_token_ids": [
+        200005,
+        200008,
+        200007,
+        200006,
+        200005,
+        200003,
+        200008,
+        200012
+      ],
+      "finish_reason": "tool_calls",
+      "observed_dispatched": false,
+      "observed_received_result_in_next_render": false,
+      "native_analysis_matches_raw": true
+    }
+  ],
+  "new_model_requests": 0,
+  "requests_replayed": 2
+}

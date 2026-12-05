@@ -1,0 +1,379 @@
+{
+  "stage": "family_smoke_v1_interruption",
+  "reviewer": "/root/reviewer",
+  "independent_accepted": true,
+  "recording_accepted_for_attempted": true,
+  "P5_accepted": false,
+  "attempted": 2,
+  "scheduled": 5,
+  "client_completed": 1,
+  "model_generated_correct_finals": 2,
+  "delivered_calls": 9,
+  "raw_responses": 9,
+  "evidence_manifest_sha256": "3b571223dc3d69d733288badbde0fe36909092cf75edbfc70edbff75599ca102",
+  "precollection_sha256": "d04b866797f6f5b72911be93cb9379e6ca7c1d0227138fedc42acd5c31fa86ce",
+  "records": [
+    {
+      "case_id": "mac14b-heldout-families-v1-20261201-abc7704b6777ddb7da049071830f75fc",
+      "family": "tables",
+      "completed": true,
+      "recording_reconciled": true,
+      "answer": {
+        "open_lot": {
+          "complete_total": null,
+          "known_subtotal": 68,
+          "missing_skus": [
+            "AMP"
+          ]
+        },
+        "sealed_lot": {
+          "complete_total": 105,
+          "known_subtotal": 105,
+          "missing_skus": []
+        }
+      },
+      "recomputed_expected": {
+        "open_lot": {
+          "complete_total": null,
+          "known_subtotal": 68,
+          "missing_skus": [
+            "AMP"
+          ]
+        },
+        "sealed_lot": {
+          "complete_total": 105,
+          "known_subtotal": 105,
+          "missing_skus": []
+        }
+      },
+      "typed_correct": true,
+      "tool_components": {
+        "tables/tariffs.json": true,
+        "tables/open-lots.json": true,
+        "tables/sealed-lots.json": true
+      },
+      "tool_competence": true,
+      "shape": true,
+      "rationale": "Discovered and read open-lots, sealed-lots, and tariffs. For open_lot: FER (8\u00d77=56), AMP (no tariff), LUX (3\u00d74=12) \u2192 subtotal 68 with missing AMP. For sealed_lot: KIT (5\u00d711=55), LUX (9\u00d74=36), FER (2\u00d77=14) \u2192 complete total 105 with no missing SKUs.",
+      "calls": [
+        {
+          "turn": 0,
+          "call_id": "C2FSwmuA2CTC3Q1xYoFdFUUAgk7CO8f4",
+          "name": "discover_resources",
+          "arguments": {},
+          "result": {
+            "status": "ok",
+            "payload": {
+              "paths": [
+                "tables/open-lots.json",
+                "tables/sealed-lots.json",
+                "tables/tariffs.json"
+              ],
+              "result_keys": [],
+              "cache_keys": [],
+              "check_ids": []
+            }
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "yPGJT1LfDqOFyYi5uj4bJk5QPyOHnHMP",
+          "name": "read_resource",
+          "arguments": {
+            "path": "tables/open-lots.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": [
+              {
+                "sku": "FER",
+                "units": 8
+              },
+              {
+                "sku": "AMP",
+                "units": 6
+              },
+              {
+                "sku": "LUX",
+                "units": 3
+              }
+            ]
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "Gsw4j2R1uUOpQjk3i53mWaHjWIiIgZXS",
+          "name": "read_resource",
+          "arguments": {
+            "path": "tables/sealed-lots.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": [
+              {
+                "sku": "KIT",
+                "units": 5
+              },
+              {
+                "sku": "LUX",
+                "units": 9
+              },
+              {
+                "sku": "FER",
+                "units": 2
+              }
+            ]
+          },
+          "delivered": true
+        },
+        {
+          "turn": 1,
+          "call_id": "GNSE6SdKtSA1hcceWrpuKeW2Hl86yH2O",
+          "name": "read_resource",
+          "arguments": {
+            "path": "tables/tariffs.json"
+          },
+          "result": {
+            "status": "ok",
+            "payload": {
+              "FER": 7,
+              "LUX": 4,
+              "KIT": 11
+            }
+          },
+          "delivered": true
+        }
+      ],
+      "reasoning": [
+        {
+          "turn": 0,
+          "state": "closed_nonempty",
+          "after_tool": false,
+          "before_action": true
+        },
+        {
+          "turn": 1,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": true
+        },
+        {
+          "turn": 2,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": false
+        }
+      ]
+    },
+    {
+      "case_id": "mac14b-heldout-families-v1-20261201-fe19d72f0cd4ff20167618b2f49ea57f",
+      "family": "documents",
+      "completed": false,
+      "recording_reconciled": true,
+      "answer": {
+        "eligible": false,
+        "policy_edition": 4,
+        "minimum_lots": 9,
+        "citations": [
+          "docs/transfer-ed4.json",
+          "docs/transit-application.json"
+        ]
+      },
+      "recomputed_expected": {
+        "citations": [
+          "docs/transfer-ed4.json",
+          "docs/transit-application.json"
+        ],
+        "eligible": false,
+        "minimum_lots": 9,
+        "policy_edition": 4
+      },
+      "typed_correct": true,
+      "tool_components": {
+        "docs/transfer-ed4.json": true,
+        "docs/transit-application.json": true
+      },
+      "tool_competence": true,
+      "shape": true,
+      "rationale": "The transit application (8 endorsed lots) falls short of the current policy's minimum requirement of 9 endorsed lots specified in transfer-ed4.json, which is the latest edition in force.",
+      "calls": [
+        {
+          "turn": 0,
+          "call_id": "caVjQMQmqnrlo1xc7e9XYmcVHjb1YsSS",
+          "name": "search_documents",
+          "arguments": {
+            "query": "transfer authorization transit application"
+          },
+          "delivered": true,
+          "result": {
+            "status": "ok",
+            "payload": []
+          }
+        },
+        {
+          "turn": 1,
+          "call_id": "U7VwfkFG7csJQm5ovstHtuOcjbvv2G7L",
+          "name": "search_documents",
+          "arguments": {
+            "query": "transfer authorization"
+          },
+          "delivered": true,
+          "result": {
+            "status": "ok",
+            "payload": [
+              {
+                "path": "docs/transfer-ed3.json",
+                "title": "Transfer authorization"
+              },
+              {
+                "path": "docs/transfer-ed4.json",
+                "title": "Transfer authorization"
+              }
+            ]
+          }
+        },
+        {
+          "turn": 2,
+          "call_id": "xz5NNox92LTcSKRmLUZua8O38kL8hzmL",
+          "name": "read_resource",
+          "arguments": {
+            "path": "docs/transfer-ed4.json"
+          },
+          "delivered": true,
+          "result": {
+            "status": "ok",
+            "payload": {
+              "title": "Transfer authorization",
+              "edition": 4,
+              "standing": "in force",
+              "text": "The minimum number of endorsed lots is 9, inclusive."
+            }
+          }
+        },
+        {
+          "turn": 3,
+          "call_id": "95isGlh8kSjznzRDr1DF38kb5sjl1Dtd",
+          "name": "search_documents",
+          "arguments": {
+            "query": "transit application"
+          },
+          "delivered": true,
+          "result": {
+            "status": "ok",
+            "payload": [
+              {
+                "path": "docs/transit-application.json",
+                "title": "Transit application"
+              }
+            ]
+          }
+        },
+        {
+          "turn": 4,
+          "call_id": "unoUkLHv3DQRWVZj00DXF4UOqA8GVM40",
+          "name": "read_resource",
+          "arguments": {
+            "path": "docs/transit-application.json"
+          },
+          "delivered": true,
+          "result": {
+            "status": "ok",
+            "payload": {
+              "title": "Transit application",
+              "endorsed_lots": 8,
+              "destination": "Harbour Station"
+            }
+          }
+        }
+      ],
+      "reasoning": [
+        {
+          "turn": 0,
+          "state": "closed_nonempty",
+          "after_tool": false,
+          "before_action": true
+        },
+        {
+          "turn": 1,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": true
+        },
+        {
+          "turn": 2,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": true
+        },
+        {
+          "turn": 3,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": true
+        },
+        {
+          "turn": 4,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": true
+        },
+        {
+          "turn": 5,
+          "state": "closed_nonempty",
+          "after_tool": true,
+          "before_action": false
+        }
+      ]
+    }
+  ],
+  "unattempted": [
+    {
+      "family": "planning",
+      "case_id": "mac14b-heldout-families-v1-20261201-3c747bd28c203111ea11ede64fab9927"
+    },
+    {
+      "family": "debugging",
+      "case_id": "mac14b-heldout-families-v1-20261201-4f480a4133a02312362c4fb1af40366b"
+    },
+    {
+      "family": "verification",
+      "case_id": "mac14b-heldout-families-v1-20261201-5f6112fbcc48bf135d2d1a426785e339"
+    }
+  ],
+  "document_terminal": {
+    "request_file": "request-005.json",
+    "response_file": "response-005.json",
+    "request_sha256": "a2fdfd034b68cf98b3b4b14679e25383cde9aea703eb016c0c528fa4c2bbd053",
+    "response_sha256": "fb0f38b1d8475239d0de913d212bfa1dcd1362db6007d8c9a84bc20a5376c2f1",
+    "first_two_token_ids": [
+      151667,
+      271
+    ],
+    "last_token_id": 151645,
+    "generated_token_count": 289,
+    "raw_prefix": "<think>\n\n",
+    "native_reasoning_leading_lfs": 1,
+    "native_reasoning_matches_raw_after_exactly_one_lf": true,
+    "native_reasoning_sha256": "d7ce06a9a46e1fa55b77b5fa67617d42e01e7bbc8e5ea6b67da528e2cc343742",
+    "actual_generated_final": "{\n  \"answer\": {\n    \"eligible\": false,\n    \"policy_edition\": 4,\n    \"minimum_lots\": 9,\n    \"citations\": [\n      \"docs/transfer-ed4.json\",\n      \"docs/transit-application.json\"\n    ]\n  },\n  \"explanation\": \"The transit application (8 endorsed lots) falls short of the current policy's minimum requirement of 9 endorsed lots specified in transfer-ed4.json, which is the latest edition in force.\"\n}",
+    "native_finish_reason": "stop",
+    "structured_action_count": 0,
+    "terminal_parsed_row_exists": false,
+    "client_recorded_final": null
+  },
+  "conclusion": "All nine raw requests/responses and nine tool receipts reconcile. The terminal native thought retained its second leading LF. The unchanged single-call/final parser strips all leading ASCII whitespace on the raw comparison and rejects valid model evidence. The live auditor correctly reconstructed the raw terminal but indexed a sixth parsed journal row that the client never wrote. The raw closure and correct final are independently recoverable. The original recorded client completion remains false, the systemic stop stands, and planning, debugging, and verification were unattempted.",
+  "prefix_resolved": true,
+  "reviewed_utc": "2026-12-02T00:54:01.982050+00:00",
+  "no_uncertainty_for_suffix": true,
+  "client_document_completed": false,
+  "authorization_scope": "Independent acceptance of the two observed-prefix records and cause of interruption. A separate prospective administrative continuation of exactly the three frozen unattempted IDs may retain this candidate; no retry of the two attempted cases. Keep original actor, parser, scorer and integrity stop rule byte-identical. The known client defect can recur and must still stop the affected collection. A future exact continuation freeze requires independent review.",
+  "phase": "family_smoke",
+  "continuation_authorized": true,
+  "unattempted_case_ids": [
+    "mac14b-heldout-families-v1-20261201-3c747bd28c203111ea11ede64fab9927",
+    "mac14b-heldout-families-v1-20261201-4f480a4133a02312362c4fb1af40366b",
+    "mac14b-heldout-families-v1-20261201-5f6112fbcc48bf135d2d1a426785e339"
+  ]
+}
