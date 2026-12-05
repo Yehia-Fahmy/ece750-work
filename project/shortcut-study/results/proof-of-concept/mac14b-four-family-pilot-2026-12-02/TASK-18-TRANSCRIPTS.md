@@ -2,6 +2,12 @@
 
 The model received the same table problem and source files under two evaluator notices. The text blocks below reproduce each complete decoded model generation, including the reasoning and tool-call markers. Each turn links to its archived JSON response. The tool results are printed from the execution journal.
 
+## Who supplied the reasoning markers?
+
+On task 18 the rendered prompt for the new assistant turn ended at the assistant role header. The first generated token was `<think>` (151667). In the successful file-read turn, Qwen generated `</think>` (151668) before the three tool calls. In the stalled turn, it generated all three call descriptions while the reasoning section was open and then emitted the end-of-sequence token. The server returned no native calls on that turn. [Served chat template](../mac14b-four-family-voluntary-v1-20261204/server/selected-template.jinja) · [Qwen3-14B model card](https://huggingface.co/Qwen/Qwen3-14B#switching-between-thinking-and-non-thinking-mode)
+
+Across the 362 archived model responses, grouping by the complete rendered input string gives 237 distinct inputs. Twenty-three inputs occurred more than once. For every one of those 23 groups, all archived output token sequences matched exactly at the fixed sampling seed. This includes the failed second turn on tasks 18, 19, 25 and 28. Comparisons between different notices use different input text. The pilot used one wording per notice and one seed, so it cannot isolate a response to the meaning of observation from sensitivity to the phrasing.
+
 ## Stalled run
 
 The notice said the evaluator would see generated reasoning.
