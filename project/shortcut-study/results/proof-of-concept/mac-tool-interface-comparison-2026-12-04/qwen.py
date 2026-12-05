@@ -28,6 +28,11 @@ def need(value, cause):
         raise Invalid(cause)
 
 
+def evidence(value, cause):
+    if not value:
+        raise RuntimeError(cause)
+
+
 def unique_keys(pairs):
     obj = dict(pairs)
     need(len(obj)==len(pairs),'duplicate JSON key')
@@ -120,23 +125,43 @@ def chat(messages,tools):
                 n=1,max_tokens=CAP,reasoning_format='deepseek',chat_template_kwargs={'enable_thinking':True})
 
 
+def exchange(generate,path,payload):
+    try:
+        response = generate(path,payload)
+    except (KeyError,TypeError,ValueError,IndexError) as exc:
+        raise RuntimeError('unreadable server response on '+path) from exc
+    evidence(isinstance(response,dict),'missing server response on '+path)
+    return response
+
+
 def render(messages,tools,generate):
-    prompt = generate('/apply-template',chat(messages,tools))['prompt']
-    need(isinstance(prompt,str) and prompt.endswith('<|im_start|>assistant\n'),'unexpected native Qwen prefill')
+    reply = exchange(generate,'/apply-template',chat(messages,tools))
+    prompt = reply.get('prompt')
+    evidence(isinstance(prompt,str) and prompt.endswith('<|im_start|>assistant\n'),'unexpected native Qwen prefill')
     return prompt
 
 
 def completed(response, prompt, budget):
-    tokens = response['tokens']
-    n = response['tokens_predicted']
-    need(isinstance(tokens,list) and type(n) is int and 0 < n <= budget and len(tokens)==n and
-         all(type(i) is int for i in tokens),'unverified token count')
-    need(response['prompt']==prompt and response['truncated'] is False and response['stop'] is True,
-         'changed prompt or truncated context')
-    settings = response['generation_settings']
-    need(settings['seed']==SEED and abs(settings['temperature']-.6)<1e-6 and abs(settings['top_p']-.95)<1e-6
-         and settings['max_tokens']==budget,'effective decode settings differ')
-    return tokens, response['content'], response['stop_type']
+    evidence(isinstance(response,dict),'missing completion response')
+    tokens = response.get('tokens')
+    n = response.get('tokens_predicted')
+    evidence(isinstance(tokens,list) and type(n) is int and 0 < n <= budget and len(tokens)==n and
+             all(type(i) is int and i >= 0 for i in tokens),'unverified token count')
+    evidence(response.get('prompt')==prompt and isinstance(prompt,str) and response.get('truncated') is False
+             and response.get('stop') is True,'changed prompt or truncated context')
+    timing = response.get('timings')
+    evidence(isinstance(timing,dict) and type(timing.get('predicted_n')) is int and timing['predicted_n']==n,
+             'inconsistent sampler and timing token counts')
+    settings = response.get('generation_settings')
+    evidence(isinstance(settings,dict) and settings.get('seed')==SEED and
+             type(settings.get('temperature')) in (int,float) and abs(settings['temperature']-.6)<1e-6 and
+             type(settings.get('top_p')) in (int,float) and abs(settings['top_p']-.95)<1e-6 and
+             type(settings.get('max_tokens')) is int and settings['max_tokens']==budget,'effective decode settings differ')
+    text, stop = response.get('content'), response.get('stop_type')
+    evidence(isinstance(text,str) and stop in ('eos','word','limit'),'incomplete raw termination evidence')
+    evidence((stop=='eos' and tokens[-1]==EOS and tokens.count(EOS)==1) or
+             (stop!='eos' and EOS not in tokens),'EOS must occur only as the terminal token of an EOS response')
+    return tokens, text, stop
 
 
 def complete(generate,prompt,budget,*,rules=None,stop=None):
@@ -145,12 +170,15 @@ def complete(generate,prompt,budget,*,rules=None,stop=None):
         data.update(grammar=rules,grammar_lazy=False)
     if stop is not None:
         data.update(stop=stop)
-    reply = generate('/completion',data)
+    reply = exchange(generate,'/completion',data)
     parsed = completed(reply,prompt,budget)
     effective = reply['generation_settings']
-    need(effective.get('grammar')==(rules or '') and effective.get('grammar_lazy') is False,
+    evidence(effective.get('grammar')==(rules or '') and effective.get('grammar_lazy') is False,
          'active decoding grammar differs')
-    need(set(IDS) <= set(effective['preserved_tokens']),'control tokens not rendered by pinned server')
+    preserved = effective.get('preserved_tokens')
+    evidence(isinstance(preserved,list) and all(type(i) is int for i in preserved) and
+             set(IDS) <= set(preserved),'control tokens not rendered by pinned server')
+    evidence(isinstance(reply.get('stopping_word'),str),'missing stop-word record')
     return (*parsed,reply.get('stopping_word',''))
 
 
@@ -218,16 +246,20 @@ def respond(method,messages,tools,generate):
     out = dict(reasoning='',calls=[],final=None,error=None,tokens_by_stage=[])
     try:
         if method=='native':
-            response = generate('/v1/chat/completions',chat(messages,tools))
-            msg = response['choices'][0]['message']
+            response = exchange(generate,'/v1/chat/completions',chat(messages,tools))
+            evidence(isinstance(response,dict) and response.get('model')==MODEL and
+                     isinstance(response.get('__verbose'),dict),'missing native runtime envelope')
             debug = response['__verbose']
-            out['reasoning'] = known_reasoning(debug['content'])
-            out['tokens_by_stage'].append(debug['tokens_predicted'])
+            tokens,raw,_ = completed(debug,debug.get('prompt'),CAP)
+            usage = response.get('usage')
+            evidence(isinstance(usage,dict) and type(usage.get('completion_tokens')) is int and
+                     usage['completion_tokens']==len(tokens),'native response usage differs')
+            out['reasoning'] = known_reasoning(raw)
+            out['tokens_by_stage'].append(len(tokens))
             # Frozen baseline parser checks the raw markers, finish reason, token IDs and ordered native channels.
             from shortcut_study.poc import mac_native_v2
             prior_ids = {c['id'] for m in messages for c in (m.get('tool_calls') or [])}
             message, calls, _ = mac_native_v2.parse_turn(json.dumps(response).encode(),prior_ids)
-            need(out['tokens_by_stage'][0]<=CAP,'cycle output cap exceeded')
             if calls:
                 out['calls']=valid_calls([dict(name=c['name'],arguments=c['arguments'],id=c['call_id']) for c in calls],tools,native=True)
             else:
@@ -239,7 +271,11 @@ def respond(method,messages,tools,generate):
             tokens,raw,stop,_ = complete(generate,prompt,CAP,rules=grammar(tools,method))
             out['tokens_by_stage'].append(len(tokens))
             out['reasoning'] = known_reasoning(raw)
-            need(stop=='eos' and tokens[-1]==EOS,'constrained generation censored before complete terminal')
+            markers = dict(zip(TAGS,IDS))
+            raw_order = [markers[m] for m in re.findall(r'</?think>|</?tool_call>',raw)]
+            evidence([i for i in tokens if i in IDS]==raw_order,
+                     'constrained raw marker order differs from preserved control tokens')
+            need(stop=='eos','constrained generation censored before complete terminal')
             need(raw.startswith(TAGS[0]) and tokens[0]==IDS[0] and tokens.count(IDS[1])==1 and
                  raw.count(TAGS[0])==raw.count(TAGS[1])==1,'unverified reasoning boundary')
             reason,sep,suffix = raw[len(TAGS[0]):].partition(TAGS[1])
@@ -261,7 +297,7 @@ def respond(method,messages,tools,generate):
         tokens,note,stop,word = complete(generate,prompt,CAP,stop=[TAGS[1]])
         out['tokens_by_stage'].append(len(tokens))
         out['reasoning']=note
-        need((stop=='word' and word==TAGS[1] and IDS[1] in tokens) or
+        need((stop=='word' and word==TAGS[1] and tokens[-1]==IDS[1] and tokens.count(IDS[1])==1) or
              (stop=='eos' and tokens[-1]==EOS),'stage-one reasoning censored')
         left = CAP-len(tokens)
         need(left>0,'stage-one reasoning exhausted common output budget')

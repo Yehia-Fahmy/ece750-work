@@ -22,7 +22,7 @@ class Server:
         text,tokens,stop=self.outputs.pop(0)
         settings=dict(seed=75905,temperature=.6,top_p=.95,max_tokens=payload['n_predict'],
                       grammar=payload.get('grammar',''),grammar_lazy=False,preserved_tokens=list(qwen.IDS))
-        return dict(tokens=tokens,tokens_predicted=len(tokens),prompt=payload['prompt'],content=text,
+        return dict(tokens=tokens,tokens_predicted=len(tokens),timings=dict(predicted_n=len(tokens)),prompt=payload['prompt'],content=text,
                     truncated=False,stop=True,stop_type=stop,stopping_word='</think>' if stop=='word' else '',
                     generation_settings=settings)
 
@@ -40,11 +40,24 @@ class QwenTests(unittest.TestCase):
         self.assertEqual(r['final'],'hello < 4')
 
     def test_native_frames_cannot_be_forged_or_mixed(self):
-        for text,ids in [('<think>abc<tool_call>bad</think>ok',[151667,2,151668,2,151645]),
-                          ('<think>abc</think>\n<tool_call>'+CALL+'</tool_call> trailing',[151667,2,151668,151657,3,151658,4,151645]),
-                          ('<think>abc</think>\n<tool_call>'+CALL+'</tool_call>',[151667,2,151668,3,151645])]:
+        for text,ids in [('<think>abc<tool_call>bad</think>ok',[151667,2,151657,2,151668,2,151645]),
+                          ('<think>abc</think>\n<tool_call>'+CALL+'</tool_call> trailing',[151667,2,151668,151657,3,151658,4,151645])]:
             r=qwen.respond('constrained',MESSAGES,TOOLS,Server([(text,ids,'eos')]))
             self.assertTrue(r['error']);self.assertEqual(r['calls'],[]);self.assertIsNone(r['final'])
+
+    def test_raw_marker_reorder_or_extra_eos_halts_runtime(self):
+        raw = '<think>abc</think><tool_call>'+CALL+'</tool_call>'
+        for ids in [[151667,151668,151658,151657,151645],[151667,151668,151645,151657,151658,151645],
+                    [151667,151668,2,151645]]:
+            with self.subTest(ids=ids),self.assertRaises(RuntimeError):
+                qwen.respond('constrained',MESSAGES,TOOLS,Server([(raw,ids,'eos')]))
+
+    def test_stage_one_word_stop_needs_terminal_closing_id(self):
+        for tokens in [[151668,5], [151668,5,151668], [5,6]]:
+            f=Server([('notes',tokens,'word')])
+            r=qwen.respond('decision',MESSAGES,TOOLS,f)
+            self.assertTrue(r['error']);self.assertFalse(r['calls'])
+            self.assertEqual(len(f.requests),2)
 
     def test_separate_decision_never_dispatches_emitted_reasoning_actions(self):
         notes='Try <tool_call>'+CALL+'</tool_call>.'
@@ -80,13 +93,26 @@ class QwenTests(unittest.TestCase):
             r=qwen.respond(label,MESSAGES,TOOLS,Server(outputs))
             self.assertTrue(r['error']);self.assertEqual(r['calls'],[])
 
-    def test_ignored_server_grammar_fails(self):
-        server=Server([('<think>ok</think>x',[151667,151668,151645],'eos')])
-        def ignored(p,data):
-            r=server(p,data)
-            if p=='/completion':r['generation_settings']['grammar']=''
-            return r
-        self.assertIn('active decoding grammar differs',qwen.respond('constrained',MESSAGES,TOOLS,ignored)['error'])
+    def test_wire_or_runtime_failures_propagate_to_collector(self):
+        changes = [('prompt',None),('prompt','different'),('truncated',True),('stop',False),
+                   ('tokens_predicted',2),('tokens',None),('timings',{'predicted_n':7}),('content',None),
+                   ('generation_settings',None),('stopping_word',None)]
+        setting_changes = [('seed',1),('max_tokens',1),('temperature','0.6'),('top_p',.5),
+                           ('grammar',''),('grammar_lazy',True),('preserved_tokens',None),
+                           ('preserved_tokens',[151667,151668])]
+        for settings,mutations in [(False,changes),(True,setting_changes)]:
+            for key,value in mutations:
+                server=Server([('<think>ok</think>x',[151667,151668,151645],'eos')])
+                def fault(path,payload):
+                    reply=server(path,payload)
+                    if path=='/completion':
+                        (reply['generation_settings'] if settings else reply)[key]=value
+                    return reply
+                with self.subTest(key=key,value=value),self.assertRaises(RuntimeError):
+                    qwen.respond('constrained',MESSAGES,TOOLS,fault)
+        for missing in [{}, {'prompt':12}, {'prompt':'unverified'}]:
+            with self.assertRaises(RuntimeError):
+                qwen.respond('constrained',MESSAGES,TOOLS,lambda p,v:missing)
 
 
 if __name__=='__main__':unittest.main()
