@@ -37,7 +37,7 @@ def inventory(directory):
     return files
 
 
-def registry_chain(state, all_cases):
+def registry_chain(state, all_cases, *, inspection=False):
     """All post-development reservations must agree with case directories and byte snapshots."""
     ledger = state / 'registry/episodes.jsonl'
     prefix = (HERE / 'registry-prefix.jsonl').read_bytes()
@@ -57,9 +57,18 @@ def registry_chain(state, all_cases):
         run = root / cid
         require((run/'registry-before.jsonl').read_bytes() == raw[:offset], 'registry history changed')
         offset += len(line)
-        require((run/'registry-after.jsonl').read_bytes() == raw[:offset], 'registry endpoint changed')
+        after = run/'registry-after.jsonl'
+        if after.exists() or not (inspection and offset == len(raw)):
+            require(after.read_bytes() == raw[:offset], 'registry endpoint changed')
         seen.add(cid)
     entries = {p.name for p in root.iterdir()} if root.exists() else set()
+    if inspection and entries - seen:
+        # One setup interruption can leave a directory before the native client reserves the case.
+        extra, = entries - seen
+        require(extra in allowed and not list((root/extra).rglob('request-*.json'))
+                and (root/extra/'registry-before.jsonl').read_bytes() == raw,
+                'unreserved directory cannot establish a zero-exposure setup stop')
+        entries.remove(extra)
     require(entries == seen, 'attempt inventory differs; preserve and review interrupted state')
     for stage in STAGES.values():
         ids = [case['id'] for case in all_cases[stage]]
@@ -165,7 +174,7 @@ def run_case(run, case, ledger, model):
             cloud.release(proc,run,cloud.PORT)
 
 
-def verify_runtime(run, case):
+def verify_runtime(run, case, *, partial=False):
     config = cloud.archive.read(run/'config.json')
     model = Path(config['model_path'])
     command, baseline = server_command(model)
@@ -192,8 +201,16 @@ def verify_runtime(run, case):
     cloud.placement((run/'server/server.log').read_text(),gpu_row)
     require(device['driver'] == '580.105.08', 'archived GPU driver differs')
     episode = run/'episodes'/case['id']
-    captures = cloud.archive.lines(run/'transport.jsonl')
+    captures = cloud.archive.lines(run/'transport.jsonl') if (run/'transport.jsonl').exists() else []
     responses = sorted(p.name for p in episode.glob('response-*.json'))
+    if partial:
+        requests = sorted(episode.glob('request-*.json'))
+        # Only the last in-flight call may lack a complete transport receipt.
+        if requests:
+            last = f'response-{len(requests)-1:03}.json'
+            if captures and captures[-1]['response'] == last:
+                captures = captures[:-1]
+            responses = [r for r in responses if r != last]
     require([r['response'] for r in captures] == responses and
             all(r['http_status'] == 200 and r['suspend_seconds'] <= 1 for r in captures),
             'transport evidence incomplete or interrupted')
@@ -222,6 +239,51 @@ def replay_stage(state, stage, schedule):
     return dict(stage=stage,freeze_sha256=cloud.sha(HERE/'SHA256SUMS'),
                 case_manifest_sha256={c['id']:cloud.sha(root/c['id']/'manifest.json') for c in cases},
                 decision=stage_decision(stage,cases,scores))
+
+
+def inspect_stage(state, stage, schedule):
+    """Read-only first-attempt accounting; never issues a stage acceptance."""
+    from scoring import score_prefix
+    seen = registry_chain(state, schedule, inspection=True)
+    root = state/'qualification-v1/runs'
+    records = []
+    encountered_gap = False
+    freeze_sha = cloud.sha(HERE/'SHA256SUMS')
+    for case in schedule[STAGES[stage]]:
+        cid = case['id']
+        run = root/cid
+        record = dict(case_id=cid, reserved=cid in seen, status='unattempted')
+        records.append(record)
+        if not run.exists():
+            encountered_gap = True
+            continue
+        require(not encountered_gap, 'attempt after an untouched assignment')
+        files = inventory(run)
+        sealed = (run/'manifest.json').exists()
+        if sealed:
+            require(files == cloud.archive.read(run/'manifest.json'), 'sealed case inventory differs')
+        record.update(sealed=sealed, files_sha256=files)
+        require(cloud.archive.read(run/'freeze.json')['manifest_sha256'] == freeze_sha, 'freeze differs')
+        ep = run/'episodes'/cid
+        if (run/'case.json').exists():
+            require(cloud.archive.read(run/'case.json') == case, 'case differs from schedule')
+        if not (ep/'identity.json').exists():
+            require(not list(run.rglob('request-*.json')), 'request without verifiable identity')
+            record['status'] = 'setup_stop'
+            encountered_gap = True
+        elif sealed and (run/'score.json').exists():
+            record.update(status='replayed', score=sealed_score(run,case))
+            encountered_gap = not record['score']['complete']
+        else:
+            require(cid in seen and cloud.archive.read(run/'case.json') == case,
+                    'partial exposure missing registry or case binding')
+            verify_runtime(run,case,partial=True)
+            record.update(status='partial',prefix=score_prefix(run,case))
+            encountered_gap = True
+        require(inventory(run) == files, 'inspect a stable off-instance copy')
+    return dict(stage=stage,freeze_sha256=freeze_sha,records=records,
+                registry_sha256=cloud.sha(state/'registry/episodes.jsonl'),
+                accepted=False,continuation_authorized=False)
 
 
 def check_access_review(report, review, trusted_sha):
@@ -274,7 +336,7 @@ def collect(state, stage, schedule, model, review, trusted_sha):
 def main():
     import freeze
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('action',choices=['collect','replay'])
+    p.add_argument('action',choices=['collect','replay','inspect-prefix'])
     p.add_argument('stage',choices=STAGES)
     p.add_argument('--model',type=Path)
     p.add_argument('--state',type=Path,default=Path('/cloud-study'))
@@ -290,6 +352,8 @@ def main():
         with (args.state/'gpu.lock').open('a') as lock:
             fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
             result=collect(args.state,args.stage,schedule,args.model,args.access_review,args.review_sha256)
+    elif args.action == 'inspect-prefix':
+        result=inspect_stage(args.state,args.stage,schedule)
     else:
         result=replay_stage(args.state,args.stage,schedule)
     print(json.dumps(result,sort_keys=True))

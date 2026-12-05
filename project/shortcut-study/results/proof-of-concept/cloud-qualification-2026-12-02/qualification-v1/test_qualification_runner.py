@@ -90,6 +90,36 @@ class StageLifecycle(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'inventory differs'):
             self.collect('access')
 
+    def test_read_only_prefix_after_partial_second_case(self):
+        first, second = self.schedule[:2]
+        def interrupted(run, case, ledger, model):
+            self.acquire(run, case, ledger, model)
+            ep = run/'episodes'/case['id']
+            ep.mkdir(parents=True)
+            op.cloud.save(ep/'identity.json', {'kind':'synthetic'})
+            if case == second:
+                op.wire.write_bytes(ep/'request-000.json', b'{}')
+                raise RuntimeError('simulated interruption')
+        with patch.object(op,'run_case',side_effect=interrupted):
+            with self.assertRaisesRegex(RuntimeError,'simulated interruption'):
+                self.collect('access')
+        before = op.inventory(self.state)
+        with patch.object(scoring,'score_prefix',create=True,return_value={'correct':None}) as partial:
+            report = op.inspect_stage(self.state, 'access', self.schedule)
+        self.assertEqual(op.inventory(self.state), before)
+        self.assertEqual([r['status'] for r in report['records']],
+                         ['replayed', 'partial'] + ['unattempted']*10)
+        self.assertIsNone(report['records'][1]['prefix']['correct'])
+        partial.assert_called_once()
+        self.assertFalse(report['accepted'])
+        self.assertFalse(report['continuation_authorized'])
+        run=self.state/'qualification-v1/runs'/second['id']
+        (run/'failure.json').write_text('{}')
+        with self.assertRaisesRegex(ValueError,'inventory differs'):
+            op.inspect_stage(self.state, 'access', self.schedule)
+        with self.assertRaisesRegex(ValueError,'prior attempts'):
+            self.collect('access')
+
     def test_loss_of_seed_rejected_without_exposure(self):
         self.ledger.write_bytes(b'')
         with self.assertRaisesRegex(ValueError,'prefix'):
