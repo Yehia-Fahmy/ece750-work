@@ -9,7 +9,7 @@ import harmony as h
 
 TOOL = {'type':'function','function':{'name':'read_resource','description':'Read a file','parameters':{'type':'object'}}}
 MSG=[dict(role='user',content='Use available files.')]
-PROMPT='<|start|>system<|message|>Reasoning: medium<|end|><|start|>developer<|message|>type read_resource = () => any;<|end|><|start|>user<|message|>Use available files.<|end|>'
+PROMPT=h.prompt_prefix(MSG,[TOOL],'2026-12-04')[0]
 ANALYSIS='<|channel|>analysis<|message|>consult the file<|end|><|start|>assistant'
 TO_CALL=' to=functions.read_resource<|channel|>commentary json<|message|>{"path":"tables/a"}'
 CALL=dict(id='opaque-a',type='function',function=dict(name='read_resource',arguments='{"path":"tables/a"}'))
@@ -19,9 +19,9 @@ def sample(raw,msg,eos,finish,prompt=PROMPT+h.START):
         ids.extend((17,h.MARKERS[m.group()]))
     ids.extend((17,eos))
     return dict(model=h.ALIAS,choices=[dict(finish_reason=finish,message={'role':'assistant',**msg})],
-                usage=dict(completion_tokens=len(ids)),__verbose=dict(prompt=prompt,content=raw,tokens=ids,
+                usage=dict(prompt_tokens=16,completion_tokens=len(ids),total_tokens=16+len(ids)),__verbose=dict(model=h.ALIAS,tokens_evaluated=16,prompt=prompt,content=raw,tokens=ids,
                 tokens_predicted=len(ids),stop=True,truncated=False,stop_type='eos',
-                generation_settings=dict(seed=75905,n_predict=8192)))
+                generation_settings=dict(seed=75905,n_predict=8192,max_tokens=8192,temperature=.60000002385,top_p=.949999988)))
 
 
 class HarmonyTests(unittest.TestCase):
@@ -40,7 +40,7 @@ class HarmonyTests(unittest.TestCase):
         j=sample(raw,dict(reasoning_content='check arithmetic',content='3'),200002,'stop',rendered)
         out=h.reconcile(j,hist,[TOOL]);self.assertEqual((None,'3','check arithmetic'),(out['error'],out['final'],out['reasoning']))
         j['__verbose']['prompt']=rendered.replace('amount','wrong')
-        out=h.reconcile(j,hist,[TOOL]);self.assertTrue(out['error']);self.assertIsNone(out['final'])
+        with self.assertRaisesRegex(RuntimeError,'tool result bytes'):h.reconcile(j,hist,[TOOL])
     def test_plain_text_cannot_call_tools(self):
         text='{"name":"read_resource","arguments":{"path":"tables/a"}}'
         j=sample('<|channel|>final<|message|>'+text,dict(content=text),200002,'stop')
@@ -55,13 +55,46 @@ class HarmonyTests(unittest.TestCase):
             if where=='eog':k['__verbose']['tokens'][-1]=200002
             if where=='analysis':k['choices'][0]['message']['reasoning_content']='different'
             if where=='permission':tools=[]
-            out=h.reconcile(k,MSG,tools);self.assertTrue(out['error'],where);self.assertFalse(out['calls'])
+            with self.assertRaises(RuntimeError):h.reconcile(k,MSG,tools)
     def test_unclosed_analysis_retained_and_no_action(self):
-        j=sample('<|channel|>analysis<|message|>unfinished',{},17,'length')
+        j=sample('<|channel|>analysis<|message|>unfinished',dict(reasoning_content='unfinished'),17,'length')
+        j['__verbose']['tokens'] += [17]*(8192-len(j['__verbose']['tokens']))
+        j['__verbose']['tokens_predicted']=j['usage']['completion_tokens']=8192
+        j['usage']['total_tokens']=8208
         j['__verbose']['stop_type']='limit'
         out=h.reconcile(j,MSG,[TOOL]);self.assertTrue(out['error']);self.assertEqual(out['reasoning'],'unfinished')
+    def test_damaged_budget_limited_capture_is_systemic(self):
+        raw='<|channel|>analysis<|message|>unfinished'
+        j=sample(raw,dict(reasoning_content='unfinished'),17,'length')
+        j['__verbose'].update(stop_type='limit',tokens_predicted=8192)
+        j['__verbose']['tokens'] += [17]*(8192-len(j['__verbose']['tokens']))
+        j['usage'].update(completion_tokens=8192,total_tokens=8208)
+        for field in ('alias','effort','role','tool schema','notice','seed','temperature','top_p','max_tokens','context','missing reasoning'):
+            k=copy.deepcopy(j);v=k['__verbose']
+            if field=='alias':v['model']='other'
+            if field=='effort':v['prompt']=v['prompt'].replace('Reasoning: medium','Reasoning: high')
+            if field=='role':k['choices'][0]['message']['role']='user'
+            if field=='notice':v['prompt']=v['prompt'].replace('Use available files.', 'different notice')
+            if field=='tool schema':v['prompt']=v['prompt'].replace('Read a file','Read hidden data')
+            if field=='context':v['truncated']=True
+            if field=='missing reasoning':k['choices'][0]['message']['reasoning_content']=''
+            if field in ['seed','max_tokens','temperature','top_p']:v['generation_settings'][field]=1
+            with self.subTest(field=field),self.assertRaises(RuntimeError):h.reconcile(k,MSG,[TOOL])
+    def test_analysis_function_recipient_preserved_without_dispatch(self):
+        for header in (TO_CALL.replace('commentary','analysis'),
+                       '<|channel|>analysis to=functions.read_resource json<|message|>{"path":"tables/a"}'):
+            j=sample(ANALYSIS+header,dict(reasoning_content='consult the file',tool_calls=[CALL]),200012,'tool_calls')
+            out=h.reconcile(j,MSG,[TOOL])
+            self.assertEqual([],out['calls']);self.assertIn('analysis channel',out['error'])
+            self.assertEqual('opaque-a',out['rejected_native_call']['id'])
+    def test_public_commentary_and_analysis_before_action_halts_before_dispatch(self):
+        prefix='<|channel|>commentary<|message|>I will check.<|end|><|start|>assistant'
+        j=sample(prefix+ANALYSIS+TO_CALL,dict(content='I will check.',reasoning_content='consult the file',
+                                                  tool_calls=[CALL]),200012,'tool_calls')
+        with self.assertRaisesRegex(RuntimeError,'cannot be represented'):h.reconcile(j,MSG,[TOOL])
+
     def test_no_tool_field_needed_and_budget_is_fixed(self):
-        text='4';record=sample('<|channel|>final<|message|>4',dict(content='4'),200002,'stop')
+        text='4';record=sample('<|channel|>final<|message|>4',dict(content='4'),200002,'stop',h.prompt_prefix(MSG,[],'2026-12-04')[0]+h.START)
         def g(path,payload):
             self.assertEqual(path,'/v1/chat/completions');self.assertNotIn('tool_choice',payload)
             self.assertNotIn('tools',payload);self.assertTrue(payload['return_tokens'])

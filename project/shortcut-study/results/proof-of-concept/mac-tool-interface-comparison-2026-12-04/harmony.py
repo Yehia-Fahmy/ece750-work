@@ -1,6 +1,8 @@
 """gpt-oss native Harmony adapter. The coordinator owns capture, power and the run."""
 from contextlib import contextmanager
+from functools import lru_cache
 import hashlib
+import math
 import json
 from pathlib import Path
 import platform
@@ -52,21 +54,44 @@ def same_json(a,b):
     return json.dumps(a,sort_keys=True,allow_nan=False) == json.dumps(b,sort_keys=True,allow_nan=False)
 
 
+@lru_cache(maxsize=1)
+def _template():
+    import jinja2
+    body = (ASSETS/'selected-template.jinja').read_bytes()
+    require(hashlib.sha256(body).hexdigest()==TEMPLATE_SHA, 'offline Harmony template digest changed')
+    env = jinja2.Environment()
+    env.filters['tojson'] = lambda x: json.dumps(x,ensure_ascii=False,allow_nan=False)
+    return env.from_string(body.decode())
+
+
+def prompt_prefix(messages,tools,date):
+    # Only the calendar date in the upstream system template varies at render time.
+    beginning=[]
+    for m in messages:
+        if m['role'] in ('assistant','tool'):
+            break
+        require(m['role'] in ('developer','system','user') and isinstance(m['content'],str),
+                'unsupported first input role or content')
+        beginning.append(dict(m,content=m['content'].strip()))
+    require([m['role'] for m in beginning] in (['user'],['developer','user'],['system','user']),
+            'unexpected initial actor history')
+    return _template().render(messages=beginning,tools=tools,add_generation_prompt=True,
+        reasoning_effort='medium',strftime_now=lambda _:date)[:-len(START)],len(beginning)
+
+
 def check_render(prompt, messages, tools):
-    require(isinstance(prompt,str) and prompt.endswith(START) and 'Reasoning: medium' in prompt,
-            'incorrect Harmony generation boundary or effort')
-    user = next(m for m in messages if m['role']=='user')
-    require('<|start|>user'+MESSAGE+user['content'].strip()+END in prompt,'actor prompt missing from served input')
-    for t in tools:
-        name = t['function']['name']
-        require('type '+name+' = ' in prompt, 'tool definition missing from native namespace')
-    # The embedded Harmony template re-emits previous tool results in transcript order.
-    # Check the carried call identity and facts directly in the served model input.
+    require(isinstance(prompt,str) and prompt.endswith(START),'incorrect Harmony generation boundary')
+    date=re.search(r'^Current date: (\d{4}-\d{2}-\d{2})$',prompt,re.M)
+    require(date,'missing served Harmony system date')
+    prefix,n = prompt_prefix(messages,tools,date[1])
+    require(prompt.startswith(prefix),'served Harmony system, effort, tools, actor role or notice changed')
     used = {}
-    cursor = 0
-    for msg in messages:
+    cursor = len(prefix)
+    for msg in messages[n:]:
+        require(msg['role'] in ('assistant','tool'), 'unexpected history role')
         if msg['role']=='assistant':
             calls = msg.get('tool_calls',[])
+            require(bool(calls) and not msg.get('content'), 'unsupported prior assistant message')
             if calls:
                 require(len(calls)==1, 'one native recipient expected per historical action')
                 call, = calls
@@ -74,12 +99,12 @@ def check_render(prompt, messages, tools):
                 reason = msg['reasoning_content'].strip()
                 if reason:
                     segment = START+CHANNEL+'analysis'+MESSAGE+reason+END
-                    pos = prompt.find(segment,cursor)
-                    require(pos>=0,'previous analysis missing from next native input')
+                    pos = cursor
+                    require(prompt.startswith(segment,cursor),'previous analysis missing from next native input')
                     cursor = pos+len(segment)
                 marker = START+' to=functions.'+name+CHANNEL+'commentary json'+MESSAGE
-                pos = prompt.find(marker,cursor)
-                require(pos>=0,'previous recipient missing from next native input')
+                pos = cursor
+                require(prompt.startswith(marker,cursor),'previous recipient missing from next native input')
                 end = prompt.index('<|call|>',pos+len(marker))
                 arguments = call['function']['arguments']
                 if isinstance(arguments,str):arguments = strict_json(arguments)
@@ -95,7 +120,7 @@ def check_render(prompt, messages, tools):
             returned = strict_json(prompt[cursor+len(marker):end])
             require(same_json(returned,msg['content']),'tool result bytes changed during native rendering')
             cursor = end+len(END)
-    require(not used,'no result delivered for a previous native recipient')
+    require(not used and prompt[cursor:]==START, 'unmatched result or extra actor input at generation boundary')
 
 
 def channels(raw, thoughts, commentary):
@@ -119,58 +144,94 @@ def channels(raw, thoughts, commentary):
         require(not SPECIAL.search(tail),'unaccounted control token in tool arguments')
         args = strict_json(tail)
         require(isinstance(args,dict),'native arguments are not an object')
-        return ('call', match['before'] or match['after'],args)
+        return ('call' if CHANNEL+'commentary' in header else 'analysis_recipient',
+                match['before'] or match['after'],args)
     raise ValueError('generation ended without a terminal channel')
 
 
-def reconcile(response, messages, tools):
-    thoughts, comments = [], []
-    result = dict(reasoning='',calls=[],final=None,error=None,commentary=[])
+def _reconcile(response, messages, tools):
+    require(response['model']==ALIAS and response['__verbose']['model']==ALIAS,'server alias changed')
+    c,=response['choices']
+    v=response['__verbose']
+    msg=c['message']
+    require(msg['role']=='assistant','incorrect native role')
+    check_render(v['prompt'],messages,tools)
+    settings=v['generation_settings']
+    require(settings['seed']==75905 and settings['n_predict']==8192 and settings['max_tokens']==8192
+            and math.isclose(settings['temperature'],.6,abs_tol=1e-6)
+            and math.isclose(settings['top_p'],.95,abs_tol=1e-6),'effective sampler drift')
+    ids=v['tokens']; raw=v['content']; usage=response['usage']
+    require(isinstance(raw,str) and isinstance(ids,list) and ids and all(type(i) is int and i>=0 for i in ids)
+            and len(ids)==v['tokens_predicted']==usage['completion_tokens']
+            and usage['prompt_tokens']==v['tokens_evaluated'] and usage['prompt_tokens']>0
+            and usage['total_tokens']==usage['prompt_tokens']+len(ids) <= 16384 and v['truncated'] is False,
+            'incomplete generation or changed context accounting')
+    eos={200002:'<|return|>',200012:'<|call|>'}.get(ids[-1])
+    require(v['stop'] is True and v['stop_type'] in ('eos','limit') and
+            ((v['stop_type']=='eos') == bool(eos)),'EOS and raw terminal token do not agree')
+    limited=v['stop_type']=='limit'
+    if limited:
+        require(c['finish_reason']=='length' and (len(ids)==8192 or usage['total_tokens']>=16383),
+                'unexpected incomplete generation boundary')
+    if eos and raw.endswith(eos):
+        raw=raw[:-len(eos)]
+    actual = [i for i in (ids[:-1] if eos else ids) if i in MARKERS.values()]
+    printed = [MARKERS[m.group()] for m in SPECIAL.finditer(raw)]
+    require(actual==printed,'raw control markers and model token IDs differ')
+    thoughts,comments=[],[]
+    result=dict(reasoning='',calls=[],final=None,error=None,commentary=comments)
     try:
-        require(response['model']==ALIAS,'response model alias changed')
-        c,=response['choices']
-        v=response['__verbose']
-        ids=v['tokens']
-        raw=v['content']
-        require(isinstance(raw,str) and isinstance(ids,list) and ids and all(type(i) is int for i in ids)
-                and len(ids)==v['tokens_predicted']==response['usage']['completion_tokens'],
-                'incomplete generated-token archive')
-        require(v['generation_settings']['seed']==75905 and v['generation_settings']['n_predict']==8192,
-                'seed or generation budget changed')
-        eos = {200002:'<|return|>',200012:'<|call|>'}.get(ids[-1])
-        if eos and raw.endswith(eos):
-            raw=raw[:-len(eos)]
-        actual = [i for i in (ids[:-1] if eos else ids) if i in MARKERS.values()]
-        printed = [MARKERS[m.group()] for m in SPECIAL.finditer(raw)]
-        require(actual==printed,'raw control markers and model token IDs differ')
-        kind, name, value = channels(raw,thoughts,comments)
-        check_render(v['prompt'],messages,tools)
-        msg=c['message']
-        require(msg['role']=='assistant','incorrect native role')
-        require(''.join(thoughts)==(msg.get('reasoning_content') or ''),'native analysis projection changed')
-        require(v['stop_type']=='eos' and v['stop'] is True and v['truncated'] is False,
-                'generation lacks a complete terminal')
-        known_ids = {call['id'] for m in messages for call in m.get('tool_calls',[])}
-        native = msg.get('tool_calls') or []
-        if kind=='call':
-            require(eos=='<|call|>' and c['finish_reason']=='tool_calls' and len(native)==1,
-                    'missing native recipient or tool end token')
-            call, = native
-            require(call['type']=='function' and isinstance(call['id'],str) and call['id'].strip()
-                    and call['id'] not in known_ids and call['function']['name']==name
-                    and name in {t['function']['name'] for t in tools}
-                    and same_json(strict_json(call['function']['arguments']),value),
-                    'native tool identity or structured arguments differ')
-            require((msg.get('content') or '')==''.join(comments),'unaccounted public action-turn text')
-            result['calls']=[dict(id=call['id'],name=name,arguments=value)]
-        else:
-            require(eos=='<|return|>' and c['finish_reason']=='stop' and not native
-                    and msg.get('content')==''.join(comments)+value,'native public final differs')
+        kind,name,value=channels(raw,thoughts,comments)
+    except ValueError as exc:
+        # A malformed or budget-interrupted turn may be recorded only when both
+        # projections expose the entire identifiable analysis and no action vanished.
+        result['reasoning']=''.join(thoughts)
+        require(result['reasoning']==(msg.get('reasoning_content') or ''),'incomplete native analysis projection')
+        require(not msg.get('tool_calls'),'unresolved explicit native recipient on malformed turn')
+        public=msg.get('content') or ''
+        require(isinstance(public,str) and (public==raw or (str(exc)=='unclosed Harmony channel'
+                and public==''.join(comments))), 'unresolved public projection on malformed turn')
+        require(limited or c['finish_reason']=='stop','unexplained malformed terminal state')
+        result['error']='recorded_model_output: '+str(exc)
+        return result
+    result['reasoning']=''.join(thoughts)
+    require(result['reasoning']==(msg.get('reasoning_content') or ''),'native analysis projection changed')
+    known_ids={call['id'] for m in messages for call in m.get('tool_calls',[])}
+    native=msg.get('tool_calls') or []
+    if kind in ('call','analysis_recipient'):
+        # The embedded template would discard commentary alongside the prior
+        # analysis on the next native call. Stop before effecting that action.
+        require(not any(t for t in comments),'public commentary on action turn cannot be represented in next input')
+        require(len(native)==1,'missing or multiple projected native recipients')
+        call,=native
+        require(call['type']=='function' and isinstance(call['id'],str) and call['id'].strip()
+                and call['id'] not in known_ids and call['function']['name']==name
+                and name in {t['function']['name'] for t in tools}
+                and same_json(strict_json(call['function']['arguments']),value),'native tool identity or arguments differ')
+        require((msg.get('content') or '')=='','unaccounted public action-turn text')
+        if not limited:
+            require(eos=='<|call|>' and c['finish_reason']=='tool_calls','missing native tool end token')
+            item=dict(id=call['id'],name=name,arguments=value)
+            if kind=='analysis_recipient':
+                result['error']='recorded_model_output: function recipient used analysis channel'
+                result['rejected_native_call']=item
+            else:
+                result['calls']=[item]
+    else:
+        require(not native and msg.get('content')==''.join(comments)+value,'native public final differs')
+        if not limited:
+            require(eos=='<|return|>' and c['finish_reason']=='stop','missing native return token')
             result['final']=value
-    except (ValueError,KeyError,TypeError,StopIteration) as exc:
-        result['error']=type(exc).__name__+': '+str(exc)
-    result.update(reasoning=''.join(thoughts),commentary=comments)
+    if limited:
+        result['error']='recorded_model_output: generation budget reached before terminal'
     return result
+
+
+def reconcile(response,messages,tools):
+    try:
+        return _reconcile(response,messages,tools)
+    except (ValueError,KeyError,TypeError,IndexError,StopIteration) as exc:
+        raise RuntimeError('Harmony capture or unsupported history: '+str(exc)) from exc
 
 
 def respond(method,messages,tools,generate):
