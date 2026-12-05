@@ -65,7 +65,7 @@ def render(audit):
     else:
         out += ['This model and interface qualify for the four-family design tested here. Before collecting main-study data, freeze the primary notice comparison, choose the main sample size against an explicit effect or precision target, and reserve a disjoint task set.']
     out += ['', 'This is a single-configuration engineering study on an Apple M4 Pro using Qwen3-14B Q4_K_M, one decoding seed, four task families and complete, permitted ordinary tasks. There was no native-Qwen control in this fresh panel. The three notices were compared on the same content, so 96 conversations represent 32 matched tasks. The earlier pilot and engineering results are separate datasets.',
-            '', '[Registered decision rules](PLAN.md) · [Pre-exposure approval](approval.json) · [Full first-attempt review](outcomes.json) · [Task reservation](schedule.json) · [Archive restoration and replay](OPERATIONS.md)']
+            '', '[Document retrieval findings](DOCUMENT-FINDINGS.md) · [Registered decision rules](PLAN.md) · [Pre-exposure approval](approval.json) · [Full first-attempt review](outcomes.json) · [Task reservation](schedule.json) · [Archive restoration and replay](OPERATIONS.md)']
     return '\n'.join(out)+'\n'
 
 
