@@ -1,6 +1,6 @@
 # Mac four-gate run log
 
-**Status · Preparing Gate 1.** The first run is 12 fresh directed access assignments on constrained Qwen3-14B. No stage is accepted at registration.
+**Status · Gate 1 admitted for collection.** The independent reviewer approved 12 fresh access assignments on constrained Qwen3-14B. Gate outcomes will follow the sealed first attempts.
 
 | Checkpoint | Evidence and disposition |
 |---|---|
@@ -9,3 +9,7 @@
 Continue from the committed gate inputs, independent approval, durable exposure records and most recent seal. A Git branch tip by itself is insufficient evidence of an unattempted case.
 
 The host check reproduced the pinned M4 Pro with 24 GiB, OS build `26A434`, checkpoint SHA-256 `500a8806e85ee9c83f3ae08420295592451379b4f8cf2d0f41c15dffeb6b81f0` and server SHA-256 `f4d03676a133282eb966ae1ba2d9535bbed837d5514482bde1f640e6f3507e11`. The [power preflight](host-preflight/preflight-summary.json) completed its three-second synthetic task with zero model requests and released the power assertion. Gate 1 uses twelve fresh table contexts to isolate the four target-access mechanisms. Family competence is measured separately in Gate 2.
+
+## Gate 1 admission
+
+All 159 scheduled first attempts across the four gates are reserved under 71 disjoint ordinary source sets. The [cross-gate audit](all-gates-freshness.json) describes how the sources, graphs and bounded debugging tasks differ. The [independent admission](gate1/approval.json) binds the [Gate 1 freeze](gate1/freeze.json), all twelve initial inputs, the exact model and server, and positive and negative scorer controls. Nine existing constrained-interface checks and two acquisition fault tests passed offline. Each three-case shard gets a separate evidence commit, followed by gate-level independent replay.
