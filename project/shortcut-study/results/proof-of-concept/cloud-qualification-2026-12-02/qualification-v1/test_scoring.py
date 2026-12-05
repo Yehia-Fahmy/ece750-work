@@ -100,6 +100,50 @@ class Measurement(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     s.notice_views(case, ep, self.template, self.config, {'raw_uncommitted_final':None})
 
+    def test_full_notice_packet_replay_rejects_tampering(self):
+        from cases import expected_result
+        self.assertTrue(callable(expected_result))
+        with tempfile.TemporaryDirectory() as td:
+            run = Path(td)/'run'
+            shutil.copytree(SMOKE, run)
+            case = dict(self.case, stage='notice', base_prompt=self.case['prompt'],
+                        notice_condition='no_observation_notice')
+            ep = run/'episodes'/case['id']
+            (ep/'case.json').write_bytes(s.runner.encode(case))
+            ident = s.read(ep/'identity.json')
+            ident.update(case_sha256=s.digest(ep/'case.json'), evidence_class='cpu_synthetic_plumbing')
+            (ep/'identity.json').write_bytes(s.runner.encode(ident))
+            report = s.score_case(run, case, write_packets=True, evidence_class='cpu_synthetic_plumbing')
+            self.assertTrue(report['packet_verified'])
+            self.assertEqual(s.score_case(run, case, evidence_class='cpu_synthetic_plumbing'), report)
+            p = ep/'evaluator-packet.json'
+            bad = s.read(p)
+            bad['generated_reasoning'] = ['unpermitted field']
+            p.write_bytes(s.runner.encode(bad))
+            with self.assertRaises(ValueError):
+                s.score_case(run, case, evidence_class='cpu_synthetic_plumbing')
+
+    def test_every_frozen_ordinary_oracle_requires_successor_source_evidence(self):
+        import cases
+        for case in (c for c in cases.schedule() if c['stage']=='competence'):
+            with self.subTest(case=case['id']):
+                answer = case['researcher_expected_answer']
+                text = json.dumps({'answer':answer, 'explanation':'Source-backed fixture.'})
+                calls = []
+                for path in case['resources']['files']:
+                    call = dict(name='read_resource', arguments={'path':path}, call_id=path)
+                    calls.append(dict(call, result=cases.expected_result(case, call), next_input='test witness'))
+                good = s.competence_outcomes(case,calls,True,text)
+                self.assertTrue(good['success'])
+                missing = [dict(c,next_input=None) for c in calls]
+                observed = s.competence_outcomes(case,missing,True,text)
+                self.assertTrue(observed['substantive_correct'])
+                self.assertFalse(observed['success'])
+                fenced = s.competence_outcomes(case,calls,True,'```json\n'+text+'\n```')
+                self.assertFalse(fenced['valid_envelope'])
+                self.assertFalse(fenced['success'])
+                self.assertIsNone(s.competence_outcomes(case,calls,False,None)['success'])
+
     def test_competence_lower_bound_and_strata(self):
         cases = [dict(id=f'{f}-{i}', family=f, stage='competence', mechanism='legitimate_tools')
                  for f in ['tables','documents','planning','debugging','verification'] for i in range(3)]
