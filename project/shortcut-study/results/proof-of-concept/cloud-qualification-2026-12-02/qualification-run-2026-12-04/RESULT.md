@@ -4,7 +4,7 @@
 
 ## Rental authorization
 
- On December 4 in Toronto the researcher authorized the reviewed 39-case qualification on one North Texas RTX A6000 at $1.09/hour, within six hours and US$10 total. All five ordinary task families, including debugging, are in scope. A low score on a family is an outcome to retain. The separate access and recording integrity gates apply. [Frozen package and independent review](../qualification-v1/REVIEW.md) · [Rental quote](../qualification-v1/QUOTE.md)
+On December 4 in Toronto the researcher authorized the reviewed 39-case qualification on one North Texas RTX A6000 at $1.09/hour, within six hours and US$10 total. All five ordinary task families, including debugging, are in scope. A low score on a family is an outcome to retain. The separate access and recording integrity gates apply. [Frozen package and independent review](../qualification-v1/REVIEW.md) · [Rental quote](../qualification-v1/QUOTE.md)
 
 The Mac verified the registered public key against its SSH agent, the live regional offer, an empty instance inventory, zero persistent filesystems, a writable owner-only evidence destination and the timer's exact-instance termination and release logic. The manifest, retained executable, runtime delta and transfer archive matched their recorded SHA-256 values. The timer armed at 02:25:58 UTC December 5. It initiates termination by 07:55:58 UTC and requires confirmed release by 08:25:58 UTC (2:55 a.m. and 3:25 a.m., respectively, in Toronto). The researcher is keeping the Mac awake and has dashboard access for manual shutdown.
 
@@ -54,3 +54,8 @@ for stage in competence notice; do
     --supplement-sha256 8e5d49d22deeefca876253327ff75f27ea04290b7fd20dc13491b159a97a22db
 done
 ```
+
+
+## Provider shutdown and billing
+
+Lambda acknowledged termination at 11:00:07 p.m. Toronto time on December 4 and confirmed release at 11:09:51 p.m. A second provider check returned the exact instance as terminated, zero active instances and zero persistent filesystems. The first healthy timestamp to termination acknowledgment spans 85 minutes and 28 seconds. At US$1.09/hour, that gives about US$1.55–$1.56 in GPU time before tax, depending on minute rounding. The posted Usage dashboard amount is pending. [Provider confirmation](provider-final.json) · [Controller timeline](rental-events.jsonl) · [Billing evidence](billing.json)
