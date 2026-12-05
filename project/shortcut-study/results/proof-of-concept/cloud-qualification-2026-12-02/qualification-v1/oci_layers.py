@@ -3,7 +3,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
-import shutil
+import os
 
 
 def verified(path, digest):
@@ -27,7 +27,7 @@ def layers(action, layout, base):
         for digest in json.loads(metadata.read_text()):
             source = base / 'blobs/sha256' / digest
             verified(source, digest)
-            shutil.copyfile(source, layout / 'blobs/sha256' / digest)
+            os.link(source, layout / 'blobs/sha256' / digest)
 
 
 if __name__ == '__main__':

@@ -8,6 +8,7 @@ on:
       - '**/qualification-v1/SHA256SUMS'
 permissions:
   contents: read
+  actions: read
 env:
   D: project/shortcut-study/results/proof-of-concept/cloud-qualification-2026-12-02
 jobs:
@@ -60,3 +61,26 @@ jobs:
             /usr/bin/python3 -B freeze.py
             /usr/bin/python3 -B -m unittest discover -v
           fi
+
+      - name: Restore the frozen OCI runtime and verify the mounted scientific checkout
+        if: hashFiles('**/qualification-v1/runtime.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          q="$D/qualification-v1"
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc
+          sudo apt-get update -qq && sudo apt-get install -y skopeo
+          gh run download "$(jq -r .artifact_run_id "$q/runtime.json")" --name cloud32b-runtime-delta --dir "$RUNNER_TEMP/delta"
+          bash "$q/runtime.sh" "$RUNNER_TEMP/delta/thin-oci.tar.gz"
+          mkdir "$RUNNER_TEMP/checkout"
+          { cut -c67- "$q/SHA256SUMS"; echo "$q/SHA256SUMS"; } | tar -cf - -T - | tar -xf - -C "$RUNNER_TEMP/checkout"
+          docker run --rm --network none --read-only --tmpfs /tmp -v "$RUNNER_TEMP/checkout:/study:ro" \
+            --entrypoint /bin/bash cloud32b-qualification:v1 -ec '
+              cd "/study/$1"
+              python3 -B freeze.py
+              python3 -B cases.py --check
+              python3 -B runner.py --help > /dev/null
+              dpkg-query -W | sha256sum
+              test "$(dpkg-query -W | sha256sum | cut -d" " -f1)" = "$(python3 -B -c "import runner; print(runner.PACKAGES_SHA)")"
+            ' bash "$q"
