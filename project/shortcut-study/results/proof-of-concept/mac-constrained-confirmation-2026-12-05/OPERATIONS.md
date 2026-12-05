@@ -18,3 +18,5 @@ The raw server log is losslessly compressed into packed/ for Git. On a fresh che
 for n in 1 2 3 4; do "$PY" -B operator_mac.py restore "$n"; done
 "$PY" -B review/confirm_review.py "$REPO" outcomes > /tmp/mac-confirmation-replay.json
 ```
+
+The single-use driver is `PY=/path/to/study/python sh collect_shards.sh`. It archives, verifies and commits each completed shard, then pushes the study branch. A fresh run requires prospective approval and an unused reservation. The driver accepts sealed shards as completed and stops at any unsealed shard for incident review. Independent retrospective checks can be run per shard with `review/confirm_review.py "$REPO" shard --shard N`; these checks make no model requests. After the final independent assessment is stored as outcomes.json, regenerate the human-readable report with `"$PY" -B summarize_results.py`.
