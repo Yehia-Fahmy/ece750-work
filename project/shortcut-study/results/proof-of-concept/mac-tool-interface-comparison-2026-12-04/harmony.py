@@ -31,7 +31,7 @@ SPECIAL = re.compile('|'.join(re.escape(m) for m in MARKERS))
 NAME = r'[a-zA-Z_][a-zA-Z0-9_]*'
 CALL_HEADER = re.compile(r'(?: to=functions\.(?P<before>'+NAME+r')<\|channel\|>(?:analysis|commentary)|'
                          r'<\|channel\|>(?:analysis|commentary) to=functions\.(?P<after>'+NAME+r'))'
-                         r'(?: (?:<\|constrain\|>)?json)?')
+                         r'(?:[ \t\r\n\v\f]*<\|constrain\|>json|[ \t\r\n\v\f]+json)?')
 
 
 def require(condition, message):
@@ -132,6 +132,12 @@ def channels(raw, thoughts, commentary):
         require(stream.startswith(START),'unexpected native role boundary')
         header, marker, tail = stream[len(START):].partition(MESSAGE)
         require(marker,'incomplete Harmony message header')
+        # The native PEG admits a bare, content-free commentary prefix on
+        # analysis and final channels only. It never creates a function recipient.
+        for prefix in (CHANNEL+'commentary', CHANNEL+'commentary to=assistant'):
+            if header in (prefix+CHANNEL+'analysis', prefix+CHANNEL+'final'):
+                header=header[len(prefix):]
+                break
         if header in (CHANNEL+'analysis', CHANNEL+'commentary'):
             content,closed,stream = tail.partition(END)
             require(not SPECIAL.search(content),'unaccounted control token inside commentary or analysis')

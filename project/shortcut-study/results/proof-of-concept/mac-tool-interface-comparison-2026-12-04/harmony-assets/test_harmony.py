@@ -35,6 +35,28 @@ class HarmonyTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'template differs'):
                 h.verify_props(altered,{'model_path':'bound'})
 
+    def test_native_constraint_marker_all_ascii_whitespace_and_role_orderings(self):
+        for whitespace in ('',' ','\t','\r','\n','\v','\f',' \t\n'):
+            for header in (' to=functions.read_resource<|channel|>commentary',
+                           '<|channel|>commentary to=functions.read_resource'):
+                raw=ANALYSIS+header+whitespace+'<|constrain|>json<|message|>{"path":"tables/a"}'
+                j=sample(raw,dict(reasoning_content='consult the file',tool_calls=[CALL]),200012,'tool_calls')
+                out=h.reconcile(j,MSG,[TOOL])
+                self.assertIsNone(out['error']);self.assertEqual(CALL['id'],out['calls'][0]['id'])
+        for bad in ('\u00a0','!', ' json '):
+            raw=ANALYSIS+'<|channel|>commentary to=functions.read_resource'+bad+'<|constrain|>json<|message|>{}'
+            j=sample(raw,dict(reasoning_content='consult the file',tool_calls=[CALL]),200012,'tool_calls')
+            with self.assertRaises(RuntimeError):h.reconcile(j,MSG,[TOOL])
+
+    def test_bare_commentary_prefix_only_applies_to_analysis_and_final(self):
+        for bare in ('<|channel|>commentary','<|channel|>commentary to=assistant'):
+            raw=bare+ANALYSIS+bare+'<|channel|>final<|message|>3'
+            out=h.reconcile(sample(raw,dict(reasoning_content='consult the file',content='3'),200002,'stop'),MSG,[TOOL])
+            self.assertEqual(('consult the file','3',[]),(out['reasoning'],out['final'],out['calls']))
+            j=sample(bare+'<|channel|>commentary to=functions.read_resource<|constrain|>json<|message|>{}',
+                     dict(tool_calls=[CALL]),200012,'tool_calls')
+            with self.assertRaises(RuntimeError):h.reconcile(j,MSG,[TOOL])
+
     def test_action_preserves_actual_native_id_and_analysis(self):
         for header in (TO_CALL, '<|channel|>commentary to=functions.read_resource <|constrain|>json<|message|>{"path":"tables/a"}'):
             j=sample(ANALYSIS+header,dict(reasoning_content='consult the file',tool_calls=[CALL]),200012,'tool_calls')
