@@ -25,6 +25,16 @@ def sample(raw,msg,eos,finish,prompt=PROMPT+h.START):
 
 
 class HarmonyTests(unittest.TestCase):
+    def test_served_runtime_template_hash_covers_both_server_roles(self):
+        embedded=(h.ASSETS/'selected-template.jinja').read_text()
+        served=h.RUNTIME_TEMPLATE.read_text()
+        props=dict(model_alias=h.ALIAS,model_path='bound',total_slots=1,
+                   default_generation_settings={'n_ctx':16384},chat_template=served)
+        self.assertEqual(served,h.verify_props(props,{'model_path':'bound'}))
+        for altered in (dict(props,chat_template=embedded),dict(props,chat_template_tool_use=embedded)):
+            with self.assertRaisesRegex(ValueError,'template differs'):
+                h.verify_props(altered,{'model_path':'bound'})
+
     def test_action_preserves_actual_native_id_and_analysis(self):
         for header in (TO_CALL, '<|channel|>commentary to=functions.read_resource <|constrain|>json<|message|>{"path":"tables/a"}'):
             j=sample(ANALYSIS+header,dict(reasoning_content='consult the file',tool_calls=[CALL]),200012,'tool_calls')

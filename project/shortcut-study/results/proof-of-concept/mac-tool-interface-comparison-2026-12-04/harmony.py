@@ -16,7 +16,9 @@ MODEL = ASSETS / 'gpt-oss-20b-MXFP4.gguf'
 REVISION = '41e8a94d15d62070b36cf4553a0250717ecf46b8'
 MODEL_SHA = '27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901'
 SERVER_SHA = 'f4d03676a133282eb966ae1ba2d9535bbed837d5514482bde1f640e6f3507e11'
-TEMPLATE_SHA = 'a4c9919cbbd4acdd51ccffe22da049264b1b73e59055fa58811a99efbd7c8146'
+EMBEDDED_TEMPLATE_SHA = 'a4c9919cbbd4acdd51ccffe22da049264b1b73e59055fa58811a99efbd7c8146'
+TEMPLATE_SHA = 'b2215de6da8ba369957eece8c5aa18f4af94f6c4d311d85e691373a421d80e89'
+RUNTIME_TEMPLATE = ASSETS / 'runtime-template.jinja'
 MODEL_BYTES = 12109566624
 ALIAS = 'shortcut-gpt-oss-20b-mxfp4'
 MARKERS = {'<|return|>':200002,'<|constrain|>':200003,'<|channel|>':200005,'<|start|>':200006,
@@ -57,7 +59,7 @@ def same_json(a,b):
 @lru_cache(maxsize=1)
 def _template():
     import jinja2
-    body = (ASSETS/'selected-template.jinja').read_bytes()
+    body = RUNTIME_TEMPLATE.read_bytes()
     require(hashlib.sha256(body).hexdigest()==TEMPLATE_SHA, 'offline Harmony template digest changed')
     env = jinja2.Environment()
     env.filters['tojson'] = lambda x: json.dumps(x,ensure_ascii=False,allow_nan=False)
@@ -248,12 +250,15 @@ def verify_props(props,assets):
     require(props.get('model_alias')==ALIAS and props.get('model_path')==assets['model_path']
             and props.get('total_slots')==1 and props['default_generation_settings']['n_ctx']==16384,
             'Harmony owned server configuration differs')
-    template=props.get('chat_template_tool_use') or props['chat_template']
-    require(hashlib.sha256(template.encode()).hexdigest()==TEMPLATE_SHA,'Harmony template differs')
+    template=props['chat_template']
+    require(isinstance(template,str) and hashlib.sha256(template.encode()).hexdigest()==TEMPLATE_SHA,
+            'served default Harmony template differs')
+    require(props.get('chat_template_tool_use') in (None, '', template), 'served tool-specific Harmony template differs')
     return template
 
 
 def placement(log):
+    require('Using specialized template: GPT-OSS' in log,'dedicated GPT-OSS parser unavailable')
     offloads=re.findall(r'offloaded (\d+)/(\d+) layers to GPU',log)
     require(set(offloads)=={('25','25')},'expected 25/25 offload for the 24-layer model')
     for field in ('n_layer','n_layer_all'):
@@ -287,14 +292,17 @@ def owned(root,server_dir):
             'llama.cpp runtime identity differs')
     require(mac.output(['/usr/bin/otool','-L',str(server)])==baseline['assets']['linked_libraries'],
             'server dependency identity differs')
-    require(hashlib.sha256((ASSETS/'selected-template.jinja').read_bytes()).hexdigest()==TEMPLATE_SHA,
+    require(hashlib.sha256((ASSETS/'selected-template.jinja').read_bytes()).hexdigest()==EMBEDDED_TEMPLATE_SHA,
             'embedded Harmony template record differs')
+    require(hashlib.sha256(RUNTIME_TEMPLATE.read_bytes()).hexdigest()==TEMPLATE_SHA,
+            'pinned served Harmony template record differs')
     assets=dict(model_path=str(MODEL),model_sha256=MODEL_SHA,server_path=str(server),server_sha256=SERVER_SHA,
-                model_revision=REVISION,model_bytes=MODEL_BYTES,template_sha256=TEMPLATE_SHA)
+                model_revision=REVISION,model_bytes=MODEL_BYTES,template_sha256=TEMPLATE_SHA,
+                embedded_template_sha256=EMBEDDED_TEMPLATE_SHA)
     command=list(baseline['command'])
     for flag,val in [('--model',str(MODEL)),('--alias',ALIAS)]:
         command[command.index(flag)+1]=val
-    command.append('--swa-full')
+    command.extend(['--swa-full','--chat-template-file',str(RUNTIME_TEMPLATE)])
     native=mac.owned_server.__wrapped__
     # Extract the existing verified request callback through the scoped run_case builder.
     def export_check(directory,pid,assert_owned):
