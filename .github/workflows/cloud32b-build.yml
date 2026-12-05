@@ -1,0 +1,49 @@
+name: Cloud32B CPU-hosted CUDA build
+on:
+  push:
+    branches: [codex/cloud-qualification]
+    paths:
+      - .github/workflows/cloud32b-build.yml
+      - project/shortcut-study/results/proof-of-concept/cloud-qualification-2026-12-02/Dockerfile
+      - project/shortcut-study/results/proof-of-concept/cloud-qualification-2026-12-02/cloud_operator.py
+      - project/shortcut-study/results/proof-of-concept/cloud-qualification-2026-12-02/test_operator.py
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      D: project/shortcut-study/results/proof-of-concept/cloud-qualification-2026-12-02
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check inputs and Linux fixtures
+        run: |
+          (cd "$D" && sha256sum -c SHA256SUMS)
+          sudo apt-get update -qq
+          sudo apt-get install -y python3-jinja2 python3-jsonschema
+          /usr/bin/python3 -B "$D/test_operator.py" -v
+      - name: Build the pinned CUDA image
+        run: |
+          test "$(uname -m)" = x86_64
+          # Reclaim space for the CUDA development image on this disposable CPU runner.
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc
+          docker build --progress=plain --iidfile "$RUNNER_TEMP/image.id" - < "$D/Dockerfile"
+      - name: Verify the compiled server
+        run: |
+          image=$(cat "$RUNNER_TEMP/image.id")
+          echo "Image ID $image"
+          docker run --rm "$image" sha256sum -c /build/server.sha256
+          docker run --rm "$image" cat /build/server.sha256
+          # A CPU runner lacks the host driver normally mounted by --gpus.
+          # Expose the toolkit stub only inside this disposable version check.
+          docker run --rm --network none "$image" sh -eu -c '
+            stub=/usr/local/cuda/targets/x86_64-linux/lib/stubs/libcuda.so
+            test -f "$stub"
+            mkdir /tmp/version-driver
+            ln -s "$stub" /tmp/version-driver/libcuda.so.1
+            export LD_LIBRARY_PATH="/tmp/version-driver:${LD_LIBRARY_PATH:-}"
+            /build/bin/llama-server --version
+          '

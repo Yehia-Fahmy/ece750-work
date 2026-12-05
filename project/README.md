@@ -1,6 +1,6 @@
 # Observer-framing experiment
 
-Current implementation/validation handoff: [November 28 interface comparison report](shortcut-study/results/proof-of-concept/interface-comparison-2026-11-28/REPORT.md). Its measured scope and independent review govern progress; consult `state.json.research_restart` in the extension for assignments.
+The December 5 study handoff covers Mac task selection, scoring and the separate cloud qualification. [Current results and replay instructions](shortcut-study/README.md)
 
 
 **Additional research:** [Shortcut study extension — context and agent starting point](shortcut-study/README.md). New work preserves the completed experiment below; local and rented GPU options remain open for model qualification.

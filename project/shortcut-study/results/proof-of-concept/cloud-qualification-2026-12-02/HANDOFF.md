@@ -1,0 +1,9 @@
+# External GPU qualification handoff
+
+**All 39 first attempts completed.** The Qwen3-32B Q4_K_M run passed directed access (12/12) and notice delivery (12/12). Ordinary competence scored 6/15. Documents and verification each reached 2/3. Planning and tables each scored 1/3, and debugging scored 0/3. The frozen pilot entry rule requires 2/3 in every family. [Final report and replay instructions](qualification-run-2026-12-04/RESULT.md) · [Case outcomes](qualification-run-2026-12-04/case-outcomes.json)
+
+For consolidation, the final report links the original freeze, independent stage decisions and recordings. The 39 case archives and shared metadata reproduce all 1,295 exported file hashes. A reviewed log-decoding repair allowed collection to continue with the 12 untouched competence cases. [Frozen qualification](qualification-v1/README.md) · [Continuation decision](qualification-run-2026-12-04/reviews/competence-v1.decision.json) · [Export inventory](qualification-run-2026-12-04/export.sha256)
+
+Lambda confirmed termination of the single qualification instance, with zero remaining instances or persistent filesystems. The time-based estimate is US$1.55–$1.56 before tax. The outstanding billing item is the posted Spend for `cloud32b-qual-3d273afa8ca9` in Lambda Usage. [Shutdown evidence](qualification-run-2026-12-04/provider-final.json) · [Billing record](qualification-run-2026-12-04/billing.json)
+
+The [Mac controller snapshot](controller-snapshot/work/) preserves the original script locations for the first development rental, the second development rental under `second/`, and qualification under `qualification-run/`. The scripts use paths relative to the original controller workspace. Historical runtime assets are identified by their [pinned hashes](qualification-v1/runtime.json). The [exact transfer archive](controller-snapshot/outputs/cloud32b-qualification-v1.tar.gz) contains the 113 frozen files and their checksum manifest.

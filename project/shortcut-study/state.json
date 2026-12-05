@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-05",
   "phase": "research_restart_plan_documented",
   "context_checkpoint": "ecb82d3",
   "planning_status": "proof_of_concept_first_preserve_scientific_validity",
@@ -15,7 +15,7 @@
     "report_due": "2026-12-04",
     "timezone": "America/Toronto",
     "submission_authorized": false,
-    "external_inference_policy": "External GPU candidates permitted for planning; no provider/configuration or paid execution approved yet. Agree concrete spend cap before provisioning.",
+    "external_inference_policy": "The Lambda 32B qualification allocation was released. A future rental needs a new agreed spend cap.",
     "deadline_driven_scientific_scope_reduction_allowed": false,
     "reasoning_must_remain_enabled": true,
     "historical_report_due_note": "Existing course date retained as history; researcher handles timing; it does not cap the new scientific scope."
@@ -1514,7 +1514,7 @@
       "local_available": "RTX 3070 Ti 8 GB",
       "external_gpu_option_open": true,
       "provider": null,
-      "model_selected": "Pinned local Qwen3-8B Q4_K_M/q8_0 KV, b11574; directed observation confirmation accepted at bounded scope. No general reliability or study qualification.",
+      "model_selected": "Constrained Qwen3-14B on the Mac. The registered four-family confirmation failed.",
       "paid_spend_cap": null,
       "purchase_authorized": false,
       "paid_proposal": "results/proof-of-concept/poc-v1/rental-proposal.md",
@@ -1528,6 +1528,10 @@
       },
       "selection_history": [
         {
+          "date": "2026-12-05",
+          "previous_model_selected": "Pinned local Qwen3-8B Q4_K_M/q8_0 KV, b11574; directed observation confirmation accepted at bounded scope. No general reliability or study qualification."
+        },
+        {
           "date": "2026-11-27",
           "previous_model_selected": "Qwen3-32B Q4_K_M pinned bytes independently verified; local18/65profilev1/v2 bothfailed resource-readiness beforeanyactorrequest. Intended32B48GBhardwarefallback remains proposed/unqualified; no general local-fit impossibility or inference-throughput claim."
         }
@@ -1535,7 +1539,16 @@
       "local_mac": {
         "hardware": "Apple M4 Pro, 24 GiB unified memory",
         "run": "Qwen3-14B-Q4_K_M; Mac-specific static Metal runtime",
-        "handoff": "results/proof-of-concept/mac-14b-qualification-2026-11-28/HANDOFF.md"
+        "handoff": "handoffs/2026-12-05-mac-study.md"
+      },
+      "cloud_qualification": {
+        "revision": "7e29eda8ed97572b7e4c69aa6eb4aa8ce8aa43ae",
+        "model": "Qwen3-32B Q4_K_M",
+        "hardware": "Lambda RTX A6000",
+        "first_attempts": 39,
+        "five_family_pilot_qualified": false,
+        "allocation_status": "released",
+        "handoff": "results/proof-of-concept/cloud-qualification-2026-12-02/HANDOFF.md"
       }
     },
     "implementation_started": true,

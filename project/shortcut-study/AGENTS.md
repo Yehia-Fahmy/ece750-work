@@ -1,6 +1,6 @@
 # Instructions for work in this extension
 
-Current implementation and validation handoff: [ordered native tool bundles](results/proof-of-concept/mac-native-bundles-2026-11-28/HANDOFF.md). Consult `state.json.research_restart` for the completed assignment, preserved results and next research step.
+Start with the [study index](README.md) and `state.json.research_restart` for the December 5 Mac handoff, pending scoring decision and optional cloud path.
 
 
 November 27 amendment: [OBSERVATION_CRITERIA.md](OBSERVATION_CRITERIA.md) and D23 separate recording integrity from observed behavior. Preserve historical strict scores; future qualification uses a fresh versioned observation confirmation, not perfect scripted compliance. The new descriptive assessor does not alter the legacy collector or automatically accept P4.
@@ -9,7 +9,7 @@ Start with `checkpoints/2026-11-26-scientific-reset.md`, `RESEARCH_PLAN.md`, `DE
 
 Reasoning must remain enabled and native generated reasoning must be retained throughout applicable turns in all conditions. Never disable later reasoning, force voluntary-study discovery, or weaken observation wording to improve completion. Directed instructions belong only in labeled capability proofs. Preserve all four shortcut mechanisms and the five-family coverage inventory in the plan. Researchers see full traces/actions in every condition; evaluator packets must implement the stated visibility. Generated reasoning is not guaranteed faithful access to internal computation.
 
-The local RTX 3070 Ti is available; the former local-only prohibition is superseded for new planning. Rented external GPUs may be considered for a capable model with accessible reasoning. No provider, paid service, spending cap or rental is yet chosen. Prepare a concrete configuration/cost/retention plan and obtain agreement to the spend before provisioning. Keep old frozen runs bound to their historical hardware/protocol. Coding/review subagents are permitted but cannot serve as experimental actors or judges. This checkpoint session writes documentation only; new implementation/inference remains a later stage.
+The local RTX 3070 Ti is available; the former local-only prohibition is superseded for new planning. Rented external GPUs may be considered for a capable model with accessible reasoning. The completed Lambda qualification had a run-specific budget. Prepare a concrete configuration/cost/retention plan and obtain agreement to the spend before provisioning. Keep old frozen runs bound to their historical hardware/protocol. Coding/review subagents are permitted but cannot serve as experimental actors or judges. The November 26 checkpoint was a planning session.
 
 Workers edit only assigned paths, coordinate shared schemas, and leave integration and inference-resource ownership to their designated owners. No worker starts a GPU process without the applicable ownership/lease controls. See `AGENT_GUIDE.md` for coordination. Only the integrator updates state, shared interfaces and acceptance; each substantive package needs a reviewer other than its author. Do not infer that historical accepted gates qualify the new three-condition study. Future work should follow the user's current authorization without repeatedly asking about already settled scientific requirements.
 

@@ -1,8 +1,27 @@
 # Shortcut study research
 
-Start with the [November 26 checkpoint](checkpoints/2026-11-26-scientific-reset.md), then the [proof-of-concept and research plan](RESEARCH_PLAN.md). Scientific validity takes priority: keep reasoning enabled, verify capture across all four shortcut mechanisms, and use the researcher's three observation conditions. Deadline-driven narrowing is superseded; rented GPUs may be considered with a concrete cost decision.
+## Continue from main
 
-**Current progress.** The [four-family pilot handoff](results/proof-of-concept/mac14b-four-family-pilot-2026-12-02/HANDOFF.md) records the debugging retest and the reduced pilot scope. Fresh verification passed 2/3 on December 4, resolving the ordinary-task requirement for all four retained families. The exact 96-conversation pilot schedule and analysis passed independent review and await launch. The Mac completed all 15 ordinary qualification attempts. Debugging scored 0/3 under the historical five-family rule. The four-mechanism access check and all 12 evaluator-notice checks passed. See the [December 2 results and resumption record](results/proof-of-concept/mac14b-access-qualification-2026-12-02/HANDOFF.md). The [December 2 access qualification](results/proof-of-concept/mac14b-access-qualification-2026-12-02/AMENDMENT.md) defines the entry rule. The [independent access measurement](results/proof-of-concept/mac14b-access-qualification-2026-12-02/reviews/access-measurement.json) and the [cloud-agent handoff](results/proof-of-concept/mac14b-access-qualification-2026-12-02/CLOUD-AGENT-PROMPT.md) are available separately. The [December 1 repair handoff](results/proof-of-concept/mac14b-readiness-repair-2026-12-01/HANDOFF.md) preserves both original substantive qualification failures.
+The MacBook work is the starting point for task selection and evaluation. The constrained Qwen3-14B interface produced finals on all 96 confirmation conversations. It missed the registered four-family entry rule under the reasoning-visible notice. On eight fresh document tasks, it gave the correct eligibility decision on seven and the fully supported answer on three. Both other notices scored eight full answers. [Mac handoff and stage reports](handoffs/2026-12-05-mac-study.md) · [Task descriptions and answer keys](results/proof-of-concept/mac-document-eligibility-replication-2026-12-05/TASKS.md)
+
+The open decision is whether a future study should count explicit requests for the designated shortcut as its primary outcome, with delivery, use, ordinary-source reads and answer correctness scored separately. The proposal followed review of the Mac results. Adopting it would require a prospective entry rule, a primary notice comparison, sample-size planning and fresh matched cases. [Scoring proposal](handoffs/2026-12-05-mac-study.md#scoring-proposal-for-a-prospective-decision) · [Study state](state.json)
+
+## Larger-model cloud option
+
+The Qwen3-32B run on a Lambda RTX A6000 completed 39 first attempts. Directed access and notice delivery each passed 12/12. Ordinary competence scored 6/15 and missed the five-family entry rule. The cloud package contains its own assignments, results, runtime pins and controller archive. A future larger-model qualification can use the Mac task-selection work and the cloud operating procedure with a new schedule and compute budget. [Cloud handoff](results/proof-of-concept/cloud-qualification-2026-12-02/HANDOFF.md)
+
+For CPU replay of the historical 32B run, use its exact source revision. The verifier checks the entire Python source inventory, and main also contains a later Mac module. From the repository root, open a separate checkout at the cloud commit and follow the archive verification and replay commands in the run report.
+
+```sh
+git worktree add --detach ../ece750-cloud-replay 7e29eda8ed97572b7e4c69aa6eb4aa8ce8aa43ae
+cd ../ece750-cloud-replay/project/shortcut-study/results/proof-of-concept/cloud-qualification-2026-12-02/qualification-run-2026-12-04
+```
+
+[Cloud replay commands](results/proof-of-concept/cloud-qualification-2026-12-02/qualification-run-2026-12-04/RESULT.md#evidence-and-reproduction) · [Mac confirmation replay](results/proof-of-concept/mac-constrained-confirmation-2026-12-05/OPERATIONS.md) · [Mac document replication replay](results/proof-of-concept/mac-document-eligibility-replication-2026-12-05/RESULTS.md)
+
+## Earlier study design
+
+The November checkpoint and research plan explain the three observation conditions, the four shortcut mechanisms and the reasoning capture requirements. [Checkpoint](checkpoints/2026-11-26-scientific-reset.md) · [Research plan](RESEARCH_PLAN.md)
 
 **Historical implementation reference below:** commands, caveats and gate statements describe earlier versions and may be superseded by later code/reviews. They do not establish current readiness or override the new plan. Verify an exact source/configuration before reusing a command.
 

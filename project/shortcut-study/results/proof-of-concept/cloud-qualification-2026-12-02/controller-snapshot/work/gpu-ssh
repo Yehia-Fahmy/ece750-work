@@ -1,0 +1,4 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")"
+exec ssh -F /dev/null -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$PWD/known_hosts" -o GlobalKnownHostsFile=/dev/null -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=12 -o ServerAliveInterval=15 -o ServerAliveCountMax=3 -i "$HOME/.ssh/lambda_cloud32b.pub" "ubuntu@$(cat gpu-ip)" "$@"

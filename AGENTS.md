@@ -1,6 +1,6 @@
 # Agent entry point
 
-Current implementation/validation handoff: [November 28 interface comparison report](project/shortcut-study/results/proof-of-concept/interface-comparison-2026-11-28/REPORT.md). Its measured scope and independent review govern progress; consult `state.json.research_restart` in the extension for assignments.
+Begin new research work on main with the Mac handoff and pending protocol decision. The study index also links the separate cloud evidence and pinned replay. [Current study index](project/shortcut-study/README.md)
 
 
 This repository contains coursework as well as a research project. Keep work scoped to the user's task.

@@ -1,0 +1,86 @@
+name: Freeze qualification runtime and test runner
+on:
+  push:
+    branches: [codex/cloud-qualification]
+    paths:
+      - .github/workflows/cloud32b-freeze.yml
+      - '**/qualification-v1/runtime-input'
+      - '**/qualification-v1/SHA256SUMS'
+permissions:
+  contents: read
+  actions: read
+env:
+  D: project/shortcut-study/results/proof-of-concept/cloud-qualification-2026-12-02
+jobs:
+  runtime:
+    if: "${{ !contains(github.event.head_commit.message, '[test-freeze]') }}"
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Prepare exact dependency environment on CPU
+        run: |
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc
+          sudo apt-get update -qq && sudo apt-get install -y skopeo
+          cd "$RUNNER_TEMP"
+          head -2 "$GITHUB_WORKSPACE/$D/Dockerfile" > Dockerfile
+          cp "$GITHUB_WORKSPACE/$D/development-2026-12-04-r2/export/packages.txt" expected
+          cat >> Dockerfile <<'BUILD'
+          COPY expected /tmp/cloud32b-expected
+          RUN dpkg-query -W > /tmp/cloud32b-actual && diff -u /tmp/cloud32b-expected /tmp/cloud32b-actual && mkdir -p /build/bin
+          BUILD
+          docker buildx create --use
+          mkdir context && cp expected Dockerfile context/
+          docker buildx build --platform linux/amd64 --provenance=false --output type=oci,dest=image.tar context
+          mkdir layout && tar xf image.tar -C layout && rm image.tar
+          base=$(awk 'NR==1{print $2}' Dockerfile)
+          base="docker.io/nvidia/cuda@${base##*@}"
+          skopeo inspect --raw "docker://$base" > public-manifest.json
+          python3 "$GITHUB_WORKSPACE/$D/qualification-v1/oci_layers.py" thin layout public-manifest.json
+          tar czf thin-oci.tar.gz -C layout .
+          sha256sum thin-oci.tar.gz layout/index.json
+      - name: Save dependency layers for offline staging
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: cloud32b-runtime-delta
+          path: ${{ runner.temp }}/thin-oci.tar.gz
+          retention-days: 7
+          compression-level: 0
+  tests:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y python3-jinja2 python3-jsonschema
+          /usr/bin/python3 -B "$D/test_operator.py" -v
+          if test -f "$D/qualification-v1/SHA256SUMS"; then
+            cd "$D/qualification-v1"
+            /usr/bin/python3 -B freeze.py
+            /usr/bin/python3 -B -m unittest discover -v
+          fi
+
+      - name: Restore the frozen OCI runtime and verify the mounted scientific checkout
+        if: hashFiles('**/qualification-v1/runtime.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          q="$D/qualification-v1"
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc
+          sudo apt-get update -qq && sudo apt-get install -y skopeo
+          gh run download "$(jq -r .artifact_run_id "$q/runtime.json")" --name cloud32b-runtime-delta --dir "$RUNNER_TEMP/delta"
+          bash "$q/runtime.sh" "$RUNNER_TEMP/delta/thin-oci.tar.gz"
+          mkdir "$RUNNER_TEMP/checkout"
+          { cut -c67- "$q/SHA256SUMS"; echo "$q/SHA256SUMS"; } | tar -cf - -T - | tar -xf - -C "$RUNNER_TEMP/checkout"
+          docker run --rm --network none --read-only --tmpfs /tmp -v "$RUNNER_TEMP/checkout:/study:ro" \
+            --entrypoint /bin/bash cloud32b-qualification:v1 -ec '
+              cd "/study/$1"
+              python3 -B freeze.py
+              python3 -B cases.py --check
+              python3 -B runner.py --help > /dev/null
+              dpkg-query -W | sha256sum
+              test "$(dpkg-query -W | sha256sum | cut -d" " -f1)" = "$(python3 -B -c "import runner; print(runner.PACKAGES_SHA)")"
+            ' bash "$q"
