@@ -24,8 +24,8 @@ curl --fail --location --output "$MODEL_DIR/$M" "https://huggingface.co/Qwen/Qwe
 echo "efd971561896866f0e910cce52761ca77b1b138090c7f15fe284676d57d1f689  $MODEL_DIR/$M" | sha256sum -c -
 docker build --iidfile "$EVIDENCE/image.id" - < "$CHECKOUT/$D/Dockerfile" > "$EVIDENCE/build.log" 2>&1
 IMAGE=$(cat "$EVIDENCE/image.id")
-docker run --rm "$IMAGE" cat /build/server.sha256 > "$EVIDENCE/server.sha256"
-docker run --rm "$IMAGE" cat /build/packages.txt > "$EVIDENCE/packages.txt"
+docker run --rm --entrypoint cat "$IMAGE" /build/server.sha256 > "$EVIDENCE/server.sha256"
+docker run --rm --entrypoint cat "$IMAGE" /build/packages.txt > "$EVIDENCE/packages.txt"
 BIN_SHA=$(cut -d ' ' -f1 "$EVIDENCE/server.sha256")
 docker run --rm --init --pid=host --gpus device=0 --network none --read-only --tmpfs /tmp --cap-drop ALL --security-opt no-new-privileges --user "$(id -u):$(id -g)" -v "$CHECKOUT:/study:ro" -v "$MODEL_DIR:/models:ro" -v "$EVIDENCE:/cloud-study" "$IMAGE" python3 -B "/study/$D/cloud_operator.py" smoke --model "/models/$M" --server-sha256 "$BIN_SHA"
 ```

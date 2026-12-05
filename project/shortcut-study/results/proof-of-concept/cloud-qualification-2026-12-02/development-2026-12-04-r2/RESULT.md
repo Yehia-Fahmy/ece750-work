@@ -9,3 +9,9 @@ The scope is a directed Qwen3-32B Q4_K_M conversation and independent replay. Se
 ## VM admission
 
 Lambda marked the allocation active. The Mac authenticated the VM host key through the provider-supplied Jupyter endpoint. The inventory shows one RTX A6000, ECC enabled, 46,068 MiB, driver 580.105.08, with no attached filesystems. Model download and compilation started on the VM.
+
+## First operator startup
+
+The pinned build completed on the A6000. The downloaded Qwen model matched its published digest. The container's default entrypoint added its CUDA banner to the output of `cat /build/server.sha256`. Parsing that multi-line output produced an invalid binary pin. The operator stopped at asset validation before case creation, registry reservation or inference. The sealed failure, independent export check and replay diagnostic are under `preflight-01`.
+
+The same-allocation recovery uses `--entrypoint cat` to extract image metadata, validates the binary against that checksum in the image, and preserves the original failure. The next invocation has a distinct identity, `cloud32b-dev-20261204-r2b`. The model, template, inference settings and acceptance criteria are unchanged.

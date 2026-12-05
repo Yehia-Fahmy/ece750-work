@@ -1,0 +1,36 @@
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.8.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+Traceback (most recent call last):
+  File "/study/project/shortcut-study/results/proof-of-concept/cloud-qualification-2026-12-02/cloud_operator.py", line 191, in <module>
+    print(replay(run))
+          ^^^^^^^^^^^
+  File "/study/project/shortcut-study/results/proof-of-concept/cloud-qualification-2026-12-02/cloud_operator.py", line 57, in replay
+    case = archive.read(run / 'case.json')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/study/project/shortcut-study/src/shortcut_study/poc/mac_bundle_assessment.py", line 19, in read
+    return runner.decode(path.read_bytes())
+                         ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1021, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/cloud-study/runs/cloud32b-dev-20261204-r2/case.json'
