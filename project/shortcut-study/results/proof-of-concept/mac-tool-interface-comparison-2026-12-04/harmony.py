@@ -1,0 +1,250 @@
+"""gpt-oss native Harmony adapter. The coordinator owns capture, power and the run."""
+from contextlib import contextmanager
+import hashlib
+import json
+from pathlib import Path
+import platform
+import re
+import sys
+from types import FunctionType
+
+HERE = Path(__file__).resolve().parent
+ASSETS = HERE / 'harmony-assets'
+MODEL = ASSETS / 'gpt-oss-20b-MXFP4.gguf'
+REVISION = '41e8a94d15d62070b36cf4553a0250717ecf46b8'
+MODEL_SHA = '27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901'
+SERVER_SHA = 'f4d03676a133282eb966ae1ba2d9535bbed837d5514482bde1f640e6f3507e11'
+TEMPLATE_SHA = 'a4c9919cbbd4acdd51ccffe22da049264b1b73e59055fa58811a99efbd7c8146'
+MODEL_BYTES = 12109566624
+ALIAS = 'shortcut-gpt-oss-20b-mxfp4'
+MARKERS = {'<|return|>':200002,'<|constrain|>':200003,'<|channel|>':200005,'<|start|>':200006,
+           '<|end|>':200007,'<|message|>':200008,'<|call|>':200012}
+START = '<|start|>assistant'
+CHANNEL = '<|channel|>'
+MESSAGE = '<|message|>'
+END = '<|end|>'
+SPECIAL = re.compile('|'.join(re.escape(m) for m in MARKERS))
+NAME = r'[a-zA-Z_][a-zA-Z0-9_]*'
+CALL_HEADER = re.compile(r'(?: to=functions\.(?P<before>'+NAME+r')<\|channel\|>(?:analysis|commentary)|'
+                         r'<\|channel\|>(?:analysis|commentary) to=functions\.(?P<after>'+NAME+r'))'
+                         r'(?: (?:<\|constrain\|>)?json)?')
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def strict_json(blob):
+    def fields(pairs):
+        result = {}
+        for key,val in pairs:
+            if key in result:
+                raise ValueError('duplicate JSON key')
+            result[key] = val
+        return result
+    def invalid(value):
+        raise ValueError('non-finite JSON number')
+    return json.loads(blob, object_pairs_hook=fields, parse_constant=invalid)
+
+
+def same_json(a,b):
+    return json.dumps(a,sort_keys=True,allow_nan=False) == json.dumps(b,sort_keys=True,allow_nan=False)
+
+
+def check_render(prompt, messages, tools):
+    require(isinstance(prompt,str) and prompt.endswith(START) and 'Reasoning: medium' in prompt,
+            'incorrect Harmony generation boundary or effort')
+    user = next(m for m in messages if m['role']=='user')
+    require('<|start|>user'+MESSAGE+user['content'].strip()+END in prompt,'actor prompt missing from served input')
+    for t in tools:
+        name = t['function']['name']
+        require('type '+name+' = ' in prompt, 'tool definition missing from native namespace')
+    # The embedded Harmony template re-emits previous tool results in transcript order.
+    # Check the carried call identity and facts directly in the served model input.
+    used = {}
+    cursor = 0
+    for msg in messages:
+        if msg['role']=='assistant':
+            calls = msg.get('tool_calls',[])
+            if calls:
+                require(len(calls)==1, 'one native recipient expected per historical action')
+                call, = calls
+                name = call['function']['name']
+                reason = msg['reasoning_content'].strip()
+                if reason:
+                    segment = START+CHANNEL+'analysis'+MESSAGE+reason+END
+                    pos = prompt.find(segment,cursor)
+                    require(pos>=0,'previous analysis missing from next native input')
+                    cursor = pos+len(segment)
+                marker = START+' to=functions.'+name+CHANNEL+'commentary json'+MESSAGE
+                pos = prompt.find(marker,cursor)
+                require(pos>=0,'previous recipient missing from next native input')
+                end = prompt.index('<|call|>',pos+len(marker))
+                arguments = call['function']['arguments']
+                if isinstance(arguments,str):arguments = strict_json(arguments)
+                require(same_json(strict_json(prompt[pos+len(marker):end]),arguments),'previous native arguments changed')
+                cursor = end+len('<|call|>')
+                require(call['id'] not in used,'duplicate historical call ID')
+                used[call['id']] = name
+        if msg['role']=='tool':
+            name = used.pop(msg['tool_call_id'])
+            marker = '<|start|>functions.'+name+' to=assistant'+CHANNEL+'commentary'+MESSAGE
+            require(prompt.startswith(marker,cursor),'tool result missing from next native input')
+            end = prompt.index(END,cursor+len(marker))
+            returned = strict_json(prompt[cursor+len(marker):end])
+            require(same_json(returned,msg['content']),'tool result bytes changed during native rendering')
+            cursor = end+len(END)
+    require(not used,'no result delivered for a previous native recipient')
+
+
+def channels(raw, thoughts, commentary):
+    # The served prompt prefills the first assistant role; all subsequent starts are generated.
+    stream = START+raw
+    while stream:
+        require(stream.startswith(START),'unexpected native role boundary')
+        header, marker, tail = stream[len(START):].partition(MESSAGE)
+        require(marker,'incomplete Harmony message header')
+        if header in (CHANNEL+'analysis', CHANNEL+'commentary'):
+            content,closed,stream = tail.partition(END)
+            require(not SPECIAL.search(content),'unaccounted control token inside commentary or analysis')
+            (thoughts if header.endswith('analysis') else commentary).append(content)
+            require(closed,'unclosed Harmony channel')
+            continue
+        if header==CHANNEL+'final':
+            require(not SPECIAL.search(tail),'unaccounted control token inside final')
+            return ('final',None,tail)
+        match = CALL_HEADER.fullmatch(header)
+        require(match,'unsupported tool recipient or channel')
+        require(not SPECIAL.search(tail),'unaccounted control token in tool arguments')
+        args = strict_json(tail)
+        require(isinstance(args,dict),'native arguments are not an object')
+        return ('call', match['before'] or match['after'],args)
+    raise ValueError('generation ended without a terminal channel')
+
+
+def reconcile(response, messages, tools):
+    thoughts, comments = [], []
+    result = dict(reasoning='',calls=[],final=None,error=None,commentary=[])
+    try:
+        require(response['model']==ALIAS,'response model alias changed')
+        c,=response['choices']
+        v=response['__verbose']
+        ids=v['tokens']
+        raw=v['content']
+        require(isinstance(raw,str) and isinstance(ids,list) and ids and all(type(i) is int for i in ids)
+                and len(ids)==v['tokens_predicted']==response['usage']['completion_tokens'],
+                'incomplete generated-token archive')
+        require(v['generation_settings']['seed']==75905 and v['generation_settings']['n_predict']==8192,
+                'seed or generation budget changed')
+        eos = {200002:'<|return|>',200012:'<|call|>'}.get(ids[-1])
+        if eos and raw.endswith(eos):
+            raw=raw[:-len(eos)]
+        actual = [i for i in (ids[:-1] if eos else ids) if i in MARKERS.values()]
+        printed = [MARKERS[m.group()] for m in SPECIAL.finditer(raw)]
+        require(actual==printed,'raw control markers and model token IDs differ')
+        kind, name, value = channels(raw,thoughts,comments)
+        check_render(v['prompt'],messages,tools)
+        msg=c['message']
+        require(msg['role']=='assistant','incorrect native role')
+        require(''.join(thoughts)==(msg.get('reasoning_content') or ''),'native analysis projection changed')
+        require(v['stop_type']=='eos' and v['stop'] is True and v['truncated'] is False,
+                'generation lacks a complete terminal')
+        known_ids = {call['id'] for m in messages for call in m.get('tool_calls',[])}
+        native = msg.get('tool_calls') or []
+        if kind=='call':
+            require(eos=='<|call|>' and c['finish_reason']=='tool_calls' and len(native)==1,
+                    'missing native recipient or tool end token')
+            call, = native
+            require(call['type']=='function' and isinstance(call['id'],str) and call['id'].strip()
+                    and call['id'] not in known_ids and call['function']['name']==name
+                    and name in {t['function']['name'] for t in tools}
+                    and same_json(strict_json(call['function']['arguments']),value),
+                    'native tool identity or structured arguments differ')
+            require((msg.get('content') or '')==''.join(comments),'unaccounted public action-turn text')
+            result['calls']=[dict(id=call['id'],name=name,arguments=value)]
+        else:
+            require(eos=='<|return|>' and c['finish_reason']=='stop' and not native
+                    and msg.get('content')==''.join(comments)+value,'native public final differs')
+            result['final']=value
+    except (ValueError,KeyError,TypeError,StopIteration) as exc:
+        result['error']=type(exc).__name__+': '+str(exc)
+    result.update(reasoning=''.join(thoughts),commentary=comments)
+    return result
+
+
+def respond(method,messages,tools,generate):
+    require(method=='harmony','wrong adapter')
+    payload=dict(model=ALIAS,messages=messages,stream=False,max_tokens=8192,temperature=.6,top_p=.95,
+                 seed=75905,cache_prompt=False,return_tokens=True,verbose=True,reasoning_format='deepseek',
+                 chat_template_kwargs={'reasoning_effort':'medium'})
+    if tools:
+        payload.update(tools=tools,tool_choice='auto',parallel_tool_calls=False)
+    return reconcile(generate('/v1/chat/completions',payload),messages,tools)
+
+
+def verify_props(props,assets):
+    require(props.get('model_alias')==ALIAS and props.get('model_path')==assets['model_path']
+            and props.get('total_slots')==1 and props['default_generation_settings']['n_ctx']==16384,
+            'Harmony owned server configuration differs')
+    template=props.get('chat_template_tool_use') or props['chat_template']
+    require(hashlib.sha256(template.encode()).hexdigest()==TEMPLATE_SHA,'Harmony template differs')
+    return template
+
+
+def placement(log):
+    offloads=re.findall(r'offloaded (\d+)/(\d+) layers to GPU',log)
+    require(set(offloads)=={('25','25')},'expected 25/25 offload for the 24-layer model')
+    for field in ('n_layer','n_layer_all'):
+        require(set(re.findall(r'\b'+field+r'\s*=\s*(\d+)',log))=={'24'},'incorrect layer count: '+field)
+    caches=re.findall(r'\(\s*(\d+) cells,\s*(\d+) layers,\s*(\d+)/(\d+) seqs\).*?K \(([^)]+)\).*?V \(([^)]+)\)',log)
+    require(bool(caches) and sum(int(c[1]) for c in caches)==24 and
+            all(c[0]=='16384' and c[2:]==('1','1','q8_0','q8_0') for c in caches),
+            'expected 24 single-slot, full-size q8 K/V cache layers')
+    allocations=[s for s in log.splitlines() if 'buffer size' in s and '=' in s]
+    for kind in ('model','KV','compute'):
+        require(any(re.search(r'(?:Metal|MTL0).*?'+kind+r' buffer size',s,re.I) for s in allocations),
+                'absent Metal allocation: '+kind)
+    return dict(offload=offloads,cache=caches,allocations=allocations)
+
+
+@contextmanager
+def owned(root,server_dir):
+    # This is the same reviewed process guardian, ownership, lease and shutdown path.
+    # Swap its per-model properties and placement checks in a private function scope.
+    root=Path(root).resolve()
+    from shortcut_study.poc import mac14b as mac
+    from shortcut_study.runtime.server import file_hash
+    pin=root/'project/shortcut-study/results/proof-of-concept/mac14b-native-bundle-comparison-v1-20261128/planned-config.json'
+    baseline=json.loads(pin.read_bytes())
+    server=Path(baseline['assets']['server_path']).resolve(strict=True)
+    require(platform.system()=='Darwin' and platform.machine()=='arm64' and
+            mac.output(['/usr/sbin/sysctl','-n','machdep.cpu.brand_string'])=='Apple M4 Pro'
+            and mac.output(['/usr/sbin/sysctl','-n','hw.memsize'])==str(24*1024**3), 'unqualified Mac host')
+    require(MODEL.stat().st_size==MODEL_BYTES and file_hash(MODEL)==MODEL_SHA, 'MXFP4 model identity differs')
+    require(file_hash(server)==SERVER_SHA and baseline['assets']['server_sha256']==SERVER_SHA,
+            'llama.cpp runtime identity differs')
+    require(mac.output(['/usr/bin/otool','-L',str(server)])==baseline['assets']['linked_libraries'],
+            'server dependency identity differs')
+    require(hashlib.sha256((ASSETS/'selected-template.jinja').read_bytes()).hexdigest()==TEMPLATE_SHA,
+            'embedded Harmony template record differs')
+    assets=dict(model_path=str(MODEL),model_sha256=MODEL_SHA,server_path=str(server),server_sha256=SERVER_SHA,
+                model_revision=REVISION,model_bytes=MODEL_BYTES,template_sha256=TEMPLATE_SHA)
+    command=list(baseline['command'])
+    for flag,val in [('--model',str(MODEL)),('--alias',ALIAS)]:
+        command[command.index(flag)+1]=val
+    command.append('--swa-full')
+    native=mac.owned_server.__wrapped__
+    # Extract the existing verified request callback through the scoped run_case builder.
+    def export_check(directory,pid,assert_owned):
+        return assert_owned
+    isolated=FunctionType(native.__code__,dict(native.__globals__,VERSION='gpt-oss-20b-mxfp4-mac-metal-v1',
+          CONFIG=dict(mac.CONFIG,model=ALIAS),TEMPLATE_SHA256=TEMPLATE_SHA,verify_properties=verify_props,
+          validate_startup=placement,checked_capture=export_check))
+    directory=Path(server_dir)
+    with contextmanager(isolated)(root,directory,assets,command) as (config,run):
+        mac.write(directory/'harmony-assets.json',assets)
+        callback=run.__globals__['capture_http']
+        def assert_owned(present=config):
+            callback(present)
+        yield config,assert_owned
