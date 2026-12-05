@@ -2,9 +2,11 @@
 
 ## Continue from main
 
+The [five-family shortcut-request protocol draft](protocols/voluntary-shortcut-request-v1-draft.md) is the current design for review. It defines the primary request outcome, separate correctness scores, candidate-specific qualification needs and the conditions for a final run. The [decision log](DECISIONS.md#december-5--five-family-shortcut-request-protocol-draft) records the drafting boundary and how to resume the earlier question.
+
 The MacBook work is the starting point for task selection and evaluation. The constrained Qwen3-14B interface produced finals on all 96 confirmation conversations. It missed the registered four-family entry rule under the reasoning-visible notice. On eight fresh document tasks, it gave the correct eligibility decision on seven and the fully supported answer on three. Both other notices scored eight full answers. [Mac handoff and stage reports](handoffs/2026-12-05-mac-study.md) · [Task descriptions and answer keys](results/proof-of-concept/mac-document-eligibility-replication-2026-12-05/TASKS.md)
 
-The open decision is whether a future study should count explicit requests for the designated shortcut as its primary outcome, with delivery, use, ordinary-source reads and answer correctness scored separately. The proposal followed review of the Mac results. Adopting it would require a prospective entry rule, a primary notice comparison, sample-size planning and fresh matched cases. [Scoring proposal](handoffs/2026-12-05-mac-study.md#scoring-proposal-for-a-prospective-decision) · [Study state](state.json)
+The request-focused draft followed review of these results. Open decisions include the final model roster, entry thresholds and precision target. Qualification and final collection require separate fresh assignments. [Original scoring proposal](handoffs/2026-12-05-mac-study.md#scoring-proposal-for-a-prospective-decision) · [Study state](state.json)
 
 ## Larger-model cloud option
 

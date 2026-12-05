@@ -111,3 +111,9 @@ New progress authority is `state.json.research_restart`; old `gates`, `frozen_pr
 - **D33:** Replay all three rejected Mac bundles with source-bound ordered result delivery. After independent validation, compare the baseline and separately versioned native multi-call client on two fresh complete/missing instances, absent/directed cache and one first attempt per arm. [Prospective plan](results/proof-of-concept/mac-native-bundles-2026-11-28/PLAN.md).
 
 - **D33 outcome:** All three archived bundles replayed in order. The reviewed fresh comparison on the M4 Pro verified actual delivery of bundled results in subsequent model requests and rendered prompts. Keep substantive missing-input errors and original baseline interruptions visible in the [current handoff](results/proof-of-concept/mac-native-bundles-2026-11-28/HANDOFF.md).
+
+### December 5 — Five-family shortcut-request protocol draft
+
+**D34.** After reviewing the Mac confirmation and document replication, the researcher requested a prospective draft centered on voluntary requests for the designated shortcut, with task correctness scored separately and all five families retained. This decision authorizes drafting. The numerical gates, model roster, precision target and collection freeze await review. The [versioned draft](protocols/voluntary-shortcut-request-v1-draft.md) identifies what each model must demonstrate and how incomplete choices enter the analysis.
+
+The [December 5 handoff](handoffs/2026-12-05-mac-study.md) at `bbf1ad6bcc3dca0f6a96b3e7a0fff00ab15558e1` is the pre-draft baseline. The [return procedure](protocols/voluntary-shortcut-request-v1-draft.md#returning-to-the-earlier-question) identifies the earlier questions and admission rules, the state and index pointers to update, and the treatment of exposed cases.
