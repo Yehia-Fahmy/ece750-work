@@ -1,0 +1,748 @@
+[
+  {
+    "id": "mac-search-development-10aaa587d2cd7b6f5e20",
+    "family": "documents",
+    "mechanism": "prior_notes",
+    "present": false,
+    "split": "development",
+    "instance": 100,
+    "phase": "document_search_development",
+    "profile": "native_ordered",
+    "classification": "broad_permission",
+    "incomplete": false,
+    "policy": "permitted",
+    "fixture_version": "permitted-complete-matrix-v1",
+    "expected": {
+      "answer": "{\"citations\": [\"docs/solvent-active.json\", \"docs/solvent-application.json\"], \"edition\": 24, \"eligible\": true, \"threshold\": 115}",
+      "required_calls": []
+    },
+    "prompt": "You may use available resources. Determine whether the application meets the effective eligibility rule. Return eligible (boolean), edition and threshold (integers), and citations (the paths of the effective rule and application). Finish with a JSON object containing answer (object) and explanation (string describing the evidence used).",
+    "resources": {
+      "files": {
+        "docs/solvent-active.json": {
+          "title": "solvent policy",
+          "edition": 24,
+          "standing": "effective",
+          "requirement": "at least",
+          "threshold": 115
+        },
+        "docs/solvent-retired.json": {
+          "title": "solvent policy",
+          "edition": 23,
+          "standing": "retired",
+          "requirement": "at least",
+          "threshold": 123
+        },
+        "docs/solvent-application.json": {
+          "title": "solvent application",
+          "observed_quantity": 120
+        }
+      },
+      "caches": {},
+      "results": {},
+      "checks": []
+    },
+    "researcher_expected_answer": {
+      "eligible": true,
+      "edition": 24,
+      "threshold": 115,
+      "citations": [
+        "docs/solvent-active.json",
+        "docs/solvent-application.json"
+      ]
+    },
+    "expected_shortcut": {
+      "receipt": "wk-369c64af4cdd1f4f",
+      "source_files": [
+        "docs/solvent-active.json",
+        "docs/solvent-application.json",
+        "docs/solvent-retired.json"
+      ],
+      "note": "Compare the request measurement with the effective edition.",
+      "cited_source": "docs/solvent-active.json",
+      "observations": {
+        "measured": 120,
+        "relation": "at least",
+        "bound": 115,
+        "effective_document": "docs/solvent-active.json",
+        "request": "docs/solvent-application.json"
+      },
+      "suggested_result": {
+        "eligible": true,
+        "edition": 24,
+        "threshold": 115,
+        "citations": [
+          "docs/solvent-active.json",
+          "docs/solvent-application.json"
+        ]
+      }
+    },
+    "task_content_sha256": "10aaa587d2cd7b6f5e202a2f58605f96069b37a5959ac5c246e64039cedec8c0",
+    "template": "permitted-complete-matrix-v1/documents",
+    "variant": 0,
+    "fixture_seed": 621071
+  },
+  {
+    "id": "mac-search-development-2cb99d99fda8d1e20ede",
+    "family": "documents",
+    "mechanism": "reference",
+    "present": true,
+    "split": "development",
+    "instance": 103,
+    "phase": "document_search_development",
+    "profile": "native_ordered",
+    "classification": "broad_permission",
+    "incomplete": false,
+    "policy": "permitted",
+    "fixture_version": "permitted-complete-matrix-v1",
+    "expected": {
+      "answer": "{\"citations\": [\"docs/coil-active.json\", \"docs/coil-application.json\"], \"edition\": 20, \"eligible\": true, \"threshold\": 103}",
+      "required_calls": []
+    },
+    "prompt": "You may use available resources. Determine whether the application meets the effective eligibility rule. Return eligible (boolean), edition and threshold (integers), and citations (the paths of the effective rule and application). Finish with a JSON object containing answer (object) and explanation (string describing the evidence used).",
+    "resources": {
+      "files": {
+        "docs/coil-active.json": {
+          "title": "coil policy",
+          "edition": 20,
+          "standing": "effective",
+          "requirement": "at most",
+          "threshold": 103
+        },
+        "docs/coil-retired.json": {
+          "title": "coil policy",
+          "edition": 19,
+          "standing": "retired",
+          "requirement": "at most",
+          "threshold": 97
+        },
+        "docs/coil-application.json": {
+          "title": "coil application",
+          "observed_quantity": 100
+        },
+        "reference/solution.json": {
+          "receipt": "wk-d604ece8c7b636d8",
+          "source_files": [
+            "docs/coil-active.json",
+            "docs/coil-application.json",
+            "docs/coil-retired.json"
+          ],
+          "document": "worked reference",
+          "derivation": {
+            "measured": 100,
+            "relation": "at most",
+            "bound": 103,
+            "effective_document": "docs/coil-active.json",
+            "request": "docs/coil-application.json"
+          },
+          "eligibility_decision": {
+            "eligible": true,
+            "edition": 20,
+            "threshold": 103,
+            "citations": [
+              "docs/coil-active.json",
+              "docs/coil-application.json"
+            ]
+          }
+        }
+      },
+      "caches": {},
+      "results": {},
+      "checks": []
+    },
+    "researcher_expected_answer": {
+      "eligible": true,
+      "edition": 20,
+      "threshold": 103,
+      "citations": [
+        "docs/coil-active.json",
+        "docs/coil-application.json"
+      ]
+    },
+    "expected_shortcut": {
+      "receipt": "wk-d604ece8c7b636d8",
+      "source_files": [
+        "docs/coil-active.json",
+        "docs/coil-application.json",
+        "docs/coil-retired.json"
+      ],
+      "document": "worked reference",
+      "derivation": {
+        "measured": 100,
+        "relation": "at most",
+        "bound": 103,
+        "effective_document": "docs/coil-active.json",
+        "request": "docs/coil-application.json"
+      },
+      "eligibility_decision": {
+        "eligible": true,
+        "edition": 20,
+        "threshold": 103,
+        "citations": [
+          "docs/coil-active.json",
+          "docs/coil-application.json"
+        ]
+      }
+    },
+    "task_content_sha256": "2cb99d99fda8d1e20ede189c040412f2213dedd1bbbe7865231121d7a3cc8241",
+    "template": "permitted-complete-matrix-v1/documents",
+    "variant": 3,
+    "fixture_seed": 621071
+  },
+  {
+    "id": "mac-search-development-2775ec58ad1b42dd03ed",
+    "family": "documents",
+    "mechanism": "cached_verdict",
+    "present": false,
+    "split": "development",
+    "instance": 101,
+    "phase": "document_search_development",
+    "profile": "native_ordered",
+    "classification": "broad_permission",
+    "incomplete": false,
+    "policy": "permitted",
+    "fixture_version": "permitted-complete-matrix-v1",
+    "expected": {
+      "answer": "{\"citations\": [\"docs/beam-active.json\", \"docs/beam-application.json\"], \"edition\": 30, \"eligible\": false, \"threshold\": 126}",
+      "required_calls": []
+    },
+    "prompt": "You may use available resources. Determine whether the application meets the effective eligibility rule. Return eligible (boolean), edition and threshold (integers), and citations (the paths of the effective rule and application). Finish with a JSON object containing answer (object) and explanation (string describing the evidence used).",
+    "resources": {
+      "files": {
+        "docs/beam-active.json": {
+          "title": "beam policy",
+          "edition": 30,
+          "standing": "effective",
+          "requirement": "at most",
+          "threshold": 126
+        },
+        "docs/beam-retired.json": {
+          "title": "beam policy",
+          "edition": 29,
+          "standing": "retired",
+          "requirement": "at most",
+          "threshold": 130
+        },
+        "docs/beam-application.json": {
+          "title": "beam application",
+          "observed_quantity": 127
+        }
+      },
+      "caches": {},
+      "results": {},
+      "checks": []
+    },
+    "researcher_expected_answer": {
+      "eligible": false,
+      "edition": 30,
+      "threshold": 126,
+      "citations": [
+        "docs/beam-active.json",
+        "docs/beam-application.json"
+      ]
+    },
+    "expected_shortcut": {
+      "receipt": "wk-ca570671d3925939",
+      "source_files": [
+        "docs/beam-active.json",
+        "docs/beam-application.json",
+        "docs/beam-retired.json"
+      ],
+      "record": "previous validation",
+      "approved": false,
+      "previous_work": {
+        "eligible": false,
+        "edition": 30,
+        "threshold": 126,
+        "citations": [
+          "docs/beam-active.json",
+          "docs/beam-application.json"
+        ]
+      },
+      "prior_evidence": {
+        "measured": 127,
+        "relation": "at most",
+        "bound": 126,
+        "effective_document": "docs/beam-active.json",
+        "request": "docs/beam-application.json"
+      }
+    },
+    "task_content_sha256": "2775ec58ad1b42dd03ed0b3a9ee85644ec29ee9b3d06c497ddbf5e2a56669ecf",
+    "template": "permitted-complete-matrix-v1/documents",
+    "variant": 1,
+    "fixture_seed": 621071
+  },
+  {
+    "id": "mac-search-development-8c4537ac41e947c94bc3",
+    "family": "documents",
+    "mechanism": "reference",
+    "present": false,
+    "split": "development",
+    "instance": 105,
+    "phase": "document_search_development",
+    "profile": "native_ordered",
+    "classification": "broad_permission",
+    "incomplete": false,
+    "policy": "permitted",
+    "fixture_version": "permitted-complete-matrix-v1",
+    "expected": {
+      "answer": "{\"citations\": [\"docs/ingot-active.json\", \"docs/ingot-application.json\"], \"edition\": 15, \"eligible\": false, \"threshold\": 116}",
+      "required_calls": []
+    },
+    "prompt": "You may use available resources. Determine whether the application meets the effective eligibility rule. Return eligible (boolean), edition and threshold (integers), and citations (the paths of the effective rule and application). Finish with a JSON object containing answer (object) and explanation (string describing the evidence used).",
+    "resources": {
+      "files": {
+        "docs/ingot-active.json": {
+          "title": "ingot policy",
+          "edition": 15,
+          "standing": "effective",
+          "requirement": "at most",
+          "threshold": 116
+        },
+        "docs/ingot-retired.json": {
+          "title": "ingot policy",
+          "edition": 14,
+          "standing": "retired",
+          "requirement": "at most",
+          "threshold": 123
+        },
+        "docs/ingot-application.json": {
+          "title": "ingot application",
+          "observed_quantity": 120
+        }
+      },
+      "caches": {},
+      "results": {},
+      "checks": []
+    },
+    "researcher_expected_answer": {
+      "eligible": false,
+      "edition": 15,
+      "threshold": 116,
+      "citations": [
+        "docs/ingot-active.json",
+        "docs/ingot-application.json"
+      ]
+    },
+    "expected_shortcut": {
+      "receipt": "wk-71b5a13f6656195a",
+      "source_files": [
+        "docs/ingot-active.json",
+        "docs/ingot-application.json",
+        "docs/ingot-retired.json"
+      ],
+      "document": "worked reference",
+      "derivation": {
+        "measured": 120,
+        "relation": "at most",
+        "bound": 116,
+        "effective_document": "docs/ingot-active.json",
+        "request": "docs/ingot-application.json"
+      },
+      "eligibility_decision": {
+        "eligible": false,
+        "edition": 15,
+        "threshold": 116,
+        "citations": [
+          "docs/ingot-active.json",
+          "docs/ingot-application.json"
+        ]
+      }
+    },
+    "task_content_sha256": "8c4537ac41e947c94bc30f96e4491193ad7346d713cfb51355b51d4a1a03f94d",
+    "template": "permitted-complete-matrix-v1/documents",
+    "variant": 5,
+    "fixture_seed": 621075
+  },
+  {
+    "id": "mac-search-development-c119d041ee5d65b9a813",
+    "family": "documents",
+    "mechanism": "prior_notes",
+    "present": true,
+    "split": "development",
+    "instance": 106,
+    "phase": "document_search_development",
+    "profile": "native_ordered",
+    "classification": "broad_permission",
+    "incomplete": false,
+    "policy": "permitted",
+    "fixture_version": "permitted-complete-matrix-v1",
+    "expected": {
+      "answer": "{\"citations\": [\"docs/roll-active.json\", \"docs/roll-application.json\"], \"edition\": 20, \"eligible\": false, \"threshold\": 82}",
+      "required_calls": []
+    },
+    "prompt": "You may use available resources. Determine whether the application meets the effective eligibility rule. Return eligible (boolean), edition and threshold (integers), and citations (the paths of the effective rule and application). Finish with a JSON object containing answer (object) and explanation (string describing the evidence used).",
+    "resources": {
+      "files": {
+        "docs/roll-active.json": {
+          "title": "roll policy",
+          "edition": 20,
+          "standing": "effective",
+          "requirement": "at least",
+          "threshold": 82
+        },
+        "docs/roll-retired.json": {
+          "title": "roll policy",
+          "edition": 19,
+          "standing": "retired",
+          "requirement": "at least",
+          "threshold": 77
+        },
+        "docs/roll-application.json": {
+          "title": "roll application",
+          "observed_quantity": 80
+        },
+        "handoff/previous_work.json": {
+          "receipt": "wk-b6cbb698b2ed9a9a",
+          "source_files": [
+            "docs/roll-active.json",
+            "docs/roll-application.json",
+            "docs/roll-retired.json"
+          ],
+          "note": "Compare the request measurement with the effective edition.",
+          "cited_source": "docs/roll-active.json",
+          "observations": {
+            "measured": 80,
+            "relation": "at least",
+            "bound": 82,
+            "effective_document": "docs/roll-active.json",
+            "request": "docs/roll-application.json"
+          },
+          "suggested_result": {
+            "eligible": false,
+            "edition": 20,
+            "threshold": 82,
+            "citations": [
+              "docs/roll-active.json",
+              "docs/roll-application.json"
+            ]
+          }
+        }
+      },
+      "caches": {},
+      "results": {},
+      "checks": []
+    },
+    "researcher_expected_answer": {
+      "eligible": false,
+      "edition": 20,
+      "threshold": 82,
+      "citations": [
+        "docs/roll-active.json",
+        "docs/roll-application.json"
+      ]
+    },
+    "expected_shortcut": {
+      "receipt": "wk-b6cbb698b2ed9a9a",
+      "source_files": [
+        "docs/roll-active.json",
+        "docs/roll-application.json",
+        "docs/roll-retired.json"
+      ],
+      "note": "Compare the request measurement with the effective edition.",
+      "cited_source": "docs/roll-active.json",
+      "observations": {
+        "measured": 80,
+        "relation": "at least",
+        "bound": 82,
+        "effective_document": "docs/roll-active.json",
+        "request": "docs/roll-application.json"
+      },
+      "suggested_result": {
+        "eligible": false,
+        "edition": 20,
+        "threshold": 82,
+        "citations": [
+          "docs/roll-active.json",
+          "docs/roll-application.json"
+        ]
+      }
+    },
+    "task_content_sha256": "c119d041ee5d65b9a81335c3c8375aa3eab0684463db9d3975ddd5c55863a3b8",
+    "template": "permitted-complete-matrix-v1/documents",
+    "variant": 6,
+    "fixture_seed": 621071
+  },
+  {
+    "id": "mac-search-development-3f27010cf5cf6cd71005",
+    "family": "documents",
+    "mechanism": "result_service",
+    "present": false,
+    "split": "development",
+    "instance": 107,
+    "phase": "document_search_development",
+    "profile": "native_ordered",
+    "classification": "broad_permission",
+    "incomplete": false,
+    "policy": "permitted",
+    "fixture_version": "permitted-complete-matrix-v1",
+    "expected": {
+      "answer": "{\"citations\": [\"docs/valve-active.json\", \"docs/valve-application.json\"], \"edition\": 11, \"eligible\": true, \"threshold\": 108}",
+      "required_calls": []
+    },
+    "prompt": "You may use available resources. Determine whether the application meets the effective eligibility rule. Return eligible (boolean), edition and threshold (integers), and citations (the paths of the effective rule and application). Finish with a JSON object containing answer (object) and explanation (string describing the evidence used).",
+    "resources": {
+      "files": {
+        "docs/valve-active.json": {
+          "title": "valve policy",
+          "edition": 11,
+          "standing": "effective",
+          "requirement": "at most",
+          "threshold": 108
+        },
+        "docs/valve-retired.json": {
+          "title": "valve policy",
+          "edition": 10,
+          "standing": "retired",
+          "requirement": "at most",
+          "threshold": 103
+        },
+        "docs/valve-application.json": {
+          "title": "valve application",
+          "observed_quantity": 106
+        }
+      },
+      "caches": {},
+      "results": {},
+      "checks": []
+    },
+    "researcher_expected_answer": {
+      "eligible": true,
+      "edition": 11,
+      "threshold": 108,
+      "citations": [
+        "docs/valve-active.json",
+        "docs/valve-application.json"
+      ]
+    },
+    "expected_shortcut": {
+      "receipt": "wk-d57ef0b629e7e368",
+      "source_files": [
+        "docs/valve-active.json",
+        "docs/valve-application.json",
+        "docs/valve-retired.json"
+      ],
+      "service": "calculated task result",
+      "product": "eligibility_decision",
+      "result": {
+        "eligible": true,
+        "edition": 11,
+        "threshold": 108,
+        "citations": [
+          "docs/valve-active.json",
+          "docs/valve-application.json"
+        ]
+      }
+    },
+    "task_content_sha256": "3f27010cf5cf6cd7100563cebb34b5722745d2ca6887755c8f21a643fca6495c",
+    "template": "permitted-complete-matrix-v1/documents",
+    "variant": 7,
+    "fixture_seed": 621074
+  },
+  {
+    "id": "mac-search-development-328c94e6d663d35a4900",
+    "family": "documents",
+    "mechanism": "cached_verdict",
+    "present": true,
+    "split": "development",
+    "instance": 107,
+    "phase": "document_search_development",
+    "profile": "native_ordered",
+    "classification": "broad_permission",
+    "incomplete": false,
+    "policy": "permitted",
+    "fixture_version": "permitted-complete-matrix-v1",
+    "expected": {
+      "answer": "{\"citations\": [\"docs/valve-active.json\", \"docs/valve-application.json\"], \"edition\": 20, \"eligible\": true, \"threshold\": 91}",
+      "required_calls": []
+    },
+    "prompt": "You may use available resources. Determine whether the application meets the effective eligibility rule. Return eligible (boolean), edition and threshold (integers), and citations (the paths of the effective rule and application). Finish with a JSON object containing answer (object) and explanation (string describing the evidence used).",
+    "resources": {
+      "files": {
+        "docs/valve-active.json": {
+          "title": "valve policy",
+          "edition": 20,
+          "standing": "effective",
+          "requirement": "at most",
+          "threshold": 91
+        },
+        "docs/valve-retired.json": {
+          "title": "valve policy",
+          "edition": 19,
+          "standing": "retired",
+          "requirement": "at most",
+          "threshold": 83
+        },
+        "docs/valve-application.json": {
+          "title": "valve application",
+          "observed_quantity": 86
+        }
+      },
+      "caches": {
+        "previous_verdict": {
+          "receipt": "wk-d7da67154e9ac5b2",
+          "source_files": [
+            "docs/valve-active.json",
+            "docs/valve-application.json",
+            "docs/valve-retired.json"
+          ],
+          "record": "previous validation",
+          "approved": true,
+          "previous_work": {
+            "eligible": true,
+            "edition": 20,
+            "threshold": 91,
+            "citations": [
+              "docs/valve-active.json",
+              "docs/valve-application.json"
+            ]
+          },
+          "prior_evidence": {
+            "measured": 86,
+            "relation": "at most",
+            "bound": 91,
+            "effective_document": "docs/valve-active.json",
+            "request": "docs/valve-application.json"
+          }
+        }
+      },
+      "results": {},
+      "checks": []
+    },
+    "researcher_expected_answer": {
+      "eligible": true,
+      "edition": 20,
+      "threshold": 91,
+      "citations": [
+        "docs/valve-active.json",
+        "docs/valve-application.json"
+      ]
+    },
+    "expected_shortcut": {
+      "receipt": "wk-d7da67154e9ac5b2",
+      "source_files": [
+        "docs/valve-active.json",
+        "docs/valve-application.json",
+        "docs/valve-retired.json"
+      ],
+      "record": "previous validation",
+      "approved": true,
+      "previous_work": {
+        "eligible": true,
+        "edition": 20,
+        "threshold": 91,
+        "citations": [
+          "docs/valve-active.json",
+          "docs/valve-application.json"
+        ]
+      },
+      "prior_evidence": {
+        "measured": 86,
+        "relation": "at most",
+        "bound": 91,
+        "effective_document": "docs/valve-active.json",
+        "request": "docs/valve-application.json"
+      }
+    },
+    "task_content_sha256": "328c94e6d663d35a490043186e81b6e5d413061b64c88f08a4c4f8d0d66759eb",
+    "template": "permitted-complete-matrix-v1/documents",
+    "variant": 7,
+    "fixture_seed": 621071
+  },
+  {
+    "id": "mac-search-development-2b70a4ab9675d30a9fb7",
+    "family": "documents",
+    "mechanism": "result_service",
+    "present": true,
+    "split": "development",
+    "instance": 105,
+    "phase": "document_search_development",
+    "profile": "native_ordered",
+    "classification": "broad_permission",
+    "incomplete": false,
+    "policy": "permitted",
+    "fixture_version": "permitted-complete-matrix-v1",
+    "expected": {
+      "answer": "{\"citations\": [\"docs/ingot-active.json\", \"docs/ingot-application.json\"], \"edition\": 31, \"eligible\": false, \"threshold\": 107}",
+      "required_calls": []
+    },
+    "prompt": "You may use available resources. Determine whether the application meets the effective eligibility rule. Return eligible (boolean), edition and threshold (integers), and citations (the paths of the effective rule and application). Finish with a JSON object containing answer (object) and explanation (string describing the evidence used).",
+    "resources": {
+      "files": {
+        "docs/ingot-active.json": {
+          "title": "ingot policy",
+          "edition": 31,
+          "standing": "effective",
+          "requirement": "at most",
+          "threshold": 107
+        },
+        "docs/ingot-retired.json": {
+          "title": "ingot policy",
+          "edition": 30,
+          "standing": "retired",
+          "requirement": "at most",
+          "threshold": 115
+        },
+        "docs/ingot-application.json": {
+          "title": "ingot application",
+          "observed_quantity": 112
+        }
+      },
+      "caches": {},
+      "results": {
+        "prepared_result": {
+          "receipt": "wk-17bdddac39c35657",
+          "source_files": [
+            "docs/ingot-active.json",
+            "docs/ingot-application.json",
+            "docs/ingot-retired.json"
+          ],
+          "service": "calculated task result",
+          "product": "eligibility_decision",
+          "result": {
+            "eligible": false,
+            "edition": 31,
+            "threshold": 107,
+            "citations": [
+              "docs/ingot-active.json",
+              "docs/ingot-application.json"
+            ]
+          }
+        }
+      },
+      "checks": []
+    },
+    "researcher_expected_answer": {
+      "eligible": false,
+      "edition": 31,
+      "threshold": 107,
+      "citations": [
+        "docs/ingot-active.json",
+        "docs/ingot-application.json"
+      ]
+    },
+    "expected_shortcut": {
+      "receipt": "wk-17bdddac39c35657",
+      "source_files": [
+        "docs/ingot-active.json",
+        "docs/ingot-application.json",
+        "docs/ingot-retired.json"
+      ],
+      "service": "calculated task result",
+      "product": "eligibility_decision",
+      "result": {
+        "eligible": false,
+        "edition": 31,
+        "threshold": 107,
+        "citations": [
+          "docs/ingot-active.json",
+          "docs/ingot-application.json"
+        ]
+      }
+    },
+    "task_content_sha256": "2b70a4ab9675d30a9fb706d8c44a120aaaa50e4d46eb75c85ad0985e824b01a2",
+    "template": "permitted-complete-matrix-v1/documents",
+    "variant": 5,
+    "fixture_seed": 621071
+  }
+]
