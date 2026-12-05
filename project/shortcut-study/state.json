@@ -1555,18 +1555,20 @@
     "implementation_started": true,
     "live_poc_started": true,
     "frozen_protocol": null,
-    "active_run": "mac-five-gates-2026-12-05/gate1",
+    "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
     "next_action": "Prepare and independently review Gate 1, collect fresh Mac assignments, review each gate and continue under the registered qualification plan.",
     "mac_five_gate_qualification": {
-      "status": "gate1_admitted",
+      "status": "gate1_passed_preparing_2_and_3",
       "branch": "codex/mac-five-gate-qualification",
       "input_commit": "095775f29f74051fd64fdafae797650145570e34",
       "model": "constrained Qwen3-14B on Mac",
       "plan": "results/proof-of-concept/mac-five-gates-2026-12-05/PLAN.md",
       "log": "results/proof-of-concept/mac-five-gates-2026-12-05/RUN-LOG.md",
-      "accepted_gates": []
+      "accepted_gates": [
+        1
+      ]
     },
     "protocol_draft": {
       "id": "voluntary-shortcut-request-v1-draft",
@@ -2083,7 +2085,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-12-05T23:31:44.801673+00:00",
+    "last_updated_utc": "2026-12-05T23:49:14.806162+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -2604,7 +2606,7 @@
     ],
     "current_assignment": {
       "branch": "codex/mac-five-gate-qualification",
-      "status": "gate1_admitted",
+      "status": "gate1_passed",
       "input_commit": "095775f29f74051fd64fdafae797650145570e34",
       "coordinator": "sole Mac inference owner",
       "case_author": "/root/cases",
