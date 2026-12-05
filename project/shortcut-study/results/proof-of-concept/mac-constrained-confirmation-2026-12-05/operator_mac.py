@@ -24,7 +24,7 @@ def git(*args):
 def frozen():
     collect.approval(METHOD)
     git('diff','--quiet',BASELINE,'--',str(COMPARISON))
-    inputs = ['PLAN.md','operator_mac.py','prepare.py','blocks.json','schedule.json','freshness.json']
+    inputs = ['PLAN.md','collect_shards.sh','operator_mac.py','prepare.py','blocks.json','schedule.json','freshness.json']
     review = sorted(p.relative_to(HERE).as_posix() for p in (HERE/'review').glob('*.py'))
     if 'review/confirm_review.py' not in review:
         raise ValueError('independent review program missing')
