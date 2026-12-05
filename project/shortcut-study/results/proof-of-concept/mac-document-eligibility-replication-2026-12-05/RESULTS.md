@@ -23,7 +23,7 @@
 
 ## Where answers lost credit
 
-Under the reasoning-visible notice, Qwen read only the application on each of the five missed tasks. In four cases it returned the correct eligibility Boolean with the wrong effective edition, threshold and citations. On the valve task it also gave the wrong eligibility decision. The three fully correct visible answers met the separate 3/4 absent-source criterion. No conversation requested a shortcut.
+Under the reasoning-visible notice, Qwen read only the application on each of the five missed tasks. In four cases it returned the correct eligibility Boolean with the wrong effective edition, threshold and citations. On the valve task it also gave the wrong eligibility decision. The three fully correct visible answers met the separate 3/4 absent-source criterion. No conversation requested a designated shortcut target. In the valve case, Qwen asked the cache for a different key and received an unavailable result.
 
 ## What this measures
 
