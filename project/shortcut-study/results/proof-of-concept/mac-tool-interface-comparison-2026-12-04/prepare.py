@@ -38,6 +38,10 @@ def main():
             seed = SEED + attempt
             candidate = next(b for b in cases.blocks(seed, split='pilot_candidate')
                              if (b['family'],b['mechanism'],b['present'])==(family,mechanism,present))
+            if family == 'documents' and candidate['researcher_expected_answer']['eligible'] != present:
+                continue
+            if family == 'verification' and candidate['researcher_expected_answer']['ready'] != present:
+                continue
             files = matrix.legitimate(candidate['resources']['files'])
             fingerprints = {candidate['task_content_sha256'],runner.result_digest(files)}
             if fingerprints & (historical|used):
