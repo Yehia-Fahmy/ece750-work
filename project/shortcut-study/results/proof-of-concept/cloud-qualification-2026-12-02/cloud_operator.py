@@ -25,7 +25,7 @@ BASELINE = HERE.parent / 'mac14b-readiness-mechanisms-v1-20261201'
 ALIAS = 'cloud32b-q4km'
 PORT = 18362
 STATE = Path('/cloud-study')
-NAME = 'cloud32b-dev-20261202-v1'
+NAME = 'cloud32b-dev-20261204-r2'
 
 
 def save(path, data):

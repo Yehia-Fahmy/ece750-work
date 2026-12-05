@@ -1,0 +1,7 @@
+# Second A6000 development rental
+
+The researcher approved one additional development rental after the CPU-hosted CUDA build and ECC regression tests passed. The budget is US$10 all-in and six hours from allocation, with termination initiated by 5h30m. This attempt uses the separate identity `cloud32b-dev-20261204-r2`. The first rental and its logs remain archived in the adjacent first-attempt directory.
+
+The read-only Lambda API showed one RTX A6000 48 GB available in North Texas at 109 US cents per hour and zero existing instances. The provider's registered SSH key matched the Mac agent signing key. The off-instance export is a fresh owner-only directory on the Mac. The controller arms the deadline before the launch POST and accepts an early stop after export.
+
+The scope is a directed Qwen3-32B Q4_K_M conversation and independent replay. Setup and infrastructure errors may be diagnosed on the same allocation. Preserve raw evidence, failures, and revisions. Report observed model behavior under the committed criteria. Broader scientific collection requires a separate decision.
