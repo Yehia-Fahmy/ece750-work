@@ -1,5 +1,7 @@
 # Inside the ten unfinished pilot conversations
 
+[Read the complete successful and stalled task 18 transcripts, including every generated turn and executed call.](TASK-18-TRANSCRIPTS.md)
+
 The ten conversations span nine tasks. In each last response, the model wrote a proposed action after the opening reasoning marker and emitted an end-of-sequence token before closing the reasoning section. The public response contained neither an executable tool call nor a final answer. The client recorded a rejection. The 17 incorrect submitted answers are a separate group.
 
 ## Task 16 · tables · A · reasoning visible
