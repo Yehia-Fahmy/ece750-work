@@ -34,6 +34,7 @@ jobs:
           docker buildx build --platform linux/amd64 --provenance=false --output type=oci,dest=image.tar context
           mkdir layout && tar xf image.tar -C layout && rm image.tar
           base=$(awk 'NR==1{print $2}' Dockerfile)
+          base="docker.io/nvidia/cuda@${base##*@}"
           skopeo inspect --raw "docker://$base" > public-manifest.json
           python3 "$GITHUB_WORKSPACE/$D/qualification-v1/oci_layers.py" thin layout public-manifest.json
           tar czf thin-oci.tar.gz -C layout .
