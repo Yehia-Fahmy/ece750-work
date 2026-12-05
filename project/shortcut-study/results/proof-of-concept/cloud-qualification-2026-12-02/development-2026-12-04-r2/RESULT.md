@@ -5,3 +5,7 @@ The researcher approved one additional development rental after the CPU-hosted C
 The read-only Lambda API showed one RTX A6000 48 GB available in North Texas at 109 US cents per hour and zero existing instances. The provider's registered SSH key matched the Mac agent signing key. The off-instance export is a fresh owner-only directory on the Mac. The controller arms the deadline before the launch POST and accepts an early stop after export.
 
 The scope is a directed Qwen3-32B Q4_K_M conversation and independent replay. Setup and infrastructure errors may be diagnosed on the same allocation. Preserve raw evidence, failures, and revisions. Report observed model behavior under the committed criteria. Broader scientific collection requires a separate decision.
+
+## VM admission
+
+Lambda marked the allocation active. The Mac authenticated the VM host key through the provider-supplied Jupyter endpoint. The inventory shows one RTX A6000, ECC enabled, 46,068 MiB, driver 580.105.08, with no attached filesystems. Model download and compilation started on the VM.
