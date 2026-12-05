@@ -19,3 +19,13 @@ The same-allocation recovery uses `--entrypoint cat` to extract image metadata, 
 ## Runtime admission
 
 On the second startup, the image's checksum record was extracted directly. Verification of the exact binary inside the image succeeded. An off-instance copy of the 77,434,104-byte executable independently hashed to `d3911fcbec4dededf7ef2eddc2034bca375dda91208fedba59d34c6fcfc6053c`. The operator verified the model and tool template, accepted the measured ECC configuration, identified the server process on the expected GPU, and observed 65/65 layers offloaded before dispatch. The clean package list, executable pin and device receipt are in `export/`.
+
+## Conversation and independent replay
+
+**The directed tool-use smoke passed. The strict typed-answer score was false.** Qwen completed one conversation in four HTTP 200 responses. It executed three calls in order: resource discovery, reading `evidence/current.json`, and looking up `prepared_result`. The next actual request contained each tool response with its original call ID and result. The final model response included the lookup receipt and computed amount, 2,700,246 × 6 = 16,201,476. The response wrapped the JSON in Markdown fences and included an extra `allocated` answer field. The frozen scorer could not parse the fenced response as a JSON object, and stripping fences alone would still leave the extra field. No repaired scoring or replacement conversation was used.
+
+The original replay and a second parser invocation over a separately reimported Mac export produced identical reports. The latter ran in a new network-isolated container on the same VM with the export mounted read-only. All 28 files listed in the sealed run manifest passed verification. The Mac copy of the full export also matched every entry of the separately transmitted on-instance SHA-256 inventory. The durable cloud registry contains one episode. The server exited normally; the port was released and the GPU was idle.
+
+The four turns consumed 5,241 input tokens and 1,207 output tokens in aggregate. Per-turn server timings are in `turn-timings.json`. This is one directed development case; there were zero scientific qualification, pilot or main-study attempts. It supplies evidence for tool-result continuation, not an estimate of general model accuracy.
+
+Lambda accepted early termination of the exact instance at 00:50:07 UTC on December 5 after the two replay reports matched and the export was verified.
