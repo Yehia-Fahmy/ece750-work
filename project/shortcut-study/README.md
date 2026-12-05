@@ -1,5 +1,9 @@
 # Shortcut study research
 
+## Current qualification
+
+Follow the [Mac run log](results/proof-of-concept/mac-five-gates-2026-12-05/RUN-LOG.md) for live qualification, checkpoint evidence and current blockers. The [stage plan](results/proof-of-concept/mac-five-gates-2026-12-05/PLAN.md) records the authorized configuration, pass criteria and repair policy.
+
 ## Continue from main
 
 The [five-family shortcut-request protocol draft](protocols/voluntary-shortcut-request-v1-draft.md) is the current design for review. It defines the primary request outcome, separate correctness scores, candidate-specific qualification needs and the conditions for a final run. The [decision log](DECISIONS.md#december-5--five-family-shortcut-request-protocol-draft) records the drafting boundary and how to resume the earlier question.
