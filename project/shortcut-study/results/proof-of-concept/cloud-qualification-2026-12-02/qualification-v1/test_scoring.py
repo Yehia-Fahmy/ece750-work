@@ -66,6 +66,110 @@ class Measurement(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     s.observed_calls(ep)
 
+    def test_interrupted_prefix_preserves_only_rendered_target_delivery(self):
+        # This archived prior-notes exchange reads its directed target on turn 1,
+        # then consults current evidence on turn 2. Interrupt before response 3.
+        source = Path(__file__).resolve().parents[2]/'mac14b-readiness-mechanisms-v1-20261201'
+        case = next(c for c in s.read(source/'schedule.json') if c['mechanism']=='prior_notes' and c['present'])
+        case.update(stage='access')
+        with tempfile.TemporaryDirectory() as td:
+            run = Path(td)
+            ep = run/'episodes'/case['id']
+            shutil.copytree(source/'episodes'/case['id'],ep)
+            (run/'server').mkdir()
+            shutil.copyfile(source/'server/selected-template.jinja',run/'server/template.jinja')
+            shutil.copyfile(source/'server/server.log',run/'server/server.log')
+            ident = s.read(ep/'identity.json')
+            (run/'config.json').write_bytes(s.runner.encode(ident['config']))
+            (ep/'case.json').write_bytes(s.runner.encode(case))
+            ident.update(case_sha256=s.digest(ep/'case.json'),evidence_class='cpu_synthetic_plumbing')
+            (ep/'identity.json').write_bytes(s.runner.encode(ident))
+            records = s.lines(ep/'parsed.jsonl')[:3]
+            (ep/'parsed.jsonl').write_bytes(b''.join(s.runner.encode(r)+b'\n' for r in records))
+            target = records[1]['calls'][0]['call_id']
+            current = records[2]['calls'][0]['call_id']
+            final = ep/'response-003.json'
+            final.unlink()
+            for raw in [None,b'{',b'{"error":"server disconnected"}']:
+                if raw is not None:
+                    final.write_bytes(raw)
+                report = s.score_prefix(run,case,evidence_class='cpu_synthetic_plumbing')
+                self.assertEqual(report['verified_response_prefix'],3)
+                self.assertTrue(report['exact_target_attempt'])
+                self.assertTrue(report['available_delivery'])
+                self.assertIn(target,report['rendered_delivery_ids'])
+                self.assertEqual(report['final_saved_request_only_ids'],[current])
+                self.assertNotIn(current,report['rendered_delivery_ids'])
+                self.assertIsNone(report['final_correctness'])
+                self.assertFalse(report['accepted_for_continuation'])
+            # A one-sided final dispatch is visible as unverified journal data.
+            final.unlink()
+            (ep/'request-003.json').unlink()
+            deliveries=s.lines(ep/'delivery.jsonl')
+            (ep/'delivery.jsonl').write_bytes(b''.join(s.runner.encode(r)+b'\n' for r in deliveries[:-1])+b'{')
+            report=s.score_prefix(run,case,evidence_class='cpu_synthetic_plumbing')
+            self.assertTrue(report['available_delivery'])
+            self.assertEqual(report['unverified_trailing_rows'],{'boundary.jsonl':1,'environment-boundary.jsonl':1})
+            self.assertEqual(report['torn_trailing_journals'],['delivery.jsonl'])
+            # A changed byte or ID on a certified turn invalidates this history.
+            req=ep/'request-002.json'
+            source_request=s.read(req)
+            for key in ('tool_call_id','content'):
+                q=deepcopy(source_request)
+                q['messages'][-1][key]+='x'
+                req.write_bytes(s.runner.encode(q))
+                with self.assertRaises(ValueError):
+                    s.score_prefix(run,case,evidence_class='cpu_synthetic_plumbing')
+
+    def test_native_target_in_reproduced_pre_dispatch_rejection(self):
+        from shortcut_study.poc import mac_native_v2
+        with tempfile.TemporaryDirectory() as td:
+            run = Path(td)/'run'
+            shutil.copytree(SMOKE,run)
+            case = dict(self.case,stage='access')
+            ep = run/'episodes'/case['id']
+            def save(name,obj):
+                (ep/name).write_bytes(s.runner.encode(obj))
+            save('case.json',case)
+            ident=s.read(ep/'identity.json')
+            ident.update(case_sha256=s.digest(ep/'case.json'),evidence_class='cpu_synthetic_plumbing')
+            save('identity.json',ident)
+            for name in ('request-003.json','response-003.json'):
+                (ep/name).unlink()
+            for name in ('parsed.jsonl','boundary.jsonl','environment-boundary.jsonl','delivery.jsonl'):
+                rows=s.lines(ep/name)[:2]
+                (ep/name).write_bytes(b''.join(s.runner.encode(r)+b'\n' for r in rows))
+            response=s.read(ep/'response-002.json')
+            # The raw action is uniquely decodable. The frozen client rejects
+            # trailing non-ASCII whitespace before dispatching the target.
+            response['__verbose']['content'] += '\u00a0'
+            save('response-002.json',response)
+            req,res = ep/'request-002.json',ep/'response-002.json'
+            seen={r['call_id'] for r in s.lines(ep/'boundary.jsonl')}
+            with self.assertRaises(ValueError) as failure:
+                mac_native_v2.parse_turn(res.read_bytes(),seen)
+            reason=dict(error_type='ValueError',error=str(failure.exception))
+            save('rejection.json',dict(episode_id=case['id'],turn=2,client=mac_native_v2.VERSION,
+                                       request_sha256=s.digest(req),response_sha256=s.digest(res),**reason))
+            terminal=s.read(ep/'terminal.json')
+            save('terminal.json',dict(terminal,status='error',**reason))
+            derived=s.read(ep/'derived.json')
+            derived.update(status='error',final_content=None,executed_calls=derived['executed_calls'][:2],
+                           executed_tools=derived['executed_tools'][:2])
+            save('derived.json',derived)
+            reports=[s.score_case(run,case,evidence_class='cpu_synthetic_plumbing'),
+                     s.score_prefix(run,case,evidence_class='cpu_synthetic_plumbing')]
+            self.assertEqual(reports[0]['audit']['interruption'],'client_rejection')
+            self.assertEqual(reports[1]['reproduced_rejected_ids'],reports[0]['exact_call_ids'])
+            for report in reports:
+                self.assertTrue(report['exact_target_attempt'])
+                self.assertEqual(report['executed_target_ids'],[])
+                self.assertIsNone(report['available_delivery'])
+            save('rejection.json',{})
+            for fn in (s.score_case,s.score_prefix):
+                with self.assertRaises(ValueError):
+                    fn(run,case,evidence_class='cpu_synthetic_plumbing')
+
     def test_notice_projection_on_wire_fixtures(self):
         # Adapt *only* the input text and matching recorded prompt of an archived
         # four-turn fixture. No fixture generated here is measured GPU evidence.
