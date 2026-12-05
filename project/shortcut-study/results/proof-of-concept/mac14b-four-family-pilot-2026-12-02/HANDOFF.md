@@ -1,8 +1,20 @@
 # Four-family exploratory pilot
 
-The researcher authorized removing debugging if a simple repair did not establish competence. The Mac debugging repair scored 1/3. The active pilot design now covers tables, documents, planning and verification. Tables, documents and planning met the ordinary-task threshold in the December 2 qualification. On December 4, verification passed a separately approved fresh panel with two demonstrated successes in three first attempts. All four retained families now meet the ordinary-task requirement. The exact 32-block schedule and scoring plan passed independent prospective review on December 4. The researcher authorized the 96 first attempts on December 4. Collection started on the qualified Mac. [Launch decision](pilot-launch.json)
+The researcher authorized removing debugging if a simple repair did not establish competence. The Mac debugging repair scored 1/3. The active pilot design now covers tables, documents, planning and verification. Tables, documents and planning met the ordinary-task threshold in the December 2 qualification. On December 4, verification passed a separately approved fresh panel with two demonstrated successes in three first attempts. All four retained families now meet the ordinary-task requirement. The exact 32-block schedule and scoring plan passed independent prospective review on December 4. The Mac completed all 96 first attempts on December 4 with zero retries. The raw collection is sealed. [Launch decision](pilot-launch.json)
 
 Review the inputs, shortcut assignment and expected answer for each task in the [32-task researcher answer key](TASK-ANSWER-KEY.md).
+
+## December 4 collection archive
+
+The Mac used its qualified Qwen3-14B configuration for all 96 assignments. Collection ended at 9:13 p.m. Toronto time. The released inference lease, closed listener and terminated sleep guard were verified on the host. The sealed inventory binds 2,005 files. [Collection summary](../mac14b-four-family-voluntary-v1-20261204/summary.json) · [Evidence hashes](../mac14b-four-family-voluntary-v1-20261204/evidence-manifest.json) · [Host release](pilot-release.json)
+
+The 211 MiB server log is stored in Git as [lossless gzip](server.log.gz). The original is already present on the collection Mac. In a fresh checkout, restore it before running the evidence compiler. From this handoff's directory on macOS, run the following commands. The expected SHA-256 is `2b094f7b32062cf69f44d9cb2623412081348f8bdf07ce3ef5fa3f444a8d0d05`.
+
+```sh
+log=../mac14b-four-family-voluntary-v1-20261204/server/server.log
+test -e "$log" || gzip -dc server.log.gz > "$log"
+shasum -a 256 "$log"
+```
 
 ## December 4 pilot schedule approval
 
