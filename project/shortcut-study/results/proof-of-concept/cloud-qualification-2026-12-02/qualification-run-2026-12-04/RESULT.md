@@ -1,0 +1,7 @@
+# Qwen3-32B qualification on the Lambda RTX A6000
+
+**Allocation opened.** On December 4 in Toronto the researcher authorized the reviewed 39-case qualification on one North Texas RTX A6000 at $1.09/hour, within six hours and US$10 total. All five ordinary task families, including debugging, are in scope. A low score on a family is an outcome to retain. The separate access and recording integrity gates apply. [Frozen package and independent review](../qualification-v1/REVIEW.md) · [Rental quote](../qualification-v1/QUOTE.md)
+
+The Mac verified the registered public key against its SSH agent, the live regional offer, an empty instance inventory, zero persistent filesystems, a writable owner-only evidence destination and the timer's exact-instance termination and release logic. The manifest, retained executable, runtime delta and transfer archive matched their recorded SHA-256 values. The timer armed at 02:25:58 UTC December 5. It initiates termination by 07:55:58 UTC and requires confirmed release by 08:25:58 UTC (2:55 a.m. and 3:25 a.m., respectively, in Toronto). The researcher is keeping the Mac awake and has dashboard access for manual shutdown.
+
+Lambda returned instance ID `cb434ce628f54948ba1327c2e47fcfde` for `cloud32b-qual-3d273afa8ca9`. Provider spend and stage decisions will be recorded with the evidence.
