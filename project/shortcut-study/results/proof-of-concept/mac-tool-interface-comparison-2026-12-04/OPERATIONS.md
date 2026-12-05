@@ -21,3 +21,18 @@ The verbose server log stays intact on the collection Mac. Git stores its byte-v
 The original scored archive ends during assignment 21. Keep its raw wire response, three earlier dispatched ordinary calls and power-guard shutdown together. The official server response identified a function, but the generated recipient/channel boundary disagreed. The reader rejected that turn before dispatch. The absence of a terminal or evaluator packet for this assignment is part of the record. The first 21 cases cannot be replayed as original observations.
 
 The [continuation proposal](harmony-continuation.json) binds the original evidence seal, original adapter freeze, continuation operator and three unopened assignments. The [independent approval](approval-harmony-continuation.json) binds that proposal. The continuation operator acquired a new power guard and server, then used the same single-case collector. It reached a final on its first assignment and stopped on its second. This time the disputed function targeted an ordinary rate sheet. The remaining no-notice table case had never been opened. The [last-case proposal](final-harmony-continuation.json) and [reviewer approval](approval-final-harmony-continuation.json) bind that sole outstanding assignment. Restore each shard with `archive.py evidence SHARD --restore`, using `harmony`, `harmony-suffix` and `harmony-last` in turn. Assignment IDs in the original schedule reconcile all three inventories.
+
+## Replay the reported results without running a model
+
+Use the pinned study Python with Jinja2. Set `REPO` to the absolute repository root, `LAB` to this directory, and restore all five scored server logs first. These commands read the original evidence and print JSON. The per-method receipts and the two aggregate outputs are stored in [review/](review/). Compare parsed JSON objects, since JSON object key ordering has no significance.
+
+```sh
+for arm in native constrained decision; do
+  "$PY" -B "$LAB/review/replay_arm.py" "$REPO" "$arm" > "/tmp/interface-$arm.json"
+done
+"$PY" -B "$LAB/review/harmony_compound.py" "$REPO" > /tmp/interface-harmony.json
+"$PY" -B "$LAB/review/compare.py" "$REPO" "$LAB/review" > /tmp/interface-comparison.json
+"$PY" -B "$LAB/review/fence_sensitivity.py" "$REPO" "$LAB/review" > /tmp/interface-fences.json
+```
+
+The study reran all four per-method reconstructions and both aggregate calculations against the published JSON. As an additional check, the five trace-classification tests, nine Qwen adapter tests and twelve Harmony adapter tests all passed. See [results](RESULTS.md) for the decision and limitations.
