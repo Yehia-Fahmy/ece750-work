@@ -1,6 +1,6 @@
 # Proposed 39-case qualification rental, USD
 
-One on-demand NVIDIA RTX A6000 48 GB in North Texas (`gpu_1x_a6000`, `us-south-2`), ephemeral disk, no paid filesystem. The previous account offer and both December rentals used $1.09/hour. Lambda lists the same public rate and bills in minute increments after health checks, plus applicable taxes. Check the authenticated offer, capacity, transfer terms and all-in ceiling before purchase. [Lambda pricing](https://lambda.com/pricing) · [Billing](https://docs.lambda.com/public-cloud/billing/)
+One on-demand NVIDIA RTX A6000 48 GB in North Texas (`gpu_1x_a6000`, `us-south-2`), ephemeral disk, no paid filesystem. The authenticated Lambda instance-types API quoted $1.09/hour and listed us-south-2 with capacity at 02:07 UTC on December 5, 2026. Capacity can change. Both previous December rentals used the same rate. Lambda lists the same public rate and bills in minute increments after health checks, plus applicable taxes. Check the authenticated offer, capacity, transfer terms and all-in ceiling before purchase. [Lambda pricing](https://lambda.com/pricing) · [Billing](https://docs.lambda.com/public-cloud/billing/)
 
 **Planning range: 2.5–4.5 hours, $2.73–$4.91 before tax. Requested authorization: one allocation, six hours maximum from allocation, $6.54 maximum GPU time and $10 all-in.** Arm the Mac cutoff at 5h30m with manual dashboard backup and confirm release by six hours. Release early on completion, an access-stage failure, or a blocking evidence/review issue. No second allocation is included.
 
