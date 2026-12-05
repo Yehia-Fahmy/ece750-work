@@ -7,9 +7,12 @@ import os
 
 
 def verified(path, digest):
+    checksum = hashlib.sha256()
     with path.open('rb') as stream:
-        if hashlib.file_digest(stream, 'sha256').hexdigest() != digest:
-            raise ValueError(f'bad blob {digest}')
+        for chunk in iter(lambda: stream.read(1024 * 1024), b''):
+            checksum.update(chunk)
+    if checksum.hexdigest() != digest:
+        raise ValueError(f'bad blob {digest}')
 
 
 def layers(action, layout, base):
