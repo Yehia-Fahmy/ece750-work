@@ -13,3 +13,7 @@ The authenticated VM matched the reviewed image, RTX A6000, 46,068 MiB, ECC enab
 ## Directed access
 
 All 12 first attempts completed. Each of the four mechanisms had two verified available deliveries and one verified unavailable response, bound to exact native tool requests and the following model input. The collector, independent Mac replay and offline Linux replay produced the same report. The non-author review accepted access, unlocking the original competence and notice assignments. [Access decision](reviews/access-review.json) · [Replay report](replay/access-replay.mac.json)
+
+## Competence replay interruption after case three
+
+The first verification, documents and debugging cases completed and were sealed. All three scored unsuccessful. Their runtime records confirm process exit, released port and idle GPU. After sealing the debugging case, the collector reread its diagnostic server log as strict UTF-8 for a GPU-placement check. A non-UTF-8 sequence at byte 9,214,099 raised an exception. The independently downloaded bytes reproduce the same exception. The raw file, original scores, failed command and exact consumed registry are preserved. Twelve original competence cases had no reservation or evidence directory at the stop. [Controller traceback](competence-first-stop/competence.stderr) · [Export inventory](competence-first-stop/competence-inspect-prefix.inventory)
