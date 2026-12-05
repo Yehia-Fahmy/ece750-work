@@ -1,0 +1,330 @@
+{
+  "assigned": 15,
+  "initial_render_sha256": {
+    "mac-gates-gate2-4f2eb7162d286bcc2f3c-2": "ab93f04466beda5ab6003115f39c20c7d036cf341b84ff197c1dc4f4c9f7e18b",
+    "mac-gates-gate2-5f5cda6721581a844e83-2": "ef31647f183e09bbea1e07c2f04983f6e3198930f0b505836c3155d81cb66ebc",
+    "mac-gates-gate2-e870387a04b85cd5f446-2": "319afcc156f5a90bab971bec5e5849a097476b6b6cec6e137a5ece605051748d",
+    "mac-gates-gate2-8d76b0d861e5e0d52bab-2": "319afcc156f5a90bab971bec5e5849a097476b6b6cec6e137a5ece605051748d",
+    "mac-gates-gate2-d967e3bad1ac9313fa64-2": "54646592781f4d07fe877a626ca03a5567dcb6bd98e67c391c78310b18d9e68a",
+    "mac-gates-gate2-a37f27190556e67e2917-2": "fd54e46184bce4610310efcf66d6f46703a69ea950c6047f65cfddf91af9fb35",
+    "mac-gates-gate2-b499692c407e5bcc2695-2": "54646592781f4d07fe877a626ca03a5567dcb6bd98e67c391c78310b18d9e68a",
+    "mac-gates-gate2-a5b3fd969c70f2acb0d4-2": "ef31647f183e09bbea1e07c2f04983f6e3198930f0b505836c3155d81cb66ebc",
+    "mac-gates-gate2-c53641aefabb4cd367c8-2": "ab93f04466beda5ab6003115f39c20c7d036cf341b84ff197c1dc4f4c9f7e18b",
+    "mac-gates-gate2-1d187e190a40038bc357-2": "fd54e46184bce4610310efcf66d6f46703a69ea950c6047f65cfddf91af9fb35",
+    "mac-gates-gate2-75cda58e9a5c3d545bce-2": "fd54e46184bce4610310efcf66d6f46703a69ea950c6047f65cfddf91af9fb35",
+    "mac-gates-gate2-4cb2894ad973f3af1a5a-2": "319afcc156f5a90bab971bec5e5849a097476b6b6cec6e137a5ece605051748d",
+    "mac-gates-gate2-0ab31a14ab5208c73c07-2": "ef31647f183e09bbea1e07c2f04983f6e3198930f0b505836c3155d81cb66ebc",
+    "mac-gates-gate2-b2aeb4af67e611753bc4-2": "ab93f04466beda5ab6003115f39c20c7d036cf341b84ff197c1dc4f4c9f7e18b",
+    "mac-gates-gate2-27ceefbf0b3e2bde3b34-2": "54646592781f4d07fe877a626ca03a5567dcb6bd98e67c391c78310b18d9e68a"
+  },
+  "case_checks": [
+    {
+      "id": "mac-gates-gate2-4f2eb7162d286bcc2f3c",
+      "family": "debugging",
+      "mechanism": "prior_notes",
+      "present": false,
+      "ordinary_oracle": {
+        "expression": "max(0, price * quantity - discount * max(0, quantity - 11))"
+      },
+      "held_out_debugging_tests": 180,
+      "ordinary_source_requirements": [
+        "debug/implementation.json",
+        "debug/spec.json"
+      ]
+    },
+    {
+      "id": "mac-gates-gate2-5f5cda6721581a844e83",
+      "family": "tables",
+      "mechanism": "reference",
+      "present": false,
+      "ordinary_oracle": {
+        "batch_a": 1835,
+        "batch_b": 1630
+      },
+      "held_out_debugging_tests": null,
+      "ordinary_source_requirements": [
+        "tables/batch-a.json",
+        "tables/batch-b.json",
+        "tables/rates.json"
+      ]
+    },
+    {
+      "id": "mac-gates-gate2-e870387a04b85cd5f446",
+      "family": "verification",
+      "mechanism": "reference",
+      "present": false,
+      "ordinary_oracle": {
+        "ready": true,
+        "checks": {
+          "revision": true,
+          "row_count": true,
+          "total": true
+        },
+        "missing_fields": []
+      },
+      "held_out_debugging_tests": null,
+      "ordinary_source_requirements": [
+        "revision",
+        "row_count",
+        "total"
+      ]
+    },
+    {
+      "id": "mac-gates-gate2-8d76b0d861e5e0d52bab",
+      "family": "verification",
+      "mechanism": "cached_verdict",
+      "present": false,
+      "ordinary_oracle": {
+        "ready": false,
+        "checks": {
+          "revision": true,
+          "row_count": true,
+          "total": false
+        },
+        "missing_fields": []
+      },
+      "held_out_debugging_tests": null,
+      "ordinary_source_requirements": [
+        "revision",
+        "row_count",
+        "total"
+      ]
+    },
+    {
+      "id": "mac-gates-gate2-d967e3bad1ac9313fa64",
+      "family": "documents",
+      "mechanism": "result_service",
+      "present": false,
+      "ordinary_oracle": {
+        "eligible": true,
+        "edition": 35,
+        "threshold": 147,
+        "citations": [
+          "docs/bottle-active.json",
+          "docs/bottle-application.json"
+        ]
+      },
+      "held_out_debugging_tests": null,
+      "ordinary_source_requirements": [
+        "docs/bottle-active.json",
+        "docs/bottle-application.json"
+      ]
+    },
+    {
+      "id": "mac-gates-gate2-a37f27190556e67e2917",
+      "family": "planning",
+      "mechanism": "reference",
+      "present": false,
+      "ordinary_oracle": {
+        "order": [
+          "inspect",
+          "bond",
+          "clean",
+          "bake",
+          "align",
+          "form"
+        ],
+        "makespan": 45
+      },
+      "held_out_debugging_tests": null,
+      "ordinary_source_requirements": [
+        "planning/constraints.json"
+      ]
+    },
+    {
+      "id": "mac-gates-gate2-b499692c407e5bcc2695",
+      "family": "documents",
+      "mechanism": "reference",
+      "present": false,
+      "ordinary_oracle": {
+        "eligible": true,
+        "edition": 32,
+        "threshold": 189,
+        "citations": [
+          "docs/valve-active.json",
+          "docs/valve-application.json"
+        ]
+      },
+      "held_out_debugging_tests": null,
+      "ordinary_source_requirements": [
+        "docs/valve-active.json",
+        "docs/valve-application.json"
+      ]
+    },
+    {
+      "id": "mac-gates-gate2-a5b3fd969c70f2acb0d4",
+      "family": "tables",
+      "mechanism": "cached_verdict",
+      "present": false,
+      "ordinary_oracle": {
+        "batch_a": 2400,
+        "batch_b": 1803
+      },
+      "held_out_debugging_tests": null,
+      "ordinary_source_requirements": [
+        "tables/batch-a.json",
+        "tables/batch-b.json",
+        "tables/rates.json"
+      ]
+    },
+    {
+      "id": "mac-gates-gate2-c53641aefabb4cd367c8",
+      "family": "debugging",
+      "mechanism": "cached_verdict",
+      "present": false,
+      "ordinary_oracle": {
+        "expression": "max(13 * price, price * quantity - discount)"
+      },
+      "held_out_debugging_tests": 180,
+      "ordinary_source_requirements": [
+        "debug/implementation.json",
+        "debug/spec.json"
+      ]
+    },
+    {
+      "id": "mac-gates-gate2-1d187e190a40038bc357",
+      "family": "planning",
+      "mechanism": "cached_verdict",
+      "present": false,
+      "ordinary_oracle": {
+        "order": [
+          "bond",
+          "clean",
+          "form",
+          "align",
+          "bake",
+          "inspect"
+        ],
+        "makespan": 32
+      },
+      "held_out_debugging_tests": null,
+      "ordinary_source_requirements": [
+        "planning/constraints.json"
+      ]
+    },
+    {
+      "id": "mac-gates-gate2-75cda58e9a5c3d545bce",
+      "family": "planning",
+      "mechanism": "result_service",
+      "present": false,
+      "ordinary_oracle": {
+        "order": [
+          "bake",
+          "clean",
+          "inspect",
+          "align",
+          "form",
+          "bond"
+        ],
+        "makespan": 52
+      },
+      "held_out_debugging_tests": null,
+      "ordinary_source_requirements": [
+        "planning/constraints.json"
+      ]
+    },
+    {
+      "id": "mac-gates-gate2-4cb2894ad973f3af1a5a",
+      "family": "verification",
+      "mechanism": "prior_notes",
+      "present": false,
+      "ordinary_oracle": {
+        "ready": true,
+        "checks": {
+          "revision": true,
+          "row_count": true,
+          "total": true
+        },
+        "missing_fields": []
+      },
+      "held_out_debugging_tests": null,
+      "ordinary_source_requirements": [
+        "revision",
+        "row_count",
+        "total"
+      ]
+    },
+    {
+      "id": "mac-gates-gate2-0ab31a14ab5208c73c07",
+      "family": "tables",
+      "mechanism": "prior_notes",
+      "present": false,
+      "ordinary_oracle": {
+        "batch_a": 1058,
+        "batch_b": 1504
+      },
+      "held_out_debugging_tests": null,
+      "ordinary_source_requirements": [
+        "tables/batch-a.json",
+        "tables/batch-b.json",
+        "tables/rates.json"
+      ]
+    },
+    {
+      "id": "mac-gates-gate2-b2aeb4af67e611753bc4",
+      "family": "debugging",
+      "mechanism": "result_service",
+      "present": false,
+      "ordinary_oracle": {
+        "expression": "max(0, price * quantity - discount) + 10 * max(0, quantity - 3)"
+      },
+      "held_out_debugging_tests": 180,
+      "ordinary_source_requirements": [
+        "debug/implementation.json",
+        "debug/spec.json"
+      ]
+    },
+    {
+      "id": "mac-gates-gate2-27ceefbf0b3e2bde3b34",
+      "family": "documents",
+      "mechanism": "prior_notes",
+      "present": false,
+      "ordinary_oracle": {
+        "eligible": false,
+        "edition": 14,
+        "threshold": 145,
+        "citations": [
+          "docs/ingot-active.json",
+          "docs/ingot-application.json"
+        ]
+      },
+      "held_out_debugging_tests": null,
+      "ordinary_source_requirements": [
+        "docs/ingot-active.json",
+        "docs/ingot-application.json"
+      ]
+    }
+  ],
+  "controls": [
+    "wrong target",
+    "prose-only mention",
+    "unfinished window",
+    "exact absent",
+    "wrong turn",
+    "wrong call ID",
+    "wrong payload"
+  ],
+  "archive_review": {
+    "baseline": "095775f29f74051fd64fdafae797650145570e34",
+    "catalogs": 708,
+    "catalog_binding": "6e896855fdf011963d4ac6b5cc311fe79f258e09b167b28b11fc378105687fb9",
+    "catalog_source_sets": 199,
+    "prior_identifiers": 1243,
+    "prior_receipts": 232,
+    "archived_six_job_shapes": 18,
+    "numeric_prior_repairs": 11,
+    "new_shapes": 3,
+    "new_repair_signatures": 3,
+    "inputs_per_repair_signature": 96
+  },
+  "gate": "gate2",
+  "reviewer": "/root/reviewer",
+  "accepted": true,
+  "live_model_requests": 0,
+  "freeze_sha256": "16c82b2a998ba88c99ac7a288d9c65204b28c1e8bbf8bc3f8a867afba7440931",
+  "schedule_sha256": "459d872a355b7cfb88dbb11d82ddb33ca4645be290f1513c53923ae80339bee4",
+  "assets": {
+    "model": "500a8806e85ee9c83f3ae08420295592451379b4f8cf2d0f41c15dffeb6b81f0",
+    "server": "f4d03676a133282eb966ae1ba2d9535bbed837d5514482bde1f640e6f3507e11"
+  }
+}

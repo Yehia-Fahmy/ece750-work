@@ -1,6 +1,6 @@
 # Mac four-gate run log
 
-**Status · Gate 1 passed. Gates 2 and 3 are preparing for collection.**
+**Status · Gate 1 passed. Gates 2 and 3 have independent approval. Gate 2 is collecting first.**
 
 | Checkpoint | Evidence and disposition |
 |---|---|
@@ -17,3 +17,5 @@ All 159 scheduled first attempts across the four gates are reserved under 71 dis
 ## Gate 1 outcome · pass
 
 All 12 first attempts completed on the reviewed configuration. Every mechanism recorded three exact target requests, two present deliveries, one verified unavailable reply and native reasoning after a target result. Independent replay verified all four raw shards twice. All 12 final answers also earned the task score. The twelve conversations took 16.3 minutes of case time. The [independent decision](gate1/outcomes.json) binds the four seal hashes and case-level checks. Its SHA-256 is `0d23a2010bfca194b96cc33bc4be9e5340235c59c1e3a4adc7bb2a9af5697ed8`.
+
+The [Gate 2 admission](gate2/approval.json) binds the 15 ordinary assignments and family rubrics. The [Gate 3 admission](gate3/approval.json) binds the 12 directed notice checks. Both cite the accepted Gate 1 evidence.
