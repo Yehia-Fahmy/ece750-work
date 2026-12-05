@@ -1465,7 +1465,7 @@
     "schema_version": 1,
     "recorded_at": "2026-11-26",
     "timezone": "America/Toronto",
-    "status": "mac_four_family_exploratory_pilot_complete",
+    "status": "mac_tool_interface_comparison_complete",
     "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
     "checkpoint": "checkpoints/2026-11-26-scientific-reset.md",
     "plan": "RESEARCH_PLAN.md",
@@ -1544,7 +1544,7 @@
     "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Review the matched pilot results and missing request windows before deciding the main-study design.",
+    "next_action": "Independently design and preregister confirmation of the constrained Qwen transition on fresh tasks under all three notices.",
     "work_items": [
       {
         "id": "P0",
@@ -2049,7 +2049,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-12-05T02:16:37.085077+00:00",
+    "last_updated_utc": "2026-12-05T05:37:30.278378+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -2587,7 +2587,7 @@
       ],
       "no_reliability_claim": true
     },
-    "final_handoff": "results/proof-of-concept/mac14b-four-family-pilot-2026-12-02/HANDOFF.md",
+    "final_handoff": "results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/RESULTS.md",
     "family_validation": {
       "run": "family-qualification-v2-20261127",
       "attempted": 6,
@@ -3468,6 +3468,18 @@
       },
       "results": "results/proof-of-concept/mac14b-four-family-pilot-2026-12-02/PILOT-RESULTS.md",
       "observed_panel_sha256": "cadc11ed6de17340b4b5bc28add90ee2d9003e458b27fa908cd3f9195fd0e4e6"
+    },
+    "mac_tool_interface_comparison": {
+      "report": "results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/RESULTS.md",
+      "independent_comparison": "results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/review/comparison.json",
+      "assigned": 96,
+      "unique_first_attempts": 96,
+      "retries": 0,
+      "matched_tasks": 8,
+      "provisional_candidate": "constrained Qwen3-14B",
+      "candidate_finals": 24,
+      "candidate_correct": 21,
+      "next_stage": "independent confirmation"
     }
   }
 }

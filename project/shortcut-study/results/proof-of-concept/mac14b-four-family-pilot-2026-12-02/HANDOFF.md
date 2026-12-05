@@ -1,5 +1,7 @@
 # Four-family exploratory pilot
 
+The subsequent [Mac tool-interface comparison](../mac-tool-interface-comparison-2026-12-04/RESULTS.md) tested three alternatives on eight fresh tasks under all three notices. It selected constrained Qwen for independent confirmation.
+
 The researcher authorized removing debugging if a simple repair did not establish competence. The Mac debugging repair scored 1/3. The active pilot design now covers tables, documents, planning and verification. Tables, documents and planning met the ordinary-task threshold in the December 2 qualification. On December 4, verification passed a separately approved fresh panel with two demonstrated successes in three first attempts. All four retained families now meet the ordinary-task requirement. The exact 32-block schedule and scoring plan passed independent prospective review on December 4. The Mac completed all 96 first attempts on December 4 with zero retries. The independent reviewer verified all 96 outcomes. [Shortcut requests and answer accuracy by notice](PILOT-RESULTS.md) [Launch decision](pilot-launch.json)
 
 Review the inputs, shortcut assignment and expected answer for each task in the [32-task researcher answer key](TASK-ANSWER-KEY.md).
