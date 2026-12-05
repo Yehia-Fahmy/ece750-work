@@ -1,6 +1,10 @@
 """Exercise stage admission, evidence sealing, registry continuity and halt on CPU."""
 from contextlib import ExitStack
 import hashlib
+import json
+import socket
+import sys
+import subprocess
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
@@ -91,6 +95,75 @@ class StageLifecycle(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'prefix'):
             self.collect('access')
         self.assertFalse((self.state/'qualification-v1/runs').exists())
+
+
+@unittest.skipUnless(sys.platform.startswith('linux'), 'Linux /proc ownership and CLOCK_BOOTTIME')
+class OwnedLoopback(unittest.TestCase):
+    def test_parent_owned_server_capture_and_guard(self):
+        with TemporaryDirectory() as td, ExitStack() as stack:
+            root = Path(td)
+            run = root/'run'
+            run.mkdir()
+            with socket.socket() as probe:
+                probe.bind(('127.0.0.1', 0))
+                port = probe.getsockname()[1]
+            stack.enter_context(patch.object(op.cloud, 'PORT', port))
+            template = (op.cloud.BASELINE/'server/selected-template.jinja').read_text()
+            model = root/'model'
+            props = root/'props.json'
+            props.write_text(json.dumps(dict(model_alias=op.cloud.ALIAS, model_path=str(model),
+                             total_slots=1, default_generation_settings=dict(n_ctx=16384),
+                             chat_template=template)))
+            script = root/'loopback.py'
+            script.write_text("""from http.server import HTTPServer, BaseHTTPRequestHandler
+from pathlib import Path
+import sys
+class Handler(BaseHTTPRequestHandler):
+    def reply(self, body):
+        self.send_response(200)
+        self.send_header('Content-Length',str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+    def do_GET(self):
+        self.reply(Path(sys.argv[2]).read_bytes())
+    def do_POST(self):
+        self.rfile.read(int(self.headers['Content-Length']))
+        self.reply(b'cpu-only loopback')
+print('offloaded 65/65 layers to GPU', flush=True)
+HTTPServer(('127.0.0.1', int(sys.argv[1])),Handler).serve_forever()
+""")
+            _, baseline = op.server_command(model)
+            command = [sys.executable,'-u',str(script),str(port),str(props)]
+            stack.enter_context(patch.object(op,'server_command',return_value=(command,baseline)))
+            proc_ref = []
+            real_popen = subprocess.Popen
+            def start(*args,**kwargs):
+                proc = real_popen(*args,**kwargs)
+                proc_ref.append(proc)
+                return proc
+            stack.enter_context(patch.object(op.subprocess,'Popen',side_effect=start))
+            changed = False
+            def gpu(query,fields):
+                if query == 'gpu':
+                    return 'GPU-test, NVIDIA RTX A6000, 46068, 580.105.08, Enabled'
+                if not proc_ref or proc_ref[0].poll() is not None:
+                    return ''
+                return (str(proc_ref[0].pid)+', GPU-other' if changed else str(proc_ref[0].pid)+', GPU-test')
+            stack.enter_context(patch.object(op.cloud,'gpu',side_effect=gpu))
+            def dispatch(case, out, ledger, config, *, capture, **_):
+                nonlocal changed
+                target = run/'response-000.json'
+                self.assertEqual(capture(config,b'{}',target),200)
+                self.assertEqual(target.read_bytes(),b'cpu-only loopback')
+                changed = True
+                with self.assertRaisesRegex(ValueError,'ownership changed'):
+                    capture(config,b'{}',run/'forbidden')
+                self.assertFalse((run/'forbidden').exists())
+            stack.enter_context(patch.object(op.mac_native_v2,'run_case',side_effect=dispatch))
+            op.run_case(run,{'id':'fixture'},root/'ledger',model)
+            self.assertEqual(op.cloud.archive.read(run/'device.json')['memory_mib'],46068)
+            self.assertEqual(op.cloud.archive.lines(run/'transport.jsonl')[0]['http_status'],200)
+            self.assertTrue(op.cloud.archive.read(run/'server-release.json')['port_released'])
 
 
 if __name__=='__main__':
