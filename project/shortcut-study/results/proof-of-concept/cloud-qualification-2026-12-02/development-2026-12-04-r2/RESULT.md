@@ -15,3 +15,7 @@ Lambda marked the allocation active. The Mac authenticated the VM host key throu
 The pinned build completed on the A6000. The downloaded Qwen model matched its published digest. The container's default entrypoint added its CUDA banner to the output of `cat /build/server.sha256`. Parsing that multi-line output produced an invalid binary pin. The operator stopped at asset validation before case creation, registry reservation or inference. The sealed failure, independent export check and replay diagnostic are under `preflight-01`.
 
 The same-allocation recovery uses `--entrypoint cat` to extract image metadata, validates the binary against that checksum in the image, and preserves the original failure. The next invocation has a distinct identity, `cloud32b-dev-20261204-r2b`. The model, template, inference settings and acceptance criteria are unchanged.
+
+## Runtime admission
+
+On the second startup, the image's checksum record was extracted directly. Verification of the exact binary inside the image succeeded. An off-instance copy of the 77,434,104-byte executable independently hashed to `d3911fcbec4dededf7ef2eddc2034bca375dda91208fedba59d34c6fcfc6053c`. The operator verified the model and tool template, accepted the measured ECC configuration, identified the server process on the expected GPU, and observed 65/65 layers offloaded before dispatch. The clean package list, executable pin and device receipt are in `export/`.
