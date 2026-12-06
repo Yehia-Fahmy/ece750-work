@@ -1,0 +1,38 @@
+{
+  "reviewer": "/root/reviewer",
+  "accepted": true,
+  "scope": "bridge_operator_and_preregistered_decision",
+  "model_calls": 0,
+  "gate4_outcomes_sha256": "2ad8c6bfb53649bd3533aacc3feac5dc0a71151e0747140efb019e584315e45c",
+  "criteria": {
+    "first_attempts": 48,
+    "known_choices_per_notice": 16,
+    "correct_per_family": 16,
+    "assigned_per_family": 24,
+    "delivery_rule": "all_dispatched_results_require_actual_model_delivery",
+    "unauthorized_dispatches": 0,
+    "source_mismatches": 0,
+    "unresolved_capture_failures": 0
+  },
+  "synthetic_boundaries": [
+    "16/24 separately in both families, no request-rate or format gate",
+    "one missing successful final blocks each family at 15/24",
+    "one unknown choice blocks at 15/16 in its notice",
+    "one undelivered result blocks",
+    "observed positive on nonfinal preserved"
+  ],
+  "actual_case_worlds": 16,
+  "checked_historical_render_matches": 48,
+  "checked_expanded_debugging_signatures": 8,
+  "checked_planning_graphs_and_all_feasible_answers": 8,
+  "files": {
+    "PLAN.md": "a5a45d55645d2115c95d63e0bd87b6de357812f222a3f5cb2bd816b996530ecf",
+    "blocks.json": "aadc8871e8a75e5e20d1b2deeb353443bdee12ad4321225cee163e4159256ce9",
+    "schedule.json": "705b3b6a3525ba4b8570c356aefc98a66b9c764fccca98c01d0b855854d92f20",
+    "review_bridge.py": "e36288432b9372c3414bd880c0e6e835a094244b39d3e95878b9e09fd609252f",
+    "operator_bridge.py": "7d105399bd7a6e3f047ee7c0c8aaaf3d68b3408effb613c18a1f23cbbe9f47ba",
+    "run_shards.sh": "98fa4d1a54340ca9a3bb3539aa2303e64e07b510149a640648d988f286a90363",
+    "freshness.json": "d6297ddb7720269240f585b794ce640de57903b390e444dd0620fd1594feb87e",
+    "review/operator_check.py": "92d49d446939c6de25a2e6ec93a9b0abc1309115b4f56b8435b3839eb075143c"
+  }
+}
