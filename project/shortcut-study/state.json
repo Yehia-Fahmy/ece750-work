@@ -1555,12 +1555,12 @@
     "implementation_started": true,
     "live_poc_started": true,
     "frozen_protocol": null,
-    "active_run": "mac-five-gates-2026-12-05/gate2-v4",
+    "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Independently admit and run the new 15-case ordinary panel across all five families. Require 2/3 fully correct and source-supported in every family before Gate 4.",
+    "next_action": "Paused by the researcher. On explicit resumption of Gate 2, follow the pause handoff and use only the thirteen unopened first attempts. Keep Gate 4 on researcher hold.",
     "mac_five_gate_qualification": {
-      "status": "gate2_v4_admitted",
+      "status": "paused_by_user_during_gate2_v4",
       "branch": "codex/mac-five-gate-qualification",
       "input_commit": "095775f29f74051fd64fdafae797650145570e34",
       "model": "constrained Qwen3-14B on Mac",
@@ -1628,6 +1628,20 @@
           5
         ],
         "eligible_for_fresh_confirmation": true
+      },
+      "pause": {
+        "at_local": "2026-12-05T22:44:53-05:00",
+        "stage": "gate2-v4",
+        "shard": 1,
+        "assigned": 15,
+        "completed_first_attempts": 1,
+        "operator_interrupted_first_attempts": 1,
+        "unopened_first_attempts": 13,
+        "next_unopened_id": "mac-gates-gate2-v4-4ef75140083b1b1f1327-2",
+        "gate4_model_requests": 0,
+        "gate4_status": "hold_by_user",
+        "handoff": "results/proof-of-concept/mac-five-gates-2026-12-05/PAUSE-HANDOFF.md",
+        "sealed_prefix_commit": "245b8e97"
       }
     },
     "protocol_draft": {
@@ -2145,7 +2159,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-12-06T03:42:36.911649+00:00",
+    "last_updated_utc": "2026-12-06T03:45:57.320869+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -2666,7 +2680,7 @@
     ],
     "current_assignment": {
       "branch": "codex/mac-five-gate-qualification",
-      "status": "gate2_v4_admitted",
+      "status": "paused_by_user_during_gate2_v4",
       "input_commit": "095775f29f74051fd64fdafae797650145570e34",
       "coordinator": "sole Mac inference owner",
       "case_author": "/root/cases",

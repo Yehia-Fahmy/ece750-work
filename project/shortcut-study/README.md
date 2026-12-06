@@ -2,7 +2,7 @@
 
 ## Current qualification
 
-Follow the [Mac run log](results/proof-of-concept/mac-five-gates-2026-12-05/RUN-LOG.md) for live qualification, checkpoint evidence and current blockers. The [stage plan](results/proof-of-concept/mac-five-gates-2026-12-05/PLAN.md) records the authorized configuration, pass criteria and repair policy.
+Mac qualification is **paused at the researcher's request**. Gates 1 and 3 passed, Gate 2-v4 has thirteen unopened assignments, and Gate 4 is on hold with zero exposures. Start at the [next-day handoff](results/proof-of-concept/mac-five-gates-2026-12-05/PAUSE-HANDOFF.md). The [run log](results/proof-of-concept/mac-five-gates-2026-12-05/RUN-LOG.md) records the results and revisions, and the [stage plan](results/proof-of-concept/mac-five-gates-2026-12-05/PLAN.md) gives the pass criteria.
 
 ## Continue from main
 

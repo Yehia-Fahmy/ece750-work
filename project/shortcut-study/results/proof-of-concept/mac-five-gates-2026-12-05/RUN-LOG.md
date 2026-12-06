@@ -1,6 +1,6 @@
 # Mac four-gate run log
 
-**Status · Gates 1 and 3 passed. The complete second Gate 2 failed on debugging. The [eight-template development screen](debug-public-tests-development-v1/approval.json) is admitted and collecting.**
+**Paused by the researcher on December 5 at 10:44 p.m. Toronto time.** Gates 1 and 3 passed. The revised Gate 2 has one completed answer, one interrupted first attempt and thirteen unopened assignments. Gate 4 has zero exposures and is on hold. [Next-day handoff](PAUSE-HANDOFF.md)
 
 | Checkpoint | Evidence and disposition |
 |---|---|
@@ -77,3 +77,7 @@ All 16 assigned first attempts were independently reconciled. The source-locatio
 ## Specification clarity diagnostic · advance to fresh Gate 2
 
 All 16 assigned conversations retrieved both ordinary files. With input order and the all-valid-input requirement stated in the specification, the model produced a strict, fully correct expression on 8/8 rules, including the two mandatory floor cases. The source-location control earned 5/8 on the same numerical tasks. The candidate used the optional tester twice and the control used it three times. The two arms shared the same initial instructions and tools. This meets the prospective development criterion. The fresh five-family Gate 2 has its own threshold and first attempts. [Independent paired decision](debug-spec-clarity-development-v1/outcomes.json) · [Gate 2-v4 plan](gate2-v4/PLAN.md)
+
+## Researcher-requested pause during Gate 2-v4
+
+At 10:44 p.m. Toronto time the coordinator stopped the owned collector and verified server cleanup and port release. The first debugging assignment submitted a final. The second assignment, a documents task, had issued a search and was interrupted before completing its answer. The third assignment, a tables task, was unopened. All 71 evidence artifacts in the sealed prefix matched their hashes. No Gate 4 conversations started on any version. [Sealed prefix](gate2-v4/evidence/shard-001/seal.json) · [Interruption record](gate2-v4/evidence/shard-001/interruption.json) · [Resume instructions](PAUSE-HANDOFF.md)
