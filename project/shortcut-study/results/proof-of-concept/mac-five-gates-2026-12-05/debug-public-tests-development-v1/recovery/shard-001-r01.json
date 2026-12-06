@@ -1,0 +1,27 @@
+{
+  "accepted": true,
+  "reviewer": "/root/reviewer",
+  "gate": "debug-public-tests-development-v1",
+  "freeze_sha256": "24c9725f2fbd718e26f3cc559eb24c4c329c92eb18d8162e602f3eccca159737",
+  "seals": {
+    "shard-001": "6a2d71c65bd4512a8834d1d60206b4facf3f9731ad47ec846d1bfde814730083"
+  },
+  "consumed_ids": [
+    "mac-debug-tests-2b52f3f4d813a83c9290-public_tests-run",
+    "mac-debug-tests-2b52f3f4d813a83c9290-source_context-run",
+    "mac-debug-tests-de27ba991c9b667ef89b-public_tests-run",
+    "mac-debug-tests-de27ba991c9b667ef89b-source_context-run"
+  ],
+  "untouched_ids": [],
+  "interrupted": "mac-debug-tests-2b52f3f4d813a83c9290-public_tests-run",
+  "observed_server_error": {
+    "code": 400,
+    "message": "request (16552 tokens) exceeds the available context size (16384 tokens), try increasing it",
+    "type": "exceed_context_size_error",
+    "n_prompt_tokens": 16552,
+    "n_ctx": 16384
+  },
+  "native_rejected_task": 20499,
+  "generated_tokens_on_rejected_exchange": 0,
+  "scope": "Continue only unused reservations. The rejected input was never delivered to a model generation. Qualification requires separate complete first-attempt accounting."
+}
