@@ -1,0 +1,33 @@
+{
+  "status": "human_approved_bounded_rental_and_handoff",
+  "recorded_utc": "2026-12-06T21:03:04Z",
+  "approval_quote": "I approve, proceed",
+  "originating_chat_id": "01a24cd7-62fa-7e01-8df5-6468cabf1d1f",
+  "authorized_controller_chat_id": "01a23958-a5b4-7321-a429-dce71ed0505c",
+  "authorized_controller_chat_title": "External GPU Local",
+  "implementation_commit": "139bfdcf139ddc859cadedebb0b5685e244cfe20",
+  "budget_usd": 5,
+  "provider": "Lambda",
+  "instance_type": "gpu_1x_a6000",
+  "region": "us-south-2",
+  "required_hourly_rate_usd": 1.09,
+  "max_allocations": 1,
+  "max_development_attempts": 1,
+  "matched_qualification_authorized": false,
+  "pilot_authorized": false,
+  "initiate_shutdown_minutes_after_launch_attempt": 90,
+  "release_target_minutes_after_launch_attempt": 120,
+  "persistent_filesystems_authorized": false,
+  "development_package_sha256": "050f9e5762bd7711fb98cd927adf69f8de7be884eba560e5b38a0863aff93a92",
+  "assets_sha256": "cd1da53ad07d895586acd3207870ed61dea98f6da3386ccb05fcf1136edc99f6",
+  "conditions": [
+    "Authenticated account and retained-asset preflight before provisioning",
+    "Exact non-author development admission before collection",
+    "Preserve first attempt; no retry or automatic continuation",
+    "Export and independently replay evidence; verify provider shutdown and reconcile cost"
+  ],
+  "limitations": [
+    "Operating budget, not a provider-enforced financial cap",
+    "Human approval is not a live runtime acceptance or reviewer admission"
+  ]
+}
