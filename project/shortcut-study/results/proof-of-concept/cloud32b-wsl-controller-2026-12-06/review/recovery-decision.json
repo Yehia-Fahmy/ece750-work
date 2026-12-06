@@ -1,0 +1,102 @@
+{
+  "reviewer": "independent_review (non-author worker)",
+  "disposition": "accepted_exact_infrastructure_only_recovery_01_on_existing_rental",
+  "blocking_findings": [],
+  "recovery_sha256": "d961ab16f108d44d61d05f5b127c2ff8ba89030145acf8b37ab6b6cbb3338825",
+  "findings_resolved_before_execution": [
+    {
+      "finding": "noclobber would reject existing gpu.csv immediately",
+      "resolution": "Recovery uses gpu-recovery-01.csv; independent fixture preserves original inventory/log/status."
+    },
+    {
+      "finding": "Previous background downloader could write concurrently with resumed curl",
+      "resolution": "Operator reports failed systemd unit with empty control group, KillMode=control-group, no curl processes and partial-file timestamp matching first failure. No concurrent downloader; retain precheck evidence."
+    },
+    {
+      "finding": "Fresh restore layout was checked after starting background download",
+      "resolution": "Fresh layout guard moved before curl."
+    }
+  ],
+  "checks": {
+    "recovery_sha256": "d961ab16f108d44d61d05f5b127c2ff8ba89030145acf8b37ab6b6cbb3338825",
+    "syntax_passed": true,
+    "embedded_python_blocks_compiled": 2,
+    "all_original_hex_pins_unchanged": true,
+    "prefix_checks": [
+      {
+        "case": "failed_setup_only",
+        "passed": true,
+        "prior_bytes_preserved": true
+      },
+      {
+        "case": "missing_setup_status",
+        "passed": true,
+        "prior_bytes_preserved": true
+      },
+      {
+        "case": "successful_setup",
+        "passed": true,
+        "prior_bytes_preserved": true
+      },
+      {
+        "case": "development_state",
+        "passed": true,
+        "prior_bytes_preserved": true
+      },
+      {
+        "case": "collection_log",
+        "passed": true,
+        "prior_bytes_preserved": true
+      },
+      {
+        "case": "recovery_log",
+        "passed": true,
+        "prior_bytes_preserved": true
+      },
+      {
+        "case": "recovery_status",
+        "passed": true,
+        "prior_bytes_preserved": true
+      }
+    ],
+    "remote_actions": 0,
+    "downloads": 0,
+    "model_generations": 0
+  },
+  "first_failure_evidence": {
+    "setup.log": "4096d2bc81498373489c81a043f36f70ca3cba5e1b82f6281ef426f5630f656d",
+    "setup.status": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "gpu.csv": "7ba945a80de6ce4a778b22748262c2e621d76bcb10874f061d3eee7451518a83"
+  },
+  "operator_precheck_report": {
+    "source": "Parent report of actual remote check; reviewer made no remote calls",
+    "systemd_control_group_empty": true,
+    "KillMode": "control-group",
+    "ActiveState": "failed",
+    "SubState": "failed",
+    "curl_processes": 0,
+    "partial_model_bytes": 9854976,
+    "partial_model_mtime_utc": "2026-12-06T21:56:10.555084096Z"
+  },
+  "assessment": [
+    "First failure was public registry credential-file permission lookup before image restoration or actor startup.",
+    "Recovery preserves original setup script/log/status/GPU inventory, uses separate exclusive recovery log/status and fresh restore directory. Guards reject prior development state, collection log, successful setup or previous recovery.",
+    "Anonymous public-registry source access and resumable pinned model download do not alter source/model/container/package pins; all original hex pins unchanged. Full model SHA remains mandatory.",
+    "Only infrastructure preparation, offline package verification and CPU vocabulary check are authorized by this assessment. No collection invocation or admission is introduced."
+  ],
+  "conditions": [
+    "Use same existing allocation and unchanged termination deadline 2026-12-06T22:57:52.416915Z; no extra allocation or actor retry.",
+    "Retain stated remote process/precheck observations and original failed evidence. Run under the same systemd control-group lifecycle so future setup failure cleans downloader children.",
+    "Successful recovery plus actual target preflight/export/active-control evidence is still required before separate live development admission."
+  ],
+  "source_and_evidence_sha256": {
+    "controller/prepare_remote.sh": "899012b7e913ee159da8613ac81be1c8014b9b38c551edd0f743f1a8d9689746",
+    "controller/prepare_remote_recovery_01.sh": "d961ab16f108d44d61d05f5b127c2ff8ba89030145acf8b37ab6b6cbb3338825",
+    "review/check_recovery.py": "a5158a9c3720789e6ebc557991e88841b1cf55229ab78aed299f378f8e10b88b",
+    "review/recovery-checks.json": "56bfc84c2415edde6797f8a86d3b86d7bc34465f2341e388c98a0567e6cb3b3f"
+  },
+  "live_collection_authorized": false,
+  "live_admission_issued": false,
+  "remote_actions_by_reviewer": 0,
+  "model_generations_by_reviewer": 0
+}
