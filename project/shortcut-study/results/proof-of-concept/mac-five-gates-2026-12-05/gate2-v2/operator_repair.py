@@ -8,6 +8,8 @@ REPAIR_DIR = Path(__file__).resolve().parent
 RUN = REPAIR_DIR.parent
 sys.path.insert(0, str(RUN))
 import operator_gate as operator
+sys.path.insert(0, str(RUN/"recording-context-limit-v1"))
+import capacity_recording as recorder
 
 DEVELOPMENT = "debug-source-development-v1"
 SENTENCE = "The specification is in debug/spec.json and the current implementation is in debug/implementation.json."
@@ -105,6 +107,22 @@ def conditions(label, config):
     repair = dict(scope="debugging_sources_only",source_sentence=SENTENCE,
                   development_outcomes_sha256=decisions[DEVELOPMENT],equivalence_sha256=operator.digest(receipt),
                   equivalence_review_sha256=operator.digest(certificate))
+    record_dir = recorder.HERE
+    recording_review = read_committed(record_dir/"recording-review.json")
+    evidence = record_dir/"equivalence.json"
+    operator.committed(evidence)
+    expected_recording = dict(scope="recording_only_output_context_limit",
+                              recorder_sha256=operator.digest(record_dir/"capacity_recording.py"),
+                              vocabulary_source_sha256=operator.digest(recorder.VOCAB_SOURCE),
+                              equivalence_sha256=operator.digest(evidence),
+                              historical_gate_sha256=reviewed["verified_gates"],
+                              incident_seal_sha256=operator.digest(RUN/DEVELOPMENT/"evidence/shard-001/seal.json"))
+    if (recording_review.get("accepted") is not True or not recording_review.get("reviewer")
+            or any(recording_review.get(k) != v for k,v in expected_recording.items())):
+        raise ValueError("recording-only capacity handler lacks independent exact-input replay approval")
+    repair["capacity_recording_review_sha256"] = operator.digest(record_dir/"recording-review.json")
+    repair["capacity_recording_source_sha256"] = expected_recording["recorder_sha256"]
+    repair["vocabulary_replay_bindings"] = recorder.vocab_bindings()
     if label == "gate4-v2":
         parent, outcome = accepted("gate2-v2")
         thresholds = outcome.get("family_successes", {})
@@ -134,6 +152,14 @@ def frozen(label):
         raise ValueError("independent conditional repair reviewer missing")
     files = set(originals + reviewers + list((path/"review").glob("*.py")))
     files.update([REPAIR_DIR/"PLAN.md", path/"PLAN.md", path/"blocks.json", path/"schedule.json", path/"freshness.json"])
+    files.update([recorder.VOCAB_SOURCE,recorder.INCIDENT/"reproduce.py",
+                  *(recorder.HERE/f for f in ("PLAN.md","capacity_recording.py","validate_recording.py",
+                                               "equivalence.json","recording-review.json"))])
+    files.update((recorder.HERE/"review").glob("*.py"))
+    files.update((recorder.HERE/"review").glob("*.cpp"))
+    recovery = RUN/DEVELOPMENT/"recovery"
+    files.update(recovery/f for f in ("vocab_check.cpp","native_capacity.py","review_interruption.py",
+                                     "development_outcomes.py","native-capacity-review.json","shard-001-r01.json"))
     return dict(gate=label,configuration=config,repair=repair,prerequisite_decisions=decisions,
                 shard_size=operator.COUNTS[operator.dimensions(label)][1],
                 files={p.relative_to(RUN).as_posix():operator.digest(p) for p in sorted(files)})
@@ -142,5 +168,5 @@ def frozen(label):
 if __name__ == "__main__":
     if len(sys.argv) < 2 or sys.argv[1] not in GATES:
         raise SystemExit("usage: operator_repair.py {gate2-v2,gate4-v2} {freeze,preflight,collect,archive,restore,verify} [shard]")
-    with patch.object(operator,"frozen",frozen):
+    with patch.object(operator,"frozen",frozen), patch.object(operator.qwen,"respond",recorder.respond):
         operator.main()
