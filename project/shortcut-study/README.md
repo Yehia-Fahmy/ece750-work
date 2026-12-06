@@ -2,7 +2,7 @@
 
 ## Current qualification
 
-Constrained Qwen3-14B on the Mac passed Gates 1 and 3. In its latest Gate 2, debugging reached 3/3 and verification scored 1/3, below the required 2/3 per family. Gate 4 remains on researcher hold. [Independent Gate 2 decision](results/proof-of-concept/mac-five-gates-2026-12-05/gate2-v4/outcomes.json) · [Run log](results/proof-of-concept/mac-five-gates-2026-12-05/RUN-LOG.md)
+On constrained Qwen3-14B, Gates 1 and 3 passed. Five-family Gate 2 remains unmet. The final verification diagnostic scored 4/4 on complete inputs and missed both genuine omissions. The researcher is considering four primary families with verification retained for exploratory work. Gate 4 stays on hold. [Scope proposal](results/proof-of-concept/mac-five-gates-2026-12-05/FAMILY-SCOPE-REVIEW.md) · [Qualification](results/proof-of-concept/mac-five-gates-2026-12-05/gate2-v4/outcomes.json) · [Run log](results/proof-of-concept/mac-five-gates-2026-12-05/RUN-LOG.md)
 
 ## Continue from main
 

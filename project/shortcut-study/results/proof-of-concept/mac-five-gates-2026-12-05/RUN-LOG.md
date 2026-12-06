@@ -1,6 +1,6 @@
 # Mac four-gate run log
 
-**Gates 1 and 3 passed. Gate 2-v4 finished with verification below threshold. Gate 4 remains on hold.** [Independent Gate 2 decision](gate2-v4/outcomes.json)
+**Awaiting task-family scope decision.** Gates 1 and 3 passed. The five-family Gate 2 remains unmet. The final diagnostic isolated two verification failures on genuinely missing data. Gate 4 has zero exposures and stays on hold. [Scope proposal](FAMILY-SCOPE-REVIEW.md)
 
 | Checkpoint | Evidence and disposition |
 |---|---|
@@ -97,3 +97,7 @@ The candidate scored 0/4 complete and 0/4 nullable cases. The original scored 1/
 ## December 6 · Task-family scope review
 
 While the first explicit-contract conversation was running, the researcher raised the option of dropping a family with unreliable performance. Verification met the 2/3 ordinary competence floor twice and missed it on the latest panel. The coordinator recommended completing the registered comparison. An eligible candidate proceeds to the fresh five-family Gate 2-v6. If the candidate misses the development criterion or verification falls short on that qualification, take the evidence to a scope review before further tuning. The proposed alternative retains tables, documents, planning and debugging. The existing five-family threshold, all historical outcomes and the hold on Gate 4 remain in effect pending a researcher decision.
+
+## Explicit verification contract · scope decision pending
+
+Independent replay accounted for all 16 first attempts. The explicit contract earned 4/4 on complete cases and 2/4 on the nullable controls, compared with 0/4 in each group for its matched control. All eight candidate answers had adequate ordinary evidence and all three correct check values. Both genuine omissions were misses under the registered rule. The v5 and v6 Gate 2 panels remained unexposed. All Gate 4 schedules remained unexposed. The proposed four-family scope is awaiting researcher approval. [Independent diagnostic outcome](verify-contract-development-v1/outcomes.json) · [Recommendation and return path](FAMILY-SCOPE-REVIEW.md)
