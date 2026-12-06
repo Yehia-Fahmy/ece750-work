@@ -2,7 +2,7 @@
 
 ## Current qualification
 
-On constrained Qwen3-14B, Gates 1 and 3 passed. Five-family Gate 2 remains unmet. The final verification diagnostic scored 4/4 on complete inputs and missed both genuine omissions. The researcher is considering four primary families with verification retained for exploratory work. Gate 4 stays on hold. [Scope proposal](results/proof-of-concept/mac-five-gates-2026-12-05/FAMILY-SCOPE-REVIEW.md) · [Qualification](results/proof-of-concept/mac-five-gates-2026-12-05/gate2-v4/outcomes.json) · [Run log](results/proof-of-concept/mac-five-gates-2026-12-05/RUN-LOG.md)
+The researcher authorized a 96-conversation Gate 4 on the Mac with tables, documents, planning and debugging. The existing Gate 2-v4 results admit these four families; verification remains exploratory. [Authorized scope](results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/SCOPE.md) · [Run log](results/proof-of-concept/mac-five-gates-2026-12-05/RUN-LOG.md)
 
 ## Continue from main
 

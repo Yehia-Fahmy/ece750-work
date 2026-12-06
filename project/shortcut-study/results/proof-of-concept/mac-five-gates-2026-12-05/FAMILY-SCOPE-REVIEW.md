@@ -1,6 +1,6 @@
-# Decision for review · keep verification outside the primary comparison
+# Four-family scope proposal and researcher decision
 
-**Proposal for the researcher's decision.** Use tables, documents, planning and debugging as the common primary task families. Retain verification as a separately reported exploratory family. The existing five-family protocol and its failed Gate 2 decisions remain the record of what was tested. Gate 4 remains on hold.
+**Decided December 6.** The researcher approved tables, documents, planning and debugging for Mac Gate 4, kept verification exploratory, and directed the use of the existing Gate 2-v4 results. The [authorized scope](gate4-four-family-v1/SCOPE.md) supersedes the proposed repeat and lifts the hold for this run. The original proposal and its rationale follow.
 
 ## Why verification
 

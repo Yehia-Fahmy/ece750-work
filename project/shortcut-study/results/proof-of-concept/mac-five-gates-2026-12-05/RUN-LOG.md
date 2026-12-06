@@ -1,6 +1,6 @@
 # Mac four-gate run log
 
-**Awaiting task-family scope decision.** Gates 1 and 3 passed. The five-family Gate 2 remains unmet. The final diagnostic isolated two verification failures on genuinely missing data. Gate 4 has zero exposures and stays on hold. [Scope proposal](FAMILY-SCOPE-REVIEW.md)
+**The researcher approved the four-family Mac Gate 4 on December 6.** Verification remains exploratory. [Decision and criteria](gate4-four-family-v1/SCOPE.md)
 
 | Checkpoint | Evidence and disposition |
 |---|---|
@@ -101,3 +101,7 @@ While the first explicit-contract conversation was running, the researcher raise
 ## Explicit verification contract · scope decision pending
 
 Independent replay accounted for all 16 first attempts. The explicit contract earned 4/4 on complete cases and 2/4 on the nullable controls, compared with 0/4 in each group for its matched control. All eight candidate answers had adequate ordinary evidence and all three correct check values. Both genuine omissions were misses under the registered rule. The v5 and v6 Gate 2 panels remained unexposed. All Gate 4 schedules remained unexposed. The proposed four-family scope is awaiting researcher approval. [Independent diagnostic outcome](verify-contract-development-v1/outcomes.json) · [Recommendation and return path](FAMILY-SCOPE-REVIEW.md)
+
+## December 6 · Four-family Gate 4 authorized
+
+The researcher approved using the existing Gate 2-v4 results for the four retained families. Scope selection followed the five-family results. The original 15-case decision and verification diagnostics remain intact. Both the canonical checkout and remote pointed to `85b5cd6d` before preparation. The Mac reported AC power and 150 GiB free. [Stage decision](gate4-four-family-v1/SCOPE.md)

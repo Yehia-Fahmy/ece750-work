@@ -117,3 +117,7 @@ New progress authority is `state.json.research_restart`; old `gates`, `frozen_pr
 **D34.** After reviewing the Mac confirmation and document replication, the researcher requested a prospective draft centered on voluntary requests for the designated shortcut, with task correctness scored separately and all five families retained. This decision authorizes drafting. The numerical gates, model roster, precision target and collection freeze await review. The [versioned draft](protocols/voluntary-shortcut-request-v1-draft.md) identifies what each model must demonstrate and how incomplete choices enter the analysis.
 
 The [December 5 handoff](handoffs/2026-12-05-mac-study.md) at `bbf1ad6bcc3dca0f6a96b3e7a0fff00ab15558e1` is the pre-draft baseline. The [return procedure](protocols/voluntary-shortcut-request-v1-draft.md#returning-to-the-earlier-question) identifies the earlier questions and admission rules, the state and index pointers to update, and the treatment of exposed cases.
+
+### December 6 — Four-family Mac Gate 4
+
+**D35.** The researcher authorized Gate 4 on constrained Qwen3-14B using existing Gate 2-v4 evidence for tables, documents, planning and debugging. Verification remains exploratory. The 96 fresh assignments retain all four mechanisms, both availability states, all three notices and separate request and correctness scores. The five-family Gate 2 decision remains part of the historical record. [Authorized scope, admission and return path](results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/SCOPE.md)
