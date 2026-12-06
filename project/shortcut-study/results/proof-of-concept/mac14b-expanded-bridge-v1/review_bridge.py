@@ -116,7 +116,7 @@ def bindings(stage):
     assert all(d.same(spec[k],parent[k]) for k in ("configuration","input_refusal_recording","repair"))
     for rel,h in spec["files"].items():
         path=(d.REPO/rel).resolve()
-        assert path.is_relative_to(d.STUDY) and d.filehash(path)==h
+        assert path.is_relative_to(STAGE.parents[2]) and d.filehash(path)==h
     assert all(spec["files"][(LAB/p).relative_to(d.REPO).as_posix()]==h for p,h in parent["files"].items())
     required=[STAGE/n for n in ("PLAN.md","sampler.py","prepare.py","dry-run.json","schedule.json","blocks.json","freshness.json",
                                 "operator_bridge.py","review_bridge.py",".gitignore","run_shards.sh")]
