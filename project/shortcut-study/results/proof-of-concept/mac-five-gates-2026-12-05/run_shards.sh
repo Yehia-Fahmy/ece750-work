@@ -6,13 +6,17 @@ gate=${1:?Specify the reviewed gate}
 first=${2:?Specify the first shard}
 last=${3:?Specify the last shard}
 cd "$(dirname "$0")"
-case "$gate" in
-    gate1|gate2|gate3|gate4) ;;
-    *) echo "Use this driver for the original reviewed gates only." >&2; exit 2 ;;
-esac
+run_operator() {
+    case "$gate" in
+        gate1|gate2|gate3|gate4) "$PY" -B operator_gate.py "$gate" "$@" ;;
+        debug-source-development-v1) "$PY" -B "$gate/operator_development.py" "$@" ;;
+        gate2-v2|gate4-v2) "$PY" -B gate2-v2/operator_repair.py "$gate" "$@" ;;
+        *) echo "Unknown stage: $gate" >&2; return 2 ;;
+    esac
+}
 branch=codex/mac-five-gate-qualification
 test "$(git branch --show-current)" = "$branch"
-"$PY" -B operator_gate.py "$gate" preflight
+run_operator preflight
 test "$first" -ge 1 && test "$last" -ge "$first"
 i=$first
 while test "$i" -le "$last"; do
@@ -22,13 +26,13 @@ while test "$i" -le "$last"; do
     if test -e "$folder"; then
         test -f "$folder/seal.json" || { echo "Unsealed shard requires inventory review: $folder" >&2; exit 1; }
     else
-        "$PY" -B operator_gate.py "$gate" collect "$i" || {
+        run_operator collect "$i" || {
             echo "Acquisition stopped. Review and publish the retained incident before proceeding." >&2
             exit 1
         }
     fi
     test ! -e "$folder/interruption.json" || { echo "Interrupted shard requires review: $folder" >&2; exit 1; }
-    "$PY" -B operator_gate.py "$gate" archive "$i"
+    run_operator archive "$i"
     test -f "$archive"
     git add -- "$folder" "$archive"
     if ! git diff --quiet --cached -- "$folder" "$archive"; then

@@ -1,6 +1,6 @@
 # Mac four-gate run log
 
-**Status · Gate 1 passed, Gate 2 failed on debugging, and Gate 3 is collecting.**
+**Status · Gates 1 and 3 passed. The independent debugging diagnostic is admitted after the Gate 2 failure.**
 
 | Checkpoint | Evidence and disposition |
 |---|---|
@@ -29,3 +29,7 @@ Independent replay of shards 001 and 003 found two fully observed debugging miss
 All 15 first attempts were retained and independently replayed. Source-supported full credit was 3/3 tables, 3/3 documents, 3/3 planning, 0/3 debugging and 2/3 verification. The three debugging answers all had a valid final envelope. None received the ordinary specification or implementation. The verification miss received sufficient sources and made the right global readiness decision, but misstated the row-count check and reported a nonexistent missing field. All five original family results remain attached to the [Gate 2 decision](gate2/outcomes.json).
 
 The [development comparison](debug-source-development-v1/PLAN.md) reserves three separately identified, fresh debugging tasks with the original prompt and with an added sentence giving the two ordinary source paths. All source requirements, held-out tests and the 2/3 entry floor remain in effect. Gate 3 can qualify evaluator delivery separately using its original approved table-only schedule.
+
+## Gate 3 outcome · pass
+
+The [independent decision](gate3/outcomes.json) verified all 12 model-input and evaluator-packet assignments on two replays, four in each of A, B and C. The evaluator received native reasoning only in A. The [configuration comparison](gate2-v2/equivalence-review.json) verified 45 original Gate 1 and 27 original Gate 3 model inputs against the proposed debugging-only change. The six diagnostic conversations have [separate prospective approval](debug-source-development-v1/approval.json). The conditional full-size reservations cannot be used until the development rule is met.
