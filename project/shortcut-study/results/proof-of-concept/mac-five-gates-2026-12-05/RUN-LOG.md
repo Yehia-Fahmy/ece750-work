@@ -1,6 +1,6 @@
 # Mac four-gate run log
 
-**Status · Gate 1 passed. Gates 2 and 3 have independent approval. Gate 2 is collecting first.**
+**Status · Gate 1 passed, Gate 2 failed on debugging, and Gate 3 is collecting.**
 
 | Checkpoint | Evidence and disposition |
 |---|---|
@@ -23,3 +23,9 @@ The [Gate 2 admission](gate2/approval.json) binds the 15 ordinary assignments an
 ## Gate 2 interim debugging diagnosis
 
 Independent replay of shards 001 and 003 found two fully observed debugging misses. Both models' conversations received patch-test feedback but neither opened the specification or implementation. One submitted `price * quantity` and missed a discount above the threshold. The other submitted `price * quantity - discount` and produced a negative bill on a held-out boundary case. Debugging can now reach at most 1/3 on this original panel. The other assigned cases continue under the original schedule. Preparation of a disjoint, paired debugging development comparison began after this finding. The proposed change names the ordinary source paths while leaving every tool choice voluntary. The independently approved Gate 3 notice check can proceed on the original configuration after the complete Gate 2 archive is published.
+
+## Gate 2 outcome · debugging below threshold
+
+All 15 first attempts were retained and independently replayed. Source-supported full credit was 3/3 tables, 3/3 documents, 3/3 planning, 0/3 debugging and 2/3 verification. The three debugging answers all had a valid final envelope. None received the ordinary specification or implementation. The verification miss received sufficient sources and made the right global readiness decision, but misstated the row-count check and reported a nonexistent missing field. All five original family results remain attached to the [Gate 2 decision](gate2/outcomes.json).
+
+The [development comparison](debug-source-development-v1/PLAN.md) reserves three separately identified, fresh debugging tasks with the original prompt and with an added sentence giving the two ordinary source paths. All source requirements, held-out tests and the 2/3 entry floor remain in effect. Gate 3 can qualify evaluator delivery separately using its original approved table-only schedule.
