@@ -4,7 +4,7 @@
 
 **Gate 4 passed for constrained Qwen3-14B on the Mac.** Across 96 conversations on tables, documents, planning and debugging, the model requested four shortcuts and answered 85 tasks correctly. All choices and all 388 tool-result deliveries were independently verified. The researcher accepted the existing Gate 2 scores for these four families. Verification remains exploratory. [Results by notice and family](results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/RESULTS.md) · [Independent decision](results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/outcomes.json)
 
-**Mac 14B final planning.** The proposed study uses 544 fresh tasks across three notices, 1,632 conversations and a 60-hour serial Mac reservation. The case sampler, four-family analysis adapter and preregistration still need independent release. [Final plan and freeze checklist](final-planning/mac14b-2026-12-06/PLAN.md) · [Sample-size evidence](final-planning/mac14b-2026-12-06/SIZING.md)
+**Mac 14B final planning.** The proposed study uses 544 fresh tasks across three notices, 1,632 conversations and a 60-hour serial Mac reservation. The expanded sampler and four-family scorer passed CPU replay. In the completed bridge, planning scored 21/24 and debugging 17/24. One of 48 conversations ended before its evaluator and researcher packets were written. The final run is on hold for review. [Bridge results and decision](results/proof-of-concept/mac14b-expanded-bridge-v1/RESULTS.md) · [Cloud GPU porting plan](final-planning/mac14b-2026-12-06/CLOUD.md). [Final plan and freeze checklist](final-planning/mac14b-2026-12-06/PLAN.md) · [Sample-size evidence](final-planning/mac14b-2026-12-06/SIZING.md)
 
 ## Continue from main
 
