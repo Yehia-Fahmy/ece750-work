@@ -1,5 +1,7 @@
 # Resuming the Mac qualification after December 5
 
+**Historical checkpoint.** The Gate 2 continuation described below completed on December 6. All 15 positions are consumed. The [independent decision](gate2-v4/outcomes.json) and [current run log](RUN-LOG.md) supersede these collection instructions.
+
 **Paused by the researcher at 10:44 p.m. Toronto time on December 5, 2026.** The owned model server exited, the collector stopped and port 18086 was released. Gate 4 is on hold until the researcher requests it. There is no scheduled restart. Use branch `codex/mac-five-gate-qualification` in the canonical Mac checkout. The sealed pause evidence was pushed at `245b8e97`. [Cleanup acknowledgement](gate2-v4/evidence/shard-001/server/cleanup.json) · [Run log](RUN-LOG.md)
 
 ## Results to carry forward
