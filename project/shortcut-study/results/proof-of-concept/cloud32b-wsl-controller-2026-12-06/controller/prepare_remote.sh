@@ -6,6 +6,9 @@ E="$PWD/evidence"
 Q=project/shortcut-study/results/proof-of-concept/cloud-qualification-2026-12-02/qualification-v1
 M=Qwen3-32B-Q4_K_M.gguf
 mkdir -p "$E" model
+test ! -e "$E/setup.log"
+test ! -e "$E/setup.status"
+set -o noclobber
 exec >"$E/setup.log" 2>&1
 trap 'echo "$?" > "$E/setup.status"' EXIT
 date -u
@@ -69,4 +72,5 @@ sudo -n docker run --rm --network none --read-only --tmpfs /tmp --user "$(id -u)
   -e PYTHONPATH=/study/project/shortcut-study/src -v "$PWD/checkout:/study:ro" \
   cloud32b-qualification:v1 -B -m shortcut_study.cloud32b_matched.smoke verify /study/project/shortcut-study/results/proof-of-concept/cloud32b-readiness-2026-12-06/development-package-v2.json > "$E/package-verification.txt"
 printf '%s' '<think>' | ./cloud32b-vocabulary "model/$M" tokenize > "$E/vocabulary-check.txt" 2> "$E/vocabulary-load.log"
+test "$(cat "$E/vocabulary-check.txt")" = 151667
 date -u

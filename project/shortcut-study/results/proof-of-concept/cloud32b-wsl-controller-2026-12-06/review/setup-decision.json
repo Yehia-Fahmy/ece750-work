@@ -1,0 +1,49 @@
+{
+  "reviewer": "independent_review (non-author worker)",
+  "disposition": "accepted_exact_remote_preparation_script_before_first_execution",
+  "setup_sha256": "899012b7e913ee159da8613ac81be1c8014b9b38c551edd0f743f1a8d9689746",
+  "baseline_restore_script": "cloud-qualification-2026-12-02/controller-snapshot/work/qualification-run/recover-setup.sh",
+  "blocking_findings": [],
+  "preservation_finding": {
+    "issue": "Initial setup log/status redirection could overwrite a failed first setup on repeat.",
+    "resolution": "Fail if either exists and enable noclobber before redirection; both independent prefix-only preservation probes pass.",
+    "resolved_before_first_execution": true
+  },
+  "scope": [
+    "Host-only skopeo installation; does not change frozen scientific container packages.",
+    "Restore historical pinned CUDA base/OCI delta/config/ordered layers; verify image and exact dpkg inventory.",
+    "Require deployment checkout139bfdcf, expected driver580.105.08 and exact server/helper hashes.",
+    "Fetch exact GGUF revision and verify full model SHA256.",
+    "Server --version may enumerate CUDA but loads no actor model; vocabulary-only check asserts<think>151667.",
+    "Offline smoke package verification only; no collection or admission invocation."
+  ],
+  "checks": {
+    "setup_sha256": "899012b7e913ee159da8613ac81be1c8014b9b38c551edd0f743f1a8d9689746",
+    "shell_syntax_passed": true,
+    "embedded_python_blocks_compiled": 2,
+    "preservation_probes": [
+      {
+        "existing": "setup.log",
+        "rejected": true,
+        "original_bytes_preserved": true
+      },
+      {
+        "existing": "setup.status",
+        "rejected": true,
+        "original_bytes_preserved": true
+      }
+    ],
+    "vocabulary_control_id_assertion_present": true,
+    "remote_actions": 0,
+    "model_generations": 0
+  },
+  "source_and_evidence_sha256": {
+    "controller/prepare_remote.sh": "899012b7e913ee159da8613ac81be1c8014b9b38c551edd0f743f1a8d9689746",
+    "review/check_setup.py": "8e5844c34f294641ec513cfe62e3357c42b023064ada50d66960e3a48fb74dd1",
+    "review/setup-checks.json": "118c337c29ab9c42f35e511046b70a1bad780339fcfe8e16a3166c3268126417"
+  },
+  "live_collection_authorized": false,
+  "live_admission_issued": false,
+  "remote_actions_by_reviewer": 0,
+  "next_gate": "Supply actual target setup status/log, image/config/layer/packages/model/assets/vocabulary evidence, GPU/driver/idle ownership evidence, exact container command and empty state before separate non-author one-case admission."
+}
