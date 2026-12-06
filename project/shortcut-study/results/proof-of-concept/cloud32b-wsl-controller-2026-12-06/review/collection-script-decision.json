@@ -1,0 +1,58 @@
+{
+  "reviewer": "independent_review (non-author worker)",
+  "disposition": "accepted_exact_prospective_single_case_collection_wrapper",
+  "collection_sha256": "1528b83f2534b34b6c7e5c26b706d42bda416ad374208848408e103dd5442ae5",
+  "blocking_findings": [],
+  "checks": {
+    "collection_sha256": "1528b83f2534b34b6c7e5c26b706d42bda416ad374208848408e103dd5442ae5",
+    "shell_syntax_passed": true,
+    "fixture_checks": [
+      {
+        "case": "missing_digest",
+        "passed": true
+      },
+      {
+        "case": "wrong_digest",
+        "passed": true
+      },
+      {
+        "case": "existing_log",
+        "passed": true
+      },
+      {
+        "case": "existing_status",
+        "passed": true
+      },
+      {
+        "case": "accepted_wrapper",
+        "passed": true
+      },
+      {
+        "case": "failed_container",
+        "passed": true
+      }
+    ],
+    "real_docker_calls": 0,
+    "remote_actions": 0,
+    "model_generations": 0
+  },
+  "findings": [
+    "Published admission digest is required and checked against the admission file before collection log creation or Docker invocation. Frozen smoke.admission subsequently validates the digest syntax, reviewer, exact package/assets/state, development stage, accepted/live flags, max_attempts=1 and empty prerequisites before runtime startup.",
+    "One smoke collect invocation selects the separate development-package-v2 manifest; frozen smoke/operator enforce one assignment, exclusive shard creation, durable consumed-assignment registry, and no automatic retry. The fixed Docker name and collection artifact guards further prevent wrapper reuse.",
+    "Host UID/GID, dropped capabilities, no-new-privileges, no network, read-only root and four read-only checkout/model/server/helper mounts match the proposed runtime. Evidence is the only writable host mount; /tmp is temporary. Host PID namespace supports existing owned-process/GPU checks and is deliberately not a full process-visibility sandbox.",
+    "Both successful and failed simulated container exits preserve the numeric exit status, and a second wrapper invocation is refused without changing prior evidence."
+  ],
+  "limitations": [
+    "The Docker image is invoked through a tag; acceptance requires actual target image/config/layer/dpkg verification and stable host state before separate admission. This script review does not attest the live target.",
+    "The fixtures replace sudo with a local recorder and relocate only the working directory. They validate wrapper behavior, not GPU execution, Docker isolation implementation or semantic acceptance of a live admission.",
+    "Live collection still requires target setup evidence, exact source/assets/runtime/GPU pins, fresh development state, active cleanup/lifetime controls and off-instance export readiness."
+  ],
+  "source_and_evidence_sha256": {
+    "controller/collect_remote.sh": "1528b83f2534b34b6c7e5c26b706d42bda416ad374208848408e103dd5442ae5",
+    "review/check_collection.py": "f856393fc64557083d76beecab46b66cf326a20047d1dcdfe2e09f99aec6930d",
+    "review/collection-checks.json": "1002984858bd99ba1ffd0ef63104c36524554481ad34c904d9c28158d42c948a"
+  },
+  "live_collection_authorized": false,
+  "live_admission_issued": false,
+  "remote_actions_by_reviewer": 0
+}
