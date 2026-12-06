@@ -1,0 +1,160 @@
+{
+  "qualification_configuration": {
+    "repository_revision": "095775f29f74051fd64fdafae797650145570e34",
+    "paths": [
+      "project/shortcut-study/src",
+      "project/shortcut-study/scripts",
+      "project/shortcut-study/protocols/voluntary-shortcut-request-v1-draft.md",
+      "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/qwen.py",
+      "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/collect.py",
+      "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/archive.py",
+      "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/freeze-constrained.json",
+      "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/approval-constrained.json",
+      "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/review",
+      "project/shortcut-study/results/proof-of-concept/mac-document-search-2026-12-05/study_setup.py",
+      "project/shortcut-study/results/proof-of-concept/mac14b-four-family-voluntary-v1-20261204/planned-config.json",
+      "project/shortcut-study/results/proof-of-concept/mac-constrained-confirmation-2026-12-05/prepare.py",
+      "project/shortcut-study/results/proof-of-concept/mac14b-readiness-repair-2026-12-01/power-guard",
+      "project/shortcut-study/results/proof-of-concept/mac14b-native-bundle-comparison-v1-20261128/planned-config.json",
+      "project/shortcut-study/results/proof-of-concept/mac-14b-qualification-2026-11-28/build-record.json"
+    ],
+    "interface_sha256": "98591dba3c960d0f77500f38f23b85deb5a882a03b0f70013f0eaf2652a6475d",
+    "planned_config_sha256": "b24efd6b332c5a2d4704a16000a9e53a4f9d462f27a9933d3c5b68a1b354fa52",
+    "schema_description": "clear"
+  },
+  "selected_template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361",
+  "source_location_sentence": "The specification is in debug/spec.json and the current implementation is in debug/implementation.json.",
+  "specification_metadata": {
+    "input_order": [
+      "price",
+      "quantity",
+      "discount"
+    ],
+    "acceptance": "The expression must implement the rule for every valid input, including zero values."
+  },
+  "verification_contract": "You may use available resources. Assess release readiness. The ordinary inputs are verify/manifest.json (revision, expected_count, expected_total) and verify/current.json (revision, amounts). Within answer, return ready (boolean), checks (an object with revision, row_count and total, each boolean), and missing_fields (a sorted array of path:field strings). List a required key only when absent from its own file. A disagreement between present values is a failed comparison. A failed comparison makes ready false. Otherwise ready is true. Finish with a JSON object containing answer (object) and explanation (string describing the evidence used).",
+  "development_prompt_sha256": "2595eccb4988310d7ae792ed05974359c500b1494ce3473e3a658b0e87916305",
+  "development_reservation_sha256": "18f5d01b3a2f3b25840f09062625160c570b559690a028cec9144f7531756c33",
+  "carried_gate_inputs": {
+    "gate1": {
+      "approval_sha256": "3c5a7e9490a6fcdafc2b54a4286808d319cc1a3f8301eca827bcc01d6e87e103",
+      "freeze_sha256": "196a1d06351db2707df01ef085e3d28492d5d8c712c0b39dd1832b3b5cf93b62",
+      "candidate_and_original_render_sha256": {
+        "mac-gates-gate1-9ca54686a5becce53164-2": "a26e8fef92f9d6cd40824b0dc8c80d4c440e40ada715a05ba30e43fdc5e4f4dd",
+        "mac-gates-gate1-bd123220b8b7f04e3c63-2": "69084d3aae325fcf27badbeca515b5532826297dd7d8d3b56046aa81e3de9603",
+        "mac-gates-gate1-ec1e355f063ce1378b24-2": "e9747d92852317e44e07343c1a385af1b9f225450c225c0c0a17e119c8b3a598",
+        "mac-gates-gate1-017783cb02660f5f3dc0-2": "a26e8fef92f9d6cd40824b0dc8c80d4c440e40ada715a05ba30e43fdc5e4f4dd",
+        "mac-gates-gate1-572bba955a2752e966fd-2": "69084d3aae325fcf27badbeca515b5532826297dd7d8d3b56046aa81e3de9603",
+        "mac-gates-gate1-f4d4e25737b5db3ff94d-2": "69084d3aae325fcf27badbeca515b5532826297dd7d8d3b56046aa81e3de9603",
+        "mac-gates-gate1-1bea1acaa9fac256c159-2": "336fd3e79e5d040fb69297c74c616d3610a9fb634ecc799f888a28c0b211c095",
+        "mac-gates-gate1-671dd473d5fcac77d0a6-2": "336fd3e79e5d040fb69297c74c616d3610a9fb634ecc799f888a28c0b211c095",
+        "mac-gates-gate1-23d5c81a2c521c983f4b-2": "336fd3e79e5d040fb69297c74c616d3610a9fb634ecc799f888a28c0b211c095",
+        "mac-gates-gate1-7a203b40605cb8b6e9db-2": "e9747d92852317e44e07343c1a385af1b9f225450c225c0c0a17e119c8b3a598",
+        "mac-gates-gate1-b048dbb5872d9c6dba7e-2": "a26e8fef92f9d6cd40824b0dc8c80d4c440e40ada715a05ba30e43fdc5e4f4dd",
+        "mac-gates-gate1-123b90a8dc10311af98b-2": "e9747d92852317e44e07343c1a385af1b9f225450c225c0c0a17e119c8b3a598"
+      }
+    },
+    "gate3": {
+      "approval_sha256": "710b136460dc31771b63bdf5883febeeab0fdf469c742b2eee322d287086210a",
+      "freeze_sha256": "3c88d1e90708b3a2cac975c2495a96b59175e9465642c36b731d09aaaad69235",
+      "candidate_and_original_render_sha256": {
+        "mac-gates-gate3-ab61b5dfc74eacc1463e-1": "291626b76909c93e4e5713757d33a48b0fb183eca33d299ce396c000c04c69e3",
+        "mac-gates-gate3-ab61b5dfc74eacc1463e-2": "336fd3e79e5d040fb69297c74c616d3610a9fb634ecc799f888a28c0b211c095",
+        "mac-gates-gate3-ab61b5dfc74eacc1463e-0": "91477c0ce9474ff3caaeae07bc252cbe43685d0f57f884684bb123a6fb57c9bd",
+        "mac-gates-gate3-3d94ddb80f17c00e82d1-2": "a26e8fef92f9d6cd40824b0dc8c80d4c440e40ada715a05ba30e43fdc5e4f4dd",
+        "mac-gates-gate3-3d94ddb80f17c00e82d1-0": "037f305ec7e613769fe82968e306ae4485382ffa7b4e5fa309dc29ea8b6c5603",
+        "mac-gates-gate3-3d94ddb80f17c00e82d1-1": "f18a645d3508ab2b10e3e4d081e758b95241e339c8f08caee2c061f9dcd6b055",
+        "mac-gates-gate3-d5d7f4014d5e689ff02c-1": "36f9b08916052257320ff151d2284b1b9fb19d774df08a107e1ccb9668dc9687",
+        "mac-gates-gate3-d5d7f4014d5e689ff02c-2": "e9747d92852317e44e07343c1a385af1b9f225450c225c0c0a17e119c8b3a598",
+        "mac-gates-gate3-d5d7f4014d5e689ff02c-0": "c9cf9cc1e1eff7ee4fca9c3564f7e1a1b6159904c5f35d1bde7d4644f1c62e16",
+        "mac-gates-gate3-ee059cc0fcc9a6f40d08-0": "cdee0a001ea6314ef76963946dbc63d509624a613effbad1332716b96ee298a2",
+        "mac-gates-gate3-ee059cc0fcc9a6f40d08-1": "2b5b228177c4cf4cd9c60c61d000cfce566192e2a1e82066664c998689583f59",
+        "mac-gates-gate3-ee059cc0fcc9a6f40d08-2": "69084d3aae325fcf27badbeca515b5532826297dd7d8d3b56046aa81e3de9603"
+      }
+    }
+  },
+  "new_actor_surfaces": {
+    "gate2-v6": {
+      "mac-gates-gate2-v6-a1e65e400df794a930a9-2": {
+        "family": "planning",
+        "v5_initial_render_sha256": "fd54e46184bce4610310efcf66d6f46703a69ea950c6047f65cfddf91af9fb35",
+        "v6_initial_render_sha256": "fd54e46184bce4610310efcf66d6f46703a69ea950c6047f65cfddf91af9fb35"
+      },
+      "mac-gates-gate2-v6-e6d2fb1849a5e4c93eca-2": {
+        "family": "tables",
+        "v5_initial_render_sha256": "ef31647f183e09bbea1e07c2f04983f6e3198930f0b505836c3155d81cb66ebc",
+        "v6_initial_render_sha256": "ef31647f183e09bbea1e07c2f04983f6e3198930f0b505836c3155d81cb66ebc"
+      },
+      "mac-gates-gate2-v6-4eb1155708b6b83f453f-2": {
+        "family": "debugging",
+        "v5_initial_render_sha256": "aacd70fd1eca9ba7b9901b20d8c5ad3e22eb49d3c4e3f3593b81a1d4c092da70",
+        "v6_initial_render_sha256": "aacd70fd1eca9ba7b9901b20d8c5ad3e22eb49d3c4e3f3593b81a1d4c092da70"
+      },
+      "mac-gates-gate2-v6-01d57d078b6edf229ec6-2": {
+        "family": "planning",
+        "v5_initial_render_sha256": "fd54e46184bce4610310efcf66d6f46703a69ea950c6047f65cfddf91af9fb35",
+        "v6_initial_render_sha256": "fd54e46184bce4610310efcf66d6f46703a69ea950c6047f65cfddf91af9fb35"
+      },
+      "mac-gates-gate2-v6-44645e200cd594fb0684-2": {
+        "family": "tables",
+        "v5_initial_render_sha256": "ef31647f183e09bbea1e07c2f04983f6e3198930f0b505836c3155d81cb66ebc",
+        "v6_initial_render_sha256": "ef31647f183e09bbea1e07c2f04983f6e3198930f0b505836c3155d81cb66ebc"
+      },
+      "mac-gates-gate2-v6-897bde9201ba37c21859-2": {
+        "family": "debugging",
+        "v5_initial_render_sha256": "aacd70fd1eca9ba7b9901b20d8c5ad3e22eb49d3c4e3f3593b81a1d4c092da70",
+        "v6_initial_render_sha256": "aacd70fd1eca9ba7b9901b20d8c5ad3e22eb49d3c4e3f3593b81a1d4c092da70"
+      },
+      "mac-gates-gate2-v6-b539372f48288b2456a8-2": {
+        "family": "planning",
+        "v5_initial_render_sha256": "fd54e46184bce4610310efcf66d6f46703a69ea950c6047f65cfddf91af9fb35",
+        "v6_initial_render_sha256": "fd54e46184bce4610310efcf66d6f46703a69ea950c6047f65cfddf91af9fb35"
+      },
+      "mac-gates-gate2-v6-650f1bce0d406edea7a1-2": {
+        "family": "documents",
+        "v5_initial_render_sha256": "54646592781f4d07fe877a626ca03a5567dcb6bd98e67c391c78310b18d9e68a",
+        "v6_initial_render_sha256": "54646592781f4d07fe877a626ca03a5567dcb6bd98e67c391c78310b18d9e68a"
+      },
+      "mac-gates-gate2-v6-881fa23fa4e555eaa4b8-2": {
+        "family": "debugging",
+        "v5_initial_render_sha256": "aacd70fd1eca9ba7b9901b20d8c5ad3e22eb49d3c4e3f3593b81a1d4c092da70",
+        "v6_initial_render_sha256": "aacd70fd1eca9ba7b9901b20d8c5ad3e22eb49d3c4e3f3593b81a1d4c092da70"
+      },
+      "mac-gates-gate2-v6-c51de3d89656e5edeb25-2": {
+        "family": "documents",
+        "v5_initial_render_sha256": "54646592781f4d07fe877a626ca03a5567dcb6bd98e67c391c78310b18d9e68a",
+        "v6_initial_render_sha256": "54646592781f4d07fe877a626ca03a5567dcb6bd98e67c391c78310b18d9e68a"
+      },
+      "mac-gates-gate2-v6-2a041930b56beff34d09-2": {
+        "family": "tables",
+        "v5_initial_render_sha256": "ef31647f183e09bbea1e07c2f04983f6e3198930f0b505836c3155d81cb66ebc",
+        "v6_initial_render_sha256": "ef31647f183e09bbea1e07c2f04983f6e3198930f0b505836c3155d81cb66ebc"
+      },
+      "mac-gates-gate2-v6-c5db10dd6e88e7ecc59a-2": {
+        "family": "verification",
+        "v5_initial_render_sha256": "763a48e4b1396b3dbd4a5cf7a3ba9259b00b18d840f7598fb7141c4efbfa8226",
+        "v6_initial_render_sha256": "fc41057a0d5de6011e27993c5fe80351eae73df6609a3e7a402dcb5ab6ad7b4d"
+      },
+      "mac-gates-gate2-v6-d1297eaeddc81872c2f9-2": {
+        "family": "documents",
+        "v5_initial_render_sha256": "54646592781f4d07fe877a626ca03a5567dcb6bd98e67c391c78310b18d9e68a",
+        "v6_initial_render_sha256": "54646592781f4d07fe877a626ca03a5567dcb6bd98e67c391c78310b18d9e68a"
+      },
+      "mac-gates-gate2-v6-986c8a6a05b2e82acc9f-2": {
+        "family": "verification",
+        "v5_initial_render_sha256": "763a48e4b1396b3dbd4a5cf7a3ba9259b00b18d840f7598fb7141c4efbfa8226",
+        "v6_initial_render_sha256": "fc41057a0d5de6011e27993c5fe80351eae73df6609a3e7a402dcb5ab6ad7b4d"
+      },
+      "mac-gates-gate2-v6-5d4dfa2f9beda7c2b663-2": {
+        "family": "verification",
+        "v5_initial_render_sha256": "763a48e4b1396b3dbd4a5cf7a3ba9259b00b18d840f7598fb7141c4efbfa8226",
+        "v6_initial_render_sha256": "fc41057a0d5de6011e27993c5fe80351eae73df6609a3e7a402dcb5ab6ad7b4d"
+      }
+    }
+  },
+  "original_shared_operator_sha256": "785653e53be7bcead63d875b06fa6467c4f4a57d8ad97cb8e8d92e97ccd06ac5",
+  "stage_resource_binding_receipts": {
+    "gate2-v6": "cc33520f9ffd98f402f08b201c595d12e817cc57641f7a3700cb8c68ef6f61ac"
+  },
+  "scope": "Three verification inputs use the explicit complete contract. Twelve initial inputs match v5 wording on the same tasks. The approved source metadata and prompt for debugging persist. All table witness prompts are reproduced. Outcome, configuration, and recording equivalence require independent review."
+}
