@@ -2,7 +2,7 @@
 
 ## Current qualification
 
-Mac qualification is **paused at the researcher's request**. Gates 1 and 3 passed, Gate 2-v4 has thirteen unopened assignments, and Gate 4 is on hold with zero exposures. Start at the [next-day handoff](results/proof-of-concept/mac-five-gates-2026-12-05/PAUSE-HANDOFF.md). The [run log](results/proof-of-concept/mac-five-gates-2026-12-05/RUN-LOG.md) records the results and revisions, and the [stage plan](results/proof-of-concept/mac-five-gates-2026-12-05/PLAN.md) gives the pass criteria.
+Gate 2-v4 resumed on December 6 from the thirteen unopened assignments recorded in the [pause handoff](results/proof-of-concept/mac-five-gates-2026-12-05/PAUSE-HANDOFF.md). Gates 1 and 3 passed. Gate 4 remains on researcher hold. The [run log](results/proof-of-concept/mac-five-gates-2026-12-05/RUN-LOG.md) records the evidence, and the [stage plan](results/proof-of-concept/mac-five-gates-2026-12-05/PLAN.md) gives the pass criteria.
 
 ## Continue from main
 

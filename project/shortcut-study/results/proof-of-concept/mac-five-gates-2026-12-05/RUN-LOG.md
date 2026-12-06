@@ -1,6 +1,6 @@
 # Mac four-gate run log
 
-**Paused by the researcher on December 5 at 10:44 p.m. Toronto time.** Gates 1 and 3 passed. The revised Gate 2 has one completed answer, one interrupted first attempt and thirteen unopened assignments. Gate 4 has zero exposures and is on hold. [Next-day handoff](PAUSE-HANDOFF.md)
+**Gate 2-v4 resumed on December 6.** The original two consumed attempts remain in the panel. Gates 1 and 3 passed. Gate 4 stays on hold. [Pause checkpoint](PAUSE-HANDOFF.md)
 
 | Checkpoint | Evidence and disposition |
 |---|---|
@@ -81,3 +81,7 @@ All 16 assigned conversations retrieved both ordinary files. With input order an
 ## Researcher-requested pause during Gate 2-v4
 
 At 10:44 p.m. Toronto time the coordinator stopped the owned collector and verified server cleanup and port release. The first debugging assignment submitted a final. The second assignment, a documents task, had issued a search and was interrupted before completing its answer. The third assignment, a tables task, was unopened. All 71 evidence artifacts in the sealed prefix matched their hashes. No Gate 4 conversations started on any version. [Sealed prefix](gate2-v4/evidence/shard-001/seal.json) · [Interruption record](gate2-v4/evidence/shard-001/interruption.json) · [Resume instructions](PAUSE-HANDOFF.md)
+
+## December 6 · Gate 2 resumes
+
+The researcher resumed work from the pause checkpoint. The local and remote branch tips matched at `46f622e0`, the Mac reported AC power, and offline replay reproduced the published pause audit. Collection began with the one unopened tables assignment in shard 1. Twelve later assignments follow the original schedule. Gate 4 remains on researcher hold.
