@@ -3749,6 +3749,35 @@
       "provider_release_observed_utc": "2026-12-06T22:29:08.211864+00:00",
       "conservative_rental_estimate_usd_before_tax": 1.13,
       "local_cleanup_complete": true
+    },
+    "robust_answer_evaluation": {
+      "version": "robust-answer-v1",
+      "status": "implemented_and_locally_validated",
+      "classification": "retrospective_sensitivity_analysis",
+      "package": "results/proof-of-concept/robust-grading-v1-2026-12-06",
+      "policy": "results/proof-of-concept/robust-grading-v1-2026-12-06/POLICY.md",
+      "results": "results/proof-of-concept/robust-grading-v1-2026-12-06/RESULTS.md",
+      "mac_source_commit": "540487de6096c7c112cc11228e3d489e05f86a98",
+      "cloud_source_commit": "0e5aebcf0f9bd8c09a36544c40caf4d609a4b79e",
+      "mac_records": 667,
+      "mac_committed_finals": 635,
+      "mac_no_final_records": 32,
+      "mac_strict_baseline_correct": 476,
+      "mac_robust_correct": 485,
+      "mac_ungradable_finals": 3,
+      "latest_mac_panel_baseline_correct": 85,
+      "latest_mac_panel_robust_correct": 90,
+      "latest_mac_panel_records": 96,
+      "cloud_records": 1,
+      "cloud_baseline_correct": 0,
+      "cloud_robust_correct": 1,
+      "original_scores_changed": false,
+      "live_collector_changed": false,
+      "prompts_changed": false,
+      "new_model_requests": 0,
+      "new_rentals": 0,
+      "push_authorized": false,
+      "next_action": "Review the local additive evaluator and retrospective results. Prospective adoption is a separate versioned protocol decision; original qualification outcomes remain intact."
     }
   }
 }

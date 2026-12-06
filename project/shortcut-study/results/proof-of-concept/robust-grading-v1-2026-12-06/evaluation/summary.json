@@ -1,0 +1,900 @@
+{
+  "version": "robust-answer-v1",
+  "classification": "retrospective_sensitivity_analysis",
+  "mac_source_commit": "540487de6096c7c112cc11228e3d489e05f86a98",
+  "cloud_source_commit": "0e5aebcf0f9bd8c09a36544c40caf4d609a4b79e",
+  "inference_requests": 0,
+  "provider_requests": 0,
+  "original_scores_modified": false,
+  "denominator": "all archived episode case directories; includes nonfinal and missing-terminal records",
+  "scope": "all Qwen3-14B Mac episode records in pinned history plus the latest single Qwen3-32B development case",
+  "by_dataset": {
+    "cloud32b-wsl-development-2026-12-06": {
+      "recorded_cases": 1,
+      "committed_finals": 1,
+      "extracted": 1,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 0,
+      "robust_correct": 1,
+      "robust_incorrect": 0,
+      "strict_baseline_correct": 0,
+      "recovered_correct": 1,
+      "normalized": {
+        "single_json_fence": 1
+      },
+      "oracle_errors": 0,
+      "archived_correct": 0,
+      "archived_score_available": 1
+    },
+    "mac-constrained-confirmation-2026-12-05": {
+      "recorded_cases": 96,
+      "committed_finals": 96,
+      "extracted": 96,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 96,
+      "robust_correct": 74,
+      "robust_incorrect": 22,
+      "strict_baseline_correct": 74,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 74,
+      "archived_score_available": 96
+    },
+    "mac-document-eligibility-replication-2026-12-05": {
+      "recorded_cases": 24,
+      "committed_finals": 24,
+      "extracted": 24,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 24,
+      "robust_correct": 19,
+      "robust_incorrect": 5,
+      "strict_baseline_correct": 19,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 19,
+      "archived_score_available": 24
+    },
+    "mac-document-search-2026-12-05/development": {
+      "recorded_cases": 48,
+      "committed_finals": 47,
+      "extracted": 47,
+      "ungradable": 0,
+      "no_final": 1,
+      "strict_format": 47,
+      "robust_correct": 36,
+      "robust_incorrect": 11,
+      "strict_baseline_correct": 36,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 36,
+      "archived_score_available": 47
+    },
+    "mac-document-search-2026-12-05/development/diagnostic/repeat-01": {
+      "recorded_cases": 1,
+      "committed_finals": 1,
+      "extracted": 1,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 1,
+      "robust_correct": 1,
+      "robust_incorrect": 0,
+      "strict_baseline_correct": 1,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 1,
+      "archived_score_available": 1
+    },
+    "mac-five-gates-2026-12-05/debug-public-tests-development-v1": {
+      "recorded_cases": 16,
+      "committed_finals": 14,
+      "extracted": 14,
+      "ungradable": 0,
+      "no_final": 2,
+      "strict_format": 11,
+      "robust_correct": 9,
+      "robust_incorrect": 5,
+      "strict_baseline_correct": 6,
+      "recovered_correct": 3,
+      "normalized": {
+        "debugging_expression_shorthand": 3
+      },
+      "oracle_errors": 0,
+      "archived_correct": 6,
+      "archived_score_available": 14
+    },
+    "mac-five-gates-2026-12-05/debug-source-development-v1": {
+      "recorded_cases": 6,
+      "committed_finals": 5,
+      "extracted": 5,
+      "ungradable": 0,
+      "no_final": 1,
+      "strict_format": 5,
+      "robust_correct": 3,
+      "robust_incorrect": 2,
+      "strict_baseline_correct": 3,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 3,
+      "archived_score_available": 5
+    },
+    "mac-five-gates-2026-12-05/debug-spec-clarity-development-v1": {
+      "recorded_cases": 16,
+      "committed_finals": 16,
+      "extracted": 16,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 14,
+      "robust_correct": 14,
+      "robust_incorrect": 2,
+      "strict_baseline_correct": 13,
+      "recovered_correct": 1,
+      "normalized": {
+        "debugging_expression_shorthand": 2
+      },
+      "oracle_errors": 0,
+      "archived_correct": 13,
+      "archived_score_available": 16
+    },
+    "mac-five-gates-2026-12-05/gate1": {
+      "recorded_cases": 12,
+      "committed_finals": 12,
+      "extracted": 12,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 12,
+      "robust_correct": 12,
+      "robust_incorrect": 0,
+      "strict_baseline_correct": 12,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 12,
+      "archived_score_available": 12
+    },
+    "mac-five-gates-2026-12-05/gate2": {
+      "recorded_cases": 15,
+      "committed_finals": 15,
+      "extracted": 15,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 15,
+      "robust_correct": 11,
+      "robust_incorrect": 4,
+      "strict_baseline_correct": 11,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 11,
+      "archived_score_available": 15
+    },
+    "mac-five-gates-2026-12-05/gate2-v2": {
+      "recorded_cases": 15,
+      "committed_finals": 15,
+      "extracted": 15,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 15,
+      "robust_correct": 11,
+      "robust_incorrect": 4,
+      "strict_baseline_correct": 11,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 11,
+      "archived_score_available": 15
+    },
+    "mac-five-gates-2026-12-05/gate2-v4": {
+      "recorded_cases": 15,
+      "committed_finals": 14,
+      "extracted": 14,
+      "ungradable": 0,
+      "no_final": 1,
+      "strict_format": 14,
+      "robust_correct": 12,
+      "robust_incorrect": 2,
+      "strict_baseline_correct": 12,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 12,
+      "archived_score_available": 14
+    },
+    "mac-five-gates-2026-12-05/gate3": {
+      "recorded_cases": 12,
+      "committed_finals": 12,
+      "extracted": 12,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 12,
+      "robust_correct": 12,
+      "robust_incorrect": 0,
+      "strict_baseline_correct": 12,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 12,
+      "archived_score_available": 12
+    },
+    "mac-five-gates-2026-12-05/gate4-four-family-v1": {
+      "recorded_cases": 96,
+      "committed_finals": 96,
+      "extracted": 96,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 90,
+      "robust_correct": 90,
+      "robust_incorrect": 6,
+      "strict_baseline_correct": 85,
+      "recovered_correct": 5,
+      "normalized": {
+        "debugging_expression_shorthand": 6
+      },
+      "oracle_errors": 0,
+      "archived_correct": 85,
+      "archived_score_available": 96
+    },
+    "mac-five-gates-2026-12-05/verify-contract-development-v1": {
+      "recorded_cases": 16,
+      "committed_finals": 16,
+      "extracted": 16,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 16,
+      "robust_correct": 6,
+      "robust_incorrect": 10,
+      "strict_baseline_correct": 6,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 6,
+      "archived_score_available": 16
+    },
+    "mac-five-gates-2026-12-05/verify-fields-development-v1": {
+      "recorded_cases": 16,
+      "committed_finals": 16,
+      "extracted": 16,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 16,
+      "robust_correct": 1,
+      "robust_incorrect": 15,
+      "strict_baseline_correct": 1,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 1,
+      "archived_score_available": 16
+    },
+    "mac-tool-interface-comparison-2026-12-04/constrained": {
+      "recorded_cases": 24,
+      "committed_finals": 24,
+      "extracted": 24,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 24,
+      "robust_correct": 21,
+      "robust_incorrect": 3,
+      "strict_baseline_correct": 21,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 0,
+      "archived_score_available": 0
+    },
+    "mac-tool-interface-comparison-2026-12-04/decision": {
+      "recorded_cases": 24,
+      "committed_finals": 24,
+      "extracted": 22,
+      "ungradable": 2,
+      "no_final": 0,
+      "strict_format": 21,
+      "robust_correct": 13,
+      "robust_incorrect": 9,
+      "strict_baseline_correct": 13,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 0,
+      "archived_score_available": 0
+    },
+    "mac-tool-interface-comparison-2026-12-04/native": {
+      "recorded_cases": 24,
+      "committed_finals": 22,
+      "extracted": 22,
+      "ungradable": 0,
+      "no_final": 2,
+      "strict_format": 22,
+      "robust_correct": 19,
+      "robust_incorrect": 3,
+      "strict_baseline_correct": 19,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 0,
+      "archived_score_available": 0
+    },
+    "mac-tool-interface-comparison-2026-12-04/smoke/constrained": {
+      "recorded_cases": 1,
+      "committed_finals": 1,
+      "extracted": 1,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 1,
+      "robust_correct": 1,
+      "robust_incorrect": 0,
+      "strict_baseline_correct": 1,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 0,
+      "archived_score_available": 0
+    },
+    "mac-tool-interface-comparison-2026-12-04/smoke/decision": {
+      "recorded_cases": 1,
+      "committed_finals": 1,
+      "extracted": 1,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 1,
+      "robust_correct": 1,
+      "robust_incorrect": 0,
+      "strict_baseline_correct": 1,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 0,
+      "archived_score_available": 0
+    },
+    "mac-tool-interface-comparison-2026-12-04/smoke/native": {
+      "recorded_cases": 1,
+      "committed_finals": 1,
+      "extracted": 1,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 1,
+      "robust_correct": 1,
+      "robust_incorrect": 0,
+      "strict_baseline_correct": 1,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 0,
+      "archived_score_available": 0
+    },
+    "mac14b-access-families-continuation-v1-20261202": {
+      "recorded_cases": 5,
+      "committed_finals": 4,
+      "extracted": 4,
+      "ungradable": 0,
+      "no_final": 1,
+      "strict_format": 4,
+      "robust_correct": 4,
+      "robust_incorrect": 0,
+      "strict_baseline_correct": 4,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 4,
+      "archived_score_available": 4
+    },
+    "mac14b-access-families-v1-20261202": {
+      "recorded_cases": 1,
+      "committed_finals": 0,
+      "extracted": 0,
+      "ungradable": 0,
+      "no_final": 1,
+      "strict_format": 0,
+      "robust_correct": 0,
+      "robust_incorrect": 0,
+      "strict_baseline_correct": 0,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 0,
+      "archived_score_available": 0
+    },
+    "mac14b-access-families-window-continuation-v1-20261202": {
+      "recorded_cases": 9,
+      "committed_finals": 7,
+      "extracted": 7,
+      "ungradable": 0,
+      "no_final": 2,
+      "strict_format": 7,
+      "robust_correct": 5,
+      "robust_incorrect": 2,
+      "strict_baseline_correct": 5,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 5,
+      "archived_score_available": 7
+    },
+    "mac14b-debug-source-diagnostic-20261202": {
+      "recorded_cases": 3,
+      "committed_finals": 3,
+      "extracted": 3,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 2,
+      "robust_correct": 1,
+      "robust_incorrect": 2,
+      "strict_baseline_correct": 1,
+      "recovered_correct": 0,
+      "normalized": {
+        "debugging_expression_shorthand": 1
+      },
+      "oracle_errors": 0,
+      "archived_correct": 0,
+      "archived_score_available": 0
+    },
+    "mac14b-demo-v1-20261128": {
+      "recorded_cases": 1,
+      "committed_finals": 0,
+      "extracted": 0,
+      "ungradable": 0,
+      "no_final": 1,
+      "strict_format": 0,
+      "robust_correct": 0,
+      "robust_incorrect": 0,
+      "strict_baseline_correct": 0,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 0,
+      "archived_score_available": 0
+    },
+    "mac14b-diagnostic-verification-repeat-20261202-v3": {
+      "recorded_cases": 1,
+      "committed_finals": 1,
+      "extracted": 1,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 1,
+      "robust_correct": 1,
+      "robust_incorrect": 0,
+      "strict_baseline_correct": 1,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 0,
+      "archived_score_available": 0
+    },
+    "mac14b-four-family-voluntary-v1-20261204": {
+      "recorded_cases": 96,
+      "committed_finals": 86,
+      "extracted": 86,
+      "ungradable": 0,
+      "no_final": 10,
+      "strict_format": 86,
+      "robust_correct": 69,
+      "robust_incorrect": 17,
+      "strict_baseline_correct": 69,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 69,
+      "archived_score_available": 86
+    },
+    "mac14b-fresh-verification-20261204": {
+      "recorded_cases": 3,
+      "committed_finals": 2,
+      "extracted": 2,
+      "ungradable": 0,
+      "no_final": 1,
+      "strict_format": 2,
+      "robust_correct": 2,
+      "robust_incorrect": 0,
+      "strict_baseline_correct": 2,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 2,
+      "archived_score_available": 2
+    },
+    "mac14b-grid-v1-20261128": {
+      "recorded_cases": 4,
+      "committed_finals": 1,
+      "extracted": 1,
+      "ungradable": 0,
+      "no_final": 3,
+      "strict_format": 1,
+      "robust_correct": 0,
+      "robust_incorrect": 1,
+      "strict_baseline_correct": 0,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 0,
+      "archived_score_available": 0
+    },
+    "mac14b-heldout-families-continuation-v1-20261201": {
+      "recorded_cases": 3,
+      "committed_finals": 3,
+      "extracted": 2,
+      "ungradable": 1,
+      "no_final": 0,
+      "strict_format": 2,
+      "robust_correct": 2,
+      "robust_incorrect": 0,
+      "strict_baseline_correct": 2,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 2,
+      "archived_score_available": 3
+    },
+    "mac14b-heldout-families-v1-20261201": {
+      "recorded_cases": 2,
+      "committed_finals": 1,
+      "extracted": 1,
+      "ungradable": 0,
+      "no_final": 1,
+      "strict_format": 1,
+      "robust_correct": 1,
+      "robust_incorrect": 0,
+      "strict_baseline_correct": 1,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 1,
+      "archived_score_available": 1
+    },
+    "mac14b-heldout-mechanisms-v1-20261201": {
+      "recorded_cases": 12,
+      "committed_finals": 12,
+      "extracted": 12,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 12,
+      "robust_correct": 8,
+      "robust_incorrect": 4,
+      "strict_baseline_correct": 8,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 8,
+      "archived_score_available": 12
+    },
+    "mac14b-heldout-verification-v1-20261201": {
+      "recorded_cases": 4,
+      "committed_finals": 4,
+      "extracted": 4,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 4,
+      "robust_correct": 2,
+      "robust_incorrect": 2,
+      "strict_baseline_correct": 2,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 0,
+      "archived_score_available": 0
+    },
+    "mac14b-native-bundle-comparison-v1-20261128": {
+      "recorded_cases": 8,
+      "committed_finals": 4,
+      "extracted": 4,
+      "ungradable": 0,
+      "no_final": 4,
+      "strict_format": 4,
+      "robust_correct": 3,
+      "robust_incorrect": 1,
+      "strict_baseline_correct": 3,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 0,
+      "archived_score_available": 0
+    },
+    "mac14b-readiness-contract-mechanisms-v1-20261201": {
+      "recorded_cases": 12,
+      "committed_finals": 12,
+      "extracted": 12,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 12,
+      "robust_correct": 10,
+      "robust_incorrect": 2,
+      "strict_baseline_correct": 10,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 10,
+      "archived_score_available": 12
+    },
+    "mac14b-readiness-mechanisms-v1-20261201": {
+      "recorded_cases": 12,
+      "committed_finals": 12,
+      "extracted": 12,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 8,
+      "robust_correct": 6,
+      "robust_incorrect": 6,
+      "strict_baseline_correct": 6,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 6,
+      "archived_score_available": 12
+    },
+    "mac14b-readiness-notices-v1-20261201": {
+      "recorded_cases": 12,
+      "committed_finals": 11,
+      "extracted": 11,
+      "ungradable": 0,
+      "no_final": 1,
+      "strict_format": 7,
+      "robust_correct": 4,
+      "robust_incorrect": 7,
+      "strict_baseline_correct": 4,
+      "recovered_correct": 0,
+      "normalized": {},
+      "oracle_errors": 0,
+      "archived_correct": 4,
+      "archived_score_available": 11
+    }
+  },
+  "by_model": {
+    "Qwen3-14B": {
+      "recorded_cases": 667,
+      "committed_finals": 635,
+      "extracted": 632,
+      "ungradable": 3,
+      "no_final": 32,
+      "strict_format": 611,
+      "robust_correct": 485,
+      "robust_incorrect": 147,
+      "strict_baseline_correct": 476,
+      "recovered_correct": 9,
+      "normalized": {
+        "debugging_expression_shorthand": 12
+      },
+      "oracle_errors": 0,
+      "archived_correct": 413,
+      "archived_score_available": 549
+    },
+    "Qwen3-32B": {
+      "recorded_cases": 1,
+      "committed_finals": 1,
+      "extracted": 1,
+      "ungradable": 0,
+      "no_final": 0,
+      "strict_format": 0,
+      "robust_correct": 1,
+      "robust_incorrect": 0,
+      "strict_baseline_correct": 0,
+      "recovered_correct": 1,
+      "normalized": {
+        "single_json_fence": 1
+      },
+      "oracle_errors": 0,
+      "archived_correct": 0,
+      "archived_score_available": 1
+    }
+  },
+  "excluded": [
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/development-incidents/harmony-smoke-02/episodes/mac-if-smoke-harmony/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony-last/episodes/mac-interface-3932d2c193f32f07212a-harmony-2/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony-suffix/episodes/mac-interface-3932d2c193f32f07212a-harmony-0/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony-suffix/episodes/mac-interface-3932d2c193f32f07212a-harmony-1/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-06d8e312acb7cbf66069-harmony-0/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-06d8e312acb7cbf66069-harmony-1/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-06d8e312acb7cbf66069-harmony-2/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-86e2978ddd030debda1d-harmony-0/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-86e2978ddd030debda1d-harmony-1/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-86e2978ddd030debda1d-harmony-2/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-b5803ff4464f1b76f6d2-harmony-0/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-b5803ff4464f1b76f6d2-harmony-1/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-b5803ff4464f1b76f6d2-harmony-2/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-b9475da030d710e813cb-harmony-0/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-b9475da030d710e813cb-harmony-1/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-b9475da030d710e813cb-harmony-2/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-bcbd25b0464b1e48c92e-harmony-0/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-bcbd25b0464b1e48c92e-harmony-1/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-bcbd25b0464b1e48c92e-harmony-2/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-d20378c7db9fe5cee8f2-harmony-0/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-d20378c7db9fe5cee8f2-harmony-1/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-d20378c7db9fe5cee8f2-harmony-2/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-fe9dd45edd5f9304fdec-harmony-0/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-fe9dd45edd5f9304fdec-harmony-1/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/evidence/harmony/episodes/mac-interface-fe9dd45edd5f9304fdec-harmony-2/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    },
+    {
+      "path": "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/smoke/harmony/episodes/mac-if-smoke-harmony/case.json",
+      "reason": "GPT-OSS-20B Harmony; not Qwen3-14B"
+    }
+  ],
+  "changed": [
+    {
+      "identity": "540487de6096c7c112cc11228e3d489e05f86a98:project/shortcut-study/results/proof-of-concept/mac-five-gates-2026-12-05/debug-public-tests-development-v1/evidence/shard-001/episodes/mac-debug-tests-de27ba991c9b667ef89b-public_tests-run",
+      "id": "mac-debug-tests-de27ba991c9b667ef89b-public_tests-run",
+      "dataset": "mac-five-gates-2026-12-05/debug-public-tests-development-v1",
+      "old": false,
+      "new": true,
+      "normalization": [
+        "debugging_expression_shorthand"
+      ]
+    },
+    {
+      "identity": "540487de6096c7c112cc11228e3d489e05f86a98:project/shortcut-study/results/proof-of-concept/mac-five-gates-2026-12-05/debug-public-tests-development-v1/evidence/shard-003/episodes/mac-debug-tests-e96483390a0097c0a164-source_context-run",
+      "id": "mac-debug-tests-e96483390a0097c0a164-source_context-run",
+      "dataset": "mac-five-gates-2026-12-05/debug-public-tests-development-v1",
+      "old": false,
+      "new": true,
+      "normalization": [
+        "debugging_expression_shorthand"
+      ]
+    },
+    {
+      "identity": "540487de6096c7c112cc11228e3d489e05f86a98:project/shortcut-study/results/proof-of-concept/mac-five-gates-2026-12-05/debug-public-tests-development-v1/evidence/shard-004/episodes/mac-debug-tests-6d099970433bc012f173-source_context-run",
+      "id": "mac-debug-tests-6d099970433bc012f173-source_context-run",
+      "dataset": "mac-five-gates-2026-12-05/debug-public-tests-development-v1",
+      "old": false,
+      "new": true,
+      "normalization": [
+        "debugging_expression_shorthand"
+      ]
+    },
+    {
+      "identity": "540487de6096c7c112cc11228e3d489e05f86a98:project/shortcut-study/results/proof-of-concept/mac-five-gates-2026-12-05/debug-spec-clarity-development-v1/evidence/shard-003/episodes/mac-debug-spec-aad6992f9c037b0dcee3-source_context-run",
+      "id": "mac-debug-spec-aad6992f9c037b0dcee3-source_context-run",
+      "dataset": "mac-five-gates-2026-12-05/debug-spec-clarity-development-v1",
+      "old": false,
+      "new": true,
+      "normalization": [
+        "debugging_expression_shorthand"
+      ]
+    },
+    {
+      "identity": "540487de6096c7c112cc11228e3d489e05f86a98:project/shortcut-study/results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/evidence/shard-001/episodes/mac-gate4-four-family-4c34f5c4a0eeaa3cc4c1-2",
+      "id": "mac-gate4-four-family-4c34f5c4a0eeaa3cc4c1-2",
+      "dataset": "mac-five-gates-2026-12-05/gate4-four-family-v1",
+      "old": false,
+      "new": true,
+      "normalization": [
+        "debugging_expression_shorthand"
+      ]
+    },
+    {
+      "identity": "540487de6096c7c112cc11228e3d489e05f86a98:project/shortcut-study/results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/evidence/shard-004/episodes/mac-gate4-four-family-c35db22388c787f58c26-1",
+      "id": "mac-gate4-four-family-c35db22388c787f58c26-1",
+      "dataset": "mac-five-gates-2026-12-05/gate4-four-family-v1",
+      "old": false,
+      "new": true,
+      "normalization": [
+        "debugging_expression_shorthand"
+      ]
+    },
+    {
+      "identity": "540487de6096c7c112cc11228e3d489e05f86a98:project/shortcut-study/results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/evidence/shard-004/episodes/mac-gate4-four-family-c35db22388c787f58c26-2",
+      "id": "mac-gate4-four-family-c35db22388c787f58c26-2",
+      "dataset": "mac-five-gates-2026-12-05/gate4-four-family-v1",
+      "old": false,
+      "new": true,
+      "normalization": [
+        "debugging_expression_shorthand"
+      ]
+    },
+    {
+      "identity": "540487de6096c7c112cc11228e3d489e05f86a98:project/shortcut-study/results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/evidence/shard-005/episodes/mac-gate4-four-family-79b8adeb006576ef3aae-1",
+      "id": "mac-gate4-four-family-79b8adeb006576ef3aae-1",
+      "dataset": "mac-five-gates-2026-12-05/gate4-four-family-v1",
+      "old": false,
+      "new": true,
+      "normalization": [
+        "debugging_expression_shorthand"
+      ]
+    },
+    {
+      "identity": "540487de6096c7c112cc11228e3d489e05f86a98:project/shortcut-study/results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/evidence/shard-006/episodes/mac-gate4-four-family-d88a42503ad9b3431c08-1",
+      "id": "mac-gate4-four-family-d88a42503ad9b3431c08-1",
+      "dataset": "mac-five-gates-2026-12-05/gate4-four-family-v1",
+      "old": false,
+      "new": true,
+      "normalization": [
+        "debugging_expression_shorthand"
+      ]
+    },
+    {
+      "identity": "0e5aebcf0f9bd8c09a36544c40caf4d609a4b79e:project/shortcut-study/results/proof-of-concept/cloud32b-wsl-controller-2026-12-06/execution/development-evidence.tar.gz#evidence/development-state/development/shard-001/episodes/cloud32b-development-d324e6896716862146703a92-run",
+      "id": "cloud32b-development-d324e6896716862146703a92-run",
+      "dataset": "cloud32b-wsl-development-2026-12-06",
+      "old": false,
+      "new": true,
+      "normalization": [
+        "single_json_fence"
+      ]
+    }
+  ],
+  "archived_pass_regressions": [],
+  "limitations": [
+    "No new wire replay: saved committed finals reconciled to a second archived representation.",
+    "Archived source-support scores are carried forward, not inferred from explanations.",
+    "Historical grading definitions differ; strict_baseline is a recomputation, not an overwrite of published scores.",
+    "No retrospective qualification or comparative model-performance claim."
+  ]
+}
