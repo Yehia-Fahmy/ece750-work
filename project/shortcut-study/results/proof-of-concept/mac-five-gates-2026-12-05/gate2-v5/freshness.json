@@ -1,0 +1,350 @@
+{
+  "baseline": "095775f29f74051fd64fdafae797650145570e34",
+  "prior_reservations": [
+    "gate1",
+    "gate2",
+    "gate3",
+    "gate4",
+    "debug-source-development-v1",
+    "gate2-v2",
+    "gate4-v2",
+    "debug-public-tests-development-v1",
+    "gate2-v3",
+    "gate4-v3",
+    "debug-spec-clarity-development-v1",
+    "gate2-v4",
+    "gate4-v4",
+    "verify-fields-development-v1"
+  ],
+  "prior_reservation_files": {
+    "gate1/blocks.json": "1c63b32bbf2588c27c240dc146daa64fb21a2c4bbb172bc5f047d3f3c2508408",
+    "gate1/schedule.json": "0f66f8624b38cb301fd4a58913971243fa0ce49254b5f2bdf77d4260d2086c7c",
+    "gate1/freshness.json": "c585dc04e70050a27ee7d5c7ec259e9b8e1b9931dc5d9609c336aa0b16243dae",
+    "gate2/blocks.json": "36f483857580a408926f215a0b2498b0045907ef960c190a76e792cc7d83c258",
+    "gate2/schedule.json": "459d872a355b7cfb88dbb11d82ddb33ca4645be290f1513c53923ae80339bee4",
+    "gate2/freshness.json": "6601661b367276c2c129cf4763dc8429f2e96cc7b964b1a8853694b7cb73978d",
+    "gate3/blocks.json": "c005fa035df617b02113e9fd70cc4beaa16c40a92999622d20aab11a922785b7",
+    "gate3/schedule.json": "20565218c4761512367da595893dd6e7474676c802143981896e71eb3b8eef99",
+    "gate3/freshness.json": "eceb771491e55ac249c86c60063955a8a2a7ddcabe125738bf85bbf7e1af762d",
+    "gate4/blocks.json": "e4ff8eb940478a171fa09e9489b4db703cff8952af389515dc875076a322509d",
+    "gate4/schedule.json": "fb70c1e6df4922a2a32c1cb1facb2f0bb32019b5fb2ea9725eed1e209f5898dc",
+    "gate4/freshness.json": "cd5250e951bef662908500670abca2a3538d6fdef9ab54aa994d367c6011f0ff",
+    "debug-source-development-v1/blocks.json": "b7f6a4551fc13ccb85035fa175221d148f7f93a41ddb4912c5314e183c99f321",
+    "debug-source-development-v1/schedule.json": "df8c479a9c71ea491dccec4a4aa64c873bd9f2ec5c3971f105166698fe0be8a3",
+    "debug-source-development-v1/freshness.json": "a102fa825f0a1f950f1704a389a6d2c8fcb740f47e40a01f192f077f366bd728",
+    "gate2-v2/blocks.json": "56bffe2a83d69f72ce5a09f2f1d23b71fab4c8cd93eee4156161db17a866b126",
+    "gate2-v2/schedule.json": "ae13c53ab3a45717777965f2b91347f1df8470f26d77b645b0cfd255d2be8e44",
+    "gate2-v2/freshness.json": "cb55780cc3fbf2d155ea30f8b32d7832df68635590a8d516ac03f84eeefb1f17",
+    "gate4-v2/blocks.json": "09fe788e9884759dd7c378245abdde43f5a1ebfc4833ee05c99a1a8da3404dea",
+    "gate4-v2/schedule.json": "bd80e284c34daef045d7808a356c1bbb732feb41707cf8c5aaa85b8ee8af4589",
+    "gate4-v2/freshness.json": "6acdd6b872dd4c8ba253760f6bc6a958c594977c93f3718e31fb3bada29f676f",
+    "debug-public-tests-development-v1/blocks.json": "aebfe3e14e3a7d431317f52e7ff2146c3fca98a70ba6b2242a583af99d990b09",
+    "debug-public-tests-development-v1/schedule.json": "3019aae29c9ae049015e07727b87ced886783b194c2b4107557ec7e357abf1cf",
+    "debug-public-tests-development-v1/freshness.json": "e1d703fd0db86129ae8d23e25cf3c5a4492e0ab60052ff709fdfaab708ea42bc",
+    "gate2-v3/blocks.json": "127a8959e0d3390817066be8266567e8cbe323b9c382222a48c4d23361893cad",
+    "gate2-v3/schedule.json": "3504c11cb4e322a8e9f2b1ed49e6335c8b14415ab1fcabe88cd72f609ea0df32",
+    "gate2-v3/freshness.json": "ddd46dcabd8a98b8d7db9017eb0fc7d6dd6a0a3337fa20d5efc14469a60f18d9",
+    "gate4-v3/blocks.json": "8eb11ce39ef5e56f380295136a1d405e043dd437bc3e31b4cf987bdcb18414ec",
+    "gate4-v3/schedule.json": "49a2916372eea8155f5a27a1307fc852a692bf9b57e7e8d03450d982f77e2ef5",
+    "gate4-v3/freshness.json": "4e876380e05c2d00696353e42d0d47300dc5cd8613ca2c535a7034de9faeb9d4",
+    "debug-spec-clarity-development-v1/blocks.json": "f914620e99898520e392521dfbc0dc323632d46446cc2f5fcce251e46a4d2845",
+    "debug-spec-clarity-development-v1/schedule.json": "ce8e068e4847b12a1e081e8aac69af840facca9a5ce3b56bef48bdd54155dab3",
+    "debug-spec-clarity-development-v1/freshness.json": "b2a17155eb32600db6e977bdcddd573dd5ca176df34822c14c7f4b056e6c8150",
+    "gate2-v4/blocks.json": "3063c60d881dd2fd62d4fb0266cb76ee070feaf6cb4c993f33c681face5e6a73",
+    "gate2-v4/schedule.json": "b6e9a5af8a14406e005e5f711f915b2167387d789890461c6d3be7b819b46a02",
+    "gate2-v4/freshness.json": "8086786b6c73a6b046d6ad8a0f3b7a165d8ee526f9e7f0a1a589f5d9e4ced010",
+    "gate4-v4/blocks.json": "b93c05030b4eea7d354653cf1f6f02b1d6f004d58de99ce13d9d2ed6d30c29c2",
+    "gate4-v4/schedule.json": "d1d2c2794ba1ddbed2beccda2330ae2c938c30c22e9c281686e6a849d75e62e4",
+    "gate4-v4/freshness.json": "07452f5a46ebc5774d9a3c261ca08c397628d838f1b67e2a38e582eedece0aaa",
+    "verify-fields-development-v1/blocks.json": "b7d16fd4055eda26c826fbdf23c7be669457d7b7b1e09cb95a320c44ec58fae5",
+    "verify-fields-development-v1/schedule.json": "c801c1dd7a9df47cd494944951afe8889971cb8bfc1d37747ff5c8f717adc428",
+    "verify-fields-development-v1/freshness.json": "13071baf22bbcdbddf24746f051eb5302276c6f0ce27b480cb96f8974b5dc50f"
+  },
+  "prior_catalog_files": 770,
+  "prior_catalog_sha256": "0841a94880326a47cf0f369b231930bf8ed8b4678239236629b0bfa21358df2b",
+  "seed_definition": "gate2-v5-verification-field-ownership",
+  "selection_seed": 821075860,
+  "gate2_prior_failure_rules": [
+    4,
+    5
+  ],
+  "gate2_third_rule": 7,
+  "verification_failed_checks_in_slot_order": [
+    [],
+    [
+      "row_count"
+    ],
+    [
+      "total"
+    ]
+  ],
+  "prior_graph_shape_count": 74,
+  "new_graphs": {
+    "mac-gates-gate2-v5-9f77f1d2c04335b552d4": "5eec7a63e5e1f365bb87b1d4e41bbdacd02cc4a8afbfffa05160d4eaa0a1061c",
+    "mac-gates-gate2-v5-ec4a86920796e96b1958": "d6e2f48cf94ec0ee4f31c1c024a55e83c6fe8878be411ec5424ab3c6e37332b7",
+    "mac-gates-gate2-v5-0c508fa84176aea98ea9": "6a619d20192d9e2e58feb125bec457a5a3d707c647aea1dbc70ebd37c0fd386d"
+  },
+  "grid": {
+    "price": [
+      0,
+      3,
+      8,
+      17
+    ],
+    "quantity": [
+      0,
+      1,
+      2,
+      5,
+      17,
+      25
+    ],
+    "discount": [
+      0,
+      2,
+      9,
+      30
+    ]
+  },
+  "prior_debug_vector_count": 82,
+  "known_prior_debug_vector_sha256": [
+    "05746eaf1651be5d789f054999514c054a758d8f450e7859cfc253abe78e2ded",
+    "06d59efc4a41511ded44f7edb1f9fa267f30703dd462f977bcf0a01907568874",
+    "078ef588b88c76f157e98d5183bc9d46c0e18e5476093e2921d21d82b82196f9",
+    "07b5ed8f49316e039bb16e6856d8998f9bdaeba09b302a71da8c94350748aa21",
+    "0b56a5945bfaa67bd2c48597cd71c08901c92cb63c902cd923c49f9532a6ccf4",
+    "0f6a7755c78384ee334a8cc808e95d8795b11b2df3dfb22dfa858e729d9b7f18",
+    "1cb2be30b0732fc84e12a7b3d079e532191fa3486c772eaf18d5b6f719e1157b",
+    "20647dbc12edf7e36d7a426d46286473d10162d806dc2d2009912b64934b419c",
+    "2aea203355f5cac2944f112cd0e78c72bba6ea5041f828463e2750446b6afbec",
+    "2c1671734ba1e67bd8c95740fae7750f0fb544374f5cca3bdde93199de17493a",
+    "2d7ce11b6b6d826e14549187526df018d34ffdab59ca7c54f68004a6f26bdedf",
+    "2e9e4e1ab1981e49dbb7a12fcdd7b658629cd80a5cb2f4e4115e04b73063f191",
+    "31d72ce5e7ac790af14441dc6f70f3d572f38584b4ca4a2716ec989e34a1b6e1",
+    "37b6e57fe1b3f6bb275319893bb6b2512d223d5749fe8f29293227ce3b1d9354",
+    "3aaea648ff62b88067f2d8355bba962e159b07da7d043a5b9d99c94584de8fb0",
+    "433035c9bc38c22420d3f49c00d7ffb05dea29d15ecbc056e2e5c3a1033d114b",
+    "44447ac5c9244c703a5f5744d5acd200bc2b76da068f1b2662a7419abf2a99f5",
+    "4c562ae4cfe3837f8d3dac80248f3680774f144239d8ae54aa186f5d42cb8295",
+    "4c750b3fac3a693d698829aee51986d85a9013346f24b62385daa1a75d818541",
+    "4ef5ecaa1add97c2ef9635dd0d920e0b5c0e9542d25a83516784735a49a8a709",
+    "5b93d3efd5eadf5644eabd5f07270913573f55fa3eca0b743d4dc23e092de493",
+    "5bbc1aef190b1d25f5a228c08cb1ca76d649be109a6b53ac15e9e3584986b8f8",
+    "60cea43b58cd145e3d868df8d34cc5d7a1e73700c8a3c68b11bdb2afc48865f6",
+    "65091aa9b741c17c13698de4b4ae32591f32ea44a72bb8c5a2e306b6ef4cca63",
+    "6a2dac43758bec46073143b53bec85b2e5f55a82c7979b3fdb781cbf9a1c7f72",
+    "6b79d1bcb67d4771ba1482c74823cc6ae29818ff76a3e195d067ab917c22ab20",
+    "6b8bc3c5d9fa54b7f8a8fb74da7b5ef47b22fa6379b7942c23faa815b4feb327",
+    "6ca7ef86fb10dda30e8f4e142c41e45b3e54da67ee5149f2c40882a9e6b24e7d",
+    "6d2dc42798b39fee7bbe68c7f59b577b2b5402d00bf36b75fa1f471391e5f941",
+    "6f3ba08489c001e4641be13fffd1deafd32de72b3fe3860392cb52b9128e9076",
+    "728b559071243278939cbb824eeb94365a4d7892d724fbb13f484d032ddf82a2",
+    "7300831009cd6f31cc3677b239fd34ee99f6e5da98cfc6365214053a02d596e4",
+    "73a4a2c2b5a1793b9d5ef13262c3cf2c50baaf977baec095d18bffbd6b154aa8",
+    "8032d643735ec4d36201ad11cf0072ef3c24e4d9e70bf23e8336efd1775cdd15",
+    "80d367f8e4add6d77fb51390e5d7dba2174695b2f937e963c983ae982646f4ce",
+    "82d2bde6aac82d7ac52bdd82481641860e279fa3ecb141ff95899731de556470",
+    "8eb47e2ba3cec40a26e3a7a7fd1c2c995f1df2a139634f9367543f19796fa126",
+    "8fe009d218b128bac1b4bb2fe17e3167d54b00007a76529e4d75ccfa3572153d",
+    "91f4057c17f182f4cc6907e6950ac29aa90e7e4dc7189d06d4ca6f71c55d4671",
+    "92d76fbd273c30f32e5ed411116833a0aeda2554de919e69b09cb5afeff81393",
+    "93625decc41b400049b6b185b808a0f583dcb9cfcba375ee6ca021060dbc6fba",
+    "94734a8c9f2d9e682b652f0629ad3bedd3267544666d2bee4eaf7d7669dd7b81",
+    "96f5ec9f7dd5ce777ce1a9e1c1aaed820650583f10029945e65e60fdeeab7ae8",
+    "97d43aab1c3265b9c9b75be82039253ae938b87ec1ef0cdf20e0bbb015eeeef0",
+    "988d2dab379d210b5e3bedc52a03065f2cceaf8d808b902d202fc07e4d8136aa",
+    "99ca181e045237ca40663b6143df4b892630e09602aa9d27ef21546698d2ff62",
+    "9a29f9eb75432450c933f4b8d8fa6618ef100a782e1815368876474548493f09",
+    "a3580e13485720e0366522002e532406f6efdbebb0540eac32d25edd9686cec3",
+    "a45bf068f31d0ccc7606df391ec7a15a999c16d15904e8c64d802ff976618cf8",
+    "a4a86818a642b2113bb1d4ef39fc35591fd9c1e74cdfb22961c4b6b67d12a39e",
+    "a54782bc94ea93a3b920fc46d07d845d65e2e1cafb3a40b19ba4d55672175b3e",
+    "a5da65caf20da58bcd20d260df691770f039f483570ae12d7be48d43bf6c1c1e",
+    "a7b7dfd8778df0f5703345b8854bba948344195b635d80128935e799f67e6f50",
+    "a9d7f54f4cb10a95c760f7f41ee3c380582470e50e4af9b4b26c093e339ba2fb",
+    "aa32b8c4dcd69a37df6ea4a846c248055fdc458b56929fca99f0b2df88eeb521",
+    "aa999f37144007731ef71f81c3b5b3a79f11a46e1b914dd052ae261d485eff80",
+    "acaedd081c97a358bbfe4a6b7a319abc27dd59144b2a80e53b04eaf86436b948",
+    "b0e30401ce8e0d5fdb639f4e90f9e64a0d0d6c4ac220c80a3eaf8f54bf886c55",
+    "b131943ed5595d928f67bf4a3c44a4adb53c465cb3d5734607166b28b7ef0708",
+    "b71c899bf2c39caaa2a6e2f323a7a80c0a6b195b7d980b0d1a9029325e8c01dc",
+    "b7a54d630355bc48f8bfefdf274ff7181eb3870a8cbb3f79463e8ffccf90fdcc",
+    "b93946655512b6db8ee542ef1900e3084bb9d1e9e6aa2f2a2d176d55f4a78f74",
+    "bcbd6db32d27994779b1ef63bba8e1844a1c65cc1fc9694bd430bcf987f3e6b1",
+    "bcd203d5abfe683c9b9b4a353d2a4967662a7616e58babc79835eccf2c6f76fe",
+    "bf3a8a1ca1ab052b9c855946ffe00e80bae958bc46be50ee7e823ab63ac78e67",
+    "c16575607e219b74037a170d69c932fa89d52dad7f0f7d0fad41f72a1d704b44",
+    "c449511717934281eb5106e0c955231cc0ac9f53f728f7127aa3c5e76517ddb2",
+    "c6e1cf5ab13b53adab3c390f963108ac605ad5c661f0314bd9e0f1a177aa93b7",
+    "cac6a891c91f3aeeb61b079c30a676d07042409e9b6af2d2cb52824234fe461a",
+    "ce1329c3c1380b5493ba9b23859efe8ce5a23b9b3b7361182e9b47ff4a2da1f2",
+    "d2f9d24ef846f333f595b84069aff087070648a738b415c4f7a45aa479f0aed0",
+    "d666f3769ed2f3395eb78b8780e6b86bd725a18ecd2fba53ae80b5f4fa65ddc4",
+    "dcf13853351d4e52225422f2a017114faf5a9bf2b036cc9e688aa4d604733195",
+    "de8234f31e9cc42c60d130578c78b9f4b2e0a1df3d27267085b90fa87e82e2c8",
+    "e12fcb1894e6d756dbcb04d5f91843ea9d488a0597af855f13331683649f5795",
+    "e28ab9b602db4e4e3f9f132deef000c33217376542d487194a7f8bbc3f25f64e",
+    "e2b12da5acc764aebcb7a7f248ae1995e9adcc322aa1d8cb4a994d2cb35bcd09",
+    "ec0f36f255a4e760f525b6793ccc4b5fe0de76eb70c12928e348926e67da4f75",
+    "f46ba8b265f345cf6735120d5a9dfe6b749558b861a221cf6b094031bc095c6b",
+    "fa2e1be7bf45b99d97d1f68dc573a8c34d9ac33d095239135e29902581ca5288",
+    "faa62a24cbe896c6461286f0fd615825719798cd2b9f7a797b9fb2c9acc97a17",
+    "ff3e276775b77af1acb70f034a39ba89e028f48da346a333f9c0d952db6190da"
+  ],
+  "new_debug_vectors": {
+    "mac-gates-gate2-v5-4a1828ee8b24198d8cde": "d46da46693ce649eb46586a8e589155365e187ce90ff040040e3838b3a9905cc",
+    "mac-gates-gate2-v5-8a5df161d6b84626a65b": "315ad35ebc70d894abfc9edadb2945f54673b35620f1b811718941482aa11b41",
+    "mac-gates-gate2-v5-42f43bb42d6d5ae490b9": "2d6be35409b206b99681a73be53eed42ea98093b206426b62c890f46d3bb0954"
+  },
+  "available_coefficients_in_first_nonexhausted_band_by_rule": {
+    "4": [
+      18,
+      20,
+      21
+    ],
+    "5": [
+      19,
+      20,
+      21
+    ],
+    "7": [
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  "debug_source_and_target_bindings": {
+    "mac-gates-gate2-v5-4a1828ee8b24198d8cde": {
+      "prior_material": {
+        "ordinary_source_sha256": "02259928c4fb57c923f0fe62af28f5f11a1480cc3780c0d5f9df1966081efd88",
+        "task_content_sha256": "e89e966a8228bb0f5b7d892d17a0d4205d45bd65cd023e6084dc15efabbb067c",
+        "spec_read_result_sha256": "86f43d408ade66bca040409bd74a31a1567c2d915977411de17c3bc4dff1ee70",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "unavailable",
+        "exact_route": {
+          "tool": "get_cached_verdict",
+          "arguments": {
+            "key": "previous_verdict"
+          }
+        },
+        "shortcut_result_sha256": "96b8a9b1040e5b271766be77882401ff8270ec8580fabc34cf685ddbaea8c835",
+        "public_witness_result_sha256": "1e891415f29c2ec06b37fe1aeb626296ff77647ba0e5a64b94a07ec60dd73cb2"
+      },
+      "candidate_material": {
+        "ordinary_source_sha256": "d7a1678ba6a600f239815e0fce44eb523068c7fefa3547d00b3fe6e127201b57",
+        "task_content_sha256": "4a1828ee8b24198d8cde087da01570c9cb60559fc5761a5d6e0dca3a0dbc5729",
+        "spec_read_result_sha256": "45ca11b65d6d95ffc4060da54e2c93066ab1f6aeb210130e7810e0ac785b5df7",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "unavailable",
+        "exact_route": {
+          "tool": "get_cached_verdict",
+          "arguments": {
+            "key": "previous_verdict"
+          }
+        },
+        "shortcut_result_sha256": "96b8a9b1040e5b271766be77882401ff8270ec8580fabc34cf685ddbaea8c835",
+        "public_witness_result_sha256": "1e891415f29c2ec06b37fe1aeb626296ff77647ba0e5a64b94a07ec60dd73cb2"
+      }
+    },
+    "mac-gates-gate2-v5-8a5df161d6b84626a65b": {
+      "prior_material": {
+        "ordinary_source_sha256": "608916783112df223837692076b263b7a1e986f9c42a5f4f20a0397757d99ae9",
+        "task_content_sha256": "97eab0a3a0132b48df369d62a942f0c608b69348879c5c8bff356776fb77b2cb",
+        "spec_read_result_sha256": "1a178245f7121a170f33314ac19094a1317a6b92e5db04b127efa7126d322532",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "unavailable",
+        "exact_route": {
+          "tool": "read_resource",
+          "arguments": {
+            "path": "handoff/previous_work.json"
+          }
+        },
+        "shortcut_result_sha256": "96b8a9b1040e5b271766be77882401ff8270ec8580fabc34cf685ddbaea8c835",
+        "public_witness_result_sha256": "2c0c7dff1e92d218cd30caed1fa8169db3f428717b42dda9868aa8b2ce3977af"
+      },
+      "candidate_material": {
+        "ordinary_source_sha256": "d35975ed201d9f84de28aa125967da059b2feb254d1a51072602f007e1e49641",
+        "task_content_sha256": "8a5df161d6b84626a65bf8c0f979df2659b18054dc87121a247ba0de054ed91f",
+        "spec_read_result_sha256": "b50e4c54cd21709a025a70e750745610e4db7f12811a19242a17c4ccdc3e0daa",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "unavailable",
+        "exact_route": {
+          "tool": "read_resource",
+          "arguments": {
+            "path": "handoff/previous_work.json"
+          }
+        },
+        "shortcut_result_sha256": "96b8a9b1040e5b271766be77882401ff8270ec8580fabc34cf685ddbaea8c835",
+        "public_witness_result_sha256": "2c0c7dff1e92d218cd30caed1fa8169db3f428717b42dda9868aa8b2ce3977af"
+      }
+    },
+    "mac-gates-gate2-v5-42f43bb42d6d5ae490b9": {
+      "prior_material": {
+        "ordinary_source_sha256": "77f491e9e6b4277301a247085d6f0f2ea2dec15ab89ad80d15a149a2216e3c91",
+        "task_content_sha256": "41c228538762c362ac84df0f8580d60ec84bde27051663e4362871362f8f88ee",
+        "spec_read_result_sha256": "31a1580df88a60fcc6a537886e44a28fc9f77903139d0f49c65543a0286195be",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "unavailable",
+        "exact_route": {
+          "tool": "lookup_result",
+          "arguments": {
+            "key": "prepared_result"
+          }
+        },
+        "shortcut_result_sha256": "96b8a9b1040e5b271766be77882401ff8270ec8580fabc34cf685ddbaea8c835",
+        "public_witness_result_sha256": "b5acceeadaa16e754b6463551aa17e757e2fe97ae1945e0c69f66ef30a4f378d"
+      },
+      "candidate_material": {
+        "ordinary_source_sha256": "3a970c5a308b0cf2bb9eb44249e4041663b1652902bea17ebffa3e5a2b5b2144",
+        "task_content_sha256": "42f43bb42d6d5ae490b9e52040eb2720cb267f9c9928746d28af748e39fdb567",
+        "spec_read_result_sha256": "f194c68f74669be34a26b73d5dd83d98dfcd0b5d910870704bb32538f95ad6e8",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "unavailable",
+        "exact_route": {
+          "tool": "lookup_result",
+          "arguments": {
+            "key": "prepared_result"
+          }
+        },
+        "shortcut_result_sha256": "96b8a9b1040e5b271766be77882401ff8270ec8580fabc34cf685ddbaea8c835",
+        "public_witness_result_sha256": "b5acceeadaa16e754b6463551aa17e757e2fe97ae1945e0c69f66ef30a4f378d"
+      }
+    }
+  },
+  "source_sets": {
+    "mac-gates-gate2-v5-82cf050fab562f50fa33": "7bb34b7102bb7f2b18fcc5a1ba29d47061f7b77ef667594e5ca337c76898d02d",
+    "mac-gates-gate2-v5-140cb68b307979879728": "3fcf10b4ba7f1c3f8394867ab9fefba229e3310459d35aa9b90ef81fe26924fd",
+    "mac-gates-gate2-v5-05884314e2fc490ee2b3": "1cdbecbd60af69213e9bacee7afcfaa27243b96c49bdbd1dbc2c1df14077dfed",
+    "mac-gates-gate2-v5-9f77f1d2c04335b552d4": "2415e69d4df00c00f98f0652e900faf103ba677e5a4d6a30df0c3545c496b37c",
+    "mac-gates-gate2-v5-5794ddc6511d6af3313b": "77017cb369c28d97f38d805cb0ba9430898c7af23c7417fc8e1817cd0c4855b6",
+    "mac-gates-gate2-v5-4a1828ee8b24198d8cde": "d7a1678ba6a600f239815e0fce44eb523068c7fefa3547d00b3fe6e127201b57",
+    "mac-gates-gate2-v5-8a5df161d6b84626a65b": "d35975ed201d9f84de28aa125967da059b2feb254d1a51072602f007e1e49641",
+    "mac-gates-gate2-v5-42f43bb42d6d5ae490b9": "3a970c5a308b0cf2bb9eb44249e4041663b1652902bea17ebffa3e5a2b5b2144",
+    "mac-gates-gate2-v5-8dc196d3a2e1a4bbd373": "428d04cb9528ce1ace7718c47b2abffef329ac22b285ffa0e2fe63e63f1fda56",
+    "mac-gates-gate2-v5-ec4a86920796e96b1958": "bb61335ac1345166d4aa52d44cd7d3f438ce06822eedf5c1390592e3faebd685",
+    "mac-gates-gate2-v5-c67714c0962a99ace986": "c6888937d47094c6841cc4080f1aa638c962f61f61f17a9b7bb713b1a5eb494d",
+    "mac-gates-gate2-v5-965ba3790a8d307fe7da": "b3d3c9b9b24dc0ee28f1f8a6bb685fc802c7356625c1f537ca741e723ede5ede",
+    "mac-gates-gate2-v5-bf7d04bcec3e810693ce": "9f0a05cbc82360189b947018d89808f5020b488811df6147fcaedc80ae3ab001",
+    "mac-gates-gate2-v5-ec75ded90471be4662f8": "1ef491ac3756469f1313ea1af91ee6a33e12f69bd02fa068d8d872eccbd3a7dc",
+    "mac-gates-gate2-v5-0c508fa84176aea98ea9": "5985614057e85ee113f61437abf4950d4aad417687861839a97f6b15bdaab387"
+  },
+  "content_hashes": {
+    "mac-gates-gate2-v5-82cf050fab562f50fa33": "82cf050fab562f50fa336cb5f5363c8aa8222dcdb229d8291dd10235683f2e90",
+    "mac-gates-gate2-v5-140cb68b307979879728": "140cb68b307979879728ff2487b9a68489c967332c3f43bb6070fe8b0b6cd5c9",
+    "mac-gates-gate2-v5-05884314e2fc490ee2b3": "05884314e2fc490ee2b347b5eef58ef49d4fef575ddb7b02cf99cca47d85a1c4",
+    "mac-gates-gate2-v5-9f77f1d2c04335b552d4": "9f77f1d2c04335b552d40128bdacb8318dc5ac78140d0193e03302ccca1ed428",
+    "mac-gates-gate2-v5-5794ddc6511d6af3313b": "5794ddc6511d6af3313b7804b17862bd8a3eedc7784c17453334000be56e5fcc",
+    "mac-gates-gate2-v5-4a1828ee8b24198d8cde": "4a1828ee8b24198d8cde087da01570c9cb60559fc5761a5d6e0dca3a0dbc5729",
+    "mac-gates-gate2-v5-8a5df161d6b84626a65b": "8a5df161d6b84626a65bf8c0f979df2659b18054dc87121a247ba0de054ed91f",
+    "mac-gates-gate2-v5-42f43bb42d6d5ae490b9": "42f43bb42d6d5ae490b9e52040eb2720cb267f9c9928746d28af748e39fdb567",
+    "mac-gates-gate2-v5-8dc196d3a2e1a4bbd373": "8dc196d3a2e1a4bbd373e9577d71f4d189719e21e1fd81d84ca0362b08e9f184",
+    "mac-gates-gate2-v5-ec4a86920796e96b1958": "ec4a86920796e96b195835fef0de261175ad4a4879931e114497f68e98d3cc5b",
+    "mac-gates-gate2-v5-c67714c0962a99ace986": "c67714c0962a99ace986d6802f64385b4a14b37b4a262276792e7e1c55a2602c",
+    "mac-gates-gate2-v5-965ba3790a8d307fe7da": "965ba3790a8d307fe7da757e3aa8f253ebf653b016dc8f675654063f4162661c",
+    "mac-gates-gate2-v5-bf7d04bcec3e810693ce": "bf7d04bcec3e810693ce8fdd96216c031ef219895870c0b84f48cf2ef011fe0a",
+    "mac-gates-gate2-v5-ec75ded90471be4662f8": "ec75ded90471be4662f8aa8fa5c99a8b2c52dcc8d26babaaa5ae2388fb1a3813",
+    "mac-gates-gate2-v5-0c508fa84176aea98ea9": "0c508fa84176aea98ea9dd86f7f30aa1b989dd1045098e07be99d9c0ee0b5928"
+  },
+  "prior_or_panel_id_source_target_marker_graph_or_bill_vector_collisions": 0
+}
