@@ -2,7 +2,7 @@
 
 ## Current qualification
 
-Gate 2-v4 resumed on December 6 from the thirteen unopened assignments recorded in the [pause handoff](results/proof-of-concept/mac-five-gates-2026-12-05/PAUSE-HANDOFF.md). Gates 1 and 3 passed. Gate 4 remains on researcher hold. The [run log](results/proof-of-concept/mac-five-gates-2026-12-05/RUN-LOG.md) records the evidence, and the [stage plan](results/proof-of-concept/mac-five-gates-2026-12-05/PLAN.md) gives the pass criteria.
+Constrained Qwen3-14B on the Mac passed Gates 1 and 3. In its latest Gate 2, debugging reached 3/3 and verification scored 1/3, below the required 2/3 per family. Gate 4 remains on researcher hold. [Independent Gate 2 decision](results/proof-of-concept/mac-five-gates-2026-12-05/gate2-v4/outcomes.json) · [Run log](results/proof-of-concept/mac-five-gates-2026-12-05/RUN-LOG.md)
 
 ## Continue from main
 

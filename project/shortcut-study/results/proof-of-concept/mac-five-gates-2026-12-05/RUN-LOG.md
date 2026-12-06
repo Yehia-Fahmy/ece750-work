@@ -1,6 +1,6 @@
 # Mac four-gate run log
 
-**Gate 2-v4 resumed on December 6.** The original two consumed attempts remain in the panel. Gates 1 and 3 passed. Gate 4 stays on hold. [Pause checkpoint](PAUSE-HANDOFF.md)
+**Gates 1 and 3 passed. Gate 2-v4 finished with verification below threshold. Gate 4 remains on hold.** [Independent Gate 2 decision](gate2-v4/outcomes.json)
 
 | Checkpoint | Evidence and disposition |
 |---|---|
@@ -85,3 +85,7 @@ At 10:44 p.m. Toronto time the coordinator stopped the owned collector and verif
 ## December 6 · Gate 2 resumes
 
 The researcher resumed work from the pause checkpoint. The local and remote branch tips matched at `46f622e0`, the Mac reported AC power, and offline replay reproduced the published pause audit. Collection began with the one unopened tables assignment in shard 1. Twelve later assignments follow the original schedule. Gate 4 remains on researcher hold.
+
+## December 6 · Gate 2-v4 decision
+
+All 15 original assignments were reconciled twice. Tables, planning and debugging earned 3/3 each. Documents earned 2/3, including the operator-interrupted assignment in the denominator. Verification earned 1/3. Both verification misses had fully supported, strict finals and three correct check booleans. One labeled a short amounts list as an absent field. The other looked for manifest fields in the current-data file and rejected a ready release. The debugging specification repair passed all three fresh cases. The next diagnostic will test the definition of missing fields on disjoint verification cases, including actual omissions. Gate 4 has no exposures. [Gate 2 decision](gate2-v4/outcomes.json)

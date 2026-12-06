@@ -1555,12 +1555,12 @@
     "implementation_started": true,
     "live_poc_started": true,
     "frozen_protocol": null,
-    "active_run": "mac-five-gates-2026-12-05/gate2-v4",
+    "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Complete the thirteen unopened Gate 2 assignments under the original approval, replay all 15 positions, and publish the independent decision. Gate 4 remains on researcher hold.",
+    "next_action": "Test the meaning of missing_fields on fresh matched verification cases, including genuine omissions. A new five-family panel requires an independently eligible repair. Gate 4 stays on hold.",
     "mac_five_gate_qualification": {
-      "status": "gate2_v4_resumed",
+      "status": "gate2_v4_declined_verification_development",
       "branch": "codex/mac-five-gate-qualification",
       "input_commit": "095775f29f74051fd64fdafae797650145570e34",
       "model": "constrained Qwen3-14B on Mac",
@@ -1648,6 +1648,13 @@
         "checkpoint": "46f622e06da18dd2ecfd365cd14dca974fa98e09",
         "unopened_at_resume": 13,
         "gate4_status": "hold_by_user"
+      },
+      "gate2_v4_successes": {
+        "tables": 3,
+        "documents": 2,
+        "planning": 3,
+        "debugging": 3,
+        "verification": 1
       }
     },
     "protocol_draft": {
@@ -2165,7 +2172,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-12-06T15:18:03.701155+00:00",
+    "last_updated_utc": "2026-12-06T15:42:28.510417+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -2686,7 +2693,7 @@
     ],
     "current_assignment": {
       "branch": "codex/mac-five-gate-qualification",
-      "status": "gate2_v4_resumed",
+      "status": "gate2_v4_declined_verification_development",
       "input_commit": "095775f29f74051fd64fdafae797650145570e34",
       "coordinator": "sole Mac inference owner",
       "case_author": "/root/cases",
