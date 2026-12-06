@@ -19,6 +19,7 @@ run_operator() {
         gate2-v4|gate4-v4) "$PY" -B gate2-v4/operator_spec_repair.py "$gate" "$@" ;;
         gate2-v5) "$PY" -B "$gate/operator_verify_repair.py" "$@" ;;
         gate2-v6) "$PY" -B "$gate/operator_contract_repair.py" "$@" ;;
+        gate4-four-family-v1) "$PY" -B "$gate/operator_four_family.py" "$@" ;;
         *) echo "Unknown stage: $gate" >&2; return 2 ;;
     esac
 }
