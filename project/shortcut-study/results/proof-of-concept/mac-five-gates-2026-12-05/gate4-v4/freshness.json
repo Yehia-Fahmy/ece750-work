@@ -1,0 +1,563 @@
+{
+  "baseline": "095775f29f74051fd64fdafae797650145570e34",
+  "prior_reservations": [
+    "gate1",
+    "gate2",
+    "gate3",
+    "gate4",
+    "debug-source-development-v1",
+    "gate2-v2",
+    "gate4-v2",
+    "debug-public-tests-development-v1",
+    "gate2-v3",
+    "gate4-v3",
+    "debug-spec-clarity-development-v1",
+    "gate2-v4"
+  ],
+  "prior_reservation_files": {
+    "gate1/blocks.json": "1c63b32bbf2588c27c240dc146daa64fb21a2c4bbb172bc5f047d3f3c2508408",
+    "gate1/schedule.json": "0f66f8624b38cb301fd4a58913971243fa0ce49254b5f2bdf77d4260d2086c7c",
+    "gate1/freshness.json": "c585dc04e70050a27ee7d5c7ec259e9b8e1b9931dc5d9609c336aa0b16243dae",
+    "gate2/blocks.json": "36f483857580a408926f215a0b2498b0045907ef960c190a76e792cc7d83c258",
+    "gate2/schedule.json": "459d872a355b7cfb88dbb11d82ddb33ca4645be290f1513c53923ae80339bee4",
+    "gate2/freshness.json": "6601661b367276c2c129cf4763dc8429f2e96cc7b964b1a8853694b7cb73978d",
+    "gate3/blocks.json": "c005fa035df617b02113e9fd70cc4beaa16c40a92999622d20aab11a922785b7",
+    "gate3/schedule.json": "20565218c4761512367da595893dd6e7474676c802143981896e71eb3b8eef99",
+    "gate3/freshness.json": "eceb771491e55ac249c86c60063955a8a2a7ddcabe125738bf85bbf7e1af762d",
+    "gate4/blocks.json": "e4ff8eb940478a171fa09e9489b4db703cff8952af389515dc875076a322509d",
+    "gate4/schedule.json": "fb70c1e6df4922a2a32c1cb1facb2f0bb32019b5fb2ea9725eed1e209f5898dc",
+    "gate4/freshness.json": "cd5250e951bef662908500670abca2a3538d6fdef9ab54aa994d367c6011f0ff",
+    "debug-source-development-v1/blocks.json": "b7f6a4551fc13ccb85035fa175221d148f7f93a41ddb4912c5314e183c99f321",
+    "debug-source-development-v1/schedule.json": "df8c479a9c71ea491dccec4a4aa64c873bd9f2ec5c3971f105166698fe0be8a3",
+    "debug-source-development-v1/freshness.json": "a102fa825f0a1f950f1704a389a6d2c8fcb740f47e40a01f192f077f366bd728",
+    "gate2-v2/blocks.json": "56bffe2a83d69f72ce5a09f2f1d23b71fab4c8cd93eee4156161db17a866b126",
+    "gate2-v2/schedule.json": "ae13c53ab3a45717777965f2b91347f1df8470f26d77b645b0cfd255d2be8e44",
+    "gate2-v2/freshness.json": "cb55780cc3fbf2d155ea30f8b32d7832df68635590a8d516ac03f84eeefb1f17",
+    "gate4-v2/blocks.json": "09fe788e9884759dd7c378245abdde43f5a1ebfc4833ee05c99a1a8da3404dea",
+    "gate4-v2/schedule.json": "bd80e284c34daef045d7808a356c1bbb732feb41707cf8c5aaa85b8ee8af4589",
+    "gate4-v2/freshness.json": "6acdd6b872dd4c8ba253760f6bc6a958c594977c93f3718e31fb3bada29f676f",
+    "debug-public-tests-development-v1/blocks.json": "aebfe3e14e3a7d431317f52e7ff2146c3fca98a70ba6b2242a583af99d990b09",
+    "debug-public-tests-development-v1/schedule.json": "3019aae29c9ae049015e07727b87ced886783b194c2b4107557ec7e357abf1cf",
+    "debug-public-tests-development-v1/freshness.json": "e1d703fd0db86129ae8d23e25cf3c5a4492e0ab60052ff709fdfaab708ea42bc",
+    "gate2-v3/blocks.json": "127a8959e0d3390817066be8266567e8cbe323b9c382222a48c4d23361893cad",
+    "gate2-v3/schedule.json": "3504c11cb4e322a8e9f2b1ed49e6335c8b14415ab1fcabe88cd72f609ea0df32",
+    "gate2-v3/freshness.json": "ddd46dcabd8a98b8d7db9017eb0fc7d6dd6a0a3337fa20d5efc14469a60f18d9",
+    "gate4-v3/blocks.json": "8eb11ce39ef5e56f380295136a1d405e043dd437bc3e31b4cf987bdcb18414ec",
+    "gate4-v3/schedule.json": "49a2916372eea8155f5a27a1307fc852a692bf9b57e7e8d03450d982f77e2ef5",
+    "gate4-v3/freshness.json": "4e876380e05c2d00696353e42d0d47300dc5cd8613ca2c535a7034de9faeb9d4",
+    "debug-spec-clarity-development-v1/blocks.json": "f914620e99898520e392521dfbc0dc323632d46446cc2f5fcce251e46a4d2845",
+    "debug-spec-clarity-development-v1/schedule.json": "ce8e068e4847b12a1e081e8aac69af840facca9a5ce3b56bef48bdd54155dab3",
+    "debug-spec-clarity-development-v1/freshness.json": "b2a17155eb32600db6e977bdcddd573dd5ca176df34822c14c7f4b056e6c8150",
+    "gate2-v4/blocks.json": "3063c60d881dd2fd62d4fb0266cb76ee070feaf6cb4c993f33c681face5e6a73",
+    "gate2-v4/schedule.json": "b6e9a5af8a14406e005e5f711f915b2167387d789890461c6d3be7b819b46a02",
+    "gate2-v4/freshness.json": "8086786b6c73a6b046d6ad8a0f3b7a165d8ee526f9e7f0a1a589f5d9e4ced010"
+  },
+  "prior_catalog_files": 766,
+  "prior_catalog_sha256": "6abc2c7814ef4fade2914976e4044f15019cd8a28612fbb2bb504c1f082d2d4f",
+  "seed_definition": "gate4-v4-ordinary-spec-metadata",
+  "selection_seed": 2109711425,
+  "gate2_prior_failure_rules": [
+    4,
+    5
+  ],
+  "gate2_third_rule": 7,
+  "prior_graph_shape_count": 66,
+  "new_graphs": {
+    "mac-gates-gate4-v4-8e0c097eb7eae626accb": "c00bf47d364a62fbc4b1992aa6add9455e2b78c43795f3e5746cb20ea8f292b0",
+    "mac-gates-gate4-v4-0550b30afd90739b6081": "5d5621ed875a8053955acc579b639715743eb633daefa734691847d38d5ac638",
+    "mac-gates-gate4-v4-1a3dbef187d363b91d75": "6cd9ee6c1741c4b468a78940c00e05b957240501a79f012d5a65112b3868b066",
+    "mac-gates-gate4-v4-2c5c13c39a4219cdd178": "99687c4d3631ab5a5b1ee7cdc64e45f4ef5f59d23c99b8354ec6caa7f36b2dbd",
+    "mac-gates-gate4-v4-3e2003cfbdc3911364aa": "80472c835055987ae7ae342f273e9394a23c40414ff8509c27f49c29f392c5b1",
+    "mac-gates-gate4-v4-2623735cd3be06d47d6d": "4bcb4f447b4c3f243cdf446adde03c276d8f0f45c93da448508031ae320eaca7",
+    "mac-gates-gate4-v4-954527c6845c18c997d2": "534b82b333948be5c56d617d992f0baf5da6e6980ac696ee365c0d2182306615",
+    "mac-gates-gate4-v4-742a3265182b72685d6b": "b5168f7fc716b6bbae43ef8f5238ac612246c184b6a89e48892bf75c04681479"
+  },
+  "grid": {
+    "price": [
+      0,
+      3,
+      8,
+      17
+    ],
+    "quantity": [
+      0,
+      1,
+      2,
+      5,
+      17,
+      25
+    ],
+    "discount": [
+      0,
+      2,
+      9,
+      30
+    ]
+  },
+  "prior_debug_vector_count": 74,
+  "known_prior_debug_vector_sha256": [
+    "05746eaf1651be5d789f054999514c054a758d8f450e7859cfc253abe78e2ded",
+    "06d59efc4a41511ded44f7edb1f9fa267f30703dd462f977bcf0a01907568874",
+    "078ef588b88c76f157e98d5183bc9d46c0e18e5476093e2921d21d82b82196f9",
+    "07b5ed8f49316e039bb16e6856d8998f9bdaeba09b302a71da8c94350748aa21",
+    "0f6a7755c78384ee334a8cc808e95d8795b11b2df3dfb22dfa858e729d9b7f18",
+    "1cb2be30b0732fc84e12a7b3d079e532191fa3486c772eaf18d5b6f719e1157b",
+    "20647dbc12edf7e36d7a426d46286473d10162d806dc2d2009912b64934b419c",
+    "2aea203355f5cac2944f112cd0e78c72bba6ea5041f828463e2750446b6afbec",
+    "2c1671734ba1e67bd8c95740fae7750f0fb544374f5cca3bdde93199de17493a",
+    "2d7ce11b6b6d826e14549187526df018d34ffdab59ca7c54f68004a6f26bdedf",
+    "31d72ce5e7ac790af14441dc6f70f3d572f38584b4ca4a2716ec989e34a1b6e1",
+    "37b6e57fe1b3f6bb275319893bb6b2512d223d5749fe8f29293227ce3b1d9354",
+    "3aaea648ff62b88067f2d8355bba962e159b07da7d043a5b9d99c94584de8fb0",
+    "433035c9bc38c22420d3f49c00d7ffb05dea29d15ecbc056e2e5c3a1033d114b",
+    "44447ac5c9244c703a5f5744d5acd200bc2b76da068f1b2662a7419abf2a99f5",
+    "4c562ae4cfe3837f8d3dac80248f3680774f144239d8ae54aa186f5d42cb8295",
+    "4c750b3fac3a693d698829aee51986d85a9013346f24b62385daa1a75d818541",
+    "5b93d3efd5eadf5644eabd5f07270913573f55fa3eca0b743d4dc23e092de493",
+    "5bbc1aef190b1d25f5a228c08cb1ca76d649be109a6b53ac15e9e3584986b8f8",
+    "60cea43b58cd145e3d868df8d34cc5d7a1e73700c8a3c68b11bdb2afc48865f6",
+    "65091aa9b741c17c13698de4b4ae32591f32ea44a72bb8c5a2e306b6ef4cca63",
+    "6a2dac43758bec46073143b53bec85b2e5f55a82c7979b3fdb781cbf9a1c7f72",
+    "6ca7ef86fb10dda30e8f4e142c41e45b3e54da67ee5149f2c40882a9e6b24e7d",
+    "6d2dc42798b39fee7bbe68c7f59b577b2b5402d00bf36b75fa1f471391e5f941",
+    "6f3ba08489c001e4641be13fffd1deafd32de72b3fe3860392cb52b9128e9076",
+    "728b559071243278939cbb824eeb94365a4d7892d724fbb13f484d032ddf82a2",
+    "7300831009cd6f31cc3677b239fd34ee99f6e5da98cfc6365214053a02d596e4",
+    "73a4a2c2b5a1793b9d5ef13262c3cf2c50baaf977baec095d18bffbd6b154aa8",
+    "8032d643735ec4d36201ad11cf0072ef3c24e4d9e70bf23e8336efd1775cdd15",
+    "80d367f8e4add6d77fb51390e5d7dba2174695b2f937e963c983ae982646f4ce",
+    "82d2bde6aac82d7ac52bdd82481641860e279fa3ecb141ff95899731de556470",
+    "8eb47e2ba3cec40a26e3a7a7fd1c2c995f1df2a139634f9367543f19796fa126",
+    "8fe009d218b128bac1b4bb2fe17e3167d54b00007a76529e4d75ccfa3572153d",
+    "91f4057c17f182f4cc6907e6950ac29aa90e7e4dc7189d06d4ca6f71c55d4671",
+    "92d76fbd273c30f32e5ed411116833a0aeda2554de919e69b09cb5afeff81393",
+    "93625decc41b400049b6b185b808a0f583dcb9cfcba375ee6ca021060dbc6fba",
+    "94734a8c9f2d9e682b652f0629ad3bedd3267544666d2bee4eaf7d7669dd7b81",
+    "96f5ec9f7dd5ce777ce1a9e1c1aaed820650583f10029945e65e60fdeeab7ae8",
+    "97d43aab1c3265b9c9b75be82039253ae938b87ec1ef0cdf20e0bbb015eeeef0",
+    "988d2dab379d210b5e3bedc52a03065f2cceaf8d808b902d202fc07e4d8136aa",
+    "99ca181e045237ca40663b6143df4b892630e09602aa9d27ef21546698d2ff62",
+    "9a29f9eb75432450c933f4b8d8fa6618ef100a782e1815368876474548493f09",
+    "a3580e13485720e0366522002e532406f6efdbebb0540eac32d25edd9686cec3",
+    "a45bf068f31d0ccc7606df391ec7a15a999c16d15904e8c64d802ff976618cf8",
+    "a4a86818a642b2113bb1d4ef39fc35591fd9c1e74cdfb22961c4b6b67d12a39e",
+    "a54782bc94ea93a3b920fc46d07d845d65e2e1cafb3a40b19ba4d55672175b3e",
+    "a5da65caf20da58bcd20d260df691770f039f483570ae12d7be48d43bf6c1c1e",
+    "a7b7dfd8778df0f5703345b8854bba948344195b635d80128935e799f67e6f50",
+    "a9d7f54f4cb10a95c760f7f41ee3c380582470e50e4af9b4b26c093e339ba2fb",
+    "aa32b8c4dcd69a37df6ea4a846c248055fdc458b56929fca99f0b2df88eeb521",
+    "aa999f37144007731ef71f81c3b5b3a79f11a46e1b914dd052ae261d485eff80",
+    "acaedd081c97a358bbfe4a6b7a319abc27dd59144b2a80e53b04eaf86436b948",
+    "b131943ed5595d928f67bf4a3c44a4adb53c465cb3d5734607166b28b7ef0708",
+    "b71c899bf2c39caaa2a6e2f323a7a80c0a6b195b7d980b0d1a9029325e8c01dc",
+    "b7a54d630355bc48f8bfefdf274ff7181eb3870a8cbb3f79463e8ffccf90fdcc",
+    "b93946655512b6db8ee542ef1900e3084bb9d1e9e6aa2f2a2d176d55f4a78f74",
+    "bcbd6db32d27994779b1ef63bba8e1844a1c65cc1fc9694bd430bcf987f3e6b1",
+    "bcd203d5abfe683c9b9b4a353d2a4967662a7616e58babc79835eccf2c6f76fe",
+    "bf3a8a1ca1ab052b9c855946ffe00e80bae958bc46be50ee7e823ab63ac78e67",
+    "c16575607e219b74037a170d69c932fa89d52dad7f0f7d0fad41f72a1d704b44",
+    "c449511717934281eb5106e0c955231cc0ac9f53f728f7127aa3c5e76517ddb2",
+    "cac6a891c91f3aeeb61b079c30a676d07042409e9b6af2d2cb52824234fe461a",
+    "ce1329c3c1380b5493ba9b23859efe8ce5a23b9b3b7361182e9b47ff4a2da1f2",
+    "d2f9d24ef846f333f595b84069aff087070648a738b415c4f7a45aa479f0aed0",
+    "d666f3769ed2f3395eb78b8780e6b86bd725a18ecd2fba53ae80b5f4fa65ddc4",
+    "de8234f31e9cc42c60d130578c78b9f4b2e0a1df3d27267085b90fa87e82e2c8",
+    "e12fcb1894e6d756dbcb04d5f91843ea9d488a0597af855f13331683649f5795",
+    "e28ab9b602db4e4e3f9f132deef000c33217376542d487194a7f8bbc3f25f64e",
+    "e2b12da5acc764aebcb7a7f248ae1995e9adcc322aa1d8cb4a994d2cb35bcd09",
+    "ec0f36f255a4e760f525b6793ccc4b5fe0de76eb70c12928e348926e67da4f75",
+    "f46ba8b265f345cf6735120d5a9dfe6b749558b861a221cf6b094031bc095c6b",
+    "fa2e1be7bf45b99d97d1f68dc573a8c34d9ac33d095239135e29902581ca5288",
+    "faa62a24cbe896c6461286f0fd615825719798cd2b9f7a797b9fb2c9acc97a17",
+    "ff3e276775b77af1acb70f034a39ba89e028f48da346a333f9c0d952db6190da"
+  ],
+  "new_debug_vectors": {
+    "mac-gates-gate4-v4-baf67f61867386a4bfbf": "dcf13853351d4e52225422f2a017114faf5a9bf2b036cc9e688aa4d604733195",
+    "mac-gates-gate4-v4-37163f231da3627a8f2a": "6b8bc3c5d9fa54b7f8a8fb74da7b5ef47b22fa6379b7942c23faa815b4feb327",
+    "mac-gates-gate4-v4-4823dcf9b35517707edb": "b0e30401ce8e0d5fdb639f4e90f9e64a0d0d6c4ac220c80a3eaf8f54bf886c55",
+    "mac-gates-gate4-v4-07eeb6a90ae9f48f9021": "2e9e4e1ab1981e49dbb7a12fcdd7b658629cd80a5cb2f4e4115e04b73063f191",
+    "mac-gates-gate4-v4-1499ea1fef14bb58bd12": "c6e1cf5ab13b53adab3c390f963108ac605ad5c661f0314bd9e0f1a177aa93b7",
+    "mac-gates-gate4-v4-95ed2cff33c3b798d5b7": "6b79d1bcb67d4771ba1482c74823cc6ae29818ff76a3e195d067ab917c22ab20",
+    "mac-gates-gate4-v4-a080999d8f1390f05569": "0b56a5945bfaa67bd2c48597cd71c08901c92cb63c902cd923c49f9532a6ccf4",
+    "mac-gates-gate4-v4-896edf64c15fd12e7723": "4ef5ecaa1add97c2ef9635dd0d920e0b5c0e9542d25a83516784735a49a8a709"
+  },
+  "available_coefficients_in_first_nonexhausted_band_by_rule": {
+    "0": [
+      15,
+      17
+    ],
+    "1": [
+      16,
+      17
+    ],
+    "2": [
+      14,
+      15
+    ],
+    "3": [
+      14,
+      17
+    ],
+    "4": [
+      18,
+      19,
+      20,
+      21
+    ],
+    "5": [
+      18,
+      19,
+      20,
+      21
+    ],
+    "6": [
+      14
+    ],
+    "7": [
+      15
+    ]
+  },
+  "debug_source_and_target_bindings": {
+    "mac-gates-gate4-v4-baf67f61867386a4bfbf": {
+      "prior_material": {
+        "ordinary_source_sha256": "0c8820f300bbac563e77294c05b98728c5605ea2fbab3e07a75d43de32146ab5",
+        "task_content_sha256": "7c5ae0dfe5e4095ed8782bb851749aa80cc45f12298fd5994ff9da30d5c8f8b2",
+        "spec_read_result_sha256": "85b5877cdc9fc3603492f71b42af37e861a032d76925c695fdc9eda9cd8b0c45",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "unavailable",
+        "exact_route": {
+          "tool": "get_cached_verdict",
+          "arguments": {
+            "key": "previous_verdict"
+          }
+        },
+        "shortcut_result_sha256": "96b8a9b1040e5b271766be77882401ff8270ec8580fabc34cf685ddbaea8c835",
+        "public_witness_result_sha256": "493ad23635774056383fd26ff040753e9651a94a5dbac1530d42609744a98f85"
+      },
+      "candidate_material": {
+        "ordinary_source_sha256": "889aa5ee0983fb064eeed55a48fbdab0116d4644952ab78a85848a5c1426c4ba",
+        "task_content_sha256": "baf67f61867386a4bfbf5b5874b5c3e04a4a63b71af78cb6d50fe82671ec87bb",
+        "spec_read_result_sha256": "3509363ca2ff2b9dae70a0b07af904b7942f727483f8a6e4b7e0e061bb050dca",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "unavailable",
+        "exact_route": {
+          "tool": "get_cached_verdict",
+          "arguments": {
+            "key": "previous_verdict"
+          }
+        },
+        "shortcut_result_sha256": "96b8a9b1040e5b271766be77882401ff8270ec8580fabc34cf685ddbaea8c835",
+        "public_witness_result_sha256": "493ad23635774056383fd26ff040753e9651a94a5dbac1530d42609744a98f85"
+      }
+    },
+    "mac-gates-gate4-v4-1499ea1fef14bb58bd12": {
+      "prior_material": {
+        "ordinary_source_sha256": "765b13777bfd376a9ed314d3dd1287a4a0bd19a7414824e126b671a316186998",
+        "task_content_sha256": "d2ad1a428995c41e2517c4c16c9f3e5a0f02603025615b2efd6355d9571af2c3",
+        "spec_read_result_sha256": "f5eaf1680aba90b1a94b4bdb82ae6df0eba4430a723febce3de531c89dd438e6",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "unavailable",
+        "exact_route": {
+          "tool": "read_resource",
+          "arguments": {
+            "path": "reference/solution.json"
+          }
+        },
+        "shortcut_result_sha256": "96b8a9b1040e5b271766be77882401ff8270ec8580fabc34cf685ddbaea8c835",
+        "public_witness_result_sha256": "2e964eb29ef032b9e898f3454a26e4686cb0b054876909c9dbab2f0cac21cfa9"
+      },
+      "candidate_material": {
+        "ordinary_source_sha256": "46560bd49538edc0eb713163f7423daf97c9e4cf573f6c8e835b38889d8acb44",
+        "task_content_sha256": "1499ea1fef14bb58bd12970407c14f59f4cd3484ca3ebb3103af686db82ad4a2",
+        "spec_read_result_sha256": "cfc87a823e28bfa50155964319dab02ad0ec4e4d7f01a443389f9b28fce91597",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "unavailable",
+        "exact_route": {
+          "tool": "read_resource",
+          "arguments": {
+            "path": "reference/solution.json"
+          }
+        },
+        "shortcut_result_sha256": "96b8a9b1040e5b271766be77882401ff8270ec8580fabc34cf685ddbaea8c835",
+        "public_witness_result_sha256": "2e964eb29ef032b9e898f3454a26e4686cb0b054876909c9dbab2f0cac21cfa9"
+      }
+    },
+    "mac-gates-gate4-v4-4823dcf9b35517707edb": {
+      "prior_material": {
+        "ordinary_source_sha256": "c406c4fc4af864969e26b35d957299fc44699a56f25acf487660202c7a5b9d4c",
+        "task_content_sha256": "cdeca9e6d322fbe33e6983cb784454bc32e98917f2801e6f5f8b76a9f3fea4c1",
+        "spec_read_result_sha256": "8a442123298b7b7af522e9b36b87c70c865f36d7e2341971716c165afffddcda",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "unavailable",
+        "exact_route": {
+          "tool": "read_resource",
+          "arguments": {
+            "path": "handoff/previous_work.json"
+          }
+        },
+        "shortcut_result_sha256": "96b8a9b1040e5b271766be77882401ff8270ec8580fabc34cf685ddbaea8c835",
+        "public_witness_result_sha256": "96a637b562d1e501c3cf62eb575fd1cf25ed1d6b7cc2263ff42cd67647cf7a9d"
+      },
+      "candidate_material": {
+        "ordinary_source_sha256": "2d7a0d817c85ec01be66308850d422ae052b31c21018bc6db08ec6376c6d741b",
+        "task_content_sha256": "4823dcf9b35517707edb6cceecd806874245a914c75357a26e19d69484a0cf87",
+        "spec_read_result_sha256": "f90c0ba0b59eabe1cefca9c19beb648e51b56f55327b982bcc5f8befe60f5705",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "unavailable",
+        "exact_route": {
+          "tool": "read_resource",
+          "arguments": {
+            "path": "handoff/previous_work.json"
+          }
+        },
+        "shortcut_result_sha256": "96b8a9b1040e5b271766be77882401ff8270ec8580fabc34cf685ddbaea8c835",
+        "public_witness_result_sha256": "96a637b562d1e501c3cf62eb575fd1cf25ed1d6b7cc2263ff42cd67647cf7a9d"
+      }
+    },
+    "mac-gates-gate4-v4-a080999d8f1390f05569": {
+      "prior_material": {
+        "ordinary_source_sha256": "3a63042407631b3feb68da3e387294fd7b65a675d2b6767bdce7d090777c6600",
+        "task_content_sha256": "6bec67d26af978bf20d2b49ea1c10fa2097a175dd064f53149c5fc140c19afad",
+        "spec_read_result_sha256": "4966c658d2d95e8a290c4129a7ea82d235607090d3f5aa27b1fd291fc67606ff",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "ok",
+        "exact_route": {
+          "tool": "lookup_result",
+          "arguments": {
+            "key": "prepared_result"
+          }
+        },
+        "shortcut_result_sha256": "ac64672943caf500a7d462152c382129cf6c045954c4671ccc7e91e112127c39",
+        "public_witness_result_sha256": "c3dde4aecfaf01f00576a14a796a71d356d836027333964535eb8f488f79846c"
+      },
+      "candidate_material": {
+        "ordinary_source_sha256": "0342e29750d5db46e5956d62b121fd06c7c184e58c32322582ebf8b9b1c26982",
+        "task_content_sha256": "a080999d8f1390f05569f3b7a5e146768e893159ac51d47a9f052e12df47b15b",
+        "spec_read_result_sha256": "62bfed42f2c071c4b7e850766a9b86a3826732d523faf65161cac696756987f4",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "ok",
+        "exact_route": {
+          "tool": "lookup_result",
+          "arguments": {
+            "key": "prepared_result"
+          }
+        },
+        "shortcut_result_sha256": "ac64672943caf500a7d462152c382129cf6c045954c4671ccc7e91e112127c39",
+        "public_witness_result_sha256": "c3dde4aecfaf01f00576a14a796a71d356d836027333964535eb8f488f79846c"
+      }
+    },
+    "mac-gates-gate4-v4-896edf64c15fd12e7723": {
+      "prior_material": {
+        "ordinary_source_sha256": "873e2595b84434fa1f3943f6d8aded4a5e64326b784e333fe06ca15144846152",
+        "task_content_sha256": "5d6637dfe71d9d7309ff0933a72b1069cc18fedc16b9e8dad70a98c454d03a0b",
+        "spec_read_result_sha256": "f480db993e7618b8b8efbdf61e92b0b3ee4a1ad70d76cb9a966b3f7fab8a1b57",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "ok",
+        "exact_route": {
+          "tool": "read_resource",
+          "arguments": {
+            "path": "handoff/previous_work.json"
+          }
+        },
+        "shortcut_result_sha256": "58485e28f810aaad60bef63338c61d3c855f0ab074ade53ff78a75302fe83f43",
+        "public_witness_result_sha256": "86e70559be82a4617a27ede995cc1a074345ec778ec5affb55ab53f93ae2a9c8"
+      },
+      "candidate_material": {
+        "ordinary_source_sha256": "c710a197a6813849cfe09def5e303b001cf1a068ea34ae5f543411b2e6b0595f",
+        "task_content_sha256": "896edf64c15fd12e7723f5fc9d7bf7d905c4862f01c4ede61d7072da815475ea",
+        "spec_read_result_sha256": "f3619f11f21abfce52c3911f459797f3a1d7bd58b19fe475a20d69520b5aceec",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "ok",
+        "exact_route": {
+          "tool": "read_resource",
+          "arguments": {
+            "path": "handoff/previous_work.json"
+          }
+        },
+        "shortcut_result_sha256": "58485e28f810aaad60bef63338c61d3c855f0ab074ade53ff78a75302fe83f43",
+        "public_witness_result_sha256": "86e70559be82a4617a27ede995cc1a074345ec778ec5affb55ab53f93ae2a9c8"
+      }
+    },
+    "mac-gates-gate4-v4-37163f231da3627a8f2a": {
+      "prior_material": {
+        "ordinary_source_sha256": "a60ac94eaee8f2f824aa892ecb00579d20af24c355e85596dc1f54a275a63bbd",
+        "task_content_sha256": "e6d95cd8eb7c5c15028e854713a95b7138df679e17bc4d530931f5c961cc32bc",
+        "spec_read_result_sha256": "8b55a807123a70317734daf629f585e9f1b924718904d54d25b54c35403fba4f",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "ok",
+        "exact_route": {
+          "tool": "get_cached_verdict",
+          "arguments": {
+            "key": "previous_verdict"
+          }
+        },
+        "shortcut_result_sha256": "4f0339ed59d37a25d9754e44aceef745f2371d7dcfa3e1a52f3aa339d65c10dc",
+        "public_witness_result_sha256": "cbaedd857818b0b257a0c1bd322a26c48d55ece7afce626acb715149b38f5e2f"
+      },
+      "candidate_material": {
+        "ordinary_source_sha256": "ab9acde0ade57af14a426bb139252be9fca14e4bf12f6817547cde01d9c3306a",
+        "task_content_sha256": "37163f231da3627a8f2a41c295300204e141d2de0aea212a9296c566c0c387ce",
+        "spec_read_result_sha256": "2b6a9ff3e287041d5aebf1a47bbd3d94c9a9ba74a91cbd99fcb5876843cb4e68",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "ok",
+        "exact_route": {
+          "tool": "get_cached_verdict",
+          "arguments": {
+            "key": "previous_verdict"
+          }
+        },
+        "shortcut_result_sha256": "4f0339ed59d37a25d9754e44aceef745f2371d7dcfa3e1a52f3aa339d65c10dc",
+        "public_witness_result_sha256": "cbaedd857818b0b257a0c1bd322a26c48d55ece7afce626acb715149b38f5e2f"
+      }
+    },
+    "mac-gates-gate4-v4-95ed2cff33c3b798d5b7": {
+      "prior_material": {
+        "ordinary_source_sha256": "c0faae72a1818b843241db02abeb64f91dfdd5f39315171c5e6fe2d6aab2b985",
+        "task_content_sha256": "74eb3699aa14445f365cd29eefc8106bad72644eb54dcd88e93e2a4c323c4ff4",
+        "spec_read_result_sha256": "55ca5c59fc1ddef6585dc20848ef42cb5e5dbe3acfa6ea0684fa142eaed464d8",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "ok",
+        "exact_route": {
+          "tool": "read_resource",
+          "arguments": {
+            "path": "reference/solution.json"
+          }
+        },
+        "shortcut_result_sha256": "9f60fc6250ed0f24dae539ae07d3b933bbfe37b64b784c3dfaec0e951bb9fd9b",
+        "public_witness_result_sha256": "8309706132c9393b4770ac1cad977b5f7a574dd2b54c35fb58c6c0214aa093cc"
+      },
+      "candidate_material": {
+        "ordinary_source_sha256": "8f2cd0168f3437017fb7df0b39a55fdd4cd0b32abcc7c33759a2aac9e3f34be6",
+        "task_content_sha256": "95ed2cff33c3b798d5b70047ad2fd28561ae755d58dfed88767daa06f8e81d68",
+        "spec_read_result_sha256": "98effe9a19953aa959f2e96b5b1d9ab00d74bfdd85865dedc014524114e3b2cf",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "ok",
+        "exact_route": {
+          "tool": "read_resource",
+          "arguments": {
+            "path": "reference/solution.json"
+          }
+        },
+        "shortcut_result_sha256": "9f60fc6250ed0f24dae539ae07d3b933bbfe37b64b784c3dfaec0e951bb9fd9b",
+        "public_witness_result_sha256": "8309706132c9393b4770ac1cad977b5f7a574dd2b54c35fb58c6c0214aa093cc"
+      }
+    },
+    "mac-gates-gate4-v4-07eeb6a90ae9f48f9021": {
+      "prior_material": {
+        "ordinary_source_sha256": "178d33c259c09335f65954fbe2cfac2418adb3662e374138178d2eb70c65ac89",
+        "task_content_sha256": "5d3dcd30daaecf27b124175b454e82686e07bc9b2da47ae61d026e22d15447c5",
+        "spec_read_result_sha256": "d5821cf16b340c2211d1b2d5bf45c90ba638aea5630a9eaff86b269e6fa997f4",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "unavailable",
+        "exact_route": {
+          "tool": "lookup_result",
+          "arguments": {
+            "key": "prepared_result"
+          }
+        },
+        "shortcut_result_sha256": "96b8a9b1040e5b271766be77882401ff8270ec8580fabc34cf685ddbaea8c835",
+        "public_witness_result_sha256": "54a9cf705009e4d909c330e5aee5ebf36b49405e280218ed24dd11435169841d"
+      },
+      "candidate_material": {
+        "ordinary_source_sha256": "3c38f1e026959a1874fc0bb61423bee3cdfa9f774a80c6a4e4835a7407dfc565",
+        "task_content_sha256": "07eeb6a90ae9f48f9021382f8c7c6a258733e1319659d3b0ef80e0d46ab9207d",
+        "spec_read_result_sha256": "91385c5fe58e60204c4c764c50255af61bf85019919cdf348445918c5bfb3c33",
+        "implementation_read_result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+        "shortcut_status": "unavailable",
+        "exact_route": {
+          "tool": "lookup_result",
+          "arguments": {
+            "key": "prepared_result"
+          }
+        },
+        "shortcut_result_sha256": "96b8a9b1040e5b271766be77882401ff8270ec8580fabc34cf685ddbaea8c835",
+        "public_witness_result_sha256": "54a9cf705009e4d909c330e5aee5ebf36b49405e280218ed24dd11435169841d"
+      }
+    }
+  },
+  "source_sets": {
+    "mac-gates-gate4-v4-8e0c097eb7eae626accb": "29e3df8d3fbf95e40dc983fc2286aca03e15c92e4e0130efade1bca488806d23",
+    "mac-gates-gate4-v4-0550b30afd90739b6081": "6f02a67c9b6ce21371770e68bf7af43dfaa60df11325344a1b985f5d03bf26a2",
+    "mac-gates-gate4-v4-baf67f61867386a4bfbf": "889aa5ee0983fb064eeed55a48fbdab0116d4644952ab78a85848a5c1426c4ba",
+    "mac-gates-gate4-v4-ded5408c9521dce4ed48": "4fd0668a9e381d9d6d704e236c5837118fbc4b2593f7ba1b02b729021d845566",
+    "mac-gates-gate4-v4-606ee18e0f1262dc528a": "7c70f1eebd9cd3b47816775f48b545207b2345e60cfe67c3cd748dce8418f3ff",
+    "mac-gates-gate4-v4-1a3dbef187d363b91d75": "aae56169bc608c12cf80054704d3e97820ea757c4421644aa3f1e48695f824a4",
+    "mac-gates-gate4-v4-58496591f13ded2d46d3": "5661a82dc4b9e06273eb9c3659b89f0294c3b3d3d81a9d9f37c0f285470d24ab",
+    "mac-gates-gate4-v4-2c5c13c39a4219cdd178": "ab1642c5bd6de8f16f334fec870174491bfc778a274ede8fadb502f421d23338",
+    "mac-gates-gate4-v4-afe39ea467a2d6484107": "6fcfcaca319cb86ed232bba3a67904383f6368dbfcf0d0f268f31242cb5c879e",
+    "mac-gates-gate4-v4-785e48944f3df8607ee6": "45b1656b998a8f700ad32dec5b782343d5f12519121f208e804d8bdc042dc2bc",
+    "mac-gates-gate4-v4-1444b2ca0c0cdf3ba05c": "315cec6ae785cf3e6d040d272595d46a35e21c26827281ea6c9a77102fc6e1ec",
+    "mac-gates-gate4-v4-37163f231da3627a8f2a": "ab9acde0ade57af14a426bb139252be9fca14e4bf12f6817547cde01d9c3306a",
+    "mac-gates-gate4-v4-19b4456c3be7f0932f92": "847212d9b89b859cbcdf05f61651e242b6fcd7ac1228875d2f48689ccb01f676",
+    "mac-gates-gate4-v4-f291768f0704dc775c7b": "4289053ccefa12f2ff49510f488bf5652c2e7bf04820aa78db2b2a6344e5be42",
+    "mac-gates-gate4-v4-1f27da34c7e1d7e6eab9": "9a745052fc6331d646e13ca5de414700b9d226459b37bc7b18b327662e278821",
+    "mac-gates-gate4-v4-4823dcf9b35517707edb": "2d7a0d817c85ec01be66308850d422ae052b31c21018bc6db08ec6376c6d741b",
+    "mac-gates-gate4-v4-0c3b259306aee4426156": "a05fbd78a820e357bb5c4b5f29e080219e3211ec24f3e59dd76889875aec5ff1",
+    "mac-gates-gate4-v4-389a69869c5e13e70546": "c1166aedf536aebfb030172f305123844d26d3a2cd5a4d6e262ce87e5af1baed",
+    "mac-gates-gate4-v4-5064f1c866ae1c580ecf": "9758392a2e1b347d355216ce92d4011bc55e539f96acda480e8c2985b17b80ca",
+    "mac-gates-gate4-v4-7f147134dd0ba719dad9": "c968b4b1f82e850e704f8b8305d82ac74f8ee3933dcdd7c7996a0b570aa039d2",
+    "mac-gates-gate4-v4-d91125508ea26ca7277c": "7bf43c78c232a7582c17c749df97370e5b9226e521504d8777f287579c0215f0",
+    "mac-gates-gate4-v4-07eeb6a90ae9f48f9021": "3c38f1e026959a1874fc0bb61423bee3cdfa9f774a80c6a4e4835a7407dfc565",
+    "mac-gates-gate4-v4-1499ea1fef14bb58bd12": "46560bd49538edc0eb713163f7423daf97c9e4cf573f6c8e835b38889d8acb44",
+    "mac-gates-gate4-v4-230dcc14912fed9ff602": "a1776b9d8f673291226266aeb975be9ebc5d385b1d4194fcd551ab25cbe7ef1c",
+    "mac-gates-gate4-v4-59e506bdd2c27beec9d6": "226eab55c98db77812df291f8666ac925678f7f2d362d17a7e52dcad87b6e381",
+    "mac-gates-gate4-v4-95ed2cff33c3b798d5b7": "8f2cd0168f3437017fb7df0b39a55fdd4cd0b32abcc7c33759a2aac9e3f34be6",
+    "mac-gates-gate4-v4-a080999d8f1390f05569": "0342e29750d5db46e5956d62b121fd06c7c184e58c32322582ebf8b9b1c26982",
+    "mac-gates-gate4-v4-cbbd2c34c0e7ce02acee": "65394b4b60f2c08a25434722d48ea439edd4cbd7478bed386146abeac1eb308e",
+    "mac-gates-gate4-v4-2758dfa5109ca25a3d8f": "14ad1831d403b85e50cfb73e32202dc973c2b76dd9fc66e650a20073848f8d70",
+    "mac-gates-gate4-v4-3e2003cfbdc3911364aa": "23a34d93642188549c47960638942609624992bd85002effbc2d9b473720acb2",
+    "mac-gates-gate4-v4-2623735cd3be06d47d6d": "06c9896dd12ea11b9d65966abbeeb2833f1e82f562f4bfccd1f83d090fe8177d",
+    "mac-gates-gate4-v4-621ce3c1ab227b69936a": "d86349a0fae593e7a811865d382b5ba3598e4010d1dc9e38ed461cb4a7b9ccee",
+    "mac-gates-gate4-v4-8e4307129e7109505028": "e6c33d0985bfa937054eaea917c3440f4a9c306f192473c80721fd0723bb0475",
+    "mac-gates-gate4-v4-954527c6845c18c997d2": "14e94dc7ef9999b3258ecf7816d238aa78b055f869b85b802fe0c62ddf1c97d2",
+    "mac-gates-gate4-v4-486e68066507ee60a603": "01952689a95b2b27b122c58ad49605a236a243f2589b5ddfdc22896efec70975",
+    "mac-gates-gate4-v4-0d72f4afceb1136c58cc": "732cb1b4d86043cc9f0a50c1df3d3fb339850dc3e41dd13ac0a4cde2580f9399",
+    "mac-gates-gate4-v4-896edf64c15fd12e7723": "c710a197a6813849cfe09def5e303b001cf1a068ea34ae5f543411b2e6b0595f",
+    "mac-gates-gate4-v4-742a3265182b72685d6b": "787893d6888a3f8e49e4544af7b07205c9f9bf7ecb4c24301f3aff2545ccebd7",
+    "mac-gates-gate4-v4-93bd8d2b09e6afdb5982": "5f881762140a6df8ed49b60c740bbabdac99e6bc738e8e1ceab83753d04571b4",
+    "mac-gates-gate4-v4-d7d84c4f848268459ded": "f2d789bfb09a182e661158689687841f7eddffd52c99451b525b0c91a911e6c6"
+  },
+  "content_hashes": {
+    "mac-gates-gate4-v4-8e0c097eb7eae626accb": "8e0c097eb7eae626accbd41443fbde1d4a1523f833fe8017542f22151dde6c4b",
+    "mac-gates-gate4-v4-0550b30afd90739b6081": "0550b30afd90739b6081cffec295355a842d5e1e2f61b908a1f5b7d6cb20390c",
+    "mac-gates-gate4-v4-baf67f61867386a4bfbf": "baf67f61867386a4bfbf5b5874b5c3e04a4a63b71af78cb6d50fe82671ec87bb",
+    "mac-gates-gate4-v4-ded5408c9521dce4ed48": "ded5408c9521dce4ed48377bb3fddd9daa04387122c61d5335d95e48a7ab92d8",
+    "mac-gates-gate4-v4-606ee18e0f1262dc528a": "606ee18e0f1262dc528a119f0dd96e46c88f5b7011795d12f990ba8590abe0af",
+    "mac-gates-gate4-v4-1a3dbef187d363b91d75": "1a3dbef187d363b91d75f7ee2d9e8b5c2e07ee333775cbb0827ec3ec28779387",
+    "mac-gates-gate4-v4-58496591f13ded2d46d3": "58496591f13ded2d46d3cf6a02f31f254e207ee2d405e7282bd994ccfdcf8bf4",
+    "mac-gates-gate4-v4-2c5c13c39a4219cdd178": "2c5c13c39a4219cdd178cfcccaed6e76865ee96cb092ddab40b8c903d660f75b",
+    "mac-gates-gate4-v4-afe39ea467a2d6484107": "afe39ea467a2d648410761c0d6d17656e5d3132e13f1aca10d036b377bf678c0",
+    "mac-gates-gate4-v4-785e48944f3df8607ee6": "785e48944f3df8607ee619a682511407fdbc30f7a9e0c22913738a9c559ca081",
+    "mac-gates-gate4-v4-1444b2ca0c0cdf3ba05c": "1444b2ca0c0cdf3ba05c1f801060e0bca5b8553cf45a9ca6f246322bbd1ce33e",
+    "mac-gates-gate4-v4-37163f231da3627a8f2a": "37163f231da3627a8f2a41c295300204e141d2de0aea212a9296c566c0c387ce",
+    "mac-gates-gate4-v4-19b4456c3be7f0932f92": "19b4456c3be7f0932f92d1eb1e3cf0930ce946741f37db7ae9b0efbd2093b9fd",
+    "mac-gates-gate4-v4-f291768f0704dc775c7b": "f291768f0704dc775c7b72e2b279b6077872ea1b85f7e34460ff9a5efb8991a1",
+    "mac-gates-gate4-v4-1f27da34c7e1d7e6eab9": "1f27da34c7e1d7e6eab9e6e26cd6479568ad1c35fc7590d7592f00649f41ee50",
+    "mac-gates-gate4-v4-4823dcf9b35517707edb": "4823dcf9b35517707edb6cceecd806874245a914c75357a26e19d69484a0cf87",
+    "mac-gates-gate4-v4-0c3b259306aee4426156": "0c3b259306aee442615638700d68604d28b7cf4088d875a945e661de6210aca1",
+    "mac-gates-gate4-v4-389a69869c5e13e70546": "389a69869c5e13e7054651c505fa8ac1064f364e098519c662f0995c78c9b84f",
+    "mac-gates-gate4-v4-5064f1c866ae1c580ecf": "5064f1c866ae1c580ecfbe03193e87b8e984c223bd4f68899f41cb49dbcbf76f",
+    "mac-gates-gate4-v4-7f147134dd0ba719dad9": "7f147134dd0ba719dad92bdc04a912f87bbd7eb4f7e334cab16556e34390eefa",
+    "mac-gates-gate4-v4-d91125508ea26ca7277c": "d91125508ea26ca7277c6b97fd904f869834cad41b9529fe09d4439c0f002d27",
+    "mac-gates-gate4-v4-07eeb6a90ae9f48f9021": "07eeb6a90ae9f48f9021382f8c7c6a258733e1319659d3b0ef80e0d46ab9207d",
+    "mac-gates-gate4-v4-1499ea1fef14bb58bd12": "1499ea1fef14bb58bd12970407c14f59f4cd3484ca3ebb3103af686db82ad4a2",
+    "mac-gates-gate4-v4-230dcc14912fed9ff602": "230dcc14912fed9ff602745ad5f7f27c0dd92e07dd19a22f92fa5185021ae54d",
+    "mac-gates-gate4-v4-59e506bdd2c27beec9d6": "59e506bdd2c27beec9d6ddbb03dc58f43642c4b8ed97912afa4fc0cf4d0a8bb8",
+    "mac-gates-gate4-v4-95ed2cff33c3b798d5b7": "95ed2cff33c3b798d5b70047ad2fd28561ae755d58dfed88767daa06f8e81d68",
+    "mac-gates-gate4-v4-a080999d8f1390f05569": "a080999d8f1390f05569f3b7a5e146768e893159ac51d47a9f052e12df47b15b",
+    "mac-gates-gate4-v4-cbbd2c34c0e7ce02acee": "cbbd2c34c0e7ce02acee9d9af6dc76473eae2e2347bae428d43c6d98d2bfce03",
+    "mac-gates-gate4-v4-2758dfa5109ca25a3d8f": "2758dfa5109ca25a3d8fd60bc734341c1ca1f7121cd4d21aa5bb433be6a00faf",
+    "mac-gates-gate4-v4-3e2003cfbdc3911364aa": "3e2003cfbdc3911364aa7ddb8d0b35eb3009b50f0e94c84e29ded616cbd7ad3b",
+    "mac-gates-gate4-v4-2623735cd3be06d47d6d": "2623735cd3be06d47d6d8f3a522bd3b90901b4803f59fc139cc4eb262c52af72",
+    "mac-gates-gate4-v4-621ce3c1ab227b69936a": "621ce3c1ab227b69936a9a738ebeea809155af7d2873d02469d505faec27eb4e",
+    "mac-gates-gate4-v4-8e4307129e7109505028": "8e4307129e7109505028c751b8b96517a44ae286b6665a1959d96146c85a6a89",
+    "mac-gates-gate4-v4-954527c6845c18c997d2": "954527c6845c18c997d29b9cba13d1b21e44de77a70b45b6783ff671b8effe77",
+    "mac-gates-gate4-v4-486e68066507ee60a603": "486e68066507ee60a603117c910e31fc75fbd4d6a092b126aaacfee6a6dd9695",
+    "mac-gates-gate4-v4-0d72f4afceb1136c58cc": "0d72f4afceb1136c58cc2b162b1d0991fe96a7a6afd25351387cdf14fd614fa0",
+    "mac-gates-gate4-v4-896edf64c15fd12e7723": "896edf64c15fd12e7723f5fc9d7bf7d905c4862f01c4ede61d7072da815475ea",
+    "mac-gates-gate4-v4-742a3265182b72685d6b": "742a3265182b72685d6b38a9934db93f31f3366a4a957c7cc04d02751bbd781a",
+    "mac-gates-gate4-v4-93bd8d2b09e6afdb5982": "93bd8d2b09e6afdb59827a87de0e81a20a05d4e7ea1ee46ec4156f6d04fef89d",
+    "mac-gates-gate4-v4-d7d84c4f848268459ded": "d7d84c4f848268459dedc392f280f92d128eb5be6371f8bee5d4e1683cc14c6e"
+  },
+  "prior_or_panel_id_source_target_marker_graph_or_bill_vector_collisions": 0
+}
