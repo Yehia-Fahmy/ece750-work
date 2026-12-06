@@ -1,0 +1,69 @@
+{
+  "reviewer": "independent_review (non-author worker)",
+  "disposition": "accepted_exact_offline_replay_wrapper",
+  "blocking_findings": [],
+  "wrapper_sha256": "4ff1098573afbf711f13e379bd9e917d23f0f506f2dfebceea96d59ad78a1f19",
+  "actual_probe": {
+    "command": "bash controller/replay_wsl.sh --verify",
+    "exit_code": 0,
+    "stdout": "Development package verified.\n",
+    "namespace_escalation_approved": true,
+    "actual_recording_replayed": false,
+    "model_generation": false
+  },
+  "fixture_checks": {
+    "wrapper_sha256": "4ff1098573afbf711f13e379bd9e917d23f0f506f2dfebceea96d59ad78a1f19",
+    "shell_syntax_passed": true,
+    "fixtures": [
+      {
+        "case": "verify",
+        "passed": true
+      },
+      {
+        "case": "invalid_argument",
+        "passed": true
+      },
+      {
+        "case": "missing_root",
+        "passed": true
+      },
+      {
+        "case": "missing_snapshot",
+        "passed": true
+      },
+      {
+        "case": "corrupt_snapshot",
+        "passed": true
+      },
+      {
+        "case": "replay",
+        "passed": true
+      }
+    ],
+    "real_replay_calls": 0,
+    "model_generations": 0,
+    "remote_actions": 0
+  },
+  "assessment": [
+    "Only permits --verify or the fixed single development shard; no collector entry point.",
+    "Creates isolated user/PID/network namespaces; read-only study, exact-model/server/helper mounts and finalized evidence snapshot; no host GPU device mount or credentials.",
+    "Frozen replay verifies seal, admission binding, package and actual asset hashes before native vocabulary reconstruction; no model generation API.",
+    "Removed unnecessary HOME override before accepted test. Final export snapshot is separate from live monitor destination and is checksum-verified before binding."
+  ],
+  "conditions": [
+    "Finalize export-final only after collection has ended and source/off-instance hashes agree; generate export-final.sha256 for the complete finalized snapshot, and preserve snapshot/manifest without subsequent edits.",
+    "Capture replay stdout, stderr and exit status into new retained files outside export-final.",
+    "The successful --verify probe checks package/native path mapping, not actual recording replay or actual model hashing; those remain required when evidence exists.",
+    "A read-only bind does not prevent another host process modifying its source; operational snapshot preservation is required."
+  ],
+  "source_and_evidence_sha256": {
+    "controller/replay_wsl.sh": "4ff1098573afbf711f13e379bd9e917d23f0f506f2dfebceea96d59ad78a1f19",
+    "review/check_replay_wrapper.py": "7f65803a9e716affc006ed4013f338f70f2727027b048d0c1841a8f5eceef3a1",
+    "review/replay-wrapper-checks.json": "529cba20d22691acc654a113f1076406a6f341a4d9fd7e590620f8a2fd3413db"
+  },
+  "live_collection_authorized": false,
+  "live_admission_issued": false,
+  "scientific_acceptance": false,
+  "remote_actions_by_reviewer": 0,
+  "model_generations_by_reviewer": 0
+}
