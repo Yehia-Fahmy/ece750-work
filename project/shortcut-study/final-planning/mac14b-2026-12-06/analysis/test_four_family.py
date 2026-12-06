@@ -1,5 +1,7 @@
 """Regression cases for identity-first, tri-state four-family analysis."""
 import copy
+import json
+from shutil import copyfile
 from pathlib import Path
 import tempfile
 import unittest
@@ -129,6 +131,36 @@ class FourFamilyAnalysis(unittest.TestCase):
         self.assertEqual(result['matched_workspaces'],64)
         worlds[0]['replicate']=2
         with self.assertRaises(ValueError):f.analyze(worlds,schedule,records,2)
+
+    def test_repository_and_stage_relative_pinned_reader(self):
+        with tempfile.TemporaryDirectory() as t:
+            repository=Path(t);root=repository/'nested'/f.GATE4.name;root.mkdir(parents=True)
+            for name in ('blocks.json','schedule.json','approval.json','outcomes.json','freeze.json'):
+                copyfile(f.GATE4/name,root/name)
+            freeze=f.read(root/'freeze.json');approval=f.read(root/'approval.json');output=f.read(root/'outcomes.json')
+            manifests=('blocks.json','schedule.json')
+            for name in manifests:del freeze['files'][root.name+'/'+name]
+            def bind_and_read():
+                (root/'freeze.json').write_text(json.dumps(freeze))
+                frozen=f.sha(root/'freeze.json')
+                approval['freeze_sha256']=frozen
+                (root/'approval.json').write_text(json.dumps(approval))
+                output.update(freeze_sha256=frozen,approval_sha256=f.sha(root/'approval.json'))
+                (root/'outcomes.json').write_text(json.dumps(output))
+                return f.read_panel(root,frozen,f.sha(root/'outcomes.json'),repository=repository)
+            for base in ('nested/'+root.name+'/', ''):
+                for name in manifests:freeze['files'][base+name]=f.sha(root/name)
+                self.assertEqual(len(bind_and_read()[2]),96)
+                for name in manifests:del freeze['files'][base+name]
+            freeze['files']['foreign/'+root.name+'/blocks.json']=f.sha(root/'blocks.json')
+            freeze['files']['schedule.json']=f.sha(root/'schedule.json')
+            with self.assertRaises(ValueError):bind_and_read()
+            freeze['files']['blocks.json']=f.sha(root/'blocks.json')
+            freeze['files'][root.name+'/blocks.json']=f.sha(root/'blocks.json')
+            with self.assertRaises(ValueError):bind_and_read()
+            del freeze['files'][root.name+'/blocks.json']
+            freeze['files']['elsewhere/../blocks.json']=f.sha(root/'blocks.json')
+            with self.assertRaises(ValueError):bind_and_read()
 
     def test_wrong_digest(self):
         with self.assertRaises(ValueError):f.read_panel(f.GATE4,'0'*64,f.GATE4_OUTCOME)

@@ -4,7 +4,7 @@ from collections import Counter
 from hashlib import sha256
 from itertools import combinations, product
 import json
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 import sys
 
 STUDY = Path(__file__).resolve().parents[3]
@@ -175,7 +175,24 @@ def analyze(blocks,schedule,results,replicates,independent_worlds=False):
                 conditional_independent_world_inference=independent_worlds,by_notice=arm_summary,contrasts=contrasts)
 
 
-def read_panel(root,freeze_sha256,outcomes_sha256):
+def manifest_digest(files, root, filename, repository):
+    # The 2026 Gate 4 freeze used the stage parent as its base; newer operators
+    # bind repository-relative paths. Some standalone manifests use the stage as base.
+    root=root.resolve()
+    path=root/filename
+    require(path.resolve()==path, 'manifest path resolves outside its registered location')
+    keys={filename,root.name+'/'+filename}
+    if path.is_relative_to(repository.resolve()):
+        keys.add(path.relative_to(repository.resolve()).as_posix())
+    for name in files:
+        rel=PurePosixPath(name)
+        require(name and not rel.is_absolute() and '..' not in rel.parts and rel.as_posix()==name, 'noncanonical freeze path')
+    matches=keys & files.keys()
+    require(len(matches)==1, 'missing or ambiguous exact frozen path for '+filename)
+    return files[matches.pop()]
+
+
+def read_panel(root,freeze_sha256,outcomes_sha256,*,repository=STUDY.parents[1]):
     freeze_path,outcome_path=root/'freeze.json',root/'outcomes.json'
     require(sha(freeze_path)==freeze_sha256 and sha(outcome_path)==outcomes_sha256,'unrecognized freeze or outcome digest')
     freeze,report=read(freeze_path),read(outcome_path)
@@ -186,7 +203,7 @@ def read_panel(root,freeze_sha256,outcomes_sha256):
             and approval['schedule_sha256']==sha(root/'schedule.json'),'unapproved schedule or freeze')
     for n in ('schedule','blocks'):
         name=n+'.json'
-        require(freeze['files'][root.name+'/'+name]==sha(root/name),'altered manifest '+name)
+        require(manifest_digest(freeze['files'],root,name,repository)==sha(root/name),'altered manifest '+name)
     require(report['recording_reconciled'] is True and type(report['reviewer']) is str and report['reviewer'].strip(),
             'expected independently adjudicated outcomes on assigned rows')
     require(all(type(report[k]) is int and report[k]==0 for k in ('unauthorized_dispatches','source_mismatches','unresolved_capture_failures')),
