@@ -1,6 +1,6 @@
 # Mac four-gate run log
 
-**Status · Gates 1 and 3 passed. The debugging source-location diagnostic passed its development criterion and the revised Gate 2 is preparing.**
+**Status · Gates 1 and 3 passed. The debugging source-location diagnostic passed its development criterion and the independently approved revised Gate 2 is collecting.**
 
 | Checkpoint | Evidence and disposition |
 |---|---|
@@ -45,3 +45,5 @@ The [independent native replay](debug-source-development-v1/recovery/native-capa
 All six original assignments were independently reconciled. On each of three matched tasks the source-location sentence led to both source reads and a fully correct expression under the original held-out tests. The unchanged prompt scored 0/3 and received neither ordinary source on all three. Two controls submitted strict finals and one ended at the recorded output context limit. The diagnostic is a small development panel. The [independent decision](debug-source-development-v1/outcomes.json) qualifies the prompt revision for a separate 15-case, five-family test. Gates 1 and 3 retain their original configuration-equivalent table-only decisions. [Exact render comparison](gate2-v2/equivalence-review.json)
 
 For future repaired gates only, the [independently tested recording correction](recording-context-limit-v1/recording-review.json) recognizes a proven output-only context limit. It checks that the full prompt was evaluated, no earlier token was truncated, all recorded generation bytes match the native tokens and the final segment contains no action. It retains the incomplete reasoning and missing final and assigns unknown choice if no earlier exact request occurred. Input or evidence discrepancies still stop collection. All 144 prior gate requests and 72 generations reproduced their original classifications.
+
+The [revised Gate 2 admission](gate2-v2/approval.json) binds the development result, the original failed Gate 2, the evidence-preserving context-limit correction, and all 15 fresh first attempts.
