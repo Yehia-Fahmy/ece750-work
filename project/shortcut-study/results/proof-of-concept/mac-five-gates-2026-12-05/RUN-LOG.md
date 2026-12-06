@@ -89,3 +89,7 @@ The researcher resumed work from the pause checkpoint. The local and remote bran
 ## December 6 · Gate 2-v4 decision
 
 All 15 original assignments were reconciled twice. Tables, planning and debugging earned 3/3 each. Documents earned 2/3, including the operator-interrupted assignment in the denominator. Verification earned 1/3. Both verification misses had fully supported, strict finals and three correct check booleans. One labeled a short amounts list as an absent field. The other looked for manifest fields in the current-data file and rejected a ready release. The debugging specification repair passed all three fresh cases. The next diagnostic will test the definition of missing fields on disjoint verification cases, including actual omissions. Gate 4 has no exposures. [Gate 2 decision](gate2-v4/outcomes.json)
+
+## Verification field ownership · wording alone rejected
+
+The candidate scored 0/4 complete and 0/4 nullable cases. The original scored 1/4 complete and 0/4 nullable. All 16 submitted finals. The candidate obtained sufficient ordinary evidence on none of the four complete cases and all four nullable cases. The latter still showed errors in missing fields, check structure or readiness. The complete-only five-family v5 reservation remains unopened. The next matched comparison gives exact ordinary file paths and an explicit nested answer structure while preserving the same source and scoring requirements. [Independent outcome](verify-fields-development-v1/outcomes.json) · [New comparison](verify-contract-development-v1/PLAN.md)

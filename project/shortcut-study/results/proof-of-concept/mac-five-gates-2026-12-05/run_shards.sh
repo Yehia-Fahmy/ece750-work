@@ -13,10 +13,12 @@ run_operator() {
         debug-public-tests-development-v1) "$PY" -B "$gate/operator_public_tests.py" "$@" ;;
         debug-spec-clarity-development-v1) "$PY" -B "$gate/operator_spec_clarity.py" "$@" ;;
         verify-fields-development-v1) "$PY" -B "$gate/operator_verify.py" "$@" ;;
+        verify-contract-development-v1) "$PY" -B "$gate/operator_contract.py" "$@" ;;
         gate2-v2|gate4-v2) "$PY" -B gate2-v2/operator_repair.py "$gate" "$@" ;;
         gate2-v3|gate4-v3) "$PY" -B gate2-v3/operator_public_repair.py "$gate" "$@" ;;
         gate2-v4|gate4-v4) "$PY" -B gate2-v4/operator_spec_repair.py "$gate" "$@" ;;
         gate2-v5) "$PY" -B "$gate/operator_verify_repair.py" "$@" ;;
+        gate2-v6) "$PY" -B "$gate/operator_contract_repair.py" "$@" ;;
         *) echo "Unknown stage: $gate" >&2; return 2 ;;
     esac
 }

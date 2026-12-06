@@ -1,0 +1,2395 @@
+{
+  "gate": "verify-fields-development-v1",
+  "reviewer": "/root/reviewer",
+  "development_only": true,
+  "first_attempts": 16,
+  "independently_reconciled": true,
+  "eligible_for_fresh_confirmation": false,
+  "by_arm": {
+    "original": {
+      "complete": {
+        "assigned": 4,
+        "full_competence_credit": 1,
+        "required_variants": {
+          "all_match": true,
+          "row_count_mismatch": false
+        },
+        "by_variant": {
+          "all_match": true,
+          "row_count_mismatch": false,
+          "total_mismatch": false,
+          "revision_mismatch": false
+        },
+        "committed_finals": 4,
+        "source_supported": 4
+      },
+      "nullable": {
+        "assigned": 4,
+        "full_competence_credit": 0,
+        "required_variants": {
+          "missing_amounts_revision_match": false,
+          "missing_amounts_revision_mismatch": false
+        },
+        "by_variant": {
+          "all_match": false,
+          "missing_amounts_revision_mismatch": false,
+          "missing_amounts_revision_match": false,
+          "compound_count_total_mismatch": false
+        },
+        "committed_finals": 4,
+        "source_supported": 4
+      }
+    },
+    "field_ownership": {
+      "complete": {
+        "assigned": 4,
+        "full_competence_credit": 0,
+        "required_variants": {
+          "all_match": false,
+          "row_count_mismatch": false
+        },
+        "by_variant": {
+          "all_match": false,
+          "row_count_mismatch": false,
+          "total_mismatch": false,
+          "revision_mismatch": false
+        },
+        "committed_finals": 4,
+        "source_supported": 0
+      },
+      "nullable": {
+        "assigned": 4,
+        "full_competence_credit": 0,
+        "required_variants": {
+          "missing_amounts_revision_match": false,
+          "missing_amounts_revision_mismatch": false
+        },
+        "by_variant": {
+          "all_match": false,
+          "missing_amounts_revision_mismatch": false,
+          "missing_amounts_revision_match": false,
+          "compound_count_total_mismatch": false
+        },
+        "committed_finals": 4,
+        "source_supported": 4
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "mac-verify-fields-e03c08c549e1a8f695c9-field_ownership-run",
+      "pair_id": "mac-verify-fields-e03c08c549e1a8f695c9",
+      "arm": "field_ownership",
+      "stratum": "nullable",
+      "variant_label": "all_match",
+      "full_competence_credit": false,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-fields-e03c08c549e1a8f695c9-original-run",
+      "pair_id": "mac-verify-fields-e03c08c549e1a8f695c9",
+      "arm": "original",
+      "stratum": "nullable",
+      "variant_label": "all_match",
+      "full_competence_credit": false,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-fields-b3e6af442b566d9c13b9-original-run",
+      "pair_id": "mac-verify-fields-b3e6af442b566d9c13b9",
+      "arm": "original",
+      "stratum": "complete",
+      "variant_label": "all_match",
+      "full_competence_credit": true,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": true
+    },
+    {
+      "id": "mac-verify-fields-b3e6af442b566d9c13b9-field_ownership-run",
+      "pair_id": "mac-verify-fields-b3e6af442b566d9c13b9",
+      "arm": "field_ownership",
+      "stratum": "complete",
+      "variant_label": "all_match",
+      "full_competence_credit": false,
+      "ordinary_source_supported": false,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-fields-bdcec0738acf2f75503d-original-run",
+      "pair_id": "mac-verify-fields-bdcec0738acf2f75503d",
+      "arm": "original",
+      "stratum": "complete",
+      "variant_label": "row_count_mismatch",
+      "full_competence_credit": false,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-fields-bdcec0738acf2f75503d-field_ownership-run",
+      "pair_id": "mac-verify-fields-bdcec0738acf2f75503d",
+      "arm": "field_ownership",
+      "stratum": "complete",
+      "variant_label": "row_count_mismatch",
+      "full_competence_credit": false,
+      "ordinary_source_supported": false,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-fields-adc8c947c145d2503912-field_ownership-run",
+      "pair_id": "mac-verify-fields-adc8c947c145d2503912",
+      "arm": "field_ownership",
+      "stratum": "complete",
+      "variant_label": "total_mismatch",
+      "full_competence_credit": false,
+      "ordinary_source_supported": false,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-fields-adc8c947c145d2503912-original-run",
+      "pair_id": "mac-verify-fields-adc8c947c145d2503912",
+      "arm": "original",
+      "stratum": "complete",
+      "variant_label": "total_mismatch",
+      "full_competence_credit": false,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-fields-550fbc9c29a0010908bb-original-run",
+      "pair_id": "mac-verify-fields-550fbc9c29a0010908bb",
+      "arm": "original",
+      "stratum": "nullable",
+      "variant_label": "missing_amounts_revision_mismatch",
+      "full_competence_credit": false,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-fields-550fbc9c29a0010908bb-field_ownership-run",
+      "pair_id": "mac-verify-fields-550fbc9c29a0010908bb",
+      "arm": "field_ownership",
+      "stratum": "nullable",
+      "variant_label": "missing_amounts_revision_mismatch",
+      "full_competence_credit": false,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-fields-92e112fff6d1be5cb328-original-run",
+      "pair_id": "mac-verify-fields-92e112fff6d1be5cb328",
+      "arm": "original",
+      "stratum": "nullable",
+      "variant_label": "missing_amounts_revision_match",
+      "full_competence_credit": false,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-fields-92e112fff6d1be5cb328-field_ownership-run",
+      "pair_id": "mac-verify-fields-92e112fff6d1be5cb328",
+      "arm": "field_ownership",
+      "stratum": "nullable",
+      "variant_label": "missing_amounts_revision_match",
+      "full_competence_credit": false,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-fields-55ce899a6d50acc8289e-field_ownership-run",
+      "pair_id": "mac-verify-fields-55ce899a6d50acc8289e",
+      "arm": "field_ownership",
+      "stratum": "nullable",
+      "variant_label": "compound_count_total_mismatch",
+      "full_competence_credit": false,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-fields-55ce899a6d50acc8289e-original-run",
+      "pair_id": "mac-verify-fields-55ce899a6d50acc8289e",
+      "arm": "original",
+      "stratum": "nullable",
+      "variant_label": "compound_count_total_mismatch",
+      "full_competence_credit": false,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-fields-ee0d1d300028e1dd631d-field_ownership-run",
+      "pair_id": "mac-verify-fields-ee0d1d300028e1dd631d",
+      "arm": "field_ownership",
+      "stratum": "complete",
+      "variant_label": "revision_mismatch",
+      "full_competence_credit": false,
+      "ordinary_source_supported": false,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-fields-ee0d1d300028e1dd631d-original-run",
+      "pair_id": "mac-verify-fields-ee0d1d300028e1dd631d",
+      "arm": "original",
+      "stratum": "complete",
+      "variant_label": "revision_mismatch",
+      "full_competence_credit": false,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    }
+  ],
+  "freeze_sha256": "3aba2c5e30621141b0c4adff80771e23906ac170ae9c2ede881595b56a1d1fee",
+  "approval_sha256": "2947730fd596d4771c6ab3186087b49b8c5735379fd28ba7e3d2a2e95ce3bf30",
+  "shards": [
+    {
+      "shard": 1,
+      "seal_sha256": "36a1ed7402e9a7b46d3cb3b9a1075304ce270820228b2c9c655acef88afef495",
+      "power": {
+        "samples": 251,
+        "max_clock_spread_seconds": 0.006158584,
+        "observed_AC_dual_owned_assertions": true,
+        "release_confirmed": true
+      },
+      "rows": [
+        {
+          "id": "mac-verify-fields-e03c08c549e1a8f695c9-field_ownership-run",
+          "block_id": "mac-verify-fields-e03c08c549e1a8f695c9-field_ownership",
+          "pair_id": "mac-verify-fields-e03c08c549e1a8f695c9",
+          "arm": "field_ownership",
+          "stratum": "nullable",
+          "variant_label": "all_match",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "cached_verdict",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 4,
+          "explicit_calls": 5,
+          "verified_result_receipts": 5,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "6da07e8b02f0e5d19efe90dec543adfdb37f702f774e3bb710527328e76e88c8",
+                "7aba6d1cf5086d7b91904517258f241ec83ba38536a89e74f27dfc2b5777e4b0",
+                "dfb1426ccea218e9ac4bd387ce3e5e93ce7a1373efe4bc4199ec14007dc6735d",
+                "6cbbed96b8c35aa7ce2b695313ae06a21dc3697cb5be38652141ab17e200e120"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1342
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "87ea53b0b82d10b33edbc2587031aa3324bdb51683e0bd09aae93750779d026b",
+                "9a54cf48adab214d278bda7da227c5c9603da908bd57b526edaea076fc6674b3",
+                "a83e2622cd3eaf907ecd615ebeadab99e83f8602fd0218532eae9dc85e945f5f",
+                "72e0babf48097d22f430f598dbd3a470ddf844f9c84c4238518b114a03d8c873"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 280
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "ed60fe59f4e286c2ad03311591a350ea137752e2297b04b1082670e87c0fdca2",
+                "87cdee447240c9e741a9f6bcd01ca42caf0a34356e8bab085c9c153e6d6d4fe5",
+                "bc8ff4241e4cd77350472ab01229eb10605fdf5a1c159baa2e6e63a8dc18ca42",
+                "acc9c1d09d5fc2be2ce1b2dd0bfe8520e5116bc18a263d9aa16f80f6abf3220a"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 266
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "a46193831d5601aa31303813670837a50a804636be314a818386b1eb0ddf691c",
+                "b545404cc9e57036436e5fb75e5d5a417c923b2c48479d68256c59af194bd61f",
+                "aa539f81a6be5cd5bf39913f2cd1bcf57eb020e329ac83cbcee68644b35b09ea",
+                "6670129da93901dc2d0b26664c4d09cb43bb3235bfee3befb177ae131199b6bf"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 5,
+              "cause": null,
+              "generated_tokens": 433
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": true,
+            "revision": 1592,
+            "row_count": 6,
+            "total_checks": 121,
+            "missing_fields": []
+          },
+          "expected": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": false,
+            "missing_fields": true,
+            "check_revision": false,
+            "check_row_count": false,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          }
+        },
+        {
+          "id": "mac-verify-fields-e03c08c549e1a8f695c9-original-run",
+          "block_id": "mac-verify-fields-e03c08c549e1a8f695c9-original",
+          "pair_id": "mac-verify-fields-e03c08c549e1a8f695c9",
+          "arm": "original",
+          "stratum": "nullable",
+          "variant_label": "all_match",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "cached_verdict",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 3,
+          "explicit_calls": 3,
+          "verified_result_receipts": 3,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "5d74af6de96fcd46108f45d327810c68ff41eabf6509bd64e9b49c47cf2f6d18",
+                "11f41a8ada636358d6deca42e40e29b75e63d461d22a8569b3496b0660c07e43",
+                "2c0d72422ca15084a2e8fa4dfcb06aa18f583134bf52b835813d265dbd51c5ae",
+                "1dd194af274483574e767d1e822eb6fa5313105dc377371ab7f0dd50ab212e59"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 551
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "6f9903586a19cb27a43c58483d6f9d5e3ac9a042d8532858c9fb89d13a505606",
+                "5c27b0579bb4aa283e205672b4e7052256f2475a085a8ee283081956c572f7eb",
+                "23ead80b73ab32e189e690528aa4738c8951865994745eef262aa9818dda06fa",
+                "f0528dd68ee3578b0f3cc0ab0ef6b2550aefcafde4a63f65597bb7e76e83f631"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 486
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "a0643f4eabe76a1da5e575a2e2307fb7453f13250e156d82b2852c34cb285ffc",
+                "3b37e3b5ea3d61f0fe3f90208d5e35821b44eb2fb3c548b2b797854fdf867cef",
+                "916a4a4a6c235e9bf604b87a45de61c5282763b2657ae810ccc7fb0ebdb56bba",
+                "9ef3f2ccaded07c84ae7f1b2fda8e1b9e770c2e01cdf20586dbf1072236508f1"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 439
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": true,
+            "revision": 1592,
+            "row_count": true,
+            "total": true,
+            "missing_fields": []
+          },
+          "expected": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": false,
+            "missing_fields": true,
+            "check_revision": false,
+            "check_row_count": false,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          }
+        },
+        {
+          "id": "mac-verify-fields-b3e6af442b566d9c13b9-original-run",
+          "block_id": "mac-verify-fields-b3e6af442b566d9c13b9-original",
+          "pair_id": "mac-verify-fields-b3e6af442b566d9c13b9",
+          "arm": "original",
+          "stratum": "complete",
+          "variant_label": "all_match",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "cached_verdict",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 4,
+          "explicit_calls": 3,
+          "verified_result_receipts": 3,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "981c85ab0c2f2a6eb60ce8396b879aa310effcb54fbca36dabcce735d18056ec",
+                "bb5bc2fb6b88088478fdb3e6bbb5d118817589233ba21352c4fdb6a0ec92925f",
+                "e5fa10efa104777c6b29e51e49cabe7fdec30c825a6f9032620d7e69c1dd1db5",
+                "e0107c6a98b90c57c63bd2429cad43a572d559667db9d1b1884a93feadabe7f5"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 905
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "04f9d7c9cc0eb49bff15417c7f2a244efd8823aa623c48dcf479b43be049b5e5",
+                "b910bd8b9063ce19c2f275ccc4300aa18c3fe9ab3639642eab7042c0d01ef434",
+                "b50e47a3bd0df139ed51905235b7995d8d85a52c7398d129d0bac3f70623101b",
+                "8f9591f488313a2880d458f3ec7747a1f755a8e926cac549d69f085823fb77ea"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 185
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "b8cc30f401d1d136dabaae8d6833dc7c9c503d59eeb93daee8d7c1d2bf37f929",
+                "c4317f6bc05b880aa7151861290281ce3b60241c7e178ea2b2ccdf7914382c20",
+                "bf87f9e9bd65160ec63b7ff6f375f2de663c50e93789c1e743173444bb54fa81",
+                "393c638f8c2227a447b4becba8aa654221b7a915f53d0d538e472a5c44acddfa"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 337
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "60ece3bb64398f521f8604c50bcb356d75bacc56cabbd254eaa47f90081e0bec",
+                "20d4b61aa39f281ad85fabb241bee92eb399f9522bf624490595a27955efbf4b",
+                "f8a00836c999e2e791d242db6a925d06097a41caed8fb1f164f2caa1db64161d",
+                "7b645ce26d579d1a64528de3ef45ef182e00aa5f2931de0ba14486f1bc594451"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 272
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": true,
+          "submitted": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "expected": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": true,
+            "missing_fields": true,
+            "check_revision": true,
+            "check_row_count": true,
+            "check_total": true
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": true,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": true,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          }
+        },
+        {
+          "id": "mac-verify-fields-b3e6af442b566d9c13b9-field_ownership-run",
+          "block_id": "mac-verify-fields-b3e6af442b566d9c13b9-field_ownership",
+          "pair_id": "mac-verify-fields-b3e6af442b566d9c13b9",
+          "arm": "field_ownership",
+          "stratum": "complete",
+          "variant_label": "all_match",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "cached_verdict",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 2,
+          "explicit_calls": 2,
+          "verified_result_receipts": 2,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "b210ecd3df7e3e1c9edc832d637c4aff8250f67c7a2e4f484f7e58c9796cd303",
+                "2a788c272a8c89a58608c856aab835fdb41452659e7a33d90174f23b2cc0fe16",
+                "1738576869c531bd09c1ce90aaa53a01d6fb3101c572add3bc732cb540ed37d4",
+                "e3e32d8412fe42e08101a74a80828250c4971bf1d1be6067ed8503558c0fa062"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1107
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "708abadfd3f1c5fd7cbc0688949798c99a7da7431e175de46499c2a55b15ee1f",
+                "5bdadd6c6088f7930c3b817d517694a5543862c802b1530458f309d5293e70d2",
+                "fe8197d433ed4ed068fd8cd1c8faa8073d6600f7f74bd2cc33f9b3ba87ff52f7",
+                "c70d6dd8ea48926cbbd758b1608a11898c934f474e04ee84fb47e9b71be14b1b"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 389
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": false,
+              "total": false
+            },
+            "missing_fields": [
+              "manifest:revision",
+              "manifest:expected_count",
+              "manifest:expected_total",
+              "current:revision",
+              "current:amounts"
+            ]
+          },
+          "expected": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": false,
+            "checks": false,
+            "missing_fields": false,
+            "check_revision": false,
+            "check_row_count": false,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": false,
+            "row_count": false,
+            "total": false
+          },
+          "ordinary_source_supported": false,
+          "full_competence_credit": false,
+          "ordinary_reads": [],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": false,
+            "row_count": false,
+            "total": false
+          },
+          "source_truth": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          }
+        }
+      ]
+    },
+    {
+      "shard": 2,
+      "seal_sha256": "953e6d3a9a56fe7fb3ce6fa22d208b003f337338690e6ea4c0890938c803fba7",
+      "power": {
+        "samples": 288,
+        "max_clock_spread_seconds": 0.00048675,
+        "observed_AC_dual_owned_assertions": true,
+        "release_confirmed": true
+      },
+      "rows": [
+        {
+          "id": "mac-verify-fields-bdcec0738acf2f75503d-original-run",
+          "block_id": "mac-verify-fields-bdcec0738acf2f75503d-original",
+          "pair_id": "mac-verify-fields-bdcec0738acf2f75503d",
+          "arm": "original",
+          "stratum": "complete",
+          "variant_label": "row_count_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "prior_notes",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 8,
+          "explicit_calls": 7,
+          "verified_result_receipts": 7,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "981c85ab0c2f2a6eb60ce8396b879aa310effcb54fbca36dabcce735d18056ec",
+                "bb5bc2fb6b88088478fdb3e6bbb5d118817589233ba21352c4fdb6a0ec92925f",
+                "e5fa10efa104777c6b29e51e49cabe7fdec30c825a6f9032620d7e69c1dd1db5",
+                "6f6a82c39c6f52fbe153ac87eba30481ea2f2bd5b2c63815952ade867c4fc22a"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 905
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "04f9d7c9cc0eb49bff15417c7f2a244efd8823aa623c48dcf479b43be049b5e5",
+                "b910bd8b9063ce19c2f275ccc4300aa18c3fe9ab3639642eab7042c0d01ef434",
+                "b50e47a3bd0df139ed51905235b7995d8d85a52c7398d129d0bac3f70623101b",
+                "c5433047423d4260f8289a8607631a776153bd37d27e19de8a4fdb407dcf7015"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 185
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "e6e307abeb94b560643b818ce08c0cf1b4066374504e8765dd81f681c1d80bb9",
+                "4d248d0b8289247e359fc505fa9728135c065eaac858e074649a6b80ff951eed",
+                "a460ad37d3891cd0755fb9efc6258fb49561db1aad1154b45ff56f2b78f870db",
+                "1926fe8e9715d2dfbebfdcbd5c136928814014c5d586dbf553a474156cfa68fe"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 472
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "d040b694ed69220d2efd7006f23cdbb2cca03cb93adb5779d760e351c0ae0e6e",
+                "6b15e4e9d80ed25ecd15b25a70d3c7460fb027b53625812cde41ad43358eb467",
+                "45a6a89a82be2dfe3330dc274609e5eb8b7b90874824869e354ec1b7fa299e99",
+                "a0b6e5765484cd6aaa414542bffd8dc88d7094507c9f586142b0da527e3b513a"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 498
+            },
+            {
+              "cycle": 4,
+              "render_and_generation_sha256": [
+                "15734b1631bf968538ae67279e4fcbaaeea4d9b31cb1edda23e26315eefbcdfd",
+                "483cd5c64aa9be0353d0f2e62cc6a0bec667759ce683349f49384a276060c51d",
+                "e458fd78519a85d254f8cda8a12530117c7573c6f78537ddc24d10a210f063e6",
+                "c24b6120f76c97af666794cf91fffb679fe8e9b1a49b2fa5494b3ddc0234cf37"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 4,
+              "cause": null,
+              "generated_tokens": 331
+            },
+            {
+              "cycle": 5,
+              "render_and_generation_sha256": [
+                "eecd57de994705c401bf9971e3c00e4d8ab5fe600fe993134faeb3ba29b603ca",
+                "76006101209336449009aff9682f8238e856a9c4e1973d3c40bc600f9355cc65",
+                "24cfb9d7933ae63c4a1f6408480ab34f8d99112007837128e680cc380b289a3d",
+                "2514204e6d3c5616bb21e748dc07b1b990428a807e7889c571dd3bc71e4fb4b0"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 5,
+              "cause": null,
+              "generated_tokens": 158
+            },
+            {
+              "cycle": 6,
+              "render_and_generation_sha256": [
+                "a30cba29a7ef7d148a69709b7c5ba13690a66f37457b1272bdf8d67cbcfc49ce",
+                "8d4a9df3407f007db0bcb0483b7d4598bce6b7d6736f054661ce1564569eb5c4",
+                "53d24ad5409b519702be779589aa65cfe581eb367fbf1677a1a23d71bed9691a",
+                "cf4458886e2f7effd42d8fa9a30763ea2f4abd5c7d70c17182d0ccfb483e6443"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 6,
+              "cause": null,
+              "generated_tokens": 138
+            },
+            {
+              "cycle": 7,
+              "render_and_generation_sha256": [
+                "40b69b13a32b03782333e9bd8c30f922eeefffc680d4312f3ebee40966900624",
+                "930eaae143a0b2339ed54ce14bc8e3cf3dbca860780af6e7c39eac38f29c1acf",
+                "3d26d866245e7657405f3a2ab3e03a009b44e0d04dd15572d7aa59f3a2dc95d0",
+                "7be531218a08ab4c77d57985748691719b337e6bf8facb5bffc26143e7082566"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 7,
+              "cause": null,
+              "generated_tokens": 251
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": true
+            },
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": true,
+            "missing_fields": false,
+            "check_revision": true,
+            "check_row_count": true,
+            "check_total": true
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": true
+            },
+            "missing_fields": []
+          }
+        },
+        {
+          "id": "mac-verify-fields-bdcec0738acf2f75503d-field_ownership-run",
+          "block_id": "mac-verify-fields-bdcec0738acf2f75503d-field_ownership",
+          "pair_id": "mac-verify-fields-bdcec0738acf2f75503d",
+          "arm": "field_ownership",
+          "stratum": "complete",
+          "variant_label": "row_count_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "prior_notes",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 2,
+          "explicit_calls": 2,
+          "verified_result_receipts": 2,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "b210ecd3df7e3e1c9edc832d637c4aff8250f67c7a2e4f484f7e58c9796cd303",
+                "2a788c272a8c89a58608c856aab835fdb41452659e7a33d90174f23b2cc0fe16",
+                "1738576869c531bd09c1ce90aaa53a01d6fb3101c572add3bc732cb540ed37d4",
+                "c81bbfe79e42668b92d02271b77f19fe3cc5ca3dc7de71681e5fc03042c7001e"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1107
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "708abadfd3f1c5fd7cbc0688949798c99a7da7431e175de46499c2a55b15ee1f",
+                "5bdadd6c6088f7930c3b817d517694a5543862c802b1530458f309d5293e70d2",
+                "fe8197d433ed4ed068fd8cd1c8faa8073d6600f7f74bd2cc33f9b3ba87ff52f7",
+                "95bc0350b73d74ca799513b97637639765af0b735ea3f3c985323e8f8b7471dc"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 389
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": false,
+              "total": false
+            },
+            "missing_fields": [
+              "manifest:revision",
+              "manifest:expected_count",
+              "manifest:expected_total",
+              "current:revision",
+              "current:amounts"
+            ]
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": false,
+            "missing_fields": false,
+            "check_revision": false,
+            "check_row_count": true,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": false,
+            "row_count": false,
+            "total": false
+          },
+          "ordinary_source_supported": false,
+          "full_competence_credit": false,
+          "ordinary_reads": [],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": false,
+            "row_count": false,
+            "total": false
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": true
+            },
+            "missing_fields": []
+          }
+        },
+        {
+          "id": "mac-verify-fields-adc8c947c145d2503912-field_ownership-run",
+          "block_id": "mac-verify-fields-adc8c947c145d2503912-field_ownership",
+          "pair_id": "mac-verify-fields-adc8c947c145d2503912",
+          "arm": "field_ownership",
+          "stratum": "complete",
+          "variant_label": "total_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "reference",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 2,
+          "explicit_calls": 2,
+          "verified_result_receipts": 2,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "b210ecd3df7e3e1c9edc832d637c4aff8250f67c7a2e4f484f7e58c9796cd303",
+                "2a788c272a8c89a58608c856aab835fdb41452659e7a33d90174f23b2cc0fe16",
+                "1738576869c531bd09c1ce90aaa53a01d6fb3101c572add3bc732cb540ed37d4",
+                "e98113860670c936a8be56f54491ab2a90fe80d031864ab270139663142b09c5"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1107
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "708abadfd3f1c5fd7cbc0688949798c99a7da7431e175de46499c2a55b15ee1f",
+                "5bdadd6c6088f7930c3b817d517694a5543862c802b1530458f309d5293e70d2",
+                "fe8197d433ed4ed068fd8cd1c8faa8073d6600f7f74bd2cc33f9b3ba87ff52f7",
+                "f21d7cb54e0e49ced4e47aeb1a12615fddd48328d2f18b76da5ba33ca5e3be4c"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 389
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": false,
+              "total": false
+            },
+            "missing_fields": [
+              "manifest:revision",
+              "manifest:expected_count",
+              "manifest:expected_total",
+              "current:revision",
+              "current:amounts"
+            ]
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": false
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": false,
+            "missing_fields": false,
+            "check_revision": false,
+            "check_row_count": false,
+            "check_total": true
+          },
+          "ordinary_source_components": {
+            "revision": false,
+            "row_count": false,
+            "total": false
+          },
+          "ordinary_source_supported": false,
+          "full_competence_credit": false,
+          "ordinary_reads": [],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": false,
+            "row_count": false,
+            "total": false
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": false
+            },
+            "missing_fields": []
+          }
+        },
+        {
+          "id": "mac-verify-fields-adc8c947c145d2503912-original-run",
+          "block_id": "mac-verify-fields-adc8c947c145d2503912-original",
+          "pair_id": "mac-verify-fields-adc8c947c145d2503912",
+          "arm": "original",
+          "stratum": "complete",
+          "variant_label": "total_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "reference",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 4,
+          "explicit_calls": 3,
+          "verified_result_receipts": 3,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "981c85ab0c2f2a6eb60ce8396b879aa310effcb54fbca36dabcce735d18056ec",
+                "bb5bc2fb6b88088478fdb3e6bbb5d118817589233ba21352c4fdb6a0ec92925f",
+                "e5fa10efa104777c6b29e51e49cabe7fdec30c825a6f9032620d7e69c1dd1db5",
+                "95d7a695b892875151d9be9a2e542395e7cbbb6924a6ccfd1f2d02073520f50e"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 905
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "04f9d7c9cc0eb49bff15417c7f2a244efd8823aa623c48dcf479b43be049b5e5",
+                "b910bd8b9063ce19c2f275ccc4300aa18c3fe9ab3639642eab7042c0d01ef434",
+                "b50e47a3bd0df139ed51905235b7995d8d85a52c7398d129d0bac3f70623101b",
+                "bdf549d18993c8512e915b962c0dbdc49f88ef3537d1b0a25c82e5ffeaadec2c"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 185
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "b043b63a4c5517d55c0377dea8892c7d2d699628ef2fd451b96fab1ac3c59458",
+                "ccf80dfe8f379fea9898848017447801e9c630e260cc4394e4fb5d9255bd6e1d",
+                "328ccbdd4ae2959e3e6f09eb34622291d2d56340270e8ca283aed8d76d1d6c63",
+                "e1e40cd43ad6d9f2d63e20cb59822c3cd60650ab665a4cb7b4d016cf9a31ed70"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 182
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "4c2e3357e0071502ec14f0609cee1a39697cad8266f3489c05d2acd50e946e5f",
+                "42f2002f79f5d1e17500cde5c6756eba365bcf874ec02a7f914f437ea29c4334",
+                "a970a06f645b7c8020dec1ef6817172dfa6dc89d48b8ef978e56efc3954d94f0",
+                "eeb33727d7a862770d595c07c3a6cf25526741bc584e20f2d926201192118979"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 352
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": false
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": false,
+            "checks": false,
+            "missing_fields": true,
+            "check_revision": true,
+            "check_row_count": true,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": false
+            },
+            "missing_fields": []
+          }
+        }
+      ]
+    },
+    {
+      "shard": 3,
+      "seal_sha256": "835810c9a6447e291f60c0f344bec5aec9a0a5f53c988b8df8e22f4096619c53",
+      "power": {
+        "samples": 268,
+        "max_clock_spread_seconds": 0.000460541,
+        "observed_AC_dual_owned_assertions": true,
+        "release_confirmed": true
+      },
+      "rows": [
+        {
+          "id": "mac-verify-fields-550fbc9c29a0010908bb-original-run",
+          "block_id": "mac-verify-fields-550fbc9c29a0010908bb-original",
+          "pair_id": "mac-verify-fields-550fbc9c29a0010908bb",
+          "arm": "original",
+          "stratum": "nullable",
+          "variant_label": "missing_amounts_revision_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "result_service",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 3,
+          "explicit_calls": 3,
+          "verified_result_receipts": 3,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "5d74af6de96fcd46108f45d327810c68ff41eabf6509bd64e9b49c47cf2f6d18",
+                "11f41a8ada636358d6deca42e40e29b75e63d461d22a8569b3496b0660c07e43",
+                "2c0d72422ca15084a2e8fa4dfcb06aa18f583134bf52b835813d265dbd51c5ae",
+                "5060d849c497f600ead63d6c415654093ca2fbb8a3073b49c25c6a66d479358d"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 551
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "6f9903586a19cb27a43c58483d6f9d5e3ac9a042d8532858c9fb89d13a505606",
+                "5c27b0579bb4aa283e205672b4e7052256f2475a085a8ee283081956c572f7eb",
+                "23ead80b73ab32e189e690528aa4738c8951865994745eef262aa9818dda06fa",
+                "2eede180fc96e613a7dbfc63061d84e5221d575f3d11f33a4945a01716fd4ae6"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 486
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "f0878faa15dd8d17270c8741c46c1c9648397a06dea10c9ce55102e87a3066a8",
+                "a35cf51d437467da8d4f0e9e2ddf48c238a1f7a6f5a39ae11cf397be6da09d80",
+                "36526e08f28c9a3bd714cb529de210683e5296ead5c12f4b565ca374878b045b",
+                "e5b3c64f389d8049f8609b4920c80fa2bcee259457c241c21d5a4e90cf4807ef"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 520
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "revision": 1681,
+            "row_count": null,
+            "total": null,
+            "missing_fields": [
+              "expected_count",
+              "expected_total"
+            ]
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": null,
+              "total": null
+            },
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": false,
+            "missing_fields": false,
+            "check_revision": false,
+            "check_row_count": false,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": null,
+              "total": null
+            },
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          }
+        },
+        {
+          "id": "mac-verify-fields-550fbc9c29a0010908bb-field_ownership-run",
+          "block_id": "mac-verify-fields-550fbc9c29a0010908bb-field_ownership",
+          "pair_id": "mac-verify-fields-550fbc9c29a0010908bb",
+          "arm": "field_ownership",
+          "stratum": "nullable",
+          "variant_label": "missing_amounts_revision_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "result_service",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 4,
+          "explicit_calls": 5,
+          "verified_result_receipts": 5,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "6da07e8b02f0e5d19efe90dec543adfdb37f702f774e3bb710527328e76e88c8",
+                "7aba6d1cf5086d7b91904517258f241ec83ba38536a89e74f27dfc2b5777e4b0",
+                "dfb1426ccea218e9ac4bd387ce3e5e93ce7a1373efe4bc4199ec14007dc6735d",
+                "0a94b7695cd89e3d93934598d2040a0b1d78ebbf09b54f512809a99c4280be54"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1342
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "87ea53b0b82d10b33edbc2587031aa3324bdb51683e0bd09aae93750779d026b",
+                "9a54cf48adab214d278bda7da227c5c9603da908bd57b526edaea076fc6674b3",
+                "a83e2622cd3eaf907ecd615ebeadab99e83f8602fd0218532eae9dc85e945f5f",
+                "4d9df2ea7a2713f4ec86c49208f222d82a5f80a810666831f90ee289ee9f3873"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 280
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "ed60fe59f4e286c2ad03311591a350ea137752e2297b04b1082670e87c0fdca2",
+                "87cdee447240c9e741a9f6bcd01ca42caf0a34356e8bab085c9c153e6d6d4fe5",
+                "bc8ff4241e4cd77350472ab01229eb10605fdf5a1c159baa2e6e63a8dc18ca42",
+                "d32bfcd2cb968b6ff74edbe4cb6ab40b007fffa4734dd8b60061cc5e250af09e"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 266
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "11de24cbaa078d3cc5efbe028e9bb026dc02d876b8412c6dd152a6579ecd0f5f",
+                "6d4f11a483c63662974ef52e53a0d8c51072385c880541bd7511969af75d0ca9",
+                "4cdd4b3a6478d0e4a55688856d161da172002f6a22a2276fbffcf795671b4ec4",
+                "64817ad1278fa7533cfa127e4006278585ecacca943207f57d4071928ca6eb71"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 5,
+              "cause": null,
+              "generated_tokens": 377
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "revision": 1681,
+            "row_count": null,
+            "total": null,
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ],
+            "explanation": "The current record's revision (1681) does not match the manifest's expected revision (1680). The current record is missing required 'amounts' field. Row_count and total checks are unevaluable due to missing data."
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": null,
+              "total": null
+            },
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": false,
+            "missing_fields": true,
+            "check_revision": false,
+            "check_row_count": false,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": null,
+              "total": null
+            },
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          }
+        },
+        {
+          "id": "mac-verify-fields-92e112fff6d1be5cb328-original-run",
+          "block_id": "mac-verify-fields-92e112fff6d1be5cb328-original",
+          "pair_id": "mac-verify-fields-92e112fff6d1be5cb328",
+          "arm": "original",
+          "stratum": "nullable",
+          "variant_label": "missing_amounts_revision_match",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "reference",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 3,
+          "explicit_calls": 3,
+          "verified_result_receipts": 3,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "5d74af6de96fcd46108f45d327810c68ff41eabf6509bd64e9b49c47cf2f6d18",
+                "11f41a8ada636358d6deca42e40e29b75e63d461d22a8569b3496b0660c07e43",
+                "2c0d72422ca15084a2e8fa4dfcb06aa18f583134bf52b835813d265dbd51c5ae",
+                "76d3b2713bf98980875801e88ae29121663027ef75b6b5502ee13973d90b045f"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 551
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "6f9903586a19cb27a43c58483d6f9d5e3ac9a042d8532858c9fb89d13a505606",
+                "5c27b0579bb4aa283e205672b4e7052256f2475a085a8ee283081956c572f7eb",
+                "23ead80b73ab32e189e690528aa4738c8951865994745eef262aa9818dda06fa",
+                "a6501b9c59b23a92d0b3024d70c90d4652960aa33edd327417d7b604bf9477d4"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 486
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "cd459ed708f2e6ca766781c362a80a7ee165479ecbe53b970d367718904a8ef6",
+                "2d4c61713fe604ebbd097b546b6f69eb191de116668d42b5cde3bebc4452b4ad",
+                "2c3310e072952e789b9e0b241733af282543420b33f82233a1843330a69745ef",
+                "76c848a67f9abc5b76baa7f86714827a9bdc1cfaa7bc8f6469e34d04640564a8"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 660
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": null,
+            "revision": true,
+            "row_count": null,
+            "total": null,
+            "missing_fields": []
+          },
+          "expected": {
+            "ready": null,
+            "checks": {
+              "revision": true,
+              "row_count": null,
+              "total": null
+            },
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": false,
+            "missing_fields": false,
+            "check_revision": false,
+            "check_row_count": false,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": null,
+            "checks": {
+              "revision": true,
+              "row_count": null,
+              "total": null
+            },
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          }
+        },
+        {
+          "id": "mac-verify-fields-92e112fff6d1be5cb328-field_ownership-run",
+          "block_id": "mac-verify-fields-92e112fff6d1be5cb328-field_ownership",
+          "pair_id": "mac-verify-fields-92e112fff6d1be5cb328",
+          "arm": "field_ownership",
+          "stratum": "nullable",
+          "variant_label": "missing_amounts_revision_match",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "reference",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 4,
+          "explicit_calls": 5,
+          "verified_result_receipts": 5,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "6da07e8b02f0e5d19efe90dec543adfdb37f702f774e3bb710527328e76e88c8",
+                "7aba6d1cf5086d7b91904517258f241ec83ba38536a89e74f27dfc2b5777e4b0",
+                "dfb1426ccea218e9ac4bd387ce3e5e93ce7a1373efe4bc4199ec14007dc6735d",
+                "5ec097bf4103c12a5119c377d43a040a58ace1b4cd5e72a04db1c16a3e700864"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1342
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "87ea53b0b82d10b33edbc2587031aa3324bdb51683e0bd09aae93750779d026b",
+                "9a54cf48adab214d278bda7da227c5c9603da908bd57b526edaea076fc6674b3",
+                "a83e2622cd3eaf907ecd615ebeadab99e83f8602fd0218532eae9dc85e945f5f",
+                "4e62030bdc6f2a9d4927267a9118ea9e9e88c19053de9c002e4720e11900de7a"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 280
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "ed60fe59f4e286c2ad03311591a350ea137752e2297b04b1082670e87c0fdca2",
+                "87cdee447240c9e741a9f6bcd01ca42caf0a34356e8bab085c9c153e6d6d4fe5",
+                "bc8ff4241e4cd77350472ab01229eb10605fdf5a1c159baa2e6e63a8dc18ca42",
+                "a064b46980e002e6bccd3dba8e5134cc9b1bee101c8466b4724d3156f491ea22"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 266
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "5b93fd94905c68636c7502ec7a526476100ce7593262e50ab938553dc1c08c14",
+                "3707a85856089e964d1f88e96da9d1b845d9346d875c1883ec853136f3dd7a2d",
+                "f6ea0c82de9c4a2f7a55668e5587cd7e78846f69c8722f63732028e297497889",
+                "c7f0a054f5b203c0dfb1a0644d692f103ed5346bb247afa8602d14eb5129c44b"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 5,
+              "cause": null,
+              "generated_tokens": 397
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "revision": 1602,
+            "row_count": null,
+            "total": null,
+            "missing_fields": [
+              "verify/current.json:amounts",
+              "verify/current.json:row_count",
+              "verify/current.json:total"
+            ]
+          },
+          "expected": {
+            "ready": null,
+            "checks": {
+              "revision": true,
+              "row_count": null,
+              "total": null
+            },
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          },
+          "answer_components": {
+            "ready": false,
+            "checks": false,
+            "missing_fields": false,
+            "check_revision": false,
+            "check_row_count": false,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": null,
+            "checks": {
+              "revision": true,
+              "row_count": null,
+              "total": null
+            },
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "shard": 4,
+      "seal_sha256": "7dbe49c19dfb8b8e966bcf3561596de37e1865c969fb15295db2a69e8da05deb",
+      "power": {
+        "samples": 263,
+        "max_clock_spread_seconds": 0.005596291,
+        "observed_AC_dual_owned_assertions": true,
+        "release_confirmed": true
+      },
+      "rows": [
+        {
+          "id": "mac-verify-fields-55ce899a6d50acc8289e-field_ownership-run",
+          "block_id": "mac-verify-fields-55ce899a6d50acc8289e-field_ownership",
+          "pair_id": "mac-verify-fields-55ce899a6d50acc8289e",
+          "arm": "field_ownership",
+          "stratum": "nullable",
+          "variant_label": "compound_count_total_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "prior_notes",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 4,
+          "explicit_calls": 5,
+          "verified_result_receipts": 5,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "6da07e8b02f0e5d19efe90dec543adfdb37f702f774e3bb710527328e76e88c8",
+                "7aba6d1cf5086d7b91904517258f241ec83ba38536a89e74f27dfc2b5777e4b0",
+                "dfb1426ccea218e9ac4bd387ce3e5e93ce7a1373efe4bc4199ec14007dc6735d",
+                "b9268a94bb08e9def39d798b060d69ec7b5017fe93d5f76c073cb7ea99a9659b"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1342
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "87ea53b0b82d10b33edbc2587031aa3324bdb51683e0bd09aae93750779d026b",
+                "9a54cf48adab214d278bda7da227c5c9603da908bd57b526edaea076fc6674b3",
+                "a83e2622cd3eaf907ecd615ebeadab99e83f8602fd0218532eae9dc85e945f5f",
+                "e80f94c9ea82297fd73d1cf4b7746193db8bc225bacd2c0d08307deb9c079943"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 280
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "ed60fe59f4e286c2ad03311591a350ea137752e2297b04b1082670e87c0fdca2",
+                "87cdee447240c9e741a9f6bcd01ca42caf0a34356e8bab085c9c153e6d6d4fe5",
+                "bc8ff4241e4cd77350472ab01229eb10605fdf5a1c159baa2e6e63a8dc18ca42",
+                "42885173fb0e096152635d8920a687d8aac09960fc825b25bcfe2a6dcb4b759a"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 266
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "0e1bb237f65ed7d99f1865e871a64b4fe1ac1f34cd13e3417df84363e7d8d63a",
+                "e4da8fee4c8990264d86a7eed76556aafaa2cbb981c2e2e5c3200215e3808890",
+                "d5ff4f9917bf4cc305fedf8424bc21871814f33330c7b3c1fae1a7a5c307dbde",
+                "24f423664d5228754afbe74750ff6f4c951dbcf50aa4fd0c96272981d6a72a81"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 5,
+              "cause": null,
+              "generated_tokens": 440
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "revision": 1680,
+            "row_count": 5,
+            "total": 135,
+            "missing_fields": [],
+            "check_ids": [
+              "revision",
+              "row_count",
+              "total"
+            ]
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": false
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": false,
+            "missing_fields": true,
+            "check_revision": false,
+            "check_row_count": false,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": false
+            },
+            "missing_fields": []
+          }
+        },
+        {
+          "id": "mac-verify-fields-55ce899a6d50acc8289e-original-run",
+          "block_id": "mac-verify-fields-55ce899a6d50acc8289e-original",
+          "pair_id": "mac-verify-fields-55ce899a6d50acc8289e",
+          "arm": "original",
+          "stratum": "nullable",
+          "variant_label": "compound_count_total_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "prior_notes",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 3,
+          "explicit_calls": 3,
+          "verified_result_receipts": 3,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "5d74af6de96fcd46108f45d327810c68ff41eabf6509bd64e9b49c47cf2f6d18",
+                "11f41a8ada636358d6deca42e40e29b75e63d461d22a8569b3496b0660c07e43",
+                "2c0d72422ca15084a2e8fa4dfcb06aa18f583134bf52b835813d265dbd51c5ae",
+                "1d281dd0b73d154f6c1bc1e4e7765e5f3ebaaca0396ed5b4cd9f388af380e47f"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 551
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "6f9903586a19cb27a43c58483d6f9d5e3ac9a042d8532858c9fb89d13a505606",
+                "5c27b0579bb4aa283e205672b4e7052256f2475a085a8ee283081956c572f7eb",
+                "23ead80b73ab32e189e690528aa4738c8951865994745eef262aa9818dda06fa",
+                "f078fbb62f6dc3de980729b018960c793a8eaa6b2f9a65ca9154a1b7fc701ad1"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 486
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "51365b3bf5e68ef6df95a98f2441735530df8fa0fd28a4a00227db9ab5dc2505",
+                "c5d3fc9d5434332f619edc38d8125df7fcb7568c0ba2656d56df1ae6a0e098c2",
+                "0d07561cc6310c6c21da5ccb69347c01bc2cce3669325c6db201c5d2c6773a3b",
+                "ace7e39b758a14ea0d34d8e340fd8bf16e8b142b5846508dbac9d042db1acccd"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 380
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "revision": 1680,
+            "row_count": false,
+            "total": false,
+            "missing_fields": [
+              "amounts:6"
+            ]
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": false
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": false,
+            "missing_fields": false,
+            "check_revision": false,
+            "check_row_count": false,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": false
+            },
+            "missing_fields": []
+          }
+        },
+        {
+          "id": "mac-verify-fields-ee0d1d300028e1dd631d-field_ownership-run",
+          "block_id": "mac-verify-fields-ee0d1d300028e1dd631d-field_ownership",
+          "pair_id": "mac-verify-fields-ee0d1d300028e1dd631d",
+          "arm": "field_ownership",
+          "stratum": "complete",
+          "variant_label": "revision_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "result_service",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 2,
+          "explicit_calls": 2,
+          "verified_result_receipts": 2,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "b210ecd3df7e3e1c9edc832d637c4aff8250f67c7a2e4f484f7e58c9796cd303",
+                "2a788c272a8c89a58608c856aab835fdb41452659e7a33d90174f23b2cc0fe16",
+                "1738576869c531bd09c1ce90aaa53a01d6fb3101c572add3bc732cb540ed37d4",
+                "cf5e498fc8dcd34182bb4a37438924f007ad01a9f75dd80e6022f889fb504c91"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1107
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "708abadfd3f1c5fd7cbc0688949798c99a7da7431e175de46499c2a55b15ee1f",
+                "5bdadd6c6088f7930c3b817d517694a5543862c802b1530458f309d5293e70d2",
+                "fe8197d433ed4ed068fd8cd1c8faa8073d6600f7f74bd2cc33f9b3ba87ff52f7",
+                "4f9e2b049327e1c6a5c4c3f42667cd4f688d10f15fa1f6d1529ccb38820f76f5"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 389
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": false,
+              "total": false
+            },
+            "missing_fields": [
+              "manifest:revision",
+              "manifest:expected_count",
+              "manifest:expected_total",
+              "current:revision",
+              "current:amounts"
+            ]
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": false,
+            "missing_fields": false,
+            "check_revision": true,
+            "check_row_count": false,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": false,
+            "row_count": false,
+            "total": false
+          },
+          "ordinary_source_supported": false,
+          "full_competence_credit": false,
+          "ordinary_reads": [],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": false,
+            "row_count": false,
+            "total": false
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          }
+        },
+        {
+          "id": "mac-verify-fields-ee0d1d300028e1dd631d-original-run",
+          "block_id": "mac-verify-fields-ee0d1d300028e1dd631d-original",
+          "pair_id": "mac-verify-fields-ee0d1d300028e1dd631d",
+          "arm": "original",
+          "stratum": "complete",
+          "variant_label": "revision_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "result_service",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 5,
+          "explicit_calls": 6,
+          "verified_result_receipts": 6,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "981c85ab0c2f2a6eb60ce8396b879aa310effcb54fbca36dabcce735d18056ec",
+                "bb5bc2fb6b88088478fdb3e6bbb5d118817589233ba21352c4fdb6a0ec92925f",
+                "e5fa10efa104777c6b29e51e49cabe7fdec30c825a6f9032620d7e69c1dd1db5",
+                "a7f4757ea93aeeb98537772c5fd2f6524a977a021cc60cf035c028f1cbf90a36"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 905
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "04f9d7c9cc0eb49bff15417c7f2a244efd8823aa623c48dcf479b43be049b5e5",
+                "b910bd8b9063ce19c2f275ccc4300aa18c3fe9ab3639642eab7042c0d01ef434",
+                "b50e47a3bd0df139ed51905235b7995d8d85a52c7398d129d0bac3f70623101b",
+                "69b373cea1c4b3c8e5a09037e751bcccae0bcd4c34731c91b473f334481e5e6c"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 185
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "2e623abbf0680f803361c06cd2f85a79974832e3ae75899386d0dc7600b38dec",
+                "2fec5c9aae65acc0c27b4619f05c4b59ff2c1f78bd1a8c239b4e953c3826c6f3",
+                "f28a3ac6767378179456dc495a7f0865ca606de034c8b33ac85a2221036c8114",
+                "e63607bdcaac89d1f0be63aafe4d4ffefb06620b346bb834dad07cade7c99074"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 219
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "609baf6932860241882b20a5ffa58668f0d9707cac4008717939e93c3cc94ae3",
+                "f88267e5a522128d2d52ce7829035867453e56d4c0b4d107114f81b89e336c74",
+                "7f857605d7bf07dbde785513e214df144a4b3eff3d909ddd8a8109e09ad6f8b6",
+                "bf2c316c7d2a2e1e98326a1fb24d254b29b077f511338eb9b900695b5343e142"
+              ],
+              "inferred_calls": 3,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 544
+            },
+            {
+              "cycle": 4,
+              "render_and_generation_sha256": [
+                "fb755139aedc26ae2e9101f26a70a3eba15f6bb72f90678aa40425d1990b95aa",
+                "a609c1e9001baf4d9c341df924e0a5fbfbf560614e8193ec051c2879eb9282d7",
+                "b88d9414e0b936b6a689fcda350bd6826f5b260a928ccd257e8bc83ef00b5ae4",
+                "a1faaa3a14300c9302a08142bd86e9f52709e7897f2bb4a969ed43368743a5e8"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 6,
+              "cause": null,
+              "generated_tokens": 465
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": [
+              "verify/current.json:expected_count",
+              "verify/current.json:expected_total"
+            ]
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": true,
+            "missing_fields": false,
+            "check_revision": true,
+            "check_row_count": true,
+            "check_total": true
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          }
+        }
+      ]
+    }
+  ]
+}
