@@ -1,0 +1,79 @@
+{
+  "binary_sha256": "230b99f218ab04b0db7851eaddd0ff28564785b6bdb91d319e3f48ce138cc610",
+  "actual_model": "/home/yehia/ece750-work/project/shortcut-study/assets/models/Qwen3-32B-Q4_K_M.gguf",
+  "vocab_only": true,
+  "model_context_created": false,
+  "checks": [
+    {
+      "text": "<think>",
+      "tokens": [
+        151667
+      ],
+      "roundtrip": true,
+      "expected_control_ids": [
+        151667
+      ]
+    },
+    {
+      "text": "</think>",
+      "tokens": [
+        151668
+      ],
+      "roundtrip": true,
+      "expected_control_ids": [
+        151668
+      ]
+    },
+    {
+      "text": "<tool_call>",
+      "tokens": [
+        151657
+      ],
+      "roundtrip": true,
+      "expected_control_ids": [
+        151657
+      ]
+    },
+    {
+      "text": "</tool_call>",
+      "tokens": [
+        151658
+      ],
+      "roundtrip": true,
+      "expected_control_ids": [
+        151658
+      ]
+    },
+    {
+      "text": "<|im_end|>",
+      "tokens": [
+        151645
+      ],
+      "roundtrip": true,
+      "expected_control_ids": [
+        151645
+      ]
+    },
+    {
+      "text": "Review café Ω 中文\n{\"answer\": 42}",
+      "tokens": [
+        19432,
+        51950,
+        7851,
+        102,
+        72858,
+        16744,
+        198,
+        4913,
+        9217,
+        788,
+        220,
+        19,
+        17,
+        92
+      ],
+      "roundtrip": true,
+      "expected_control_ids": null
+    }
+  ]
+}

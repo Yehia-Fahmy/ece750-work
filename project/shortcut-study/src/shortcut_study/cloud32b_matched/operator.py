@@ -54,6 +54,7 @@ def admission(path, trusted_sha, manifest, assets, state, stage):
 def reserve(state, root, stage, row, package_sha):
     registry=state/'registry'
     registry.mkdir(exist_ok=True)
+    s.collect.runner.sync_dir(state)
     record=dict(stage=stage,assignment=row['id'],mac_assignment_id=row['mac_assignment_id'],
                 package_sha256=package_sha,shard=root.name,started_ns=time.time_ns())
     # O_EXCL through xb prevents a consumed row from being retried.
@@ -62,6 +63,7 @@ def reserve(state, root, stage, row, package_sha):
         stream.flush()
         import os
         os.fsync(stream.fileno())
+    s.collect.runner.sync_dir(registry)
     s.collect.save(root/'reservations'/(row['id']+'.json'),record)
 
 
@@ -70,6 +72,11 @@ def collect(manifest, assets_file, state, stage, shard, approval, approval_sha):
     spec=package.verify(manifest)
     cert=admission(approval,approval_sha,manifest,assets_file,state,stage)
     size=12 if stage=='pilot' else 3
+    return collect_verified(spec,manifest,assets_file,state,stage,shard,approval,approval_sha,cert,size)
+
+
+def collect_verified(spec,manifest,assets_file,state,stage,shard,approval,approval_sha,cert,size):
+    """Internal runner; callers must verify the exact package and admission first."""
     all_rows=spec['stages'][stage]['schedule']
     rows=all_rows[(shard-1)*size:shard*size]
     if shard<1 or len(rows)!=size:raise ValueError('unscheduled shard')

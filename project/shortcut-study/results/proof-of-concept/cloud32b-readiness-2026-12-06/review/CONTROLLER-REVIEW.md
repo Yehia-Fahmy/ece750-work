@@ -1,0 +1,11 @@
+# Supplemental controller review
+
+Reviewer: `independent_review`, December 6, 2026. **Controller delta and fake-provider checks accepted at the hashes in `controller-decision.json`. No rental or live-collection authorization is granted.** The earlier scientific/CPU review decision is unchanged.
+
+Compared `controller/rental.py` with the historical `controller-snapshot/work/qualification-run/rental.py`; `cloud_api.py` is byte-identical to that historical client. The delta selects a dedicated evidence directory and smoke name, refuses an occupied instance/storage inventory, shortens the shutdown-request timer from 330 to 90 minutes, records a 120-minute release target, and requires the explicit US$5 approval flag. The flag itself is not researcher approval. It requests exactly one A6000 in `us-south-2`, only at the pinned 109-cent hourly price, with no persistent volumes. Current offer and account facts are still unverified.
+
+Independently reran the three supplied mocked tests. Three additional independent probes exercise the actual wait-loop deadline and stop-file behavior, persistent-storage rejection before any offer/launch request, and uncertain-launch recovery by exact generated name without making a second launch request. All six tests pass. Every provider request was mocked; this review made zero real API calls. The existing release test confirms that unrelated instance IDs are never sent to termination.
+
+The controller initiates termination at 90 minutes and retries until the owned instance is absent or terminated. **`release_by` is metadata, not an enforced 120-minute cutoff, and US$5 is not a provider-enforced billing cap.** Continued controller operation, connectivity and provider response are required. Host/controller/network failure requires the documented independent manual dashboard fallback; the operator must check release by the target and retain provider status/billing evidence. A budget agreement does not eliminate these operational limits.
+
+Launch remains contingent on fresh provider/account/SSH preflight, restored pinned image/server/helper checks, an agreed concrete budget, and exact development admission. This review accepts the small operational delta and its tested behavior; it does not authorize provisioning or certify actual provider release.

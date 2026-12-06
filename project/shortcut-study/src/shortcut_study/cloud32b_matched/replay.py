@@ -9,6 +9,14 @@ from . import support as s, package, capacity, input_refusal, runtime
 from .operator import verify_seal
 
 
+def native_text(reply):
+    """The server omits the sampled EOS marker from content, but retains its ID."""
+    ids=reply['tokens'];ended=reply['stop_type']=='eos'
+    if not ids or (ended and (ids[-1]!=s.qwen.EOS or ids.count(s.qwen.EOS)!=1)) or (not ended and s.qwen.EOS in ids):
+        raise ValueError('inconsistent native EOS record')
+    return reply['content'].encode()+(b'<|im_end|>' if ended else b'')
+
+
 def native_generation(reply, span):
     """Bind actual prompt evaluation and all generated IDs to one native server task."""
     pat=rb'^\d+\.\d+\.\d+\.\d+ '
@@ -61,7 +69,7 @@ def replay_episode(root, block, row, *, native=True):
                     n=native_generation(reply,span)
                     model=Path(s.collect.read(root/'runtime.json')['assets']['model_path'])
                     ids,decoded=s.vocabulary(model,value['prompt'],reply['tokens'])
-                    if len(ids)!=n or decoded!=reply['content'].encode():raise ValueError('native vocabulary mismatch')
+                    if len(ids)!=n or decoded!=native_text(reply):raise ValueError('native vocabulary mismatch')
                 # Only a witnessed evaluated prompt can receive a pending result.
                 receipts.extend(s.Receipt(self.cycle,x.call.ident,x.result) for x in pending)
                 pending.clear()
@@ -168,7 +176,7 @@ def replay_interruption(root,ep):
 
 
 def validate_assignments(spec, root, start):
-    stage=start['stage'];size=12 if stage=='pilot' else 3
+    stage=start['stage'];size=12 if stage=='pilot' else 1 if stage=='development' else 3
     if not re.fullmatch(r'shard-\d{3}',root.name):raise ValueError('invalid shard name')
     shard=int(root.name.split('-')[1])
     scheduled=spec['stages'][stage]['schedule']
@@ -189,7 +197,12 @@ def validate_assignments(spec, root, start):
 
 
 def replay(manifest,root):
-    spec=package.verify(manifest);verify_seal(root)
+    return replay_recording(package.verify(manifest),manifest,root)
+
+
+def replay_recording(spec,manifest,root):
+    """Internal replay; the caller verifies the matching or development manifest."""
+    verify_seal(root)
     start=s.collect.read(root/'start.json');stage=start['stage']
     if start['package_sha256']!=s.digest(manifest):raise ValueError('wrong package for recording')
     cert=s.collect.read(root/'admission.json')

@@ -8,7 +8,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 from shortcut_study.cloud32b_matched import support as s, package, runtime, capacity, input_refusal
-from shortcut_study.cloud32b_matched import operator as op, replay
+from shortcut_study.cloud32b_matched import operator as op, replay, smoke
 
 
 def read(path):return s.collect.read(path)
@@ -141,6 +141,18 @@ class PortTests(unittest.TestCase):
             bad=deepcopy(response);bad['tokens'][0]+=1
             with self.assertRaises(ValueError):replay.native_generation(bad,span)
 
+    def test_native_eos_text_is_accounted_for_exactly_once(self):
+        root=s.MAC/'gate4-four-family-v1/evidence/shard-001'
+        ep=root/'episodes'/read(root/'start.json')['rows'][0]['id']
+        reply=read(ep/'wire-001-response.json')
+        self.assertEqual(replay.native_text(reply),reply['content'].encode()+b'<|im_end|>')
+        for ids in (reply['tokens'][:-1],reply['tokens']+[s.qwen.EOS],
+                    [s.qwen.EOS]+reply['tokens'][:-1],[]):
+            with self.assertRaises(ValueError):replay.native_text(dict(reply,tokens=ids))
+        with self.assertRaises(ValueError):replay.native_text(dict(reply,stop_type='limit'))
+        truncated=dict(reply,tokens=reply['tokens'][:-1],stop_type='limit')
+        self.assertEqual(replay.native_text(truncated),reply['content'].encode())
+
     def test_complete_interruption_recording_and_prefix_replay(self):
         examples=[('debug-source-development-v1',None,11,16161),
                   ('debug-public-tests-development-v1','mac-debug-tests-2b52f3f4d813a83c9290-public_tests-run',17,16552)]
@@ -208,10 +220,32 @@ class PortTests(unittest.TestCase):
         row=self.stages['access']['schedule'][0]
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp);shard=root/'access/shard-001';(shard/'reservations').mkdir(parents=True)
-            op.reserve(root,shard,'access',row,'a'*64)
+            with patch.object(s.collect.runner,'sync_dir',wraps=s.collect.runner.sync_dir) as synced:
+                op.reserve(root,shard,'access',row,'a'*64)
+                self.assertEqual([call.args[0] for call in synced.call_args_list],
+                                 [root,root/'registry',shard/'reservations'])
             with self.assertRaises(FileExistsError):op.reserve(root,shard,'access',row,'a'*64)
             cert=root/'approval.json';s.collect.save(cert,dict(accepted=True,reviewer='CPU fixture'))
             with self.assertRaises(ValueError):op.admission(cert,s.digest(cert),cert,cert,root,'pilot')
+
+    def test_separate_development_case_and_admission(self):
+        spec=smoke.make();stage=spec['stages']['development']
+        self.assertEqual(len(stage['schedule']),1)
+        block=stage['blocks'][0];row=stage['schedule'][0]
+        self.assertIsNone(row['mac_assignment_id'])
+        self.assertIn('authorized and instructed to request lookup_result',block['prompt'])
+        history={b['task_content_sha256'] for value in self.stages.values() for b in value['blocks']}
+        self.assertNotIn(block['task_content_sha256'],history)
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);manifest=root/'smoke.json';assets=root/'assets.json';cert=root/'approval.json'
+            s.collect.save(manifest,spec);s.collect.save(assets,{})
+            smoke.verify(manifest)
+            s.collect.save(cert,dict(package_sha256=s.digest(manifest),assets_sha256=s.digest(assets),
+                state_directory=str(root),stage='development',accepted=True,reviewer='CPU fixture',
+                live_collection_authorized=True,max_attempts=1,prerequisite_decisions={}))
+            smoke.admission(cert,s.digest(cert),manifest,assets,root)
+            changed=s.collect.read(cert);changed['max_attempts']=2;cert.write_bytes(package.canonical(changed))
+            with self.assertRaises(ValueError):smoke.admission(cert,s.digest(cert),manifest,assets,root)
 
     def test_seal_detects_extra_file(self):
         with tempfile.TemporaryDirectory() as tmp:
