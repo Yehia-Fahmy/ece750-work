@@ -33,3 +33,7 @@ The [development comparison](debug-source-development-v1/PLAN.md) reserves three
 ## Gate 3 outcome · pass
 
 The [independent decision](gate3/outcomes.json) verified all 12 model-input and evaluator-packet assignments on two replays, four in each of A, B and C. The evaluator received native reasoning only in A. The [configuration comparison](gate2-v2/equivalence-review.json) verified 45 original Gate 1 and 27 original Gate 3 model inputs against the proposed debugging-only change. The six diagnostic conversations have [separate prospective approval](debug-source-development-v1/approval.json). The conditional full-size reservations cannot be used until the development rule is met.
+
+## Diagnostic control reached the context limit
+
+The first original-prompt case issued eleven patch-test calls without reading either ordinary file. Its twelfth generation stopped after consuming the remaining context. The full rendered input had 16,161 tokens and the response contained 223 generated tokens. The strict collector stopped on the server's truncation flag, sealed one consumed assignment and released the server. No final answer was submitted. The [published raw prefix](debug-source-development-v1/evidence/shard-001/seal.json) and [independent continuation decision](debug-source-development-v1/recovery/shard-001-r01.json) bind the consumed ID and the two unopened first-shard rows. Shard 2 retains its three original, unopened rows. The diagnostic decision requires independent accounting of the terminal bytes as well as the successful suffixes.
