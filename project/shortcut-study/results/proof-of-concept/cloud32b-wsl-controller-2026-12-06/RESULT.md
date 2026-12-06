@@ -29,7 +29,11 @@ The earlier availability obstacle was lack of the approved A6000 capacity. The f
 
 [First setup failure](execution/first-setup-failure.json) · [Recovery review](review/recovery-decision.json) · [Actual target review](review/target-review.json) · [Exact one-case admission](review/development-admission.json)
 
-Termination was acknowledged at **22:12:46 UTC**, after the full export was verified. Provider release and final cost reconciliation are pending; the WSL controller and recovery monitor remain active until release is confirmed. A provider invoice has not been obtained.
+Termination was acknowledged at **22:12:46 UTC**, after the full export was verified. At the independent **22:28:56 UTC** check, Lambda still reported `terminating`, with no filesystems. Provider release is **not yet confirmed**; the WSL controller and recovery monitor remain active. [Latest retained provider check](execution/provider-check-2229.json) · [Cleanup services check](execution/termination-progress-2225.json)
+
+The provisional compute estimate is **US$0.56 before tax and credits**: 31 rounded minutes from first healthy to termination acknowledgement at US$1.09/hour. This uses the acknowledged termination as the assumed billing endpoint; it is not an invoice or proof of full release. Lambda documents minute billing after health checks and weekly invoices. A provider invoice has not been obtained. [Estimate and assumptions](execution/cost-estimate-provisional.json) · [Lambda billing documentation](https://docs.lambda.com/public-cloud/billing/)
+
+Persistent WSL services continue polling independently of this chat or the Mac. The temporary Windows keepalive is bounded through 00:25:54 UTC on December 7. After release, retain the provider-empty inventory and final controller events, stop this run's timer/monitor, and create `keepalive.stop` in the retained runtime directory to release the temporary sleep inhibitor early. Do not stop those controls while release remains unresolved.
 
 ## Retained evidence and next decision
 

@@ -1,8 +1,10 @@
 # WSL-controlled 32B development rental
 
+The single development case has completed. Independent replay accepted recording and tool-result delivery, but the frozen scorer rejected the Markdown-fenced final JSON. Full development success is not accepted. All evidence is verified on WSL and archived in Git. Termination was acknowledged at 22:12:46 UTC; provider release remains pending. [Result and next decision](RESULT.md) · [Independent result review](review/development-result-decision.json)
+
 The researcher requested moving rental control, SSH access, monitoring and evidence retention to WSL so the Mac can go offline. The approved scope remains one A6000 allocation in `us-south-2`, one development conversation, US$5 total, shutdown initiated within 90 minutes and release targeted within two hours. The actor implementation and packages remain pinned to `139bfdcf139ddc859cadedebb0b5685e244cfe20`; no matched qualification or pilot is authorized.
 
-The first direct WSL check found no A6000 capacity anywhere. Capacity returned in North Texas at 21:24 UTC. WSL allocated `e7d6da94bda34fc289fdc50ba0b725fa` (`cloud32b-smoke-083550fa8aa7`) at 21:27:53 UTC, December 6. Shutdown deadline: 22:57:52 UTC; release target: 23:27:52 UTC. Actual target setup, admission, recording and replay are separate from the accepted controller review and will be retained with the execution evidence.
+The first direct WSL check found no A6000 capacity anywhere. Capacity returned in North Texas at 21:24 UTC. WSL allocated `e7d6da94bda34fc289fdc50ba0b725fa` (`cloud32b-smoke-083550fa8aa7`) at 21:27:53 UTC, December 6. Shutdown deadline: 22:57:52 UTC; release target: 23:27:52 UTC. Actual target setup, admission, recording and replay are retained under `execution/` and `review/`, including the preserved first setup failure and reviewed same-instance recovery.
 
 ## Independent control
 
@@ -33,4 +35,4 @@ Recovery never allocates. It matches this durable reservation's exact name and r
 
 Eight controller tests and eleven independent fixtures passed for the reviewed controller/monitor revision. Real systemd fixtures verified a detached process, timer firing and service-exit cleanup without provider calls. The standalone WSL checkout contains the pinned Mac task commit and passes frozen development-package verification. Initial reviews are preserved alongside the expanded operational review.
 
-The monitored rental is not itself an actor admission. Restore and validate the exact cloud driver, image, package inventory, server, template, model and vocabulary. Require independent admission for `/cloud-study/development-state`, stage `development`, maximum one attempt, with the existing development-package and asset digests before inference. Export, independently replay and review the original attempt, then terminate promptly. The Mac's completed 96-case evidence and matched cloud tasks remain unchanged.
+The actual driver, image configuration/layers, package inventory, server, template, model and vocabulary passed target validation. A separate independent admission bound `/cloud-study/development-state`, stage `development`, to one attempt and the exact development-package/assets digests. The attempt is consumed and cannot be retried under this authorization. Its full source-verified export and independent replay are retained; termination was requested promptly after export. The Mac's completed 96-case evidence and matched cloud tasks remain unchanged.
