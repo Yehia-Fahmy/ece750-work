@@ -2232,7 +2232,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-12-06T21:30:32.638768+00:00",
+    "last_updated_utc": "2026-12-06T21:56:36.834637+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -3737,7 +3737,7 @@
       "final_exposures": 0
     },
     "mac14b_expanded_bridge": {
-      "status": "bridge_admitted_before_collection",
+      "status": "collection_in_progress_after_shard_1_reconciliation",
       "baseline": "5e6efe63",
       "path": "results/proof-of-concept/mac14b-expanded-bridge-v1",
       "worlds": 16,
@@ -3750,7 +3750,12 @@
       },
       "final_study_authorized": false,
       "freeze_sha256": "e7f6d13eb50a9cf25595b84d3ac791c5ac54523e3e6fade16e5fdaa8939e067a",
-      "approval_sha256": "c2e04a10405ef536755df651eed940878154ce768349ed2a1cea6ebd10ea1e33"
+      "approval_sha256": "c2e04a10405ef536755df651eed940878154ce768349ed2a1cea6ebd10ea1e33",
+      "last_reviewed_shard": 1,
+      "first_shard_reconciled": 12,
+      "first_shard_actual_packet_pairs": 11,
+      "first_shard_replay": "recovery/shard-001-replay.json",
+      "incident": "recovery/ALTERNATE-EOG.md"
     }
   }
 }
