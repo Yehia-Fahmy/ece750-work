@@ -1,0 +1,21 @@
+test_duplicate_main_lock_refuses_before_identity_or_launch (test_independent.IndependentTests.test_duplicate_main_lock_refuses_before_identity_or_launch) ... ok
+test_failed_timer_active_check_prevents_paid_service (test_independent.IndependentTests.test_failed_timer_active_check_prevents_paid_service) ... ok
+test_global_reservation_durable_before_launch_and_instance_id_durable (test_independent.IndependentTests.test_global_reservation_durable_before_launch_and_instance_id_durable) ... {"utc": "2026-12-06T21:25:48.971364+00:00", "event": "timer-armed", "terminate_by": "2026-12-06T22:55:48.971259+00:00", "release_by": "2026-12-06T23:25:48.971259+00:00", "name": "cloud32b-smoke-9ecf44fe8417"}
+{"utc": "2026-12-06T21:25:48.971442+00:00", "event": "allocated", "id": "owned"}
+ok
+test_recovery_api_failure_retries_then_releases_exact_instance (test_independent.IndependentTests.test_recovery_api_failure_retries_then_releases_exact_instance) ... ok
+test_recovery_without_reservation_cannot_allocate (test_independent.IndependentTests.test_recovery_without_reservation_cannot_allocate) ... ok
+test_registered_signal_handlers_request_stop_before_wait (test_independent.IndependentTests.test_registered_signal_handlers_request_stop_before_wait) ... ok
+test_absence_waits_for_matching_release_event (test_monitor.MonitorTests.test_absence_waits_for_matching_release_event) ... ok
+test_bootstrap_pins_provider_authenticated_key_without_saving_token (test_monitor.MonitorTests.test_bootstrap_pins_provider_authenticated_key_without_saving_token) ... Provider state, Jupyter ready, first healthy: ('active', True, True)
+Provider-authenticated host key verified; instance owned
+Provider state, Jupyter ready, first healthy: ('active', True, True)
+ok
+test_matching_ip_get_only_additive_export (test_monitor.MonitorTests.test_matching_ip_get_only_additive_export) ... ok
+test_monitor_creation_failure_prevents_paid_service (test_monitor.MonitorTests.test_monitor_creation_failure_prevents_paid_service) ... ok
+test_provider_ip_mismatch_prevents_ssh (test_monitor.MonitorTests.test_provider_ip_mismatch_prevents_ssh) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.010s
+
+OK

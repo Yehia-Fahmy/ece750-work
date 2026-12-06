@@ -1,0 +1,81 @@
+{
+  "reviewer": "independent_review (non-author worker)",
+  "disposition": "accepted_wsl_controller_design_and_offline_validation",
+  "controller_design_accepted": true,
+  "blocking_findings": [],
+  "matched_actor_package_unchanged": true,
+  "development_actor_package_unchanged": true,
+  "matched_package_sha256": "14b00e17fdd8b22699e3b32d86425745e8c43767a1668ba1f2cfeb6fcf0d95b8",
+  "development_package_sha256": "050f9e5762bd7711fb98cd927adf69f8de7be884eba560e5b38a0863aff93a92",
+  "assets_sha256": "cd1da53ad07d895586acd3207870ed61dea98f6da3386ccb05fcf1136edc99f6",
+  "approved_scope_preserved": {
+    "budget_usd": 5,
+    "max_allocations": 1,
+    "max_development_attempts": 1,
+    "provider": "Lambda",
+    "instance_type": "gpu_1x_a6000",
+    "region": "us-south-2",
+    "required_cents_per_hour": 109,
+    "persistent_filesystems": false,
+    "shutdown_seconds": 5400,
+    "release_target_seconds": 7200,
+    "matched_qualification": false,
+    "pilot": false
+  },
+  "controller_changes": [
+    "WSL owner-only non-symlink credential file; credential/private-key contents not inspected by reviewer",
+    "Dedicated registered WSL SSH identity; no Mac private-key dependency",
+    "Exclusive launch lock and durable prelaunch reservation/instance-ID files",
+    "SIGTERM/SIGINT request stop and normal finally releases owned instance",
+    "Independent systemd cleanup timer armed and checked active before paid service; ExecStopPost recovery also configured",
+    "Recovery never allocates, refuses conflicting identity, and retries API failures"
+  ],
+  "checks": {
+    "supplied_offline_tests_passed": 8,
+    "independent_offline_tests_passed": 6,
+    "real_provider_calls_by_reviewer": 0,
+    "credential_or_private_key_reads_by_reviewer": 0,
+    "actual_systemd_fixture_report_reviewed": true,
+    "user_lingering_reported_enabled": true,
+    "copied_asset_bytes_independently_verified": {
+      "server": {
+        "sha256": "d3911fcbec4dededf7ef2eddc2034bca375dda91208fedba59d34c6fcfc6053c",
+        "bytes": 77434104
+      },
+      "oci_delta": {
+        "sha256": "1e1ce0af1a764d05ff3cf74929b78758a9c785779e3628b55e02d10a896ccf63",
+        "bytes": 58598925
+      },
+      "vocabulary": {
+        "sha256": "230b99f218ab04b0db7851eaddd0ff28564785b6bdb91d319e3f48ce138cc610",
+        "bytes": 9347272
+      }
+    }
+  },
+  "live_collection_authorized": false,
+  "live_admission_issued": false,
+  "scientific_qualification_accepted": false,
+  "current_provider_snapshot": "Authenticated operator snapshot reports zero instances/filesystems and no A6000 regional capacity; no new rental is evidenced.",
+  "limitations": [
+    "Systemd lingering removes dependence on the launching SSH/session and on the Mac; Windows/WSL must still remain running and awake. Both timer and controller share that host and depend on credentials, network and provider responsiveness.",
+    "US$5 remains an operating approval, not a provider-enforced billing cap; release_by120min is a target, not a guarantee. Manual provider/dashboard fallback remains required.",
+    "The one-allocation authorization applies to this execution; operators must not create parallel controllers in separate evidence directories. Per-directory launch locks prevent concurrent use of the same reservation.",
+    "The actual fixture service/timer probe is retained operator evidence, not an actual Lambda termination test.",
+    "Target image/model/package inventory/driver/GPU/isolation and exact one-case admission remain pending before actor collection."
+  ],
+  "source_and_evidence_sha256": {
+    "controller/bootstrap.py": "c39416e030e607dc854b5a9c490ae4d6a852f970a8e477ceed3139f278087f0b",
+    "controller/cloud_api.py": "0c6b725959b6fbfa6dfa1e805e0765d1ea3861e639ce687d89ead6b8b24eeb79",
+    "controller/rental.py": "0b4b89f5ebc2284ebb60628eefb894fee1e156ae7484ec4e31551c30d8fe8a5b",
+    "controller/start_detached.py": "fc521f3d7e0ca4d03348f71388ef712f0fcb25affd2f04bdf09d149f174c211c",
+    "controller/test_controller.py": "b69051b26e7a2691d45d6095e7b95f1e395811cc5269aad9a5f0664a145bd199",
+    "controller/test_wsl.py": "ceb75444f7d9c496466702faaad6cc229341d52bf0cabb139f145ab5bfc63cfa",
+    "provider-initial.json": "e29d0bee024ac9eea414a9d87c74c0464768cb40fe1147a8b9e4d3324683ae45",
+    "review/controller-tests.txt": "b83797e18cb544910f4efc566013e974860ef55fd1d0d441c0230c3050a10cd7",
+    "review/independent-tests.txt": "6186ae2aedd55960fde741c9d7aed9eab313711025a99a3224c0eadf0aac4c0f",
+    "review/test_independent.py": "930b611844ef2981d3a78d6cdba7dbb6339db0564f1ad0bd85fd4c3e8a9c8168",
+    "ssh-identity.json": "577210b7957f177149fdc67d5ed78170d820181baa379e67b10b9d940669837b",
+    "systemd-probe.json": "b92bc753b71b7bad740d5ccfc4ef578e692dc427b38ea1c9d4566a13d150f507",
+    "wsl-assets.json": "fcf6c01ceb3a6da813e23fb131d5e37f9bdf3f3265ad487d5339e51cb747a23f"
+  }
+}

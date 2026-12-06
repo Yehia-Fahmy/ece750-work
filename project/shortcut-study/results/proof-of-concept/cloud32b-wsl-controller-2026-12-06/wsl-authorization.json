@@ -1,0 +1,16 @@
+{
+  "controller": "WSL",
+  "user_instruction": "Rent the cloud compute from this session directly so it is accessed and monitored through WSL when the Mac goes offline.",
+  "budget_usd": 5,
+  "max_allocations": 1,
+  "max_development_attempts": 1,
+  "region": "us-south-2",
+  "instance_type": "gpu_1x_a6000",
+  "rate_cents_per_hour": 109,
+  "shutdown_by_minutes": 90,
+  "release_target_minutes": 120,
+  "credential_setup": "Human configured owner-only key on WSL; no Mac credential transferred",
+  "runtime_transfer": "Human explicitly approved copying the two retained runtime artifacts; Mac originals preserved",
+  "unchanged_actor_implementation": "139bfdcf139ddc859cadedebb0b5685e244cfe20",
+  "actor_admission_pending": true
+}
