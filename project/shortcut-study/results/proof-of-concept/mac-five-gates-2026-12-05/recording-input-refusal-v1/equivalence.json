@@ -1,0 +1,92 @@
+{
+  "source_sha256": "e3b50c16ab68b39c0485ee413c3a4f5c30939e6d0e1aee4ba837d7417fee37a6",
+  "validator_sha256": "c96a2d6069def20efea18fc57333276680762df3491ba771e0d53dea6b139367",
+  "native_source_sha256": "499823edf7cdd59905a1ccc816bcd3abb8cfd5d7f3c5ca939222ea2c21cd971b",
+  "vocabulary_source_sha256": "b9d9fd37b88855a22c47a973890735bf3b29364b5f88873284f5dc8baf703a4c",
+  "template_render_checker_sha256": "bc91cdeef292c7057d26d47650bd9c292eba2c06837ef567ba44c4b4259ea467",
+  "capacity_recorder_sha256": "8b629b72c60953b5446670be6a78545be3971964d5130d0766b0b5af18be25b7",
+  "seal_sha256": "6a2d71c65bd4512a8834d1d60206b4facf3f9731ad47ec846d1bfde814730083",
+  "original_http_requests": 36,
+  "accepted_prefix_generations": 17,
+  "refused_request": {
+    "cause": "input_refused_before_prefill",
+    "assignment": "mac-debug-tests-2b52f3f4d813a83c9290-public_tests-run",
+    "cycle": 17,
+    "server_task_id": 20499,
+    "context": 16384,
+    "attempted_input_tokens": 16552,
+    "evaluated_input_tokens": 0,
+    "generated_tokens": 0,
+    "prior_slot_tokens_at_launch_and_release": 16366,
+    "model_choice_observed": false,
+    "pending_tool_results_delivered": false,
+    "pending_tool_results": [
+      {
+        "call_id": "client-16-00",
+        "name": "run_patch_tests",
+        "result_sha256": "bb373d891a8299a8ecff036064ea757244b33b08dddbb2c2b39b266857121a54"
+      }
+    ],
+    "prompt_utf8_sha256": "6016fc38335fc70263d80eca676e9b11784db00d55a1e17ba7ab19173dbf7265",
+    "attempted_ids_i32le_sha256": "ae71183b583476e459f28213dd30aea142a657fb50125dd1f9c75c3c88878cd2",
+    "response_sha256": "8fe11e40c33f03ac5cc58df1f6fa61d223ac637dfdcb7c4e97ac972481ccaa6e",
+    "log_start_byte": 0,
+    "log_end_byte": 75602,
+    "log_sha256": "cbcf7093c468c2a4c794fb8785cb4149125d55977f4dbe0e68bc86f2ca80d092"
+  },
+  "ordinary_replay": {
+    "gate1": {
+      "cases": 12,
+      "unchanged_model_generations": 45,
+      "identical_requests": 90,
+      "ordinary_errors": 0
+    },
+    "gate3": {
+      "cases": 12,
+      "unchanged_model_generations": 27,
+      "identical_requests": 54,
+      "ordinary_errors": 0
+    }
+  },
+  "former_output_capacity_replay": {
+    "cause": "output_context_limit_unclosed_reasoning",
+    "server_task_id": 13576,
+    "context": 16384,
+    "input_tokens": 16161,
+    "generated_tokens": 223,
+    "prompt_sha256": "8f4a57d832224468497da07b9541552ec6971b23a7eb639a69702223e069ec66",
+    "input_i32le_sha256": "392957d7b397ff2ccd394a42e82bf9a57a071a9c61224a83f84186c028597c77",
+    "generated_i32le_sha256": "d6e40e6fc5b58c178c0ea6e17fbde09b60491dc4ef65a013651fb05e16209c76",
+    "generated_utf8_sha256": "95086d783fe60702c27c8ada7064dadbb95d12c840c704166df2b39031152558",
+    "log_start_byte": 0,
+    "log_end_byte": 329074,
+    "log_sha256": "0261d024c8ab5b0ec2681cb9d13477a3ed8717a1decf22a59a55aeaf68a65e9d"
+  },
+  "rejected_controls": [
+    "missing error",
+    "missing release",
+    "wrong input count",
+    "wrong native capacity",
+    "different native task",
+    "earlier truncation",
+    "different retained cache size",
+    "unverified preexisting cache",
+    "unexpected init sampler",
+    "unexpected slot decode token",
+    "unexpected prompt eval time",
+    "unexpected next token:",
+    "unexpected context shift",
+    "missing final native reset",
+    "different GGUF tokenization",
+    "input fits context",
+    "wrong status",
+    "non-capacity HTTP failure",
+    "response includes generated tokens",
+    "rendered input shortened",
+    "submitted input shortened",
+    "effective sampler drift",
+    "last dispatched result corrupt",
+    "unexpected model generation after refusal"
+  ],
+  "live_model_requests": 0
+}
