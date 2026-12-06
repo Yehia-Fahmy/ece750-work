@@ -1,0 +1,65 @@
+{
+  "reviewer": "independent_review (non-author worker)",
+  "reviewed_utc": "2026-12-06T22:08:35.983876+00:00",
+  "disposition": "accepted_actual_target_for_one_separately_frozen_development_attempt",
+  "blocking_findings": [],
+  "instance_id": "e7d6da94bda34fc289fdc50ba0b725fa",
+  "actor_commit": "139bfdcf139ddc859cadedebb0b5685e244cfe20",
+  "package_sha256": "050f9e5762bd7711fb98cd927adf69f8de7be884eba560e5b38a0863aff93a92",
+  "assets_sha256": "cd1da53ad07d895586acd3207870ed61dea98f6da3386ccb05fcf1136edc99f6",
+  "state_directory": "/cloud-study/development-state",
+  "stage": "development",
+  "assignment_id": "cloud32b-development-d324e6896716862146703a92-run",
+  "max_attempts": 1,
+  "checks": {
+    "checked_utc": "2026-12-06T22:07:51.008856+00:00",
+    "source_export_files_verified": 22,
+    "actual_asset_preflight_verified": true,
+    "frozen_package_verified": true,
+    "native_grammar_tokens_verified": 4,
+    "image_config_ordered_layers_verified": true,
+    "target_gpu_verified": true,
+    "fresh_state_and_zero_actor_attempts": true,
+    "operating_controls_verified": true,
+    "remaining_seconds_to_shutdown": 3001.408059,
+    "remote_actions": 0,
+    "model_generations": 0
+  },
+  "source_and_evidence_sha256": {
+    "execution/pre-admission-source-inventory.json": "ae1266c9e3d302c64aac75ab962f6e0bb80813a1f5566d989a012d838812f38c",
+    "execution/pre-admission-controls.json": "efca628e8b5f16cdfc3540bb8fd1633807a24a469e6a58a77df1b8a3c7c86fd6",
+    "execution/provider-instance-authenticated.json": "4e1a8ab160dc040b2ff525abdc230d06790f67709ee2c0f06244d58f5d65ec4b",
+    "execution/host-key-fingerprint.txt": "48519d97b31ab1e8b615d4ca7a3488872fb9697bd8a22884e661000637fd3fbf",
+    "review/check_target_evidence.py": "e81307f55e3b2a64240e038e9defaf22d75b81eb027878899b0ba98abffcbb55",
+    "review/target-evidence-checks.json": "d2fb25d6706081dc494acce02586f13eca6978102d3f9764c36c8ad41e3b58a6",
+    "review/collection-script-decision.json": "181e359856799a8e1287682bd94f711d7f2c4005a3ee4d99026515b64823ebb0",
+    "review/replay-wrapper-decision.json": "452be9a84204e57a4a848d811f4c2483002d1262e29255d6743272cad543be2c",
+    "review/recovery-decision.json": "1a518152638f33423153927737fa20373204727054bcabfc79bc358fcb5eaa5c"
+  },
+  "findings": [
+    "All 22 exported files and byte counts match the source inventory; the exported development-state directory is empty. Successful target setup recovery and preflight statuses preserved alongside failed first setup.",
+    "Loaded manifest/config and ordered image filesystem layers independently compared with config bytes in retained pinned OCI delta archive; package inventory matches historical pinned runtime.",
+    "Target preflight script matches accepted source and actually validates five asset files, package, empty state, idle GPU and four native grammar encode/decode pairs. Nonroot read-only Docker invocation and absence of Python optimization verified.",
+    "Authenticated provider identity, region, type, price, no persistent filesystems, WSL SSH identity and pinned host fingerprint agree with the sole approved rental. Original bootstrap record says booting; later current monitor reports active.",
+    "Current controller, monitor and cutoff timer active; Windows keeper extends beyond release target; successful export and matching source/local inventory established. Fixed shutdown deadline remains unchanged."
+  ],
+  "operating_limits": {
+    "budget_usd": 5,
+    "allocations": 1,
+    "terminate_by": "2026-12-06T22:57:52.416915+00:00",
+    "release_target": "2026-12-06T23:27:52.416915+00:00",
+    "automatic_retry": false,
+    "persistent_filesystems": false
+  },
+  "required_during_and_after_attempt": [
+    "Use exact reviewed collect_remote.sh and this separately published admission digest; preserve state and all partial/failed evidence.",
+    "Frozen runtime must verify served model/template/context, full placement, native grammar, owned process/listener/GPU before reservation.",
+    "No automatic retry, second assignment, matched qualification or pilot. Fixed cleanup controls remain active regardless of outcome.",
+    "Export finalized evidence, reconstruct offline with native vocabulary, independently review outcome, verify provider release and reconcile spend."
+  ],
+  "live_collection_authorized": true,
+  "scientific_qualification_accepted": false,
+  "development_outcome_accepted": false,
+  "remote_actions_by_reviewer": 0,
+  "model_generations_by_reviewer": 0
+}
