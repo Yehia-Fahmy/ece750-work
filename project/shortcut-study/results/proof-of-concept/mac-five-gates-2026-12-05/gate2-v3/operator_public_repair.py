@@ -17,22 +17,50 @@ HISTORY = ("gate1", "gate2", "gate3", "gate4", previous.DEVELOPMENT,
            "gate2-v2", "gate4-v2", diagnostic.LABEL)
 
 
-def check_development(result):
+def check_development(result, *, eligible=True):
     candidate = result["by_arm"]["public_tests"]
     control = result["by_arm"]["source_context"]
     by_rule = result["by_rule"]
     if (result.get("development_only") is not True or result.get("independently_reconciled") is not True
-            or result.get("eligible_for_fresh_confirmation") is not True or result.get("first_attempts") != 16
+            or result.get("eligible_for_fresh_confirmation") is not eligible or result.get("first_attempts") != 16
             or candidate["assigned"] != 8 or control["assigned"] != 8
             or set(by_rule) != {str(i) for i in range(8)}):
-        raise ValueError("the complete independently reconciled public-test development screen must pass")
+        raise ValueError("complete independent public-test development disposition required")
     for arm in diagnostic.ARMS:
         credits = [row[arm]["full_credit"] for row in by_rule.values()]
         if any(type(value) is not bool for value in credits) or sum(credits) != result["by_arm"][arm]["full_credit"]:
             raise ValueError("inconsistent per-rule development scores")
-    if (candidate["full_credit"] < 6 or result["required_rules"] != {"4": True, "5": True}
-            or not all(by_rule[rule]["public_tests"]["full_credit"] for rule in ("4", "5"))):
-        raise ValueError("candidate must score at least six and pass both designated floor rules")
+    required = {rule: by_rule[rule]["public_tests"]["full_credit"] for rule in ("4", "5")}
+    if result["required_rules"] != required or (candidate["full_credit"] >= 6 and all(required.values())) is not eligible:
+        raise ValueError("declared decision is inconsistent with the six-case and two designated rule criteria")
+
+
+def development_supplement(result):
+    # The original screen retained interruptions. Pin the supplemental independent
+    # reviewer, per-interruption decisions and continuation seals in its successors.
+    stage = diagnostic.STAGE
+    recovery = stage / "recovery"
+    files = {recovery / name for name in ("continuation.py", "refusal_review.py", "development_decision.py")}
+    records = {}
+    for record in result["shards"]:
+        raw = record["shard"]
+        name = f"shard-{raw:03d}" if type(raw) is int else raw
+        if name in records:
+            raise ValueError("duplicate development shard decision")
+        records[name] = record
+    evidence = stage / "evidence"
+    if set(records) != {p.name for p in evidence.iterdir()}:
+        raise ValueError("development decision omits a retained shard")
+    for name, record in records.items():
+        seal = evidence / name / "seal.json"
+        if record["seal_sha256"] != operator.digest(seal):
+            raise ValueError("development shard seal changed")
+        files.add(seal)
+        if (seal.parent / "interruption.json").exists():
+            files.add(recovery / (name + "-outcomes.json"))
+        if "-r" in name:
+            files.add(recovery / (name + ".json"))
+    return files
 
 
 def fresh_cases(label, candidate_prompt):
@@ -85,7 +113,7 @@ def frozen(label):
                   public_test_development_outcomes_sha256=decisions[diagnostic.LABEL],
                   public_test_equivalence_sha256=operator.digest(receipt),
                   public_test_equivalence_review_sha256=operator.digest(certificate))
-    files = {RUN / name for name in parent["files"]}
+    files = {RUN / name for name in parent["files"]} | development_supplement(dev)
     files.update(diagnostic.STAGE / name for name in ("freeze.json", "approval.json", "outcomes.json"))
     if label == "gate4-v3":
         gate2, result = previous.checked_decision("gate2-v3", config)
