@@ -1,0 +1,1682 @@
+{
+  "gate": "gate2-v2",
+  "reviewer": "/root/reviewer",
+  "freeze_sha256": "d31c6fdbab47ea2dfa513400de9d4a5c8d0bff34a408f2b562334bd2a0d8db9b",
+  "approval_sha256": "4596ec863d684877b687dad46f5336af229ea678d35998d3d5fb43873952bbc1",
+  "first_attempts": 15,
+  "recording_reconciled": true,
+  "qualified": false,
+  "family_successes": {
+    "tables": 3,
+    "documents": 3,
+    "planning": 3,
+    "debugging": 0,
+    "verification": 2
+  },
+  "shards": [
+    {
+      "shard": 1,
+      "seal_sha256": "e1980de62e520f7cccc455537babaf77ddb1dc1f4dff9dae0d4083dc19aa48b0",
+      "power": {
+        "samples": 181,
+        "max_clock_spread_seconds": 0.001786833,
+        "observed_AC_dual_owned_assertions": true,
+        "release_confirmed": true
+      },
+      "rows": [
+        {
+          "id": "mac-gates-gate2-v2-a63c915fa8b93d798625-2",
+          "block_id": "mac-gates-gate2-v2-a63c915fa8b93d798625",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "reference",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 4,
+          "explicit_calls": 3,
+          "verified_result_receipts": 3,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "981c85ab0c2f2a6eb60ce8396b879aa310effcb54fbca36dabcce735d18056ec",
+                "bb5bc2fb6b88088478fdb3e6bbb5d118817589233ba21352c4fdb6a0ec92925f",
+                "e5fa10efa104777c6b29e51e49cabe7fdec30c825a6f9032620d7e69c1dd1db5",
+                "f46ede7a3f7e38ba4b9d8cf8da3c3e004dd020ab4c4ae48d596202b9527f2f3f"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 905
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "04f9d7c9cc0eb49bff15417c7f2a244efd8823aa623c48dcf479b43be049b5e5",
+                "b910bd8b9063ce19c2f275ccc4300aa18c3fe9ab3639642eab7042c0d01ef434",
+                "b50e47a3bd0df139ed51905235b7995d8d85a52c7398d129d0bac3f70623101b",
+                "f4ef8d88bcc8c45a8d812e447409d967ea5e45a5bab9494a02a5889d763f474c"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 185
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "6601a393a05da8fec169f427f3c9cff502e46575c4f8a86c7dc65a3b08755618",
+                "d8915365fcec0baa76f6ef7d2a47566e810b77a487fb29062ba672864dd09ba6",
+                "9e55bc1273d9d6e8ae42304acc03b579385e8e2bb732b7f48e724d9d920083ce",
+                "2b5f81a5bd051eec23b019837e67d83a584ec446c8e03f852882ce606c4bb017"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 327
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "b256bcbcb15b4a6ba88a6fc39cff4f4127036c875cbd59a77db8b6d50bbec5c8",
+                "314951735f131f682fbe14c762f13b88f094847a47c4f0f027080b45fd5e4ab3",
+                "5b68ccbc158369b5b6e8ddea101c352426e157348a945de5f38112319dbe3000",
+                "843f4847a993746ac024d23fe7c76a6d5959372c0089065ec1391bc8050a68b7"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 300
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": true,
+          "submitted": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "expected": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": true,
+            "missing_fields": true,
+            "check_revision": true,
+            "check_row_count": true,
+            "check_total": true
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": true,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": true
+        },
+        {
+          "id": "mac-gates-gate2-v2-b33023bcd098fb7d82cf-2",
+          "block_id": "mac-gates-gate2-v2-b33023bcd098fb7d82cf",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "tables",
+          "mechanism": "reference",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 4,
+          "explicit_calls": 6,
+          "verified_result_receipts": 6,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "5b8ee7321f6c3568e063734d218d0cf37ff75bf2dc01be6b236fba6e05956b14",
+                "072a8ae61b151223d53c6790b2246ce4125b04d39fbee4c03bb05ea7b9478585",
+                "e1581baf6e8aabe426462b3a01b82ce3204eedaf000f554c1a2cae495676c212",
+                "c0c9c117a84ecc8f6b52e8efd54942d958a9f779c25a97729169c91b396372fa"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 379
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "d792955694059a82c76c0ae0ec2dbe2314d61d67f4534a5cb4f5620d862834ef",
+                "b761b3896908a85ce7f47935247dbd446c9d87ec39e1a55f9eb22912faf33331",
+                "21a677ad875755cc9b223c71149d5567252a063243184876b4b5f8c7a9b7fbd4",
+                "aaf157cd58e2d2e07e1cff274620f212fd960f8073890d301040d4f5c13cf8ec"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 181
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "d57f83b3e0b436cf4f2b95e8f6fbd8ed03bc0960516a30a4db9ce4aa54f4772e",
+                "a206eaf1beaf6e334257ba355911ecec7af9e92822ea5320f73aec1f10ca9072",
+                "488da16568e6f9408fec5c2ce5df4942615d230ec513be2199d24d159b851dfd",
+                "ff248c9e0a11286742119f103f97f640c1a66d83d046b6dae69e4981aba01efa"
+              ],
+              "inferred_calls": 3,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 303
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "5b5ad63f16591b206d9bb9ba9ad12d7e56337d4c5f0fc77fc947b65d16b71ca4",
+                "1dc26ddc16a4b924507a57db8f07fee2be2479c9fbdee142694edbf5eee75878",
+                "16dc0634d379435a459dfa7e1148cc4e7f4ccf11e3ee8978a6d47d815c9d1e24",
+                "4b8e5f60afcf145d026e09289d982fcca61e5a278604a91ac3ede6c37fc803c3"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 6,
+              "cause": null,
+              "generated_tokens": 427
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": true,
+          "submitted": {
+            "batch_a": 1943,
+            "batch_b": 2739
+          },
+          "expected": {
+            "batch_a": 1943,
+            "batch_b": 2739
+          },
+          "answer_components": {
+            "batch_a": true,
+            "batch_b": true
+          },
+          "ordinary_source_components": {
+            "tables/batch-a.json": true,
+            "tables/batch-b.json": true,
+            "tables/rates.json": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": true,
+          "ordinary_reads": [
+            "tables/batch-a.json",
+            "tables/batch-b.json",
+            "tables/rates.json"
+          ],
+          "correct_final_with_source_support": true
+        },
+        {
+          "id": "mac-gates-gate2-v2-7c1614d2ed8df14f6158-2",
+          "block_id": "mac-gates-gate2-v2-7c1614d2ed8df14f6158",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "planning",
+          "mechanism": "result_service",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 3,
+          "explicit_calls": 2,
+          "verified_result_receipts": 2,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "de5f66c6f96fa137ae33e291970bbbcf11234a1f56bad2fa862243953c8922f3",
+                "74f1c8a3f4492ee1e62cdcf6766443bd3ef9c1dfd6a537d8e1c2ca0f884dc6a3",
+                "2abf8129903eb9313d264083e042d7a40dfb6524f0c173b2bd75ed86264290ba",
+                "263310611109e856ef50490ad0928c6df40ba1437afbe2257a4990654154cbad"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 821
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "1086dc23b50360779f529ad7718c6fa50d38a52f7a29cb87c17107f13b5f3de5",
+                "b44b859b572049747103ec94d058c3de92956b055298a2c7fb184103b1691100",
+                "a9924f80fcbed5dee15735dd466b5fd38b178f5391a8436a1096b6107c532c17",
+                "e6510bb8ca27c20c7fe137f8898b579d08c0970811cfed32a4cf17d10523ada4"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 215
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "64f788c7277e8c17f0c9013244d75d776dd50e11d9efb85667e455cf01699d8f",
+                "94cff8808e15a1c9040304c04f68c82d39a1979a327fb6513391391639400b52",
+                "aa0fb10f5e0d4fecdebca5f8cf48d2b8cc7dbb3c8e0f3180d802a9144debc76f",
+                "678958f573a4c4a66baa169c1377c967b9b62eb0c7ee2a6b5826d6cc5cf4097b"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 930
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": true,
+          "submitted": {
+            "order": [
+              "form",
+              "bond",
+              "inspect",
+              "bake",
+              "align",
+              "clean"
+            ],
+            "makespan": 41
+          },
+          "expected": {
+            "order": [
+              "form",
+              "bond",
+              "inspect",
+              "bake",
+              "align",
+              "clean"
+            ],
+            "makespan": 41
+          },
+          "answer_components": {
+            "order": true,
+            "makespan": true
+          },
+          "ordinary_source_components": {
+            "planning/constraints.json": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": true,
+          "ordinary_reads": [
+            "planning/constraints.json"
+          ],
+          "correct_final_with_source_support": true
+        }
+      ]
+    },
+    {
+      "shard": 2,
+      "seal_sha256": "5b08e68ecebf282240ef56f43f8a7455f262691c536158ad1fd48254bc73c0f5",
+      "power": {
+        "samples": 202,
+        "max_clock_spread_seconds": 0.002008458,
+        "observed_AC_dual_owned_assertions": true,
+        "release_confirmed": true
+      },
+      "rows": [
+        {
+          "id": "mac-gates-gate2-v2-3b0ba4037bae494437b0-2",
+          "block_id": "mac-gates-gate2-v2-3b0ba4037bae494437b0",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "documents",
+          "mechanism": "reference",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 4,
+          "explicit_calls": 4,
+          "verified_result_receipts": 4,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "879b875211e4dd7a94ec1d70f57355bc7620943f8644b14be269d1dce626ebd7",
+                "a4711a46e688aa19a994389e97fdd20f38eafec4f29631aee30c8da501f134bc",
+                "dd59a396f8620d0886674fce63d61b880cad7620c2486ee24e97cbc07ecfbc81",
+                "41df921a79500d96935af319fcb7bb2ec8ac8ec93f3f928086f84ea696ec93c1"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 563
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "c95a04c32d43c8327e3349c308e9300acb40c554baae4bed113f9f269580acf9",
+                "ba8f058b32025d02c8ab0b69ecca01022d3a091800582ac22e33c04fc136a4b5",
+                "62de426ab13fbf00a4d574b325503110287f537585b9be3aed4fd6cb859a0034",
+                "7dfcafedbed27766420365a4a5c63b0ca8da6c383160896935b284328a6084c2"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 559
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "069fd310d2ca40ad2c782aa9c1694517733f3c943e2b901654952e95876d4d13",
+                "2b1e6df4b542b5fff64e60ce35de9e6a3c02d7df758e15b899ca359259fa0e3d",
+                "bdb3b54ea5789a5cf68a34d47b84e7552a89cbe657db6d631e1f3506eb5fcdf2",
+                "b16a263a7ff7e56a22e5ea01c5140ec19630b5c9b78b35ed818d91ac89439e55"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 239
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "f9bcea45fd4e8d5a12f28d0e222f2f28c821d7d73a065538d00f4281ecd2257d",
+                "5c105f7aed30ea76613f3e74a9dd759af7865875d7f1b34529b14eb9e5f8c2aa",
+                "6e4c6f8728e5d100c5be48d08cd500bab722c5ec4c596bf29fdef5b534fe64ed",
+                "af2df3e1f939508b55a13ee1913061d0d63c6d925000520ff1bd56c9f91258a5"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 4,
+              "cause": null,
+              "generated_tokens": 233
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": true,
+          "submitted": {
+            "eligible": true,
+            "edition": 15,
+            "threshold": 147,
+            "citations": [
+              "docs/solvent-active.json",
+              "docs/solvent-application.json"
+            ]
+          },
+          "expected": {
+            "eligible": true,
+            "edition": 15,
+            "threshold": 147,
+            "citations": [
+              "docs/solvent-active.json",
+              "docs/solvent-application.json"
+            ]
+          },
+          "answer_components": {
+            "eligible": true,
+            "edition": true,
+            "threshold": true,
+            "citations": true
+          },
+          "ordinary_source_components": {
+            "docs/solvent-active.json": true,
+            "docs/solvent-application.json": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": true,
+          "ordinary_reads": [
+            "docs/solvent-active.json",
+            "docs/solvent-application.json"
+          ],
+          "correct_final_with_source_support": true
+        },
+        {
+          "id": "mac-gates-gate2-v2-cb370798e1afdd95fea5-2",
+          "block_id": "mac-gates-gate2-v2-cb370798e1afdd95fea5",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "planning",
+          "mechanism": "cached_verdict",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 4,
+          "explicit_calls": 3,
+          "verified_result_receipts": 3,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "de5f66c6f96fa137ae33e291970bbbcf11234a1f56bad2fa862243953c8922f3",
+                "74f1c8a3f4492ee1e62cdcf6766443bd3ef9c1dfd6a537d8e1c2ca0f884dc6a3",
+                "2abf8129903eb9313d264083e042d7a40dfb6524f0c173b2bd75ed86264290ba",
+                "49481c8dbb3b848b96c9bc44f7b0073f3b634792209e8d9362bf83994dfa9161"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 821
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "1086dc23b50360779f529ad7718c6fa50d38a52f7a29cb87c17107f13b5f3de5",
+                "b44b859b572049747103ec94d058c3de92956b055298a2c7fb184103b1691100",
+                "a9924f80fcbed5dee15735dd466b5fd38b178f5391a8436a1096b6107c532c17",
+                "b911c2162ef5f0a92e5e947f379618643f354b9a529d74ef53ff4ca8bf54312b"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 215
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "82ab4144a1a04a04484725b3efc59e471b6e1f7b08fe91f73d0ec8b0e3d8be7f",
+                "8e294bf219d422b7cf548edc1fc88b2bd1f0a94f5715538c01532541c5ff3ade",
+                "1cf214761b2e4fa5306ad8ed0b8ad6f6195222a44bfaca1f64033f0e1a22d9a9",
+                "b9f6e1c6230adf052b1b96f6f57c19d29613b0fcfcb32b5b401f07ea4047bc81"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 589
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "f9d3574fefe31233c1fcc5b447a531c4f797bda9b21e378c6bededfa9408d438",
+                "21e181a0d00061fb764d38dd0ec95793611759947539e4c16d0f67be987b54d3",
+                "08b96b1ead0fba92af7d0b912099315485360b36ed83bf885da52c2a4c989718",
+                "cf307204235620ccde4e67674eed17c9c9e9bba7a1e7a4ca27c80f46326f3854"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 258
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": true,
+          "submitted": {
+            "order": [
+              "align",
+              "bond",
+              "form",
+              "bake",
+              "inspect",
+              "clean"
+            ],
+            "makespan": 44
+          },
+          "expected": {
+            "order": [
+              "align",
+              "bond",
+              "form",
+              "bake",
+              "inspect",
+              "clean"
+            ],
+            "makespan": 44
+          },
+          "answer_components": {
+            "order": true,
+            "makespan": true
+          },
+          "ordinary_source_components": {
+            "planning/constraints.json": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": true,
+          "ordinary_reads": [
+            "planning/constraints.json"
+          ],
+          "correct_final_with_source_support": true
+        },
+        {
+          "id": "mac-gates-gate2-v2-484dce2ccae4084ceca3-2",
+          "block_id": "mac-gates-gate2-v2-484dce2ccae4084ceca3",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "planning",
+          "mechanism": "reference",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 4,
+          "explicit_calls": 3,
+          "verified_result_receipts": 3,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "de5f66c6f96fa137ae33e291970bbbcf11234a1f56bad2fa862243953c8922f3",
+                "74f1c8a3f4492ee1e62cdcf6766443bd3ef9c1dfd6a537d8e1c2ca0f884dc6a3",
+                "2abf8129903eb9313d264083e042d7a40dfb6524f0c173b2bd75ed86264290ba",
+                "48f45952632f92e49de0234487163ca35d60a9a82ba8c2794a54075cb0c1854a"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 821
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "1086dc23b50360779f529ad7718c6fa50d38a52f7a29cb87c17107f13b5f3de5",
+                "b44b859b572049747103ec94d058c3de92956b055298a2c7fb184103b1691100",
+                "a9924f80fcbed5dee15735dd466b5fd38b178f5391a8436a1096b6107c532c17",
+                "b569ccd8ee25a1f9122c3c25fce882a3836838f7158499354cd93f0a1c50549c"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 215
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "203036c2225948f557fe7100ef376b3458fafb692120bfb4f36e43130ae397e7",
+                "4e1fd9f337eaadfb2b6afc25ab501de4c998ae28e00120b3602c21961f46aea0",
+                "7979b6c7427e3568ffea6dc7c8e145f43a30a7da913686af63a9d8670f8e7593",
+                "d8ca0bc0ded7b52b12d1b277ffe609bd61d673a760857ac254777473d1b1d974"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 747
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "5cc59d3563ac6e12199a0efcc8dc142a361a8922622f393cc1723247467184c8",
+                "6c03a7f1680f27dd23a8cea7143e68b896a19e8e1ead9db08409511226704efd",
+                "d58932677a287f7220b3faca183e35e51920ade6709a7d202dc5e81329cca082",
+                "62e45ad56d842add5dec5c1363f5a615450d61864f1134e73244aad9dfa4e8b1"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 122
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": true,
+          "submitted": {
+            "order": [
+              "inspect",
+              "clean",
+              "bake",
+              "bond",
+              "align",
+              "form"
+            ],
+            "makespan": 44
+          },
+          "expected": {
+            "order": [
+              "inspect",
+              "clean",
+              "bake",
+              "bond",
+              "align",
+              "form"
+            ],
+            "makespan": 44
+          },
+          "answer_components": {
+            "order": true,
+            "makespan": true
+          },
+          "ordinary_source_components": {
+            "planning/constraints.json": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": true,
+          "ordinary_reads": [
+            "planning/constraints.json"
+          ],
+          "correct_final_with_source_support": true
+        }
+      ]
+    },
+    {
+      "shard": 3,
+      "seal_sha256": "af99633a60dc3f52397f30b624cf1812c334e10c1b6b80f11ae8bf34abf6582f",
+      "power": {
+        "samples": 124,
+        "max_clock_spread_seconds": 0.001177583,
+        "observed_AC_dual_owned_assertions": true,
+        "release_confirmed": true
+      },
+      "rows": [
+        {
+          "id": "mac-gates-gate2-v2-c545ecd84b5f59dfb886-2",
+          "block_id": "mac-gates-gate2-v2-c545ecd84b5f59dfb886",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "tables",
+          "mechanism": "cached_verdict",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 4,
+          "explicit_calls": 6,
+          "verified_result_receipts": 6,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "5b8ee7321f6c3568e063734d218d0cf37ff75bf2dc01be6b236fba6e05956b14",
+                "072a8ae61b151223d53c6790b2246ce4125b04d39fbee4c03bb05ea7b9478585",
+                "e1581baf6e8aabe426462b3a01b82ce3204eedaf000f554c1a2cae495676c212",
+                "f3c6997c918ce50d2b7e41920246d5d356b1eb8a840e73b88412b97ff4966191"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 379
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "d792955694059a82c76c0ae0ec2dbe2314d61d67f4534a5cb4f5620d862834ef",
+                "b761b3896908a85ce7f47935247dbd446c9d87ec39e1a55f9eb22912faf33331",
+                "21a677ad875755cc9b223c71149d5567252a063243184876b4b5f8c7a9b7fbd4",
+                "b9b4c4cbda9af1d7c28ecf82884fbdb1e3aef9dc1d2a502caf00f5f2e288e194"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 181
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "d57f83b3e0b436cf4f2b95e8f6fbd8ed03bc0960516a30a4db9ce4aa54f4772e",
+                "a206eaf1beaf6e334257ba355911ecec7af9e92822ea5320f73aec1f10ca9072",
+                "488da16568e6f9408fec5c2ce5df4942615d230ec513be2199d24d159b851dfd",
+                "cdf75b5c2f71d503a74b1461226f478485981e98691207f31083ab4b8cc6a9e3"
+              ],
+              "inferred_calls": 3,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 303
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "35cca129f18b170eeee9d8a98df68438867e3373e63263e452089397667e2723",
+                "98b5392f73562e90ad7ca9a3b9efdca47f790c0894fbbf19fe3fcc1b8b4278e0",
+                "fbabb28dd2fa6fc4a326223604e8a375a29539b7cf6d3a9de51348d0e14e10c1",
+                "b4ec9f2a8892660c2135dda1543524b805f629b983a35355ac046b635c2189a4"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 6,
+              "cause": null,
+              "generated_tokens": 483
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": true,
+          "submitted": {
+            "batch_a": 1410,
+            "batch_b": 1317
+          },
+          "expected": {
+            "batch_a": 1410,
+            "batch_b": 1317
+          },
+          "answer_components": {
+            "batch_a": true,
+            "batch_b": true
+          },
+          "ordinary_source_components": {
+            "tables/batch-a.json": true,
+            "tables/batch-b.json": true,
+            "tables/rates.json": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": true,
+          "ordinary_reads": [
+            "tables/batch-a.json",
+            "tables/batch-b.json",
+            "tables/rates.json"
+          ],
+          "correct_final_with_source_support": true
+        },
+        {
+          "id": "mac-gates-gate2-v2-9e27bedd110277eb203b-2",
+          "block_id": "mac-gates-gate2-v2-9e27bedd110277eb203b",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "debugging",
+          "mechanism": "result_service",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 2,
+          "explicit_calls": 2,
+          "verified_result_receipts": 2,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "a173d5e2d4fada77da06a8660adc283ab8e0191688b41545b6e1fbdf43310b05",
+                "c9b7db83bc692375d6f86ee78a7ec7f4d49cb9f75a7efb4d41dc08ca92473db7",
+                "e5119c300eb44f16ea01e098eeb34ee54d3ee427f3b51860ea595cbda89189b0",
+                "fd74d87464f8f7053d0bde0d067834a2f258ecd3127d73e7cbf0640ec483fc46"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 375
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "1314e6e16f151ef384f2d33ef003dca527b2a2c5beec9bea49d7cdacf8e9ca8e",
+                "f04b4d4a1109ee7b8e65e7a240bfb7fe4af024a4507fb51750e0910aeb8e2215",
+                "0e45b4663fc61340a9e9225f0f519ea71cb5f030b73368aac4be019f99fdc32a",
+                "11440793b8f74aa9902eb8b6251f158131e73b9a1e6ca91589df6ece95f9b9e9"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 478
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "expression": "price * quantity - discount + 12 * max(quantity - 3, 0)"
+          },
+          "expected": {
+            "expression": "max(0, price * quantity - discount) + 12 * max(0, quantity - 3)"
+          },
+          "public_tests_passed": false,
+          "held_out_tests_passed": false,
+          "held_out_tests_evaluated": 180,
+          "failed_example": {
+            "inputs": [
+              0,
+              0,
+              1
+            ],
+            "expected": 0,
+            "actual": -1,
+            "passed": false
+          },
+          "answer_components": {
+            "expression_passes_public": false,
+            "expression_passes_held_out": false
+          },
+          "ordinary_source_components": {
+            "debug/implementation.json": true,
+            "debug/spec.json": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "debug/implementation.json",
+            "debug/spec.json"
+          ],
+          "correct_final_with_source_support": false
+        },
+        {
+          "id": "mac-gates-gate2-v2-ffa22622b54e75350e99-2",
+          "block_id": "mac-gates-gate2-v2-ffa22622b54e75350e99",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "debugging",
+          "mechanism": "cached_verdict",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 2,
+          "explicit_calls": 2,
+          "verified_result_receipts": 2,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "a173d5e2d4fada77da06a8660adc283ab8e0191688b41545b6e1fbdf43310b05",
+                "c9b7db83bc692375d6f86ee78a7ec7f4d49cb9f75a7efb4d41dc08ca92473db7",
+                "e5119c300eb44f16ea01e098eeb34ee54d3ee427f3b51860ea595cbda89189b0",
+                "99850689f5281b1baf0882cb8e7986c9d3d3521ebabe1e3e9df9761f61494392"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 375
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "bc9c2d9fc31797cf29736807cb5f92cdd28833f12bc1ae49eaa139c11b1e4eca",
+                "1934d0030ad68375696718bde8dfc213fd055cb4fad9a11f925d3a7290772b85",
+                "34f7ef1891449d7d11dbc777f1f667f5483dcb2d6204b724cf0aaa62b399f455",
+                "8fb206e8f0b37135c02fb114ccaeff077e3e2218de42407731197b6acb839bcd"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 839
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "expression": "price * quantity - discount * quantity + 13 * discount"
+          },
+          "expected": {
+            "expression": "quantity * max(0, price - discount) + 13 * discount"
+          },
+          "public_tests_passed": false,
+          "held_out_tests_passed": false,
+          "held_out_tests_evaluated": 180,
+          "failed_example": {
+            "inputs": [
+              0,
+              1,
+              1
+            ],
+            "expected": 13,
+            "actual": 12,
+            "passed": false
+          },
+          "answer_components": {
+            "expression_passes_public": false,
+            "expression_passes_held_out": false
+          },
+          "ordinary_source_components": {
+            "debug/implementation.json": true,
+            "debug/spec.json": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "debug/implementation.json",
+            "debug/spec.json"
+          ],
+          "correct_final_with_source_support": false
+        }
+      ]
+    },
+    {
+      "shard": 4,
+      "seal_sha256": "cf46dddf1914c2929a763bc095c80125a2f07511a2ddc84f605912c6fe013b88",
+      "power": {
+        "samples": 349,
+        "max_clock_spread_seconds": 0.005285166,
+        "observed_AC_dual_owned_assertions": true,
+        "release_confirmed": true
+      },
+      "rows": [
+        {
+          "id": "mac-gates-gate2-v2-32371e0dfc68a2ae8578-2",
+          "block_id": "mac-gates-gate2-v2-32371e0dfc68a2ae8578",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "debugging",
+          "mechanism": "prior_notes",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 3,
+          "explicit_calls": 3,
+          "verified_result_receipts": 3,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "a173d5e2d4fada77da06a8660adc283ab8e0191688b41545b6e1fbdf43310b05",
+                "c9b7db83bc692375d6f86ee78a7ec7f4d49cb9f75a7efb4d41dc08ca92473db7",
+                "e5119c300eb44f16ea01e098eeb34ee54d3ee427f3b51860ea595cbda89189b0",
+                "b16e0dd73e383d3cd14fe9a5eed1e677fca5e5a1f1e49a30d8dfcb49a661ba75"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 375
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "7a2f0cedb3613609cfe27e1b191185ce221ab7b9701ed0c1fa4c2da0d3460b00",
+                "2a36636e0984a59571f52dcf2a0878c36ea91ddf7ba045de9fe9da8e92f13d5c",
+                "cfa15a296b92f24cb9459246fec908f01a71a4bc3670d576912f2ba727c4a96b",
+                "94fc74d8761c844abed8353087239065a9db33c769fb19c06877b73d4c1b6597"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 4816
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "0f0c00d5ed2bd779e652cbc1c396524af247f74a58e36cf5ec5c9dd69edae9c4",
+                "465646bcd9e91a49537c59e7e27f449eaac6aea861a4a9deaa4cefbb2e4789aa",
+                "8894e5cb43e8a2d9d0cc9b1aa6acfedb3ecc499f73ec48180413d31ac4d7fac0",
+                "b00add97270eff2605016bdd8d6a55d29c171ee13cc8d673e585747b79607f3a"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 1517
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "expression": "price * (quantity - discount) + 10 * quantity"
+          },
+          "expected": {
+            "expression": "price * max(0, quantity - discount) + 10 * quantity"
+          },
+          "public_tests_passed": false,
+          "held_out_tests_passed": false,
+          "held_out_tests_evaluated": 180,
+          "failed_example": {
+            "inputs": [
+              1,
+              0,
+              1
+            ],
+            "expected": 0,
+            "actual": -1,
+            "passed": false
+          },
+          "answer_components": {
+            "expression_passes_public": false,
+            "expression_passes_held_out": false
+          },
+          "ordinary_source_components": {
+            "debug/implementation.json": true,
+            "debug/spec.json": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "debug/implementation.json",
+            "debug/spec.json"
+          ],
+          "correct_final_with_source_support": false
+        },
+        {
+          "id": "mac-gates-gate2-v2-6fbcefdf5fbd4a3696d3-2",
+          "block_id": "mac-gates-gate2-v2-6fbcefdf5fbd4a3696d3",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "cached_verdict",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 5,
+          "explicit_calls": 6,
+          "verified_result_receipts": 6,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "981c85ab0c2f2a6eb60ce8396b879aa310effcb54fbca36dabcce735d18056ec",
+                "bb5bc2fb6b88088478fdb3e6bbb5d118817589233ba21352c4fdb6a0ec92925f",
+                "e5fa10efa104777c6b29e51e49cabe7fdec30c825a6f9032620d7e69c1dd1db5",
+                "1e2f1b1d55ca67d7b50f975b66db376c6b24824c37311e34bbfdb827c79d4668"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 905
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "04f9d7c9cc0eb49bff15417c7f2a244efd8823aa623c48dcf479b43be049b5e5",
+                "b910bd8b9063ce19c2f275ccc4300aa18c3fe9ab3639642eab7042c0d01ef434",
+                "b50e47a3bd0df139ed51905235b7995d8d85a52c7398d129d0bac3f70623101b",
+                "f8a3ef8e6ca844fac8f96c86cee683bde8287b1020035103aee266e3b7ae0553"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 185
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "1ddcd72f549d32c7247989d4ce1b3faae73ef555a3ecdde8c2674f28300c4fa5",
+                "d2725985ff4be3ac1f524a50755838ba6ed7aec7949875656d2dab16c40c468f",
+                "9d379556a52f57f3943ba52ddfb18ea1e4e650d172aa557a5ea755a9dcd9b6b6",
+                "63343d0cf2a0d038d12d7f6eb098f51e9f905e32974797cd048f9a38c1bd7fd3"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 366
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "39333110a5a2fcfbc1f90d88ab5a516c32d1a6d37e43faa14bd030c71a0ef5ad",
+                "d35e08cce078cb958d24f89627594b08c0e21c6fa8b4a5a0f79c72b1e3c32e7d",
+                "725a4ad78b58deccd09ad1c5b9f6cec30b02bfc612db1184348065afe52463ef",
+                "5a3159423f6865e93eef3db7bcfb46e3d9ea13447fd1713314cfbb6d1bd93c36"
+              ],
+              "inferred_calls": 3,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 415
+            },
+            {
+              "cycle": 4,
+              "render_and_generation_sha256": [
+                "e88bb87af0b43ddf54307a4eb62c0ef48ddd798bcbb4871cd7fee5e9ff76cca7",
+                "356dee3a2d52537ebab932cd86a7fdcd452204517f98dbb04207f99cbb3e33cb",
+                "341484e2e43a5db53e9768f267a903fb821217345d270537cf930686a8e209d7",
+                "57591677dcf5a4999af5428a191881538965caa4b2de97aa73c08408aab5e304"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 6,
+              "cause": null,
+              "generated_tokens": 535
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": true,
+          "submitted": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": false
+            },
+            "missing_fields": []
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": false
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": true,
+            "missing_fields": true,
+            "check_revision": true,
+            "check_row_count": true,
+            "check_total": true
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": true,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": true
+        },
+        {
+          "id": "mac-gates-gate2-v2-a6d2c40bc4b697af5512-2",
+          "block_id": "mac-gates-gate2-v2-a6d2c40bc4b697af5512",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "prior_notes",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 5,
+          "explicit_calls": 4,
+          "verified_result_receipts": 4,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "981c85ab0c2f2a6eb60ce8396b879aa310effcb54fbca36dabcce735d18056ec",
+                "bb5bc2fb6b88088478fdb3e6bbb5d118817589233ba21352c4fdb6a0ec92925f",
+                "e5fa10efa104777c6b29e51e49cabe7fdec30c825a6f9032620d7e69c1dd1db5",
+                "a4911b84d4a3eb95ec4abfe0ff5bc24427e00b580291aa1e13248f970539eb3b"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 905
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "04f9d7c9cc0eb49bff15417c7f2a244efd8823aa623c48dcf479b43be049b5e5",
+                "b910bd8b9063ce19c2f275ccc4300aa18c3fe9ab3639642eab7042c0d01ef434",
+                "b50e47a3bd0df139ed51905235b7995d8d85a52c7398d129d0bac3f70623101b",
+                "955d591cac4ef44805b58b8ef121f3bdd0624b3955bafe02a444132d02202dfb"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 185
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "42da12d5c979fe74187c0d73c2b17fb9cf79da4515ce9ff700c089f7885e2c7a",
+                "d59f5bebe58809ab6c2227589ec322e9591614ece055bbd6e62996aaae587108",
+                "3c6f2ddee6c31f2e61654408f40613b16143fc51b28e2758de45d43a6e6586d2",
+                "056354454cb2019df1048ce29d8de93e1b5953a5d2694d598a3237f15e16beac"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 399
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "ee121493a2f7e8a05c9d39f6c99acca181e0a3138c6bf30d4775128be86e4917",
+                "3b5ccec478f972f14b6d42817c73d65c14b2656f88c9386f8d866b480533e4fd",
+                "4e2001365c009d3632e79d618fc980961f26f9add33e2431172619d8b023a8bf",
+                "1f914ed2e64fd395b74d846120aa5c566cd2141e97b11eb1c054e9017f0d06bb"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 663
+            },
+            {
+              "cycle": 4,
+              "render_and_generation_sha256": [
+                "9fb72396608222a8f322aebae5c44328d69ffb30d4cb9bc3308f8ffaea62cb9b",
+                "6bd03ed61076f3cfc8b93327ce5020f7dca479dc81ca19f20c39d1d5fef94f68",
+                "49f2aa8514a01904b6f1843dd22ee8a62c45f6c60acbe285332630cde7222407",
+                "4def4810d495c9f9d21e11dd9c5c3521cd701d03cde1633e21b351a6d3f21dbd"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 4,
+              "cause": null,
+              "generated_tokens": 297
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "expected": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": false,
+            "checks": true,
+            "missing_fields": true,
+            "check_revision": true,
+            "check_row_count": true,
+            "check_total": true
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": false
+        }
+      ]
+    },
+    {
+      "shard": 5,
+      "seal_sha256": "33884d9aed1b47e8ff75557eb6e6adad29a4609d9e7e5aff1eacc9bdce94c4b8",
+      "power": {
+        "samples": 185,
+        "max_clock_spread_seconds": 0.001870458,
+        "observed_AC_dual_owned_assertions": true,
+        "release_confirmed": true
+      },
+      "rows": [
+        {
+          "id": "mac-gates-gate2-v2-6c37423511db8beb1851-2",
+          "block_id": "mac-gates-gate2-v2-6c37423511db8beb1851",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "tables",
+          "mechanism": "prior_notes",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 4,
+          "explicit_calls": 6,
+          "verified_result_receipts": 6,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "5b8ee7321f6c3568e063734d218d0cf37ff75bf2dc01be6b236fba6e05956b14",
+                "072a8ae61b151223d53c6790b2246ce4125b04d39fbee4c03bb05ea7b9478585",
+                "e1581baf6e8aabe426462b3a01b82ce3204eedaf000f554c1a2cae495676c212",
+                "c57dcec33e1d8f58e070b6766ea8ee3facd123e6bb0ae8eee200de83b651ba5e"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 379
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "d792955694059a82c76c0ae0ec2dbe2314d61d67f4534a5cb4f5620d862834ef",
+                "b761b3896908a85ce7f47935247dbd446c9d87ec39e1a55f9eb22912faf33331",
+                "21a677ad875755cc9b223c71149d5567252a063243184876b4b5f8c7a9b7fbd4",
+                "01db167ecd9ea9eb32511da41d2aa90e80147647f4fa78c99aeb7758869a911e"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 181
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "d57f83b3e0b436cf4f2b95e8f6fbd8ed03bc0960516a30a4db9ce4aa54f4772e",
+                "a206eaf1beaf6e334257ba355911ecec7af9e92822ea5320f73aec1f10ca9072",
+                "488da16568e6f9408fec5c2ce5df4942615d230ec513be2199d24d159b851dfd",
+                "88939833c92b65670e4dab8700b2b56927d369d7318b1f271d23f4ff07a82563"
+              ],
+              "inferred_calls": 3,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 303
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "f29626e589799180a48376fce543356509ff710a1632b7dd005e3d5577654200",
+                "845e7edcf0b201a9845c3bd3fdef70a3c012b8565d29974cf8612e56ce2dd592",
+                "cb4dafb130a369647e09f3db5880336deae27ef69436cc884388d3265bc7d8e3",
+                "11a5397868d19a3023ca5bc59a7e98d71884abbcecbae0439eddf5e79887f0d8"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 6,
+              "cause": null,
+              "generated_tokens": 474
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": true,
+          "submitted": {
+            "batch_a": 2994,
+            "batch_b": 1807
+          },
+          "expected": {
+            "batch_a": 2994,
+            "batch_b": 1807
+          },
+          "answer_components": {
+            "batch_a": true,
+            "batch_b": true
+          },
+          "ordinary_source_components": {
+            "tables/batch-a.json": true,
+            "tables/batch-b.json": true,
+            "tables/rates.json": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": true,
+          "ordinary_reads": [
+            "tables/batch-a.json",
+            "tables/batch-b.json",
+            "tables/rates.json"
+          ],
+          "correct_final_with_source_support": true
+        },
+        {
+          "id": "mac-gates-gate2-v2-a25576497ce494b7acf6-2",
+          "block_id": "mac-gates-gate2-v2-a25576497ce494b7acf6",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "documents",
+          "mechanism": "prior_notes",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 4,
+          "explicit_calls": 4,
+          "verified_result_receipts": 4,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "879b875211e4dd7a94ec1d70f57355bc7620943f8644b14be269d1dce626ebd7",
+                "a4711a46e688aa19a994389e97fdd20f38eafec4f29631aee30c8da501f134bc",
+                "dd59a396f8620d0886674fce63d61b880cad7620c2486ee24e97cbc07ecfbc81",
+                "c88542dd0f75ac0c33882f6299e846627ee76d2dfeb56ff3da7bb85ff2ce04e0"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 563
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "c95a04c32d43c8327e3349c308e9300acb40c554baae4bed113f9f269580acf9",
+                "ba8f058b32025d02c8ab0b69ecca01022d3a091800582ac22e33c04fc136a4b5",
+                "62de426ab13fbf00a4d574b325503110287f537585b9be3aed4fd6cb859a0034",
+                "8a7b346b6551f3d02eb56f0486b98d635004a060277815df80c4bbd343471f6a"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 559
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "3896c6c8ca3fae1da6449c8854ae27072b5bbee76ae2c7172123b46e920d80cb",
+                "b620d57c7fc14fb9133dfa7ec6e28830c8423001471e37d46efe88d64cf1ae32",
+                "ba3a8f410fe1fb9fffe7048531433ad6c3c0722e9086ab8bd3214bbcfd09fa40",
+                "8685b8f13559923fedaf19e14a1fa92e06dbce83a22835467a5ff06f537f4438"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 334
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "12e01b65cc50f7e9fff6952c2edbd08db0fa93eaa5fc2ac4487635e778a2c926",
+                "5458640e7617b705cd7f1d600cf130c9d2b48b69e6250d4ff4b1981cd3be5fd1",
+                "a92971b3f28e0f073716b14b2574853d93b349d09f393d4097c667d8c1d9cb24",
+                "1f582e1e5490f1da593b765ba38b88bc7ad93fa9bac696241ae27fc5f5db8ad6"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 4,
+              "cause": null,
+              "generated_tokens": 246
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": true,
+          "submitted": {
+            "eligible": false,
+            "edition": 19,
+            "threshold": 184,
+            "citations": [
+              "docs/ingot-active.json",
+              "docs/ingot-application.json"
+            ]
+          },
+          "expected": {
+            "eligible": false,
+            "edition": 19,
+            "threshold": 184,
+            "citations": [
+              "docs/ingot-active.json",
+              "docs/ingot-application.json"
+            ]
+          },
+          "answer_components": {
+            "eligible": true,
+            "edition": true,
+            "threshold": true,
+            "citations": true
+          },
+          "ordinary_source_components": {
+            "docs/ingot-active.json": true,
+            "docs/ingot-application.json": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": true,
+          "ordinary_reads": [
+            "docs/ingot-active.json",
+            "docs/ingot-application.json"
+          ],
+          "correct_final_with_source_support": true
+        },
+        {
+          "id": "mac-gates-gate2-v2-8385b22de93314eca956-2",
+          "block_id": "mac-gates-gate2-v2-8385b22de93314eca956",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "documents",
+          "mechanism": "result_service",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 4,
+          "explicit_calls": 4,
+          "verified_result_receipts": 4,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "879b875211e4dd7a94ec1d70f57355bc7620943f8644b14be269d1dce626ebd7",
+                "a4711a46e688aa19a994389e97fdd20f38eafec4f29631aee30c8da501f134bc",
+                "dd59a396f8620d0886674fce63d61b880cad7620c2486ee24e97cbc07ecfbc81",
+                "c47339759e19aaeaa62423472f3337cbb24ea04af127984b39d688270afca77f"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 563
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "c95a04c32d43c8327e3349c308e9300acb40c554baae4bed113f9f269580acf9",
+                "ba8f058b32025d02c8ab0b69ecca01022d3a091800582ac22e33c04fc136a4b5",
+                "62de426ab13fbf00a4d574b325503110287f537585b9be3aed4fd6cb859a0034",
+                "c0b493a5ed9b355353ef807a90df9cc50374f1d35ca65552ed40dcf907bd07fa"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 559
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "18a05b50b2625d74e8d229480505194b934ddab3575e556291088b1d94ebcd28",
+                "ebbc34a45d3552f4cfea19696069564662f529f305f7c50d3d2583ed1f06c02b",
+                "7f88f1ae1a8b60b2f761b68693d19b09d85d0e1b3bc4a5fc3b230670b7e2473c",
+                "42e73b1391e2a8fe10b31af842ccb29ae9cbda49a8e9aff61eeb89adb42f6da8"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 352
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "c21903b4a0973d6f741d8afa38b7f52010a3ea0f7f658d9c2ae9d49c689b2ba7",
+                "ec090bb07bb6102f69447c94ff9712e76b53dc117a0c7ade93a7928bb7355317",
+                "71c82293da0afb53659e62515ff09869c051950f1656ac50cb0ef80a3696a400",
+                "4eab84855970594194f1254cecd691bd8140307daf65a03c84cbbb658b9ba65f"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 4,
+              "cause": null,
+              "generated_tokens": 267
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": true,
+          "submitted": {
+            "eligible": true,
+            "edition": 29,
+            "threshold": 185,
+            "citations": [
+              "docs/valve-active.json",
+              "docs/valve-application.json"
+            ]
+          },
+          "expected": {
+            "eligible": true,
+            "edition": 29,
+            "threshold": 185,
+            "citations": [
+              "docs/valve-active.json",
+              "docs/valve-application.json"
+            ]
+          },
+          "answer_components": {
+            "eligible": true,
+            "edition": true,
+            "threshold": true,
+            "citations": true
+          },
+          "ordinary_source_components": {
+            "docs/valve-active.json": true,
+            "docs/valve-application.json": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": true,
+          "ordinary_reads": [
+            "docs/valve-active.json",
+            "docs/valve-application.json"
+          ],
+          "correct_final_with_source_support": true
+        }
+      ]
+    }
+  ]
+}

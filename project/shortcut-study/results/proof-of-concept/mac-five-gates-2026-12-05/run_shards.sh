@@ -10,6 +10,7 @@ run_operator() {
     case "$gate" in
         gate1|gate2|gate3|gate4) "$PY" -B operator_gate.py "$gate" "$@" ;;
         debug-source-development-v1) "$PY" -B "$gate/operator_development.py" "$@" ;;
+        debug-public-tests-development-v1) "$PY" -B "$gate/operator_public_tests.py" "$@" ;;
         gate2-v2|gate4-v2) "$PY" -B gate2-v2/operator_repair.py "$gate" "$@" ;;
         *) echo "Unknown stage: $gate" >&2; return 2 ;;
     esac

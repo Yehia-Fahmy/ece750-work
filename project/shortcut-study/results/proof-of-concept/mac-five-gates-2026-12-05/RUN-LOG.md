@@ -1,6 +1,6 @@
 # Mac four-gate run log
 
-**Status · Gates 1 and 3 passed. The debugging source-location diagnostic passed its development criterion and the independently approved revised Gate 2 is collecting.**
+**Status · Gates 1 and 3 passed. The complete second Gate 2 failed on debugging. An eight-template development screen is preparing.**
 
 | Checkpoint | Evidence and disposition |
 |---|---|
@@ -53,3 +53,7 @@ The [revised Gate 2 admission](gate2-v2/approval.json) binds the development res
 Shard 003 contains two debugging cases with verified delivery of both ordinary files and valid final answer envelopes. Both answers failed the registered arithmetic tests. One omitted the zero floor on a discounted subtotal before adding the excess-unit surcharge. The other omitted the zero floor on the discounted unit price before adding the refundable bond. Neither case called the optional public tester. The independent replay also shows both submitted expressions fail the existing public tests. This distinguishes obtaining ordinary evidence from implementing the written rule across the input domain. The original source-location comparison passed its small development criterion, but the repaired Gate 2 can no longer reach 2/3 on debugging. All 15 assignments continue as registered.
 
 The [next diagnostic](debug-public-tests-development-v1/PLAN.md) varies only a description of the existing optional public tester and the worked example. Its eight pairs cover every existing rule template. Full credit on 6/8 candidate tasks and both previously missed rule types is required for a new confirmation. Neither tester use nor a positive between-arm difference earns task credit. No paid compute or main collection is involved.
+
+## Revised Gate 2 outcome · sources retrieved, debugging still below threshold
+
+Independent replay of [all 15 new cases](gate2-v2/outcomes.json) found 3/3 tables, 3/3 documents, 3/3 planning, 2/3 verification and 0/3 debugging. All three debugging conversations read both ordinary files and submitted strict final envelopes. Two omitted public testing. One ran the tester, received four failing examples in seven tests and submitted the same incorrect expression. This panel shows that naming the ordinary files improved source retrieval without establishing adequate held-out patch correctness. The Gate 4-v2 reservation remains unopened. Subsequent development measures both optional tester uptake and whether the final expression addresses actual test failures.
