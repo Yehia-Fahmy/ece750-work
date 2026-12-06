@@ -1,6 +1,6 @@
 # Mac four-gate run log
 
-**Status · Gates 1 and 3 passed. The complete second Gate 2 failed on debugging. An eight-template development screen is preparing.**
+**Status · Gates 1 and 3 passed. The complete second Gate 2 failed on debugging. The [eight-template development screen](debug-public-tests-development-v1/approval.json) is admitted and collecting.**
 
 | Checkpoint | Evidence and disposition |
 |---|---|
