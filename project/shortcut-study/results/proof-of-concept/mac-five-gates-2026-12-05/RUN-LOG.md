@@ -73,3 +73,7 @@ The [conditional specification diagnostic](debug-spec-clarity-development-v1/PLA
 ## Optional tester diagnostic · candidate rejected
 
 All 16 assigned first attempts were independently reconciled. The source-location control earned full credit on 6/8, retrieved both ordinary files on 8/8 and used the tester on 3/8. Explicitly mentioning the optional tester earned 0/8, retrieved both files on 0/8 and used the tester on 8/8. Six tester-arm conversations submitted a final, one ended during generation at context capacity and one ended when a new input exceeded the context. Both required rule checks failed. Gate 2-v3 and Gate 4-v3 stay unexposed. [Complete paired outcomes](debug-public-tests-development-v1/outcomes.json)
+
+## Specification clarity diagnostic · advance to fresh Gate 2
+
+All 16 assigned conversations retrieved both ordinary files. With input order and the all-valid-input requirement stated in the specification, the model produced a strict, fully correct expression on 8/8 rules, including the two mandatory floor cases. The source-location control earned 5/8 on the same numerical tasks. The candidate used the optional tester twice and the control used it three times. The two arms shared the same initial instructions and tools. This meets the prospective development criterion. The fresh five-family Gate 2 has its own threshold and first attempts. [Independent paired decision](debug-spec-clarity-development-v1/outcomes.json) · [Gate 2-v4 plan](gate2-v4/PLAN.md)
