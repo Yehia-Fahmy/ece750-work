@@ -1,0 +1,46 @@
+{
+  "accepted": true,
+  "reviewer": "/root/reviewer",
+  "scope": "recording_only_input_refusal_before_prefill",
+  "recorder_sha256": "e3b50c16ab68b39c0485ee413c3a4f5c30939e6d0e1aee4ba837d7417fee37a6",
+  "equivalence_sha256": "14db93b634a70b1d620113f5f1c7e3aa52e0ab4c7d85b50b14df1fa4cf8f50df",
+  "incident_seal_sha256": "6a2d71c65bd4512a8834d1d60206b4facf3f9731ad47ec846d1bfde814730083",
+  "capacity_recording_review_sha256": "11bf257bfd1dce2b4886b42fe5156ecb3a8b9b1c4a3402219f66f83a0bbe271f",
+  "independent_refusal": {
+    "cause": "input_refused_before_prefill",
+    "assignment": "mac-debug-tests-2b52f3f4d813a83c9290-public_tests-run",
+    "cycle": 17,
+    "server_task_id": 20499,
+    "context": 16384,
+    "attempted_input_tokens": 16552,
+    "evaluated_input_tokens": 0,
+    "generated_tokens": 0,
+    "prior_slot_tokens_at_launch_and_release": 16366,
+    "model_choice_observed": false,
+    "pending_tool_results_delivered": false,
+    "pending_tool_results": [
+      {
+        "call_id": "client-16-00",
+        "name": "run_patch_tests",
+        "result_sha256": "bb373d891a8299a8ecff036064ea757244b33b08dddbb2c2b39b266857121a54"
+      }
+    ],
+    "prompt_utf8_sha256": "6016fc38335fc70263d80eca676e9b11784db00d55a1e17ba7ab19173dbf7265",
+    "attempted_ids_i32le_sha256": "ae71183b583476e459f28213dd30aea142a657fb50125dd1f9c75c3c88878cd2",
+    "response_sha256": "8fe11e40c33f03ac5cc58df1f6fa61d223ac637dfdcb7c4e97ac972481ccaa6e"
+  },
+  "independent_prior_episode_sha256": "86efc17e5f38332b94028656b8ea5e90934541204904425be1da4bb6689a938b",
+  "prefix_executions": 17,
+  "verified_actual_next_generation_receipts": 16,
+  "unchanged_observed_generations": 72,
+  "negative_controls": {
+    "wrong context announcement": true,
+    "missing native HTTP400": true,
+    "prefill started": true,
+    "emission after HTTP400": true,
+    "corrupt retained cache": true,
+    "renamed native reset": true
+  },
+  "prospective_sidecar_rehearsal": true,
+  "live_model_requests": 0
+}

@@ -105,8 +105,11 @@ def preflight(stage):
     assert spec['prerequisite_decisions']==preds
     for p in HERE.glob('*.py'):assert spec['files'][str(p.relative_to(LAB))]==d.sha(p)
     assert all(spec['files'].get(f)==h for f,h in parent['files'].items())
+    sys.path.insert(0,str(dev.STAGE/'recovery'))
+    import development_decision
+    for p in (dev.STAGE/'recovery').glob('*.py'):assert spec['files'][str(p.relative_to(LAB))]==d.sha(p)
     feedback=d.read(dev.STAGE/'outcomes.json')
-    assert same(feedback,dev.outcomes()) and feedback['first_attempts']==16 and feedback['development_only']
+    assert same(feedback,development_decision.outcomes()) and feedback['first_attempts']==16 and feedback['development_only']
     assert feedback['independently_reconciled'] and feedback['eligible_for_fresh_confirmation']
     assert feedback['by_arm']['public_tests']['full_credit']>=6 and feedback['required_rules']=={'4':True,'5':True}
     table=LAB/'gate2-v3/equivalence-review.json';assert same(d.read(table),equivalence())
