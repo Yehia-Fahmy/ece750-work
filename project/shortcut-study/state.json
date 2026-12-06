@@ -1558,9 +1558,9 @@
     "active_run": "mac-five-gates-2026-12-05/debug-public-tests-development-v1",
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Prepare and independently review Gate 1, collect fresh Mac assignments, review each gate and continue under the registered qualification plan.",
+    "next_action": "Account for every paired optional-tester assignment, including the rejected input. Admit a new five-family Gate 2 only on an eligible development result. Gate 4 requires all prior passes.",
     "mac_five_gate_qualification": {
-      "status": "optional_tester_development_admitted",
+      "status": "optional_tester_development_continued_after_input_refusal",
       "branch": "codex/mac-five-gate-qualification",
       "input_commit": "095775f29f74051fd64fdafae797650145570e34",
       "model": "constrained Qwen3-14B on Mac",
@@ -1588,6 +1588,14 @@
         "planning": 3,
         "debugging": 0,
         "verification": 2
+      },
+      "optional_tester_first_shard": {
+        "consumed": 4,
+        "normal_finals": 3,
+        "input_refused_before_prefill": 1,
+        "refused_prompt_tokens": 16552,
+        "context_limit_tokens": 16384,
+        "unopened_after_shard": 12
       }
     },
     "protocol_draft": {
@@ -2105,7 +2113,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-12-06T01:50:58.675128+00:00",
+    "last_updated_utc": "2026-12-06T02:22:58.172586+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -2626,7 +2634,7 @@
     ],
     "current_assignment": {
       "branch": "codex/mac-five-gate-qualification",
-      "status": "optional_tester_development_admitted",
+      "status": "optional_tester_development_continued_after_input_refusal",
       "input_commit": "095775f29f74051fd64fdafae797650145570e34",
       "coordinator": "sole Mac inference owner",
       "case_author": "/root/cases",
