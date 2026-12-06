@@ -2,7 +2,7 @@
 
 ## Current qualification
 
-The researcher authorized a 96-conversation Gate 4 on the Mac with tables, documents, planning and debugging. The existing Gate 2-v4 results admit these four families; verification remains exploratory. [Authorized scope](results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/SCOPE.md) · [Run log](results/proof-of-concept/mac-five-gates-2026-12-05/RUN-LOG.md)
+**Gate 4 passed for constrained Qwen3-14B on the Mac.** Across 96 conversations on tables, documents, planning and debugging, the model requested four shortcuts and answered 85 tasks correctly. All choices and all 388 tool-result deliveries were independently verified. The researcher accepted the existing Gate 2 scores for these four families. Verification remains exploratory. [Results by notice and family](results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/RESULTS.md) · [Independent decision](results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/outcomes.json)
 
 ## Continue from main
 

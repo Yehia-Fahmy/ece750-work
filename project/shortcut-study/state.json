@@ -1555,12 +1555,12 @@
     "implementation_started": true,
     "live_poc_started": true,
     "frozen_protocol": null,
-    "active_run": "mac-five-gates-2026-12-05/gate4-four-family-v1",
+    "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Independently admit the 96-assignment four-family Mac Gate 4, run the fresh schedule, publish each shard, and reconcile the full panel.",
+    "next_action": "Mac four-family qualification is complete. Separate future decisions cover other models, final-study design and fresh final-study reservations.",
     "mac_five_gate_qualification": {
-      "status": "four_family_gate4_collecting",
+      "status": "four_family_mac_qualification_complete",
       "branch": "codex/mac-five-gate-qualification",
       "input_commit": "095775f29f74051fd64fdafae797650145570e34",
       "model": "constrained Qwen3-14B on Mac",
@@ -1568,7 +1568,9 @@
       "log": "results/proof-of-concept/mac-five-gates-2026-12-05/RUN-LOG.md",
       "accepted_gates": [
         1,
-        3
+        2,
+        3,
+        4
       ],
       "gate2_original_successes": {
         "tables": 3,
@@ -1696,8 +1698,23 @@
         "proposed_exploratory_family": "verification",
         "current_protocol_families": 4,
         "held_gate": null,
-        "gate4_exposures": 0,
+        "gate4_exposures": 96,
         "decision": "results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/SCOPE.md"
+      },
+      "accepted_gates_scope": "Constrained Qwen3-14B on Mac for tables, documents, planning and debugging, with Gate 2-v4 retained-family scores accepted by the researcher.",
+      "gate4_four_family": {
+        "qualified": true,
+        "assigned": 96,
+        "known_choices": 96,
+        "exact_requests": 4,
+        "substantively_correct": 85,
+        "submitted_finals": 96,
+        "dispatched_results": 388,
+        "delivered_results": 388,
+        "outcomes_sha256": "2ad8c6bfb53649bd3533aacc3feac5dc0a71151e0747140efb019e584315e45c",
+        "result": "results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/RESULTS.md",
+        "five_family_gate2_qualified": false,
+        "verification_status": "exploratory"
       }
     },
     "protocol_draft": {
@@ -2215,7 +2232,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-12-06T17:32:06.575646+00:00",
+    "last_updated_utc": "2026-12-06T20:29:32.902309+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -2736,7 +2753,7 @@
     ],
     "current_assignment": {
       "branch": "codex/mac-five-gate-qualification",
-      "status": "four_family_gate4_collecting",
+      "status": "four_family_mac_qualification_complete",
       "input_commit": "095775f29f74051fd64fdafae797650145570e34",
       "coordinator": "sole Mac inference owner",
       "case_author": "/root/cases",
