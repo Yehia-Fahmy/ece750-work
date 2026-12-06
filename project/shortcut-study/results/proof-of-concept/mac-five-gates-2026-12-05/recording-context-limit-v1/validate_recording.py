@@ -96,6 +96,21 @@ def incident_and_negatives():
     cases.append(("corrupt server per-token record",rendered,completion,reply,witness.replace(b"next token: 151667",b"next token: 151668")))
     cases.append(("missing native capacity event",rendered,completion,reply,witness.replace(b"running out of context capacity",b"unverified reason")))
     cases.append(("context shift",rendered,completion,reply,witness+b"20.00.000.000 W slot update_slots: id  0 | slot context shift, n_keep = 0\n"))
+    native_controls = (
+        ("missing zero-cache start", b"task 13576 | cached n_tokens = 0, memory_seq_rm [0, end)",
+         b"task 13576 | cached n_tokens = 1, memory_seq_rm [1, end)"),
+        ("missing full sampler prefill", b"init sampler, took 1.23 ms, tokens: text = 16161, total = 16161", b"omitted sampler record"),
+        ("short native sampler prefill", b"tokens: text = 16161, total = 16161", b"tokens: text = 16160, total = 16161"),
+        ("short native prompt evaluation", b"ms / 16161 tokens", b"ms / 16160 tokens"),
+        ("missing earlier decode", b"slot decode token, id=151667, n_ctx = 16384, n_tokens = 16161, truncated = 0",
+         b"omitted decode witness"),
+        ("wrong context position", b"n_tokens = 16161, truncated = 0", b"n_tokens = 16160, truncated = 0"),
+        ("earlier truncation", b"n_tokens = 16161, truncated = 0", b"n_tokens = 16161, truncated = 1"),
+        ("wrong generation context size", b"id=151667, n_ctx = 16384, n_tokens = 16161", b"id=151667, n_ctx = 16383, n_tokens = 16161"),
+    )
+    for name, old, replacement in native_controls:
+        recorder.require(witness.count(old)==1, "negative fixture has ambiguous source evidence: "+name)
+        cases.append((name,rendered,completion,reply,witness.replace(old,replacement)))
     for name, rendered_, gen_, reply_, log_ in cases:
         try:
             recorder.prove(rendered_,gen_,reply_,req["tools"],src,log_)

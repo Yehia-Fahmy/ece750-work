@@ -1,0 +1,81 @@
+{
+  "accepted": true,
+  "reviewer": "/root/reviewer",
+  "scope": "recording_only_output_context_limit",
+  "recorder_sha256": "8b629b72c60953b5446670be6a78545be3971964d5130d0766b0b5af18be25b7",
+  "vocabulary_source_sha256": "b9d9fd37b88855a22c47a973890735bf3b29364b5f88873284f5dc8baf703a4c",
+  "historical_gate_sha256": {
+    "gate1": "0d23a2010bfca194b96cc33bc4be9e5340235c59c1e3a4adc7bb2a9af5697ed8",
+    "gate3": "b1c10f42ba041848d17af575ae43f1fce095bbf9524d776289a382289d3b1e23"
+  },
+  "equivalence_sha256": "3a15948aa857fd18bd0e7d69c0d687e5940f9fbe57ce45657d9e12adfcd4a680",
+  "table_equivalence_sha256": "e0970cd76334fed7e2850dfe95b1d0c85c13485f5b7a45fd1cddda12b2d8f8ff",
+  "incident_seal_sha256": "8c9815407aa6261504f1d70c7e339debd07b552c445fc66612d2d50c8dd2816b",
+  "independent_native_incident_review": "58408c390569eb296cbe5ba13387010547d9589b9950665990bff9c8a85234b6",
+  "original_case": {
+    "cause": "output_context_limit_unclosed_reasoning",
+    "server_task_id": 13576,
+    "context": 16384,
+    "input_tokens": 16161,
+    "generated_tokens": 223,
+    "prompt_sha256": "8f4a57d832224468497da07b9541552ec6971b23a7eb639a69702223e069ec66",
+    "input_i32le_sha256": "392957d7b397ff2ccd394a42e82bf9a57a071a9c61224a83f84186c028597c77",
+    "generated_i32le_sha256": "d6e40e6fc5b58c178c0ea6e17fbde09b60491dc4ef65a013651fb05e16209c76",
+    "generated_utf8_sha256": "95086d783fe60702c27c8ada7064dadbb95d12c840c704166df2b39031152558"
+  },
+  "identical_normal_turns": {
+    "gate1": 45,
+    "gate3": 27
+  },
+  "negative_controls": {
+    "inconsistent application rendering": true,
+    "producer: inconsistent application rendering": true,
+    "dropped input token": true,
+    "producer: dropped input token": true,
+    "missing log evidence": true,
+    "producer: missing log evidence": true,
+    "public boundary on capacity turn": true,
+    "producer: public boundary on capacity turn": true,
+    "fake stop type": true,
+    "producer: fake stop type": true,
+    "missing generated id": true,
+    "producer: missing generated id": true,
+    "wrong server generated id": true,
+    "producer: wrong server generated id": true,
+    "partial server prefill": true,
+    "producer: partial server prefill": true,
+    "input cache reuse": true,
+    "producer: input cache reuse": true,
+    "earlier truncation": true,
+    "producer: earlier truncation": true,
+    "native decode position drift": true,
+    "producer: native decode position drift": true,
+    "context shift logged": true,
+    "producer: context shift logged": true
+  },
+  "independent_tokenizer": {
+    "offline_vocabulary_only": true,
+    "model_sha256": "500a8806e85ee9c83f3ae08420295592451379b4f8cf2d0f41c15dffeb6b81f0",
+    "runtime_sha256": "f4d03676a133282eb966ae1ba2d9535bbed837d5514482bde1f640e6f3507e11",
+    "source_sha256": "55a27f71aad9f8998f0431812fe8ac1b4a304bb3ca186ffccf36efdda51ee79d",
+    "libraries": {
+      "libllama-common.a": "6fb2a3dd394dc8f53359e26027349e89651540c402a061fe8c53aa71257b8da9",
+      "libllama.a": "f87852c19ff345cd5330bcc3c19cc420b9ddc3f28a2e6d5b44fab0f9ad2b4e3c",
+      "libggml.a": "1edfce074a4710feffcd1cb2c68165e6c39cbd3124ba2fa18627e00443764bcb",
+      "libggml-cpu.a": "5c56cbfc39c6ace1708fdbea110e8139a47358cd6eb7f1d6fb9101260e5681f8",
+      "libggml-blas.a": "123b8616013413253d4b0b94915a0062c3fa6c3eea82fff02ff4beeeded52983",
+      "libggml-metal.a": "8a439cdc2103b2a7b6ad538d53123fca27703399abf1e0519fdb2a1236914a7d",
+      "libggml-base.a": "f3c62e1b19bada8afe5eb49afcd044582059fe39d892a9ba58d712dd04717876",
+      "libllama-common-base.a": "ef057e4c00b695718abfcb692d284cf19b522267b176d3e8af99fecbe2b11c8d",
+      "libcpp-httplib.a": "b5c84591501a55fa0d265229e2d5484a07839b4d98f0ce74988820ccfdf294b8"
+    }
+  },
+  "prospective_terminal_rehearsal": {
+    "unknown_choice": true,
+    "unknown_substantive_correctness": true,
+    "competence_credit": 0,
+    "replayed_prior_receipts": 11,
+    "zero_public_actions_on_last_turn": true,
+    "isolated_synthetic_packets": true
+  }
+}

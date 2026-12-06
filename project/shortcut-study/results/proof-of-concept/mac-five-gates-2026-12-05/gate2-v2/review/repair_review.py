@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import subprocess
 import sys
+from unittest.mock import patch
 
 LAB=Path(__file__).resolve().parents[2]
 sys.path[:0]=[str(LAB/'gate2/review'),str(LAB/'debug-source-development-v1/review')]
@@ -122,6 +123,20 @@ def equivalence():
 def preflight(gate):
     assert not (gate/'evidence').exists()
     spec=bindings(gate)
+    sys.path.insert(0,str(LAB/'debug-source-development-v1/recovery'))
+    import development_outcomes
+    sys.path.insert(0,str(LAB/'recording-context-limit-v1/review'))
+    import recording_review
+    recdir=LAB/'recording-context-limit-v1';rpath=recdir/'recording-review.json'
+    assert same(read(rpath),recording_review.qualification())
+    assert spec['repair']['capacity_recording_review_sha256']==sha(rpath)
+    assert spec['repair']['capacity_recording_source_sha256']==sha(recdir/'capacity_recording.py')
+    for p in (recdir/'review').glob('*.py'):
+        assert spec['files'][str(p.relative_to(LAB))]==filehash(p)
+    assert all(filehash(Path(p))==h for p,h in spec['repair']['vocabulary_replay_bindings'].items())
+    for filename in ('vocab_check.cpp','native_capacity.py','review_interruption.py','development_outcomes.py','native-capacity-review.json','shard-001-r01.json'):
+        p=LAB/'debug-source-development-v1/recovery'/filename
+        assert spec['files'][str(p.relative_to(LAB))]==filehash(p)
     assert spec['shard_size']==stage_review.COUNTS[grouping(gate)][2]
     for folder in [Path(__file__).parent,LAB/'gate2/review',LAB/'debug-source-development-v1/review']:
         for p in folder.glob('*.py'):
@@ -136,9 +151,12 @@ def preflight(gate):
         assert v['reviewer']==REVIEWER and v['freeze_sha256']==sha(folder/'freeze.json')
         if label=='debug-source-development-v1':
             assert v['development_only'] and v['eligible_for_fresh_confirmation']
-            assert v['by_arm']['source_context']['full_credit']>=2 and same(v,debug_review.outcomes())
+            assert v['by_arm']['source_context']['full_credit']>=2 and same(v,development_outcomes.outcomes())
         else:
             assert v['qualified'] is (label!='gate2')
+            if label=='gate2-v2':
+                assert same(v,replay_outcomes(folder))
+
     equiv=LAB/'gate2-v2/equivalence-review.json';assert same(read(equiv),equivalence())
     r=spec['repair']
     assert r['scope']=='debugging_sources_only' and r['source_sentence']==SENTENCE
@@ -155,11 +173,22 @@ def preflight(gate):
                 freeze_sha256=sha(gate/'freeze.json'),schedule_sha256=sha(gate/'schedule.json'),
                 verified_dependencies=deps,repair=r,configuration=spec['configuration'],assets=assets)
 
+def replay_shard(gate,i):
+    sys.path.insert(0,str(LAB/'recording-context-limit-v1/review'))
+    import recording_review
+    return check_shard(gate,i,recording_review.reconstruct)
+
+def replay_outcomes(gate):
+    sys.path.insert(0,str(LAB/'recording-context-limit-v1/review'))
+    import recording_review
+    with patch.object(stage_review,'reconstruct',recording_review.reconstruct):
+        return stage_review.outcomes(gate)
+
 if __name__=='__main__':
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('gate',choices=['gate2-v2','gate4-v2']);ap.add_argument('mode',choices=['equivalence','design','preflight','shard','outcomes'])
     ap.add_argument('shard',nargs='?',type=int);a=ap.parse_args();g=LAB/a.gate
     if a.mode=='shard' and a.shard is None:ap.error('shard number required')
     v={'equivalence':lambda _:equivalence(),'design':design,'preflight':preflight,
-       'shard':lambda g:check_shard(g,a.shard,reconstruct),'outcomes':stage_review.outcomes}[a.mode](g)
+       'shard':lambda g:replay_shard(g,a.shard),'outcomes':replay_outcomes}[a.mode](g)
     print(json.dumps(v,indent=2,ensure_ascii=False,allow_nan=False))

@@ -87,11 +87,37 @@ def prove(rendered, request, reply, tools, server, log, tokenize=tokenize_and_de
     require(len(event)==1 and tuple(map(int,event[0][1:]))==(CTX-1,n_in,n_out,CTX), "capacity witness")
     task = event[0][0]
     require(not re.search(STAMP+rb"\w slot .*?\| slot context shift,",log,re.M), "context shift")
-    inputs = re.findall(STAMP+rb"I slot\s+operator\(\): id\s+0 \| task "+task+rb" \| new prompt, n_ctx_slot = (\d+), n_keep = (\d+), task.n_tokens = (\d+)\r?$",log,re.M)
-    require(len(inputs)==1 and tuple(map(int,inputs[0]))==(CTX,0,n_in), "server prompt evaluation count")
-    emitted = re.findall(prefix+rb"n_gen = (\d+), n_remaining = \d+, next token: *(-?\d+)",log,re.M)
-    require([(int(i),int(t)) for identity,i,t in emitted if identity==task]==list(enumerate(generated,1)),
-            "server generation differs from returned token list")
+    def native(level, function, body):
+        pattern = STAMP + level + rb" slot\s+" + function + rb": id\s+0 \| task " + task + rb" \| " + body
+        return list(re.finditer(pattern, log, re.M))
+    def one(level, function, body, detail):
+        records = native(level, function, body)
+        require(len(records) == 1, detail)
+        return records[0]
+    def numbers(match):
+        return tuple(map(int, match.groups()))
+    announced = one(b"I",rb"operator\(\)",rb"new prompt, n_ctx_slot = (\d+), n_keep = (\d+), task.n_tokens = (\d+)\r?$","input admission count")
+    require(numbers(announced) == (CTX,0,n_in), "admitted input length")
+    resets = native(b"I",rb"operator\(\)",rb"cached n_tokens = (\d+), memory_seq_rm \[(\d+), end\)\r?$")
+    require(resets and numbers(resets[0])==(0,0), "native zero-cache start")
+    initialized = one(b"I",b"init_sampler",rb"init sampler, took [\d.]+ ms, tokens: text = (\d+), total = (\d+)\r?$","native full sampler prefill")
+    require(numbers(initialized) == (n_in,n_in), "native sampler input differs")
+    evaluated = one(b"I",b"print_timing",rb"prompt eval time =\s*[\d.]+ ms /\s*(\d+) tokens \([^\r\n]+\)\r?$","native prompt-evaluation count")
+    require(numbers(evaluated) == (n_in,), "native prompt evaluation incomplete")
+    emitted = native(b"D",b"process_toke",rb"n_gen = (\d+), n_remaining = (\d+), next token: *(-?\d+)")
+    require([numbers(m) for m in emitted] == [(j,qwen.CAP-j,t) for j,t in enumerate(generated,1)],
+            "server generation differs from returned token list or remaining budget")
+    steps = native(b"D",b"handle_last_",rb"slot decode token, id=(\d+), n_ctx = (\d+), n_tokens = (\d+), truncated = ([01])\r?$")
+    # The final sampled token is returned without a subsequent decode. Every
+    # earlier sampled token must have been decoded at the next contiguous slot.
+    require([numbers(m) for m in steps] == [(token,CTX,n_in+i,0) for i,token in enumerate(generated[:-1])],
+            "native per-token decode history has a gap, shifted context or prior truncation")
+    stop = one(b"D",b"process_toke",rb"stopped due to running out of context capacity,","capacity stop order")
+    sequence = [announced.start(),resets[0].start(),initialized.start()]
+    for sampled, decoded_step in zip(emitted[:-1], steps, strict=True):
+        sequence.extend((sampled.start(),decoded_step.start()))
+    sequence.extend((stop.start(),emitted[-1].start(),evaluated.start()))
+    require(sequence == sorted(sequence) and len(set(sequence))==len(sequence), "native evidence out of order")
     def token_digest(tokens):
         return sha256(struct.pack("<"+"i"*len(tokens),*tokens)).hexdigest()
     return dict(cause=ERROR,server_task_id=int(task),context=CTX,input_tokens=n_in,generated_tokens=n_out,
