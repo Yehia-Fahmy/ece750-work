@@ -105,3 +105,7 @@ Independent replay accounted for all 16 first attempts. The explicit contract ea
 ## December 6 · Four-family Gate 4 authorized
 
 The researcher approved using the existing Gate 2-v4 results for the four retained families. Scope selection followed the five-family results. The original 15-case decision and verification diagnostics remain intact. Both the canonical checkout and remote pointed to `85b5cd6d` before preparation. The Mac reported AC power and 150 GiB free. [Stage decision](gate4-four-family-v1/SCOPE.md)
+
+## Gate 4 · First checkpoint recovered after a network outage
+
+The Mac completed and sealed all 12 first-shard assignments and committed them locally before the SSH push failed. The remote still held the admission commit. Offline replay verified the seal, all 12 known request decisions and all 50 dispatched tool results in subsequent actual model inputs. The shared exposure registry held exactly the first twelve scheduled IDs, and each had a terminal record. After reconnection the coordinator pushed the existing commit `b67eb5f22458d1bbb05d31d141e5ca9eaeb699cf` and verified that exact GitHub ref. Collection resumed at assignment 13 in shard 2 with 84 previously unopened assignments. The outage consumed no extra model conversation. [First seal](gate4-four-family-v1/evidence/shard-001/seal.json)
