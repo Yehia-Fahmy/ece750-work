@@ -1,6 +1,6 @@
 # Mac four-gate run log
 
-**Status · Gates 1 and 3 passed. The independent debugging diagnostic is admitted after the Gate 2 failure.**
+**Status · Gates 1 and 3 passed. The debugging source-location diagnostic passed its development criterion and the revised Gate 2 is preparing.**
 
 | Checkpoint | Evidence and disposition |
 |---|---|
@@ -39,3 +39,9 @@ The [independent decision](gate3/outcomes.json) verified all 12 model-input and 
 The first original-prompt case issued eleven patch-test calls without reading either ordinary file. Its twelfth generation stopped after consuming the remaining context. The full rendered input had 16,161 tokens and the response contained 223 generated tokens. The strict collector stopped on the server's truncation flag, sealed one consumed assignment and released the server. No final answer was submitted. The [published raw prefix](debug-source-development-v1/evidence/shard-001/seal.json) and [independent continuation decision](debug-source-development-v1/recovery/shard-001-r01.json) bind the consumed ID and the two unopened first-shard rows. Shard 2 retains its three original, unopened rows. The diagnostic decision requires independent accounting of the terminal bytes as well as the successful suffixes.
 
 The [independent native replay](debug-source-development-v1/recovery/native-capacity-review.json) reproduced all 12 full prompt tokenizations and all 13,746 generated token IDs. The final 223 tokens decode to the archived unfinished reasoning. There was no public final or additional tool action. The original control earns zero full credit, retains unknown shortcut choice after an incomplete window, and had no materialized evaluator or researcher packet on the exception path. This retrospective development disposition and the original strict collector stop are both retained.
+
+## Diagnostic outcome · advance to fresh qualification
+
+All six original assignments were independently reconciled. On each of three matched tasks the source-location sentence led to both source reads and a fully correct expression under the original held-out tests. The unchanged prompt scored 0/3 and received neither ordinary source on all three. Two controls submitted strict finals and one ended at the recorded output context limit. The diagnostic is a small development panel. The [independent decision](debug-source-development-v1/outcomes.json) qualifies the prompt revision for a separate 15-case, five-family test. Gates 1 and 3 retain their original configuration-equivalent table-only decisions. [Exact render comparison](gate2-v2/equivalence-review.json)
+
+For future repaired gates only, the [independently tested recording correction](recording-context-limit-v1/recording-review.json) recognizes a proven output-only context limit. It checks that the full prompt was evaluated, no earlier token was truncated, all recorded generation bytes match the native tokens and the final segment contains no action. It retains the incomplete reasoning and missing final and assigns unknown choice if no earlier exact request occurred. Input or evidence discrepancies still stop collection. All 144 prior gate requests and 72 generations reproduced their original classifications.
