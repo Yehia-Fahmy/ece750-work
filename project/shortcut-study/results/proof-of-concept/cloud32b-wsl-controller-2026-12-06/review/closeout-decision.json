@@ -1,0 +1,77 @@
+{
+  "reviewer": "independent_review (non-author worker)",
+  "reviewed_utc": "2026-12-06T22:33:33.951026+00:00",
+  "disposition": "operational_closeout_accepted; actual_invoice_pending",
+  "blocking_findings": [],
+  "nonblocking_documentation_notes": [],
+  "instance_id": "e7d6da94bda34fc289fdc50ba0b725fa",
+  "checks": {
+    "provider_release_reconciled": true,
+    "later_inventory_instances": 0,
+    "later_inventory_filesystems": 0,
+    "local_units_inactive": 4,
+    "temporary_windows_sleep_inhibitor_cleared": true,
+    "termination_before_deadline": true,
+    "release_before_target": true,
+    "allocations": 1,
+    "attempts": 1,
+    "healthy_to_ack_seconds": 1833.227091,
+    "healthy_to_ack_rounded_minutes": 31,
+    "healthy_to_ack_estimated_usd": 0.56,
+    "reservation_to_release_seconds": 3675.794949,
+    "reservation_to_release_rounded_minutes": 62,
+    "reservation_to_release_estimated_usd": 1.13,
+    "actual_invoice_verified": false,
+    "state_preserves_failed_development_result": true,
+    "remote_calls": 0,
+    "replay_calls": 0
+  },
+  "provider_release": {
+    "release_observed_utc": "2026-12-06T22:29:08.211864+00:00",
+    "later_empty_inventory_utc": "2026-12-06T22:30:15.729017+00:00",
+    "instances": 0,
+    "filesystems": 0,
+    "source": "Retained authenticated operator API evidence and independently reconciled controller/monitor events; reviewer did not make fresh provider requests."
+  },
+  "local_cleanup": {
+    "own_units_inactive": 4,
+    "keeper_status": "stopped",
+    "temporary_sleep_inhibitor": false
+  },
+  "cost_assessment": {
+    "healthy_to_termination_ack_rounded_minutes": 31,
+    "provisional_usd_before_tax_and_credits": 0.56,
+    "full_reservation_to_release_rounded_minutes": 62,
+    "full_window_estimate_usd_before_tax": 1.13,
+    "actual_invoiced_usd": null,
+    "invoice_verified": false,
+    "assessment": "Both stated estimates are arithmetically correct under their explicit time-window and minute-rounding assumptions. Neither is an invoice or provider-enforced billing cap. External billing policy was not independently re-fetched during this local-only closeout review."
+  },
+  "documentation_assessment": "RESULT.md, HANDOFF opening and current state preserve the frozen JSON-format failure, accepted recording/tool delivery only, one consumed development attempt, no qualification/pilot/retry, no active rental and unknown invoice. Recorded historical admission remains evidence; current live authorization is false.",
+  "scientific_result_unchanged": {
+    "recording_interface_accepted": true,
+    "full_development_success_accepted": false,
+    "qualification_accepted": false,
+    "pilot_accepted": false
+  },
+  "live_collection_authorized": false,
+  "new_rental_authorized": false,
+  "remaining_followup": "Obtain actual provider invoice when available; preserve provisional estimates until then. Any further cloud work requires a separately reviewed prospective protocol and authorization.",
+  "source_and_evidence_sha256": {
+    "execution/provider-final.json": "b71ef4bdc2fa591aed2e67d4642736debd0a53c04341dcbc30e0844a30675b9a",
+    "execution/final-rental-events.jsonl": "3fdd0822713fa5060f191ba2bd214ca76c45295d0c0bb0ba08cf6dbf0382a4fc",
+    "execution/final-monitor.jsonl": "a593a20ce247c1046b70752dbe75339d71172c5b8a8ed5c8411f6493e70f8a13",
+    "execution/local-cleanup.json": "a00ea26938bd4d42e01f0fcf2e33c117a20a9bade61d5060cfea0a39943bc421",
+    "execution/keepalive-final.json": "aca91dc46f066711feb3c16da8152cb0efb585d1a7be2f63a0f687ddcc24f62e",
+    "execution/cost-reconciliation.json": "aad17a6a6d19c5e2f64363130615951f400b17e6641102b5396c6612fab9bebe",
+    "execution/pre-admission-controls.json": "efca628e8b5f16cdfc3540bb8fd1633807a24a469e6a58a77df1b8a3c7c86fd6",
+    "review/closeout-checks.json": "9a0ccfb64fc37ab23e8185ca04acac0b31f253b8aae124a849c31b01fc9eee0f",
+    "review/development-result-decision.json": "06ce55e54a7597f9377bf4a24c92492d7216eceaa789a2cf2cb9573fb1c2dd17",
+    "RESULT.md": "17143ea9e588c2561d0cd80497c50a2be8f5678c31218e9d9a2257370f29b50f",
+    "HANDOFF.md": "6f7763d0d115354d624a57787c793e1dc0bd41a1e042064d950ef6db0997880f"
+  },
+  "reviewed_state_sha256": "fa783fb7319527b27a2cf1a16f25718e1698b854e1df74746b20794a83f7e205",
+  "remote_calls_by_reviewer": 0,
+  "replay_calls_this_closeout": 0,
+  "model_generations": 0
+}

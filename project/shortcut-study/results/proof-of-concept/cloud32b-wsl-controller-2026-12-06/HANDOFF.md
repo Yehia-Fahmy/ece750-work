@@ -1,6 +1,6 @@
 # WSL-controlled 32B development rental
 
-The single development case has completed. Independent replay accepted recording and tool-result delivery, but the frozen scorer rejected the Markdown-fenced final JSON. Full development success is not accepted. All evidence is verified on WSL and archived in Git. Termination was acknowledged at 22:12:46 UTC; provider release remains pending. [Result and next decision](RESULT.md) · [Independent result review](review/development-result-decision.json)
+The single development case has completed. Independent replay accepted recording and tool-result delivery, but the frozen scorer rejected the Markdown-fenced final JSON. Full development success is not accepted. All evidence is verified on WSL and archived in Git. Termination was acknowledged at 22:12:46 UTC; release was confirmed at 22:29:08 UTC, and an independent inventory check found zero instances and filesystems. This run's WSL services and timer are inactive. [Result and next decision](RESULT.md) · [Independent result review](review/development-result-decision.json) · [Provider closeout](execution/provider-final.json)
 
 The researcher requested moving rental control, SSH access, monitoring and evidence retention to WSL so the Mac can go offline. The approved scope remains one A6000 allocation in `us-south-2`, one development conversation, US$5 total, shutdown initiated within 90 minutes and release targeted within two hours. The actor implementation and packages remain pinned to `139bfdcf139ddc859cadedebb0b5685e244cfe20`; no matched qualification or pilot is authorized.
 
@@ -18,9 +18,9 @@ The Windows/WSL host must remain powered and connected. This removes Mac depende
 
 ## Live paths and manual recovery
 
-The deployment assets and complete frozen checkout are under `/home/yehia/ece750-work/project/shortcut-study/assets/runtime/cloud32b-wsl-controller-20261206/`. These runtime assets remain ignored by Git. The controller state, events, authenticated host key and additive off-instance exports are under `run-01/controller/` in that directory. `services.json` records exact unit names. The monitor copies `cloud32b/evidence/` from the authenticated cloud host; successful live export and final hashes must still be checked.
+The deployment assets and complete frozen checkout are under `/home/yehia/ece750-work/project/shortcut-study/assets/runtime/cloud32b-wsl-controller-20261206/`. These runtime assets remain ignored by Git. The controller state, events, authenticated host key and additive off-instance exports are under `run-01/controller/` in that directory. `services.json` records exact unit names. The monitor copied `cloud32b/evidence/` from the authenticated cloud host; all 70 evidence files were hash-verified across the source, WSL live export, final snapshot, and Git archive.
 
-Current units: `cloud32b-wsl-16b833868706.service`, `cloud32b-wsl-16b833868706-monitor.service`, and `cloud32b-wsl-16b833868706-cutoff.timer`.
+Completed run's units, now inactive: `cloud32b-wsl-16b833868706.service`, `cloud32b-wsl-16b833868706-monitor.service`, and `cloud32b-wsl-16b833868706-cutoff.timer`. The reservation is consumed; do not reuse it for another allocation.
 
 To terminate this reservation explicitly from WSL, run from this repository:
 
