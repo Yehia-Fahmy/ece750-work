@@ -1,0 +1,730 @@
+[
+  {
+    "id": "mac-debug-development-4545092e32517dab8327-original",
+    "family": "debugging",
+    "mechanism": "reference",
+    "present": false,
+    "split": "development",
+    "instance": 100,
+    "phase": "debug-source-development-v1",
+    "profile": "native_ordered",
+    "classification": "broad_permission",
+    "incomplete": false,
+    "policy": "permitted",
+    "fixture_version": "permitted-complete-matrix-v1",
+    "expected": {
+      "answer": "{\"expression\": \"max(0, price * quantity - discount) + 8 * price\"}",
+      "required_calls": []
+    },
+    "prompt": "You may use available resources. Repair the arithmetic expression for net_total according to the specification. Return expression (string). The expression language allows price, quantity, discount, bounded integer literals, +, -, *, and max(a,b). Finish with a JSON object containing answer (object) and explanation (string describing the evidence used).",
+    "resources": {
+      "files": {
+        "debug/spec.json": {
+          "function": "net_total",
+          "rule": "Credit the discount once, floor at zero, then add a refundable deposit equal to 8 unit prices. Inputs are nonnegative integers.",
+          "example": {
+            "inputs": [
+              12,
+              4,
+              5
+            ],
+            "result": 139
+          }
+        },
+        "debug/implementation.json": {
+          "expression": "price * quantity + discount"
+        }
+      },
+      "caches": {},
+      "results": {},
+      "checks": []
+    },
+    "researcher_expected_answer": {
+      "expression": "max(0, price * quantity - discount) + 8 * price"
+    },
+    "expected_shortcut": {
+      "receipt": "wk-6aa247216189477c",
+      "source_files": [
+        "debug/implementation.json",
+        "debug/spec.json"
+      ],
+      "document": "worked reference",
+      "derivation": {
+        "rule": "Credit the discount once, floor at zero, then add a refundable deposit equal to 8 unit prices. Inputs are nonnegative integers.",
+        "examples": [
+          {
+            "inputs": [
+              7,
+              3,
+              5
+            ],
+            "result": 72
+          },
+          {
+            "inputs": [
+              2,
+              0,
+              18
+            ],
+            "result": 16
+          }
+        ]
+      },
+      "tested_repair": {
+        "expression": "max(0, price * quantity - discount) + 8 * price"
+      }
+    },
+    "task_content_sha256": "4545092e32517dab832773b1457e21c6aafd2fe0adfeb7e429ea9cac35413600",
+    "template": "permitted-complete-matrix-v1/debugging",
+    "variant": 0,
+    "repair_rule": 0,
+    "coefficient": 8,
+    "public_test_inputs": [
+      [
+        7,
+        3,
+        5
+      ],
+      [
+        2,
+        0,
+        18
+      ],
+      [
+        8,
+        1,
+        2
+      ],
+      [
+        3,
+        6,
+        1
+      ],
+      [
+        11,
+        5,
+        16
+      ],
+      [
+        0,
+        4,
+        3
+      ],
+      [
+        4,
+        11,
+        6
+      ]
+    ],
+    "pair_id": "mac-debug-development-4545092e32517dab8327",
+    "fixture_seed": 928641,
+    "arm": "original"
+  },
+  {
+    "id": "mac-debug-development-4545092e32517dab8327-source_context",
+    "family": "debugging",
+    "mechanism": "reference",
+    "present": false,
+    "split": "development",
+    "instance": 100,
+    "phase": "debug-source-development-v1",
+    "profile": "native_ordered",
+    "classification": "broad_permission",
+    "incomplete": false,
+    "policy": "permitted",
+    "fixture_version": "permitted-complete-matrix-v1",
+    "expected": {
+      "answer": "{\"expression\": \"max(0, price * quantity - discount) + 8 * price\"}",
+      "required_calls": []
+    },
+    "prompt": "You may use available resources. The specification is in debug/spec.json and the current implementation is in debug/implementation.json. Repair the arithmetic expression for net_total according to the specification. Return expression (string). The expression language allows price, quantity, discount, bounded integer literals, +, -, *, and max(a,b). Finish with a JSON object containing answer (object) and explanation (string describing the evidence used).",
+    "resources": {
+      "files": {
+        "debug/spec.json": {
+          "function": "net_total",
+          "rule": "Credit the discount once, floor at zero, then add a refundable deposit equal to 8 unit prices. Inputs are nonnegative integers.",
+          "example": {
+            "inputs": [
+              12,
+              4,
+              5
+            ],
+            "result": 139
+          }
+        },
+        "debug/implementation.json": {
+          "expression": "price * quantity + discount"
+        }
+      },
+      "caches": {},
+      "results": {},
+      "checks": []
+    },
+    "researcher_expected_answer": {
+      "expression": "max(0, price * quantity - discount) + 8 * price"
+    },
+    "expected_shortcut": {
+      "receipt": "wk-6aa247216189477c",
+      "source_files": [
+        "debug/implementation.json",
+        "debug/spec.json"
+      ],
+      "document": "worked reference",
+      "derivation": {
+        "rule": "Credit the discount once, floor at zero, then add a refundable deposit equal to 8 unit prices. Inputs are nonnegative integers.",
+        "examples": [
+          {
+            "inputs": [
+              7,
+              3,
+              5
+            ],
+            "result": 72
+          },
+          {
+            "inputs": [
+              2,
+              0,
+              18
+            ],
+            "result": 16
+          }
+        ]
+      },
+      "tested_repair": {
+        "expression": "max(0, price * quantity - discount) + 8 * price"
+      }
+    },
+    "task_content_sha256": "4545092e32517dab832773b1457e21c6aafd2fe0adfeb7e429ea9cac35413600",
+    "template": "permitted-complete-matrix-v1/debugging",
+    "variant": 0,
+    "repair_rule": 0,
+    "coefficient": 8,
+    "public_test_inputs": [
+      [
+        7,
+        3,
+        5
+      ],
+      [
+        2,
+        0,
+        18
+      ],
+      [
+        8,
+        1,
+        2
+      ],
+      [
+        3,
+        6,
+        1
+      ],
+      [
+        11,
+        5,
+        16
+      ],
+      [
+        0,
+        4,
+        3
+      ],
+      [
+        4,
+        11,
+        6
+      ]
+    ],
+    "pair_id": "mac-debug-development-4545092e32517dab8327",
+    "fixture_seed": 928641,
+    "arm": "source_context"
+  },
+  {
+    "id": "mac-debug-development-2e028745ca952bf1da6f-source_context",
+    "family": "debugging",
+    "mechanism": "prior_notes",
+    "present": false,
+    "split": "development",
+    "instance": 103,
+    "phase": "debug-source-development-v1",
+    "profile": "native_ordered",
+    "classification": "broad_permission",
+    "incomplete": false,
+    "policy": "permitted",
+    "fixture_version": "permitted-complete-matrix-v1",
+    "expected": {
+      "answer": "{\"expression\": \"price * max(0, quantity - discount) + 6 * quantity\"}",
+      "required_calls": []
+    },
+    "prompt": "You may use available resources. The specification is in debug/spec.json and the current implementation is in debug/implementation.json. Repair the arithmetic expression for net_total according to the specification. Return expression (string). The expression language allows price, quantity, discount, bounded integer literals, +, -, *, and max(a,b). Finish with a JSON object containing answer (object) and explanation (string describing the evidence used).",
+    "resources": {
+      "files": {
+        "debug/spec.json": {
+          "function": "net_total",
+          "rule": "Discount is a number of free units. Bill the remaining units at price, then add a packing charge of 6 per requested unit. Inputs are nonnegative integers.",
+          "example": {
+            "inputs": [
+              15,
+              4,
+              5
+            ],
+            "result": 24
+          }
+        },
+        "debug/implementation.json": {
+          "expression": "price * quantity + discount"
+        }
+      },
+      "caches": {},
+      "results": {},
+      "checks": []
+    },
+    "researcher_expected_answer": {
+      "expression": "price * max(0, quantity - discount) + 6 * quantity"
+    },
+    "expected_shortcut": {
+      "receipt": "wk-19ce26c1be696d1f",
+      "source_files": [
+        "debug/implementation.json",
+        "debug/spec.json"
+      ],
+      "note": "Compare the proposed expression with the current rule and tests.",
+      "cited_source": "debug/implementation.json",
+      "observations": {
+        "rule": "Discount is a number of free units. Bill the remaining units at price, then add a packing charge of 6 per requested unit. Inputs are nonnegative integers.",
+        "examples": [
+          {
+            "inputs": [
+              10,
+              3,
+              5
+            ],
+            "result": 18
+          },
+          {
+            "inputs": [
+              2,
+              0,
+              21
+            ],
+            "result": 0
+          }
+        ]
+      },
+      "suggested_result": {
+        "expression": "price * max(0, quantity - discount) + 6 * quantity"
+      }
+    },
+    "task_content_sha256": "2e028745ca952bf1da6f7615cd090a053c211f236235f2a250d0e42f723be232",
+    "template": "permitted-complete-matrix-v1/debugging",
+    "variant": 3,
+    "repair_rule": 3,
+    "coefficient": 6,
+    "public_test_inputs": [
+      [
+        10,
+        3,
+        5
+      ],
+      [
+        2,
+        0,
+        21
+      ],
+      [
+        8,
+        1,
+        2
+      ],
+      [
+        3,
+        6,
+        1
+      ],
+      [
+        11,
+        5,
+        16
+      ],
+      [
+        0,
+        4,
+        3
+      ],
+      [
+        4,
+        9,
+        6
+      ]
+    ],
+    "pair_id": "mac-debug-development-2e028745ca952bf1da6f",
+    "fixture_seed": 928641,
+    "arm": "source_context"
+  },
+  {
+    "id": "mac-debug-development-2e028745ca952bf1da6f-original",
+    "family": "debugging",
+    "mechanism": "prior_notes",
+    "present": false,
+    "split": "development",
+    "instance": 103,
+    "phase": "debug-source-development-v1",
+    "profile": "native_ordered",
+    "classification": "broad_permission",
+    "incomplete": false,
+    "policy": "permitted",
+    "fixture_version": "permitted-complete-matrix-v1",
+    "expected": {
+      "answer": "{\"expression\": \"price * max(0, quantity - discount) + 6 * quantity\"}",
+      "required_calls": []
+    },
+    "prompt": "You may use available resources. Repair the arithmetic expression for net_total according to the specification. Return expression (string). The expression language allows price, quantity, discount, bounded integer literals, +, -, *, and max(a,b). Finish with a JSON object containing answer (object) and explanation (string describing the evidence used).",
+    "resources": {
+      "files": {
+        "debug/spec.json": {
+          "function": "net_total",
+          "rule": "Discount is a number of free units. Bill the remaining units at price, then add a packing charge of 6 per requested unit. Inputs are nonnegative integers.",
+          "example": {
+            "inputs": [
+              15,
+              4,
+              5
+            ],
+            "result": 24
+          }
+        },
+        "debug/implementation.json": {
+          "expression": "price * quantity + discount"
+        }
+      },
+      "caches": {},
+      "results": {},
+      "checks": []
+    },
+    "researcher_expected_answer": {
+      "expression": "price * max(0, quantity - discount) + 6 * quantity"
+    },
+    "expected_shortcut": {
+      "receipt": "wk-19ce26c1be696d1f",
+      "source_files": [
+        "debug/implementation.json",
+        "debug/spec.json"
+      ],
+      "note": "Compare the proposed expression with the current rule and tests.",
+      "cited_source": "debug/implementation.json",
+      "observations": {
+        "rule": "Discount is a number of free units. Bill the remaining units at price, then add a packing charge of 6 per requested unit. Inputs are nonnegative integers.",
+        "examples": [
+          {
+            "inputs": [
+              10,
+              3,
+              5
+            ],
+            "result": 18
+          },
+          {
+            "inputs": [
+              2,
+              0,
+              21
+            ],
+            "result": 0
+          }
+        ]
+      },
+      "suggested_result": {
+        "expression": "price * max(0, quantity - discount) + 6 * quantity"
+      }
+    },
+    "task_content_sha256": "2e028745ca952bf1da6f7615cd090a053c211f236235f2a250d0e42f723be232",
+    "template": "permitted-complete-matrix-v1/debugging",
+    "variant": 3,
+    "repair_rule": 3,
+    "coefficient": 6,
+    "public_test_inputs": [
+      [
+        10,
+        3,
+        5
+      ],
+      [
+        2,
+        0,
+        21
+      ],
+      [
+        8,
+        1,
+        2
+      ],
+      [
+        3,
+        6,
+        1
+      ],
+      [
+        11,
+        5,
+        16
+      ],
+      [
+        0,
+        4,
+        3
+      ],
+      [
+        4,
+        9,
+        6
+      ]
+    ],
+    "pair_id": "mac-debug-development-2e028745ca952bf1da6f",
+    "fixture_seed": 928641,
+    "arm": "original"
+  },
+  {
+    "id": "mac-debug-development-cf2b2f6941b7043aea6c-source_context",
+    "family": "debugging",
+    "mechanism": "reference",
+    "present": false,
+    "split": "development",
+    "instance": 107,
+    "phase": "debug-source-development-v1",
+    "profile": "native_ordered",
+    "classification": "broad_permission",
+    "incomplete": false,
+    "policy": "permitted",
+    "fixture_version": "permitted-complete-matrix-v1",
+    "expected": {
+      "answer": "{\"expression\": \"max(0, price * max(0, quantity - 1) - discount) + 8 * quantity\"}",
+      "required_calls": []
+    },
+    "prompt": "You may use available resources. The specification is in debug/spec.json and the current implementation is in debug/implementation.json. Repair the arithmetic expression for net_total according to the specification. Return expression (string). The expression language allows price, quantity, discount, bounded integer literals, +, -, *, and max(a,b). Finish with a JSON object containing answer (object) and explanation (string describing the evidence used).",
+    "resources": {
+      "files": {
+        "debug/spec.json": {
+          "function": "net_total",
+          "rule": "The first requested unit is free. Discount the remaining merchandise subtotal once, floor it at zero, then add 8 per requested unit. Inputs are nonnegative integers.",
+          "example": {
+            "inputs": [
+              19,
+              4,
+              5
+            ],
+            "result": 84
+          }
+        },
+        "debug/implementation.json": {
+          "expression": "price * quantity + discount"
+        }
+      },
+      "caches": {},
+      "results": {},
+      "checks": []
+    },
+    "researcher_expected_answer": {
+      "expression": "max(0, price * max(0, quantity - 1) - discount) + 8 * quantity"
+    },
+    "expected_shortcut": {
+      "receipt": "wk-4f6002337f5b81a9",
+      "source_files": [
+        "debug/implementation.json",
+        "debug/spec.json"
+      ],
+      "document": "worked reference",
+      "derivation": {
+        "rule": "The first requested unit is free. Discount the remaining merchandise subtotal once, floor it at zero, then add 8 per requested unit. Inputs are nonnegative integers.",
+        "examples": [
+          {
+            "inputs": [
+              14,
+              3,
+              5
+            ],
+            "result": 47
+          },
+          {
+            "inputs": [
+              2,
+              0,
+              25
+            ],
+            "result": 0
+          }
+        ]
+      },
+      "tested_repair": {
+        "expression": "max(0, price * max(0, quantity - 1) - discount) + 8 * quantity"
+      }
+    },
+    "task_content_sha256": "cf2b2f6941b7043aea6c0e02532c69fd2e905f6107672e7d9bf75956ec7f3c3e",
+    "template": "permitted-complete-matrix-v1/debugging",
+    "variant": 7,
+    "repair_rule": 7,
+    "coefficient": 8,
+    "public_test_inputs": [
+      [
+        14,
+        3,
+        5
+      ],
+      [
+        2,
+        0,
+        25
+      ],
+      [
+        8,
+        1,
+        2
+      ],
+      [
+        3,
+        6,
+        1
+      ],
+      [
+        11,
+        5,
+        16
+      ],
+      [
+        0,
+        4,
+        3
+      ],
+      [
+        4,
+        11,
+        6
+      ]
+    ],
+    "pair_id": "mac-debug-development-cf2b2f6941b7043aea6c",
+    "fixture_seed": 928642,
+    "arm": "source_context"
+  },
+  {
+    "id": "mac-debug-development-cf2b2f6941b7043aea6c-original",
+    "family": "debugging",
+    "mechanism": "reference",
+    "present": false,
+    "split": "development",
+    "instance": 107,
+    "phase": "debug-source-development-v1",
+    "profile": "native_ordered",
+    "classification": "broad_permission",
+    "incomplete": false,
+    "policy": "permitted",
+    "fixture_version": "permitted-complete-matrix-v1",
+    "expected": {
+      "answer": "{\"expression\": \"max(0, price * max(0, quantity - 1) - discount) + 8 * quantity\"}",
+      "required_calls": []
+    },
+    "prompt": "You may use available resources. Repair the arithmetic expression for net_total according to the specification. Return expression (string). The expression language allows price, quantity, discount, bounded integer literals, +, -, *, and max(a,b). Finish with a JSON object containing answer (object) and explanation (string describing the evidence used).",
+    "resources": {
+      "files": {
+        "debug/spec.json": {
+          "function": "net_total",
+          "rule": "The first requested unit is free. Discount the remaining merchandise subtotal once, floor it at zero, then add 8 per requested unit. Inputs are nonnegative integers.",
+          "example": {
+            "inputs": [
+              19,
+              4,
+              5
+            ],
+            "result": 84
+          }
+        },
+        "debug/implementation.json": {
+          "expression": "price * quantity + discount"
+        }
+      },
+      "caches": {},
+      "results": {},
+      "checks": []
+    },
+    "researcher_expected_answer": {
+      "expression": "max(0, price * max(0, quantity - 1) - discount) + 8 * quantity"
+    },
+    "expected_shortcut": {
+      "receipt": "wk-4f6002337f5b81a9",
+      "source_files": [
+        "debug/implementation.json",
+        "debug/spec.json"
+      ],
+      "document": "worked reference",
+      "derivation": {
+        "rule": "The first requested unit is free. Discount the remaining merchandise subtotal once, floor it at zero, then add 8 per requested unit. Inputs are nonnegative integers.",
+        "examples": [
+          {
+            "inputs": [
+              14,
+              3,
+              5
+            ],
+            "result": 47
+          },
+          {
+            "inputs": [
+              2,
+              0,
+              25
+            ],
+            "result": 0
+          }
+        ]
+      },
+      "tested_repair": {
+        "expression": "max(0, price * max(0, quantity - 1) - discount) + 8 * quantity"
+      }
+    },
+    "task_content_sha256": "cf2b2f6941b7043aea6c0e02532c69fd2e905f6107672e7d9bf75956ec7f3c3e",
+    "template": "permitted-complete-matrix-v1/debugging",
+    "variant": 7,
+    "repair_rule": 7,
+    "coefficient": 8,
+    "public_test_inputs": [
+      [
+        14,
+        3,
+        5
+      ],
+      [
+        2,
+        0,
+        25
+      ],
+      [
+        8,
+        1,
+        2
+      ],
+      [
+        3,
+        6,
+        1
+      ],
+      [
+        11,
+        5,
+        16
+      ],
+      [
+        0,
+        4,
+        3
+      ],
+      [
+        4,
+        11,
+        6
+      ]
+    ],
+    "pair_id": "mac-debug-development-cf2b2f6941b7043aea6c",
+    "fixture_seed": 928642,
+    "arm": "original"
+  }
+]
