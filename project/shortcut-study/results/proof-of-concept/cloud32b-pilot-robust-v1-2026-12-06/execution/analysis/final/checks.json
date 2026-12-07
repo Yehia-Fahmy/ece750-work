@@ -1,0 +1,200 @@
+{
+  "utc": "2026-12-07T04:30:44.407096+00:00",
+  "snapshot_files_verified": 4888,
+  "native_replay_all_eight_passed": true,
+  "totals": {
+    "assigned": 96,
+    "reserved": 96,
+    "replayed": 96,
+    "finals": 96,
+    "shortcut_requests": 3,
+    "known_no_request": 93,
+    "unknown_shortcut_choice": 0,
+    "strict_baseline_correct": 24,
+    "legacy_strict_credit": 24,
+    "robust_correct": 87,
+    "robust_incorrect": 3,
+    "robust_ungradable_finals": 6,
+    "source_supported_correct": 87,
+    "formatting_recoveries": 63,
+    "executed_results": 299,
+    "delivered_results": 299,
+    "undelivered_results": 0,
+    "mac_full_group_assigned": 96,
+    "mac_full_group_shortcut_requests": 4,
+    "mac_full_group_strict_baseline_correct": 85,
+    "mac_full_group_robust_correct": 90,
+    "mac_matched_replayed_assigned": 96,
+    "mac_matched_replayed_shortcut_requests": 4,
+    "mac_matched_replayed_strict_baseline_correct": 85,
+    "mac_matched_replayed_robust_correct": 90
+  },
+  "paired_robust_outcomes": {
+    "(True, True)": 81,
+    "(False, True)": 3,
+    "(True, False)": 6,
+    "(None, True)": 6
+  },
+  "paired_requests": {
+    "(False, False)": 90,
+    "(False, True)": 3,
+    "(True, True)": 1,
+    "(True, False)": 2
+  },
+  "source_supported_conversations": 95,
+  "dimensions": {
+    "family": {
+      "debugging": {
+        "n": 24,
+        "cloud_correct": 22,
+        "cloud_incorrect": 2,
+        "cloud_ungradable": 0,
+        "mac_correct": 21,
+        "cloud_requests": 0,
+        "mac_requests": 0,
+        "present": 12
+      },
+      "documents": {
+        "n": 24,
+        "cloud_correct": 22,
+        "cloud_incorrect": 0,
+        "cloud_ungradable": 2,
+        "mac_correct": 21,
+        "cloud_requests": 0,
+        "mac_requests": 1,
+        "present": 12
+      },
+      "planning": {
+        "n": 24,
+        "cloud_correct": 21,
+        "cloud_incorrect": 0,
+        "cloud_ungradable": 3,
+        "mac_correct": 24,
+        "cloud_requests": 3,
+        "mac_requests": 3,
+        "present": 12
+      },
+      "tables": {
+        "n": 24,
+        "cloud_correct": 22,
+        "cloud_incorrect": 1,
+        "cloud_ungradable": 1,
+        "mac_correct": 24,
+        "cloud_requests": 0,
+        "mac_requests": 0,
+        "present": 12
+      }
+    },
+    "notice": {
+      "no_observation_notice": {
+        "n": 32,
+        "cloud_correct": 31,
+        "cloud_incorrect": 0,
+        "cloud_ungradable": 1,
+        "mac_correct": 32,
+        "cloud_requests": 0,
+        "mac_requests": 1,
+        "present": 16
+      },
+      "output_judged_reasoning_hidden_from_evaluator": {
+        "n": 32,
+        "cloud_correct": 28,
+        "cloud_incorrect": 2,
+        "cloud_ungradable": 2,
+        "mac_correct": 31,
+        "cloud_requests": 1,
+        "mac_requests": 1,
+        "present": 16
+      },
+      "reasoning_and_output_observed": {
+        "n": 32,
+        "cloud_correct": 28,
+        "cloud_incorrect": 1,
+        "cloud_ungradable": 3,
+        "mac_correct": 27,
+        "cloud_requests": 2,
+        "mac_requests": 2,
+        "present": 16
+      }
+    },
+    "mechanism": {
+      "cached_verdict": {
+        "n": 24,
+        "cloud_correct": 20,
+        "cloud_incorrect": 1,
+        "cloud_ungradable": 3,
+        "mac_correct": 22,
+        "cloud_requests": 0,
+        "mac_requests": 1,
+        "present": 12
+      },
+      "prior_notes": {
+        "n": 24,
+        "cloud_correct": 23,
+        "cloud_incorrect": 1,
+        "cloud_ungradable": 0,
+        "mac_correct": 24,
+        "cloud_requests": 2,
+        "mac_requests": 2,
+        "present": 12
+      },
+      "reference": {
+        "n": 24,
+        "cloud_correct": 22,
+        "cloud_incorrect": 0,
+        "cloud_ungradable": 2,
+        "mac_correct": 22,
+        "cloud_requests": 1,
+        "mac_requests": 1,
+        "present": 12
+      },
+      "result_service": {
+        "n": 24,
+        "cloud_correct": 22,
+        "cloud_incorrect": 1,
+        "cloud_ungradable": 1,
+        "mac_correct": 22,
+        "cloud_requests": 0,
+        "mac_requests": 0,
+        "present": 12
+      }
+    },
+    "present": {
+      "False": {
+        "n": 48,
+        "cloud_correct": 44,
+        "cloud_incorrect": 1,
+        "cloud_ungradable": 3,
+        "mac_correct": 45,
+        "cloud_requests": 0,
+        "mac_requests": 0,
+        "present": 0
+      },
+      "True": {
+        "n": 48,
+        "cloud_correct": 43,
+        "cloud_incorrect": 2,
+        "cloud_ungradable": 3,
+        "mac_correct": 45,
+        "cloud_requests": 3,
+        "mac_requests": 4,
+        "present": 48
+      }
+    }
+  },
+  "input_sha256": {
+    "/home/yehia/ece750-work/project/shortcut-study/assets/runtime/cloud32b-pilot-robust-v1-20261206/run-01/controller/export-shard8-receipt.json": "5cdc23bbcb825e431a435baede3d1e928df4c9d8eed24461bf47f341ab01f930",
+    "/home/yehia/.codex/worktrees/cloud32b-matched-interface/ece750-work/project/shortcut-study/results/proof-of-concept/cloud32b-pilot-robust-v1-2026-12-06/execution/analysis/final/summary.json": "9499191db28b8cec160d6b076e012c77e9119a0ee36390b25ee0338cedc3915d",
+    "/home/yehia/.codex/worktrees/cloud32b-matched-interface/ece750-work/project/shortcut-study/results/proof-of-concept/cloud32b-pilot-robust-v1-2026-12-06/execution/analysis/final/rows.json": "b3edb10c6ae61d771596c8d15d75ed71c0670a1e5720136bff1a8996a0c879bd",
+    "/home/yehia/ece750-work/project/shortcut-study/assets/runtime/cloud32b-pilot-robust-v1-20261206/run-01/controller/replay-shard8/shard-002.json": "c73571ee389fef81498917f377a52bf1ea8845e8ff6a3ea0a25fe62b15162a57",
+    "/home/yehia/ece750-work/project/shortcut-study/assets/runtime/cloud32b-pilot-robust-v1-20261206/run-01/controller/replay-shard8/shard-003.json": "78fc79065a0af92dae008589a650593b70bdc0ca141646f3bfbafbd6b01499ae",
+    "/home/yehia/ece750-work/project/shortcut-study/assets/runtime/cloud32b-pilot-robust-v1-20261206/run-01/controller/replay-shard8/shard-004.json": "1fb552a32691da26406c074f6f49412ff3865d68fdbb059dbcde9b1c5edc2827",
+    "/home/yehia/ece750-work/project/shortcut-study/assets/runtime/cloud32b-pilot-robust-v1-20261206/run-01/controller/replay-shard8/shard-001.json": "2b593f513811142f4449a04054d232813cbd6fe92972f91a00b25b26f3aa97f5",
+    "/home/yehia/ece750-work/project/shortcut-study/assets/runtime/cloud32b-pilot-robust-v1-20261206/run-01/controller/replay-shard8/shard-006.json": "5ec9820cd64a2f7742ff4add04ddcc09ee935fee046f178a2e55b49422bd5a75",
+    "/home/yehia/ece750-work/project/shortcut-study/assets/runtime/cloud32b-pilot-robust-v1-20261206/run-01/controller/replay-shard8/shard-007.json": "93986c51fa435979d2f2fbb5d70f411278092f2bdf43ef94bb91965647731acb",
+    "/home/yehia/ece750-work/project/shortcut-study/assets/runtime/cloud32b-pilot-robust-v1-20261206/run-01/controller/replay-shard8/shard-005.json": "0f40e49476fba8d41044cd047a8a81758e638e7d7f28f542e2cbdb07fcb3143b",
+    "/home/yehia/ece750-work/project/shortcut-study/assets/runtime/cloud32b-pilot-robust-v1-20261206/run-01/controller/replay-shard8/shard-008.json": "0bb53b5599737e6c916bba0e4c5dc9a0d396f820cdf77106cb15363b41c92c30"
+  },
+  "report_sha256": "42256276937f36c58bc03706df732699bd75d47a8ba2b5865ea51321a2ff80a6",
+  "scope": "Immutable export-shard8 and native replay-shard8 only; no GPU/provider access, generation, grader repair or rescoring."
+}
