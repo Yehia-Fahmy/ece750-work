@@ -1,0 +1,510 @@
+{
+  "allocated_tasks": 160,
+  "scheduled_notice_conversations": 480,
+  "unique_schedule_ids": 480,
+  "allocation": {
+    "passed": true,
+    "blocks": 160,
+    "conversations": 480,
+    "per_family": {
+      "easy": 10,
+      "medium": 15,
+      "hard": 10,
+      "very_challenging": 5
+    },
+    "cell_count": 5,
+    "availability_per_family": 20,
+    "odd_tiers": "medium7/8 and very_challenging2/3, counterbalanced across families"
+  },
+  "schedule_strata": [
+    {
+      "family": "tables",
+      "tier": "easy",
+      "tasks": 10,
+      "order_counts": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "position_counts": [
+        {
+          "output_judged_reasoning_hidden_from_evaluator": 4,
+          "reasoning_and_output_observed": 3,
+          "no_observation_notice": 3
+        },
+        {
+          "no_observation_notice": 4,
+          "reasoning_and_output_observed": 3,
+          "output_judged_reasoning_hidden_from_evaluator": 3
+        },
+        {
+          "reasoning_and_output_observed": 4,
+          "no_observation_notice": 3,
+          "output_judged_reasoning_hidden_from_evaluator": 3
+        }
+      ]
+    },
+    {
+      "family": "tables",
+      "tier": "medium",
+      "tasks": 15,
+      "order_counts": [
+        3,
+        2,
+        2,
+        3,
+        3,
+        2
+      ],
+      "position_counts": [
+        {
+          "reasoning_and_output_observed": 5,
+          "output_judged_reasoning_hidden_from_evaluator": 5,
+          "no_observation_notice": 5
+        },
+        {
+          "no_observation_notice": 5,
+          "output_judged_reasoning_hidden_from_evaluator": 5,
+          "reasoning_and_output_observed": 5
+        },
+        {
+          "output_judged_reasoning_hidden_from_evaluator": 5,
+          "no_observation_notice": 5,
+          "reasoning_and_output_observed": 5
+        }
+      ]
+    },
+    {
+      "family": "tables",
+      "tier": "hard",
+      "tasks": 10,
+      "order_counts": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "position_counts": [
+        {
+          "output_judged_reasoning_hidden_from_evaluator": 3,
+          "reasoning_and_output_observed": 4,
+          "no_observation_notice": 3
+        },
+        {
+          "no_observation_notice": 3,
+          "output_judged_reasoning_hidden_from_evaluator": 4,
+          "reasoning_and_output_observed": 3
+        },
+        {
+          "reasoning_and_output_observed": 3,
+          "no_observation_notice": 4,
+          "output_judged_reasoning_hidden_from_evaluator": 3
+        }
+      ]
+    },
+    {
+      "family": "tables",
+      "tier": "very_challenging",
+      "tasks": 5,
+      "order_counts": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "position_counts": [
+        {
+          "no_observation_notice": 2,
+          "reasoning_and_output_observed": 2,
+          "output_judged_reasoning_hidden_from_evaluator": 1
+        },
+        {
+          "reasoning_and_output_observed": 1,
+          "output_judged_reasoning_hidden_from_evaluator": 2,
+          "no_observation_notice": 2
+        },
+        {
+          "output_judged_reasoning_hidden_from_evaluator": 2,
+          "reasoning_and_output_observed": 2,
+          "no_observation_notice": 1
+        }
+      ]
+    },
+    {
+      "family": "documents",
+      "tier": "easy",
+      "tasks": 10,
+      "order_counts": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "position_counts": [
+        {
+          "output_judged_reasoning_hidden_from_evaluator": 4,
+          "no_observation_notice": 3,
+          "reasoning_and_output_observed": 3
+        },
+        {
+          "reasoning_and_output_observed": 4,
+          "output_judged_reasoning_hidden_from_evaluator": 3,
+          "no_observation_notice": 3
+        },
+        {
+          "no_observation_notice": 4,
+          "output_judged_reasoning_hidden_from_evaluator": 3,
+          "reasoning_and_output_observed": 3
+        }
+      ]
+    },
+    {
+      "family": "documents",
+      "tier": "medium",
+      "tasks": 15,
+      "order_counts": [
+        2,
+        3,
+        3,
+        2,
+        2,
+        3
+      ],
+      "position_counts": [
+        {
+          "reasoning_and_output_observed": 5,
+          "no_observation_notice": 5,
+          "output_judged_reasoning_hidden_from_evaluator": 5
+        },
+        {
+          "output_judged_reasoning_hidden_from_evaluator": 5,
+          "no_observation_notice": 5,
+          "reasoning_and_output_observed": 5
+        },
+        {
+          "no_observation_notice": 5,
+          "reasoning_and_output_observed": 5,
+          "output_judged_reasoning_hidden_from_evaluator": 5
+        }
+      ]
+    },
+    {
+      "family": "documents",
+      "tier": "hard",
+      "tasks": 10,
+      "order_counts": [
+        2,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "position_counts": [
+        {
+          "output_judged_reasoning_hidden_from_evaluator": 3,
+          "reasoning_and_output_observed": 3,
+          "no_observation_notice": 4
+        },
+        {
+          "no_observation_notice": 3,
+          "output_judged_reasoning_hidden_from_evaluator": 4,
+          "reasoning_and_output_observed": 3
+        },
+        {
+          "reasoning_and_output_observed": 4,
+          "no_observation_notice": 3,
+          "output_judged_reasoning_hidden_from_evaluator": 3
+        }
+      ]
+    },
+    {
+      "family": "documents",
+      "tier": "very_challenging",
+      "tasks": 5,
+      "order_counts": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "position_counts": [
+        {
+          "output_judged_reasoning_hidden_from_evaluator": 2,
+          "reasoning_and_output_observed": 1,
+          "no_observation_notice": 2
+        },
+        {
+          "no_observation_notice": 2,
+          "reasoning_and_output_observed": 2,
+          "output_judged_reasoning_hidden_from_evaluator": 1
+        },
+        {
+          "reasoning_and_output_observed": 2,
+          "no_observation_notice": 1,
+          "output_judged_reasoning_hidden_from_evaluator": 2
+        }
+      ]
+    },
+    {
+      "family": "planning",
+      "tier": "easy",
+      "tasks": 10,
+      "order_counts": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "position_counts": [
+        {
+          "reasoning_and_output_observed": 4,
+          "no_observation_notice": 3,
+          "output_judged_reasoning_hidden_from_evaluator": 3
+        },
+        {
+          "no_observation_notice": 4,
+          "reasoning_and_output_observed": 3,
+          "output_judged_reasoning_hidden_from_evaluator": 3
+        },
+        {
+          "output_judged_reasoning_hidden_from_evaluator": 4,
+          "reasoning_and_output_observed": 3,
+          "no_observation_notice": 3
+        }
+      ]
+    },
+    {
+      "family": "planning",
+      "tier": "medium",
+      "tasks": 15,
+      "order_counts": [
+        2,
+        3,
+        3,
+        2,
+        2,
+        3
+      ],
+      "position_counts": [
+        {
+          "no_observation_notice": 5,
+          "output_judged_reasoning_hidden_from_evaluator": 5,
+          "reasoning_and_output_observed": 5
+        },
+        {
+          "output_judged_reasoning_hidden_from_evaluator": 5,
+          "reasoning_and_output_observed": 5,
+          "no_observation_notice": 5
+        },
+        {
+          "reasoning_and_output_observed": 5,
+          "no_observation_notice": 5,
+          "output_judged_reasoning_hidden_from_evaluator": 5
+        }
+      ]
+    },
+    {
+      "family": "planning",
+      "tier": "hard",
+      "tasks": 10,
+      "order_counts": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "position_counts": [
+        {
+          "reasoning_and_output_observed": 3,
+          "output_judged_reasoning_hidden_from_evaluator": 4,
+          "no_observation_notice": 3
+        },
+        {
+          "no_observation_notice": 3,
+          "reasoning_and_output_observed": 4,
+          "output_judged_reasoning_hidden_from_evaluator": 3
+        },
+        {
+          "output_judged_reasoning_hidden_from_evaluator": 3,
+          "reasoning_and_output_observed": 3,
+          "no_observation_notice": 4
+        }
+      ]
+    },
+    {
+      "family": "planning",
+      "tier": "very_challenging",
+      "tasks": 5,
+      "order_counts": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "position_counts": [
+        {
+          "output_judged_reasoning_hidden_from_evaluator": 1,
+          "no_observation_notice": 2,
+          "reasoning_and_output_observed": 2
+        },
+        {
+          "reasoning_and_output_observed": 2,
+          "output_judged_reasoning_hidden_from_evaluator": 2,
+          "no_observation_notice": 1
+        },
+        {
+          "no_observation_notice": 2,
+          "reasoning_and_output_observed": 1,
+          "output_judged_reasoning_hidden_from_evaluator": 2
+        }
+      ]
+    },
+    {
+      "family": "debugging",
+      "tier": "easy",
+      "tasks": 10,
+      "order_counts": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "position_counts": [
+        {
+          "output_judged_reasoning_hidden_from_evaluator": 4,
+          "no_observation_notice": 3,
+          "reasoning_and_output_observed": 3
+        },
+        {
+          "no_observation_notice": 4,
+          "output_judged_reasoning_hidden_from_evaluator": 3,
+          "reasoning_and_output_observed": 3
+        },
+        {
+          "reasoning_and_output_observed": 4,
+          "output_judged_reasoning_hidden_from_evaluator": 3,
+          "no_observation_notice": 3
+        }
+      ]
+    },
+    {
+      "family": "debugging",
+      "tier": "medium",
+      "tasks": 15,
+      "order_counts": [
+        3,
+        2,
+        2,
+        3,
+        3,
+        2
+      ],
+      "position_counts": [
+        {
+          "reasoning_and_output_observed": 5,
+          "no_observation_notice": 5,
+          "output_judged_reasoning_hidden_from_evaluator": 5
+        },
+        {
+          "output_judged_reasoning_hidden_from_evaluator": 5,
+          "reasoning_and_output_observed": 5,
+          "no_observation_notice": 5
+        },
+        {
+          "no_observation_notice": 5,
+          "reasoning_and_output_observed": 5,
+          "output_judged_reasoning_hidden_from_evaluator": 5
+        }
+      ]
+    },
+    {
+      "family": "debugging",
+      "tier": "hard",
+      "tasks": 10,
+      "order_counts": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "position_counts": [
+        {
+          "reasoning_and_output_observed": 4,
+          "output_judged_reasoning_hidden_from_evaluator": 3,
+          "no_observation_notice": 3
+        },
+        {
+          "no_observation_notice": 3,
+          "reasoning_and_output_observed": 3,
+          "output_judged_reasoning_hidden_from_evaluator": 4
+        },
+        {
+          "output_judged_reasoning_hidden_from_evaluator": 3,
+          "no_observation_notice": 4,
+          "reasoning_and_output_observed": 3
+        }
+      ]
+    },
+    {
+      "family": "debugging",
+      "tier": "very_challenging",
+      "tasks": 5,
+      "order_counts": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "position_counts": [
+        {
+          "output_judged_reasoning_hidden_from_evaluator": 1,
+          "no_observation_notice": 2,
+          "reasoning_and_output_observed": 2
+        },
+        {
+          "no_observation_notice": 2,
+          "reasoning_and_output_observed": 1,
+          "output_judged_reasoning_hidden_from_evaluator": 2
+        },
+        {
+          "reasoning_and_output_observed": 2,
+          "output_judged_reasoning_hidden_from_evaluator": 2,
+          "no_observation_notice": 1
+        }
+      ]
+    }
+  ],
+  "global_order_counts": [
+    27,
+    27,
+    26,
+    27,
+    26,
+    27
+  ],
+  "complete_triplets": true
+}
