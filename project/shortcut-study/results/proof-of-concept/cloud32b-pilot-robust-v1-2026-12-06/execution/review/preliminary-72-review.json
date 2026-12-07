@@ -1,0 +1,40 @@
+{
+  "schema": "cloud32b-preliminary72-independent-review-v1",
+  "reviewer": "/root/final_recording_review",
+  "reviewed_utc": "2026-12-07T04:00:37.476180+00:00",
+  "accepted": true,
+  "scope": "72-case interim analysis only; no final recording acceptance",
+  "report_sha256": "71a0b1f6fa224d04c5565992bfebb619f9f0aacc792865c0613a7cdda4900aeb",
+  "checks_sha256": "42f79390496ffb4fde1019c35ffb0ad8f8f7db52e545c2b66c2f89ad7ff27fa6",
+  "input_sha256": {
+    "/home/yehia/ece750-work/project/shortcut-study/assets/runtime/cloud32b-pilot-robust-v1-20261206/run-01/controller/export-shard6-receipt.json": "90d14e326b6f541c243d077c217ab39bac546d077e75beb696fda47f22bf5e76",
+    "/tmp/cloud32b-summary-shard6/rows.json": "beb475609db10a5054adfed7ee3ebfa1947e4c1c1101155499c5c39ed6e3750b",
+    "/tmp/cloud32b-summary-shard6/summary.json": "c76e764b8aaac5cffa8ed692e265d5d2c2832ac8d1659edb9c3d7a243a7dc289"
+  },
+  "verified_counts": {
+    "snapshot_files": 3641,
+    "cases": 72,
+    "correct": 63,
+    "incorrect": 3,
+    "ungradable": 6,
+    "source_supported": 71,
+    "delivered": 225,
+    "executed": 225
+  },
+  "new_ungradable_cases_inspected": [
+    "cloud32b-matched-4d193e23ee6d4cc786f2ef53",
+    "cloud32b-matched-aeb2307e9f4cc42572216027",
+    "cloud32b-matched-1467c0490fe9a6500bbf30d7",
+    "cloud32b-matched-0bf528fc4d59aba68a8de2e2",
+    "cloud32b-matched-90dff59ecd3d71732f98bf0e"
+  ],
+  "findings": [
+    "Five new ungradable finals visibly contain reference-matching answer fields while failing frozen v1 document extraction; no scores repaired.",
+    "Two planning check_plan objects occur in final text only; actual calls checked independently.",
+    "Family/notice/mechanism and matched Mac paired totals agree; remaining24 unknown."
+  ],
+  "limitations": [
+    "Descriptive interim scope; no causal notice/model-size claim.",
+    "Recorded source access does not establish causal source use."
+  ]
+}
