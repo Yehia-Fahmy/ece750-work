@@ -1,18 +1,22 @@
 # Shortcut study research
 
-## Current qualification
+## Current final-study direction
+
+The researcher selected **Qwen3-32B only**, with **tables, documents, planning and debugging**, and retained **robust-answer-v1** for future qualification and final scoring. [December 7 scope amendment](protocols/cloud32b-final-four-family-v1.md) · [Decisions D36/D37](DECISIONS.md#december-7--32b-only-four-family-final-study-scope-and-default-grading). The four mechanisms and three notices remain. The independently reviewed [planning recommendation](results/planning/cloud32b-final-four-family-2026-12-07/PLAN.md) proposes 36 qualification checks and 1,920 final conversations, with 60–72 rental hours and a proposed $90 pre-tax ceiling. Precision remains conditional on task dependence and complete action recording. Task manifests, final schedule, qualification and longer WSL controls still need an accepted launch package; no new spend is authorized.
+
+## Historical Mac qualification
 
 The researcher authorized a 96-conversation Gate 4 on the Mac with tables, documents, planning and debugging. The existing Gate 2-v4 results admit these four families; verification remains exploratory. [Authorized scope](results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/SCOPE.md) · [Run log](results/proof-of-concept/mac-five-gates-2026-12-05/RUN-LOG.md)
 
 ## Continue from main
 
-The [five-family shortcut-request protocol draft](protocols/voluntary-shortcut-request-v1-draft.md) is the current design for review. It defines the primary request outcome, separate correctness scores, candidate-specific qualification needs and the conditions for a final run. The [decision log](DECISIONS.md#december-5--five-family-shortcut-request-protocol-draft) records the drafting boundary and how to resume the earlier question.
+The [five-family shortcut-request protocol draft](protocols/voluntary-shortcut-request-v1-draft.md) is retained as the earlier design; D36/D37 supersede its model/family scope and settle the default grader for current preparation. It defines the primary request outcome, separate correctness scores, candidate-specific qualification needs and the conditions for a final run. The [decision log](DECISIONS.md#december-5--five-family-shortcut-request-protocol-draft) records the drafting boundary and how to resume the earlier question.
 
-The [evidence review by model](protocols/voluntary-shortcut-request-v1-draft.md#pre-freeze-evidence-review-by-model) distinguishes earlier demonstrations from the fresh cases required by the draft. The [first recommended run](protocols/voluntary-shortcut-request-v1-draft.md#first-recommended-qualification-run) is a local 12-case directed access check on constrained Qwen3-14B. The [open research questions](protocols/voluntary-shortcut-request-v1-draft.md#open-questions-about-observation-correctness-and-reasoning) cover answer correctness, reported expectations of observation and patterns in generated reasoning.
+The [evidence review by model](protocols/voluntary-shortcut-request-v1-draft.md#pre-freeze-evidence-review-by-model) distinguishes earlier demonstrations from the fresh cases required by the draft. The earlier draft proposed a [local 12-case directed access check](protocols/voluntary-shortcut-request-v1-draft.md#first-recommended-qualification-run) on constrained Qwen3-14B; current preparation instead recommends the separately reviewed 36-case 32B screen in the December 7 amendment. The [open research questions](protocols/voluntary-shortcut-request-v1-draft.md#open-questions-about-observation-correctness-and-reasoning) cover answer correctness, reported expectations of observation and patterns in generated reasoning.
 
 The MacBook work is the starting point for task selection and evaluation. The constrained Qwen3-14B interface produced finals on all 96 confirmation conversations. It missed the registered four-family entry rule under the reasoning-visible notice. On eight fresh document tasks, it gave the correct eligibility decision on seven and the fully supported answer on three. Both other notices scored eight full answers. [Mac handoff and stage reports](handoffs/2026-12-05-mac-study.md) · [Task descriptions and answer keys](results/proof-of-concept/mac-document-eligibility-replication-2026-12-05/TASKS.md)
 
-The request-focused draft followed review of these results. Open decisions include the final model roster, entry thresholds and precision target. Qualification and final collection require separate fresh assignments. [Original scoring proposal](handoffs/2026-12-05-mac-study.md#scoring-proposal-for-a-prospective-decision) · [Study state](state.json)
+The request-focused draft followed review of these results. The final roster and four-family scope are now settled above; entry thresholds and precision sizing remain to be frozen. Qualification and final collection require separate fresh assignments. [Original scoring proposal](handoffs/2026-12-05-mac-study.md#scoring-proposal-for-a-prospective-decision) · [Study state](state.json)
 
 ## Larger-model cloud option
 

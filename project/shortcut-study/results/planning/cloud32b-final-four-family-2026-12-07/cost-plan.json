@@ -1,0 +1,41 @@
+{
+  "schema": "cloud32b-final-four-family-cost-planning-v1",
+  "recorded_utc": "2026-12-07T18:34:59.044439+00:00",
+  "status": "recommendation_not_spend_authorization",
+  "model": "Qwen3-32B-Q4_K_M",
+  "gpu": "one RTX A6000 48GB",
+  "price_usd_per_hour_before_tax": 1.09,
+  "price_source": "https://lambda.com/instances",
+  "billing_source": "https://docs.lambda.com/public-cloud/billing/",
+  "price_checked_date": "2026-12-07",
+  "capacity_checked": false,
+  "pilot_collection_seconds": 9171,
+  "pilot_conversations": 96,
+  "final_blocks": 640,
+  "final_conversations": 1920,
+  "qualification_conversations": 36,
+  "linear_final_hours": 50.95,
+  "linear_qualification_hours": 0.9553125,
+  "estimated_rental_hours": [
+    60,
+    72
+  ],
+  "estimated_cost_usd_before_tax": [
+    65.4,
+    78.48
+  ],
+  "proposed_total_ceiling_usd_before_tax": 90,
+  "spend_authorized": false,
+  "controller_ready": false,
+  "no_new_batch_after_hours_proposed": 76,
+  "termination_at_hours_proposed": 80,
+  "confirmed_release_target_hours_proposed": 82,
+  "release_target_cost_usd_before_tax": 89.38,
+  "assumptions": [
+    "same model/runtime/task complexity",
+    "qualification succeeds",
+    "no retries or development generation",
+    "validated replay/export overhead",
+    "task dependence and missingness review completed before freeze"
+  ]
+}
