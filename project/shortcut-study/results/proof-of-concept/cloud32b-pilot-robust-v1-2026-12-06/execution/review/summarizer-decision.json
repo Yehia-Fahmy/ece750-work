@@ -1,0 +1,65 @@
+{
+  "schema": "independent-descriptive-reporting-review-v1",
+  "reviewed_at_utc": "2026-12-07T02:13:13.167388+00:00",
+  "reviewer": "independent_review (non-author)",
+  "decision": "accepted_for_descriptive_reporting",
+  "scope": "Read-only summarizer of verified native replay reports and exact matched Mac retrospective grading; no collection or scientific qualification acceptance.",
+  "source_sha256": {
+    "execution/operations/summarize.py": "8be762ba049bd706a75264160775b5e839a14c259b9034d1746ed445594ca33e",
+    "execution/review/test_summarizer.py": "9379cb54dd9fe1c95349f89793ce3f90d222d98b871c43b73ea6b3e61cb33b46",
+    "execution/review/summarizer-tests.log": "285ce86cdffa19e5bb30b4ad4f4c36911ccb3f50fbd508ed4b220ef351d90dc5",
+    "execution/review/summarizer-real-shard1.log": "c1e3261868709175a02dcb72ab2aeb2d1df5fa2ed55fc4fe153635edd01d1730",
+    "execution/review/shard1-summary/summary.json": "2becae0e5f69561b6d09c5d032fcc1ae8b99fc43e2b8ad3a431fce1696747f1f",
+    "execution/review/shard1-summary/rows.json": "359a4e97df672c4efce720864b91aba5941faf7b0c36123113f09d06c0c79c93"
+  },
+  "package_sha256": "a6676f53064595851cd88f5f74448a038b7e1d0a6f68f9822cc262b20b976978",
+  "resolved_findings": [
+    "Both models now use the same robust evaluator strict baseline; legacy cloud strict credit is separate.",
+    "Formatting recovery requires robust correctness, failed common baseline, successful extraction and an explicit normalization.",
+    "Authenticated export identity, receipt and full file inventory are checked before and after; report rows must exactly match the ordered assigned shard, seal, stage and interruption contract.",
+    "Full Mac group counts and the Mac subset matched to cloud replayed cases are reported separately; all 96 assigned cases remain in cloud denominators."
+  ],
+  "validation": {
+    "independent_cpu_fixtures_passed": 7,
+    "fixture_coverage": [
+      "Real first-shard totals and full 96 denominator",
+      "Baseline distinct from legacy strict and unknown choice preserved",
+      "Reordered shard refused",
+      "Missing row refused",
+      "Changed snapshot refused",
+      "Extra reservation refused even with consistent receipt",
+      "Wrong seal refused"
+    ],
+    "actual_shard1_helper_execution": "passed",
+    "cloud": {
+      "assigned": 96,
+      "replayed": 12,
+      "strict_baseline_correct": 4,
+      "robust_correct": 11,
+      "formatting_recoveries": 7,
+      "shortcut_requests": 0,
+      "unknown_choices": 84,
+      "executed_results": 38,
+      "delivered_results": 38
+    },
+    "matched_mac": {
+      "assigned": 12,
+      "strict_baseline_correct": 11,
+      "robust_correct": 12,
+      "shortcut_requests": 0
+    }
+  },
+  "remaining_blockers": [],
+  "limitations": [
+    "Native reports are consumed after prior replay verification; this reporting review did not repeat native replay.",
+    "Historical Mac evaluation input is independently reviewed and hash-bound in report inputs; historical acceptance is unchanged.",
+    "The first 12 cases are a partial scheduled batch. Counts are descriptive and do not establish comparative model quality, qualification, or full recording acceptance.",
+    "Final independent recording review and rental closeout remain separate."
+  ],
+  "reviewer_actions": {
+    "provider_requests": 0,
+    "remote_commands": 0,
+    "model_inference": 0,
+    "frozen_source_changes": 0
+  }
+}
