@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-07T01:14:54.443902+00:00",
+  "instance_id": "d36eb436e56f44078cf61dfe5d4eec23",
+  "rental": {
+    "name": "cloud32b-pilot-3e9511af5491",
+    "earliest_launch": "2026-12-07T01:10:20.479818+00:00",
+    "terminate_by": "2026-12-07T08:10:20.479818+00:00",
+    "release_by": "2026-12-07T09:10:20.479818+00:00"
+  },
+  "services": {
+    "controller_unit": "cloud32b-wsl-4da215700bf3.service",
+    "cleanup_timer": "cloud32b-wsl-4da215700bf3-cutoff.timer",
+    "cleanup_unit": "cloud32b-wsl-4da215700bf3-cutoff.service",
+    "monitor_unit": "cloud32b-wsl-4da215700bf3-monitor.service",
+    "root": "/home/yehia/ece750-work/project/shortcut-study/assets/runtime/cloud32b-pilot-robust-v1-20261206/run-01/controller",
+    "mac_required": false,
+    "controller_start_unix": 1796605819.595704,
+    "cutoff_seconds_after_timer_start": 25200,
+    "budget_usd": 10
+  },
+  "keeper": {
+    "wsl_client_pid": 2964,
+    "temporary_sleep_inhibitor": true,
+    "windows_pid": 6696,
+    "until_utc": "2026-12-07T11:10:18.7677581Z",
+    "utc": "2026-12-07T01:14:49.2917027Z",
+    "status": "running"
+  },
+  "source_revision": "e484ba3c4804dadb5547cea72cd6659fd293582a",
+  "model_generations": 0,
+  "unit_status": "Id=cloud32b-wsl-4da215700bf3.service\nActiveState=active\nSubState=running\n\nId=cloud32b-wsl-4da215700bf3-monitor.service\nActiveState=active\nSubState=running\n\nId=cloud32b-wsl-4da215700bf3-cutoff.timer\nActiveState=active\nSubState=waiting\nNextElapseUSecRealtime=\nNextElapseUSecMonotonic=12h 42min 38.654132s\n"
+}
