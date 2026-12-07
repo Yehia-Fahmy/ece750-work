@@ -1,6 +1,6 @@
 # Direct pilot execution
 
-**Complete: 96/96 conversations; independent recording review accepted; GPU released.** See the [final results](RESULTS.md), [read-only sub-agent analysis](analysis/final/REPORT.md), and [independent decision](review/final/decision.json). The researcher explicitly approved public raw-evidence upload on December 7; the publication outcome is recorded below. Earlier checkpoint entries below retain their original cutoffs.
+**Complete: 96/96 conversations; independent recording review accepted; GPU released.** See the [final results](RESULTS.md), [read-only sub-agent analysis](analysis/final/REPORT.md), and [independent decision](review/final/decision.json). Final evidence and reports are publicly pushed following explicit December 7 approval; the remote branch was verified. Earlier checkpoint entries below retain their original cutoffs.
 
 The researcher authorized the proposed **$10 before-tax direct 96-conversation pilot** and instructed organized commits and pushes. [Authorization](authorization.json) supersedes earlier no-push/pending-spend statements for this scope. No additional budget confirmation is needed for the approved configuration.
 
@@ -27,3 +27,5 @@ At 04:21:51 UTC, all eight batches finished: 96 first attempts, 353 generated tu
 Provider release was confirmed at 04:35:39 UTC, independently checked with zero instances and zero filesystems. By 04:36:49 UTC all four local controls were inactive and the Windows sleep inhibitor was released. The conservative allocation-to-release estimate is $3.74 before tax against the approved $10 ceiling; no invoice has been obtained. Final raw evidence is retained locally in commit `194808ec`; analysis and verified closeout are in `9719f31e`. The last successful remote checkpoint is `cae21ddf`. Final public upload is pending the explicit approval requested after automatic review rejected raw prompts/reasoning and operational metadata publication to the public repository.
 
 On December 7, the researcher explicitly instructed “Go ahead and push” after the public raw-evidence approval requirement was explained. The [direct approval receipt](closeout/publication-user-approval.json) authorizes publication to `Yehia-Fahmy/ece750-work`, branch `codex/cloud32b-matched-interface`. Earlier pending-approval records remain unchanged as historical evidence.
+
+Publication completed: `git push` advanced the remote branch from `cae21ddf` to `27306262`, and `git ls-remote` independently matched the full published commit. The [publication receipt](closeout/publication-receipt.json) records the verified evidence commit. This status receipt is a subsequent documentation commit; no merge to main was performed.
