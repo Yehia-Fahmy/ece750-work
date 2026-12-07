@@ -3823,7 +3823,7 @@
     },
     "cloud32b_direct_pilot": {
       "version": "cloud32b-pilot-robust-v1",
-      "status": "prepared_reviewed_pending_pilot_budget_capacity_and_target_admission",
+      "status": "authorized_pending_capacity_and_actual_target_admission",
       "user_instruction": "Run the pilot directly",
       "user_requested_execution": true,
       "qualification_required": false,
@@ -3852,12 +3852,14 @@
       "terminate_after_seconds": 25200,
       "release_target_seconds": 28800,
       "capacity_available_at_preparation": false,
-      "spend_agreement_pending": true,
+      "spend_agreement_pending": false,
       "live_target_admitted": false,
       "new_rentals": 0,
       "new_model_requests": 0,
-      "push_authorized": false,
-      "next_action": "Obtain agreement to the exact $10 pre-tax pilot budget and approved A6000 capacity; then verify WSL, the 10-hour Windows keeper and cutoff, allocate once, verify target/export/runtime receipts, and independently admit the pilot before its first assignment."
+      "push_authorized": true,
+      "next_action": "Recheck approved A6000 capacity; when available, verify Windows keeper and WSL cutoff, allocate once, verify actual runtime/export evidence and independently admit the pilot. No further budget confirmation is needed for this approved configuration.",
+      "spend_approved_usd_before_tax": 10,
+      "authorization": "results/proof-of-concept/cloud32b-pilot-robust-v1-2026-12-06/execution/authorization.json"
     }
   }
 }

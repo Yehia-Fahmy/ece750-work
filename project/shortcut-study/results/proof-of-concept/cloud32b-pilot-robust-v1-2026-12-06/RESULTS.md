@@ -1,5 +1,7 @@
 # Direct 96-conversation 32B pilot: preparation and launch status
 
+**Execution update:** the researcher subsequently approved the $10 pilot budget and organized commits/pushes. The preparation description below retains its original point-in-time status. Follow [execution/STATUS.md](execution/STATUS.md) and [authorization.json](execution/authorization.json) for current execution status. The frozen protocol/package and preparation review remain unchanged.
+
 The researcher requested **“Run the pilot directly”**, superseding the planned 39-case qualification execution for this named exploratory run. The new package is implemented and independently reviewed. **No pilot conversation or new rental has started.** The concrete pilot budget agreement and available A6000 capacity are pending. The authenticated preparation check reported zero running instances/filesystems, an A6000 price of 109 cents/hour, and no available A6000 regions.
 
 ## Prepared run
