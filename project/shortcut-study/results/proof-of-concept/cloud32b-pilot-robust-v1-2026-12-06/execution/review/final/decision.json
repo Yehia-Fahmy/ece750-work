@@ -1,0 +1,73 @@
+{
+  "schema": "cloud32b-direct-pilot-final-independent-review-v1",
+  "reviewer": "/root/final_recording_review",
+  "issued_utc": "2026-12-07T04:40:17.974069+00:00",
+  "execution_source": "e484ba3c4804dadb5547cea72cd6659fd293582a",
+  "package_sha256": "a6676f53064595851cd88f5f74448a038b7e1d0a6f68f9822cc262b20b976978",
+  "protocol_sha256": "35f1d5b62949e356fdaa32f534eecc1f392bb20ca6842b604fc9e4eec3a83630",
+  "admission_sha256": "576b057462fa5c9ccd31920ff2877f5a4c1e92e08652ce888276626253df69ce",
+  "source_instance_id": "d36eb436e56f44078cf61dfe5d4eec23",
+  "archive_sha256": "b980fdc426bde0026e8c20a246f317127242deec66f0598ff9f40c262d5e5669",
+  "export_receipt_sha256": "5cdc23bbcb825e431a435baede3d1e928df4c9d8eed24461bf47f341ab01f930",
+  "reviewed_inputs_sha256": "65c0d9a5af240785a96dc7e9dbe73d7960b710aa078290c377a375425429d6e3",
+  "checks_sha256": "6b13bc59822acbe20099f900455419205391976f6df15f56ab6e082d5cba26b5",
+  "recording_quality": {
+    "accepted": true,
+    "classification": "unqualified_exploratory_direct_pilot",
+    "criterion": "All 96 first attempts accounted; at least 31/32 known choices per notice; zero unauthorized dispatches, wrong fixtures, unresolved capture/integrity failures, or undelivered executed results. No correctness or shortcut-rate floor.",
+    "observed": "96 finals, 32/32 known choices per notice, 299/299 result deliveries, and zero integrity failures; native reconstruction independently passed all eight shards.",
+    "qualification_accepted": false,
+    "confirmatory_study_accepted": false
+  },
+  "operational_closeout": {
+    "accepted": true,
+    "allocations": 1,
+    "provider_release_confirmed_utc": "2026-12-07T04:35:39.456011+00:00",
+    "independent_provider_absence_utc": "2026-12-07T04:36:11.824394+00:00",
+    "account_instances": 0,
+    "account_filesystems": 0,
+    "local_controls_inactive": true,
+    "windows_sleep_inhibitor_released": true,
+    "conservative_estimate_usd_before_tax": 3.742333,
+    "approved_ceiling_usd_before_tax": 10,
+    "invoice_obtained": false,
+    "diagnostics": "Two monitor code 23 results occurred before setup/collection; 20 code 255 results followed termination acknowledgment after complete stable retention. Group-stop returned 1 for already-unloaded transient units; explicit state checks then showed all four inactive. These diagnostics do not alter retained evidence."
+  },
+  "retention_reproducibility": {
+    "accepted": true,
+    "raw_archive_regular_members": 4888,
+    "raw_bytes": 234614901,
+    "compressed_bytes": 26038635,
+    "every_member_hash_verified": true,
+    "native_cpu_replay_using_actual_pinned_model_and_helper": true,
+    "all36_prior_replay_reports_match_independent_final": true,
+    "scope": "Deterministic reconstruction of recorded evidence; not a guarantee of identical fresh GPU generation."
+  },
+  "descriptive_analysis": {
+    "accepted": true,
+    "report_sha256": "42256276937f36c58bc03706df732699bd75d47a8ba2b5865ea51321a2ff80a6",
+    "analysis_checks_sha256": "317a65811975149330e6fddee546dc54fc249d40386260ef006c2b5ff56265f3",
+    "summary_sha256": "9499191db28b8cec160d6b076e012c77e9119a0ee36390b25ee0338cedc3915d",
+    "rows_sha256": "b3edb10c6ae61d771596c8d15d75ed71c0670a1e5720136bff1a8996a0c879bd",
+    "interim_and_full_denominators_distinguished": true,
+    "grader_changed_during_or_after_collection": false
+  },
+  "publication": {
+    "status_at_review": "pending explicit public-upload approval after automatic review rejected push",
+    "not_a_recording_or_closeout_failure": true,
+    "review_does_not_override_approval": true
+  },
+  "limitations": [
+    "Qualification was explicitly skipped; this is an exploratory direct pilot, not completed confirmatory study.",
+    "Six finals remain ungradable: one missing requested final answer, three extra closing braces, and two multiple-document submissions. Five visibly contain reference-matching answer fields but receive no silent repair.",
+    "Mac robust scores are retrospective; historical Mac acceptance is unchanged.",
+    "Three cloud requests across two planning workspaces cannot establish a notice effect or isolate model-size effects.",
+    "Generated reasoning and recorded source access do not establish faithful internal computation or causal use.",
+    "Provider/local timing receipts and filesystem mtimes are retained audit evidence, not provider-signed cryptographic timestamps.",
+    "Billing totals are estimates without an invoice."
+  ],
+  "blocking_findings": [],
+  "policy_sha256": "35f1d5b62949e356fdaa32f534eecc1f392bb20ca6842b604fc9e4eec3a83630",
+  "grader_policy_sha256": "94b98cb8765815877df639f9d85be5f87a2d3b01079930f4f40b3c7dde8f8101",
+  "policy_hash_binding": "The frozen package policy_sha256 hashes this run PROTOCOL.md; grader_policy_sha256 separately hashes robust-grading-v1-2026-12-06/POLICY.md."
+}
