@@ -15,13 +15,17 @@
       "persistent_filesystems": 0
     },
     "final": {
-      "requested_ceiling_usd": null,
+      "requested_ceiling_usd": 50,
       "spend_approved": false,
       "rate_usd_per_hour": 1.09,
-      "no_new_shard_after_seconds": null,
-      "terminate_after_seconds": null,
-      "release_after_seconds": null,
-      "reason": "Measure calibrated tier timing and complete independent review before final spend decision."
+      "no_new_shard_after_seconds": 144000,
+      "terminate_after_seconds": 151200,
+      "release_after_seconds": 158400,
+      "reason": "Unapproved maximum operating envelope, not a measured rental recommendation. After calibration an explicit approval may select a lower ceiling and shorter timers within this bound without changing scientific inputs."
     }
-  }
+  },
+  "instance_type": "gpu_1x_a6000",
+  "region": "us-south-2",
+  "allocations": 1,
+  "persistent_filesystems": 0
 }

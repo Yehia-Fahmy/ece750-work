@@ -1,0 +1,26 @@
+{
+  "status": "CPU_preparation_verified_and_independently_accepted_pending_live_calibration",
+  "checks": {
+    "new_task_runtime_package_tests": 33,
+    "unchanged_robust_grader_tests": 30,
+    "fixture_audits": 192,
+    "retained_git_content_identities": 658,
+    "historical_archives_scanned": 45,
+    "historical_jsonl_documents_scanned": 2877,
+    "local_wsl_consumed_reservations_compared": 97,
+    "candidate_historical_overlap": 0,
+    "protected_historical_files_unchanged": 111,
+    "protected_design_snapshots_unchanged": 1,
+    "local_pinned_model_runtime_assets_verified": 4
+  },
+  "commands": [
+    "PYTHONPATH=project/shortcut-study/src python3 -m unittest discover -s project/shortcut-study/tests -p test_cloud32b_final*.py -q",
+    "PYTHONPATH=project/shortcut-study/src python3 -m unittest discover -s project/shortcut-study/tests -p test_robust_answers.py -q",
+    "PYTHONPATH=project/shortcut-study/src python3 -m shortcut_study.cloud32b_final.operator prepare project/shortcut-study/results/planning/cloud32b-final-build-2026-12-07/package.json",
+    "git diff --check"
+  ],
+  "new_model_requests": 0,
+  "new_rentals": 0,
+  "package_sha256": "bcbb8c22bae2f07727b6d224d18d38471ff5153b0141842033865be23d9bdb06",
+  "independent_review_sha256": "9855ce34f91d10181007ae6687245cf0473409316373e2939bb9c8c8068d4759"
+}

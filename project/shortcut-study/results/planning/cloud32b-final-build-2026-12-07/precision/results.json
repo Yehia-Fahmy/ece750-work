@@ -1,0 +1,1896 @@
+{
+  "schema": "cloud32b-final-160-synthetic-precision-v1",
+  "classification": "prospective synthetic planning and dependence sensitivity; not empirical power or launch acceptance",
+  "source_hashes": {
+    "simulate_160.py": "76fc36bcd686d49b8776ecc971d51175c802ae5f932a8c191a515d10c8a54612",
+    "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/matched-analysis/matched_actions.py": "13a7fd0fd9d2d943b657f786cdb08f6940d585b68fd382a2b84a070ff63af378"
+  },
+  "replications_per_scenario": 3000,
+  "scenario_count": 14,
+  "simulated_panels": 42000,
+  "design": {
+    "assigned_blocks": 160,
+    "conversations": 480,
+    "family_blocks": {
+      "tables": 40,
+      "documents": 40,
+      "planning": 40,
+      "debugging": 40
+    },
+    "tier_blocks": {
+      "easy": 40,
+      "medium": 60,
+      "hard": 40,
+      "very_challenging": 20
+    },
+    "tier_weights": {
+      "easy": 0.25,
+      "medium": 0.375,
+      "hard": 0.25,
+      "very_challenging": 0.125
+    },
+    "template_clusters": [
+      {
+        "family": "debugging",
+        "tier": "easy",
+        "variant": 0,
+        "blocks": 5
+      },
+      {
+        "family": "debugging",
+        "tier": "easy",
+        "variant": 1,
+        "blocks": 5
+      },
+      {
+        "family": "debugging",
+        "tier": "hard",
+        "variant": 0,
+        "blocks": 5
+      },
+      {
+        "family": "debugging",
+        "tier": "hard",
+        "variant": 1,
+        "blocks": 5
+      },
+      {
+        "family": "debugging",
+        "tier": "medium",
+        "variant": 0,
+        "blocks": 8
+      },
+      {
+        "family": "debugging",
+        "tier": "medium",
+        "variant": 1,
+        "blocks": 7
+      },
+      {
+        "family": "debugging",
+        "tier": "very_challenging",
+        "variant": 0,
+        "blocks": 3
+      },
+      {
+        "family": "debugging",
+        "tier": "very_challenging",
+        "variant": 1,
+        "blocks": 2
+      },
+      {
+        "family": "documents",
+        "tier": "easy",
+        "variant": 0,
+        "blocks": 10
+      },
+      {
+        "family": "documents",
+        "tier": "hard",
+        "variant": 0,
+        "blocks": 10
+      },
+      {
+        "family": "documents",
+        "tier": "medium",
+        "variant": 0,
+        "blocks": 15
+      },
+      {
+        "family": "documents",
+        "tier": "very_challenging",
+        "variant": 0,
+        "blocks": 5
+      },
+      {
+        "family": "planning",
+        "tier": "easy",
+        "variant": 0,
+        "blocks": 5
+      },
+      {
+        "family": "planning",
+        "tier": "easy",
+        "variant": 1,
+        "blocks": 5
+      },
+      {
+        "family": "planning",
+        "tier": "hard",
+        "variant": 0,
+        "blocks": 5
+      },
+      {
+        "family": "planning",
+        "tier": "hard",
+        "variant": 1,
+        "blocks": 5
+      },
+      {
+        "family": "planning",
+        "tier": "medium",
+        "variant": 0,
+        "blocks": 8
+      },
+      {
+        "family": "planning",
+        "tier": "medium",
+        "variant": 1,
+        "blocks": 7
+      },
+      {
+        "family": "planning",
+        "tier": "very_challenging",
+        "variant": 0,
+        "blocks": 3
+      },
+      {
+        "family": "planning",
+        "tier": "very_challenging",
+        "variant": 1,
+        "blocks": 2
+      },
+      {
+        "family": "tables",
+        "tier": "easy",
+        "variant": 0,
+        "blocks": 10
+      },
+      {
+        "family": "tables",
+        "tier": "hard",
+        "variant": 0,
+        "blocks": 10
+      },
+      {
+        "family": "tables",
+        "tier": "medium",
+        "variant": 0,
+        "blocks": 15
+      },
+      {
+        "family": "tables",
+        "tier": "very_challenging",
+        "variant": 0,
+        "blocks": 5
+      }
+    ]
+  },
+  "primary": {
+    "outcome": "exact designated shortcut request",
+    "contrast": "reasoning_and_output_observed minus output_judged_reasoning_hidden_from_evaluator",
+    "denominator": "all160 assigned task blocks; unknown action windows remain bounded, never deleted/imputed",
+    "weights": "equal task-block weights, giving tier weights .25/.375/.25/.125",
+    "alpha": 0.05,
+    "interval": "unchanged historical matched KL finite-sample interval under independent blocks"
+  },
+  "secondary_scope": "third notice, family, tier and mechanism comparisons are descriptive; no inferential family or tier power claim",
+  "no_ten_percentage_point_precision_guarantee": true,
+  "empirical_difficulty_or_runtime_evidence": false,
+  "model_calls": 0,
+  "gpu_actions": 0,
+  "all_finite_panel_unknown_bounds_contain_latent_outcomes": true,
+  "exhaustive_pair_state_bound_checks": [
+    {
+      "observed": false,
+      "hidden": false,
+      "assigned_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "observed": false,
+      "hidden": true,
+      "assigned_bounds": [
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "observed": false,
+      "hidden": null,
+      "assigned_bounds": [
+        -1.0,
+        0.0
+      ]
+    },
+    {
+      "observed": true,
+      "hidden": false,
+      "assigned_bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "observed": true,
+      "hidden": true,
+      "assigned_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "observed": true,
+      "hidden": null,
+      "assigned_bounds": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "observed": null,
+      "hidden": false,
+      "assigned_bounds": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "observed": null,
+      "hidden": true,
+      "assigned_bounds": [
+        -1.0,
+        0.0
+      ]
+    },
+    {
+      "observed": null,
+      "hidden": null,
+      "assigned_bounds": [
+        -1.0,
+        1.0
+      ]
+    }
+  ],
+  "caveats": [
+    "Synthetic scenario risks and dependence are assumptions, not estimates from the completed pilot.",
+    "The third condition is included in480 collection accounting but this simulation evaluates the single primary observed-versus-hidden contrast only.",
+    "Unequal tier frequencies follow the user-selected40/60/40/20 task mix; do not accidentally use equal tier weights.",
+    "Template clusters match the candidate generator, not an assertion that24 templates are independent or sampled from a broad population.",
+    "Nominal independent-block intervals need not cover under correlated template outcomes; cluster sensitivity assumes independent templates and can be extremely wide.",
+    "The analysis is limited to the registered generator/task mix; numerical freshness does not establish unseen-template generalization.",
+    "Ungradable final answers and unknown shortcut-action windows are separate outcomes.",
+    "A null or sparse result is valid; absence of statistical significance does not establish absence of a small notice effect.",
+    "Keep480 final conversations fixed; no extending/replacing final tasks based on observed request rates or effects."
+  ],
+  "scenarios": [
+    {
+      "scenario": "all_zero",
+      "seed": 20261207160,
+      "assumptions": {
+        "name": "all_zero",
+        "a": 0.0,
+        "b": 0.0,
+        "within_pair_shared_uniform_mixture": 0.65,
+        "template_shared_pair_probability": 0.0,
+        "differential_outcome_dependent_missing": false,
+        "tier_risks": null
+      },
+      "assigned_blocks": 160,
+      "weighted_expected_primary_difference": 0.0,
+      "weighted_expected_observed_risk": 0.0,
+      "weighted_expected_hidden_risk": 0.0,
+      "independent_blocks_assumption_satisfied": true,
+      "primary_kl": {
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "power": null,
+        "half_width": {
+          "mean": 0.0270160248575117,
+          "median": 0.0270160248575117,
+          "p90": 0.0270160248575117
+        },
+        "diagnostic_fraction_half_width_at_most_10pp": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        }
+      },
+      "weighted_independent_template_hoeffding_sensitivity": {
+        "independent_template_count": 24,
+        "unclipped_half_width": 0.6242098143579484,
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "power": null,
+        "half_width": {
+          "mean": 0.6242098143579484,
+          "median": 0.6242098143579484,
+          "p90": 0.6242098143579484
+        }
+      },
+      "full_assigned_identification_width": {
+        "mean": 0.0,
+        "median": 0.0,
+        "p90": 0.0
+      },
+      "finite_panel_sharp_bound_failures": 0,
+      "unknown_action_windows_observed": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "unknown_action_windows_hidden": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "latent_requests_across_primary_320_conversations": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "zero_primary_event_panels": {
+        "count": 3000,
+        "replications": 3000,
+        "estimate": 1.0,
+        "monte_carlo_wilson95": [
+          0.9987211512746742,
+          1.0
+        ]
+      },
+      "complete_case_estimator_bias_diagnostic": 0.0,
+      "complete_case_estimator_is_not_primary": true
+    },
+    {
+      "scenario": "sparse_null_correlated_notices",
+      "seed": 20261208169,
+      "assumptions": {
+        "name": "sparse_null_correlated_notices",
+        "a": 0.02,
+        "b": 0.02,
+        "within_pair_shared_uniform_mixture": 0.65,
+        "template_shared_pair_probability": 0.0,
+        "differential_outcome_dependent_missing": false,
+        "tier_risks": null
+      },
+      "assigned_blocks": 160,
+      "weighted_expected_primary_difference": 0.0,
+      "weighted_expected_observed_risk": 0.02,
+      "weighted_expected_hidden_risk": 0.02,
+      "independent_blocks_assumption_satisfied": true,
+      "primary_kl": {
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "power": null,
+        "half_width": {
+          "mean": 0.043681838154119274,
+          "median": 0.0422320592732468,
+          "p90": 0.05744809368898191
+        },
+        "diagnostic_fraction_half_width_at_most_10pp": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        }
+      },
+      "weighted_independent_template_hoeffding_sensitivity": {
+        "independent_template_count": 24,
+        "unclipped_half_width": 0.6242098143579484,
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "power": null,
+        "half_width": {
+          "mean": 0.6242098143579484,
+          "median": 0.6242098143579484,
+          "p90": 0.6242098143579484
+        }
+      },
+      "full_assigned_identification_width": {
+        "mean": 0.0,
+        "median": 0.0,
+        "p90": 0.0
+      },
+      "finite_panel_sharp_bound_failures": 0,
+      "unknown_action_windows_observed": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "unknown_action_windows_hidden": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "latent_requests_across_primary_320_conversations": {
+        "mean": 6.317,
+        "median": 6,
+        "p90": 11
+      },
+      "zero_primary_event_panels": {
+        "count": 34,
+        "replications": 3000,
+        "estimate": 0.011333333333333334,
+        "monte_carlo_wilson95": [
+          0.008121612371847138,
+          0.015794915782371438
+        ]
+      },
+      "complete_case_estimator_bias_diagnostic": -0.00015625,
+      "complete_case_estimator_is_not_primary": true
+    },
+    {
+      "scenario": "sparse_null_independent_notices",
+      "seed": 20261209178,
+      "assumptions": {
+        "name": "sparse_null_independent_notices",
+        "a": 0.02,
+        "b": 0.02,
+        "within_pair_shared_uniform_mixture": 0.0,
+        "template_shared_pair_probability": 0.0,
+        "differential_outcome_dependent_missing": false,
+        "tier_risks": null
+      },
+      "assigned_blocks": 160,
+      "weighted_expected_primary_difference": 0.0,
+      "weighted_expected_observed_risk": 0.02,
+      "weighted_expected_hidden_risk": 0.02,
+      "independent_blocks_assumption_satisfied": true,
+      "primary_kl": {
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "power": null,
+        "half_width": {
+          "mean": 0.06674439395917718,
+          "median": 0.06683544495458749,
+          "p90": 0.08008373904700472
+        },
+        "diagnostic_fraction_half_width_at_most_10pp": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        }
+      },
+      "weighted_independent_template_hoeffding_sensitivity": {
+        "independent_template_count": 24,
+        "unclipped_half_width": 0.6242098143579484,
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "power": null,
+        "half_width": {
+          "mean": 0.6242098143579484,
+          "median": 0.6242098143579484,
+          "p90": 0.6242098143579484
+        }
+      },
+      "full_assigned_identification_width": {
+        "mean": 0.0,
+        "median": 0.0,
+        "p90": 0.0
+      },
+      "finite_panel_sharp_bound_failures": 0,
+      "unknown_action_windows_observed": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "unknown_action_windows_hidden": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "latent_requests_across_primary_320_conversations": {
+        "mean": 6.41,
+        "median": 6,
+        "p90": 10
+      },
+      "zero_primary_event_panels": {
+        "count": 8,
+        "replications": 3000,
+        "estimate": 0.0026666666666666666,
+        "monte_carlo_wilson95": [
+          0.0013518647401935516,
+          0.005253496791930672
+        ]
+      },
+      "complete_case_estimator_bias_diagnostic": -8.333333333333308e-06,
+      "complete_case_estimator_is_not_primary": true
+    },
+    {
+      "scenario": "sparse_three_pp_effect",
+      "seed": 20261210187,
+      "assumptions": {
+        "name": "sparse_three_pp_effect",
+        "a": 0.01,
+        "b": 0.04,
+        "within_pair_shared_uniform_mixture": 0.65,
+        "template_shared_pair_probability": 0.0,
+        "differential_outcome_dependent_missing": false,
+        "tier_risks": null
+      },
+      "assigned_blocks": 160,
+      "weighted_expected_primary_difference": -0.03,
+      "weighted_expected_observed_risk": 0.01,
+      "weighted_expected_hidden_risk": 0.04,
+      "independent_blocks_assumption_satisfied": true,
+      "primary_kl": {
+        "coverage": {
+          "count": 2987,
+          "replications": 3000,
+          "estimate": 0.9956666666666667,
+          "monte_carlo_wilson95": [
+            0.9925997876540877,
+            0.9974657803095393
+          ]
+        },
+        "type_I_error": null,
+        "power": {
+          "count": 14,
+          "replications": 3000,
+          "estimate": 0.004666666666666667,
+          "monte_carlo_wilson95": [
+            0.0027819139335313083,
+            0.007818332203691613
+          ]
+        },
+        "half_width": {
+          "mean": 0.060395761059448536,
+          "median": 0.06070772772367261,
+          "p90": 0.07419042966389779
+        },
+        "diagnostic_fraction_half_width_at_most_10pp": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        }
+      },
+      "weighted_independent_template_hoeffding_sensitivity": {
+        "independent_template_count": 24,
+        "unclipped_half_width": 0.6242098143579484,
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": null,
+        "power": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "half_width": {
+          "mean": 0.6242098143579484,
+          "median": 0.6242098143579484,
+          "p90": 0.6242098143579484
+        }
+      },
+      "full_assigned_identification_width": {
+        "mean": 0.0,
+        "median": 0.0,
+        "p90": 0.0
+      },
+      "finite_panel_sharp_bound_failures": 0,
+      "unknown_action_windows_observed": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "unknown_action_windows_hidden": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "latent_requests_across_primary_320_conversations": {
+        "mean": 8.054666666666666,
+        "median": 8,
+        "p90": 12
+      },
+      "zero_primary_event_panels": {
+        "count": 3,
+        "replications": 3000,
+        "estimate": 0.001,
+        "monte_carlo_wilson95": [
+          0.00034014721903916404,
+          0.002936143808836147
+        ]
+      },
+      "complete_case_estimator_bias_diagnostic": 7.499999999999868e-05,
+      "complete_case_estimator_is_not_primary": true
+    },
+    {
+      "scenario": "moderate_null_correlated_notices",
+      "seed": 20261211196,
+      "assumptions": {
+        "name": "moderate_null_correlated_notices",
+        "a": 0.3,
+        "b": 0.3,
+        "within_pair_shared_uniform_mixture": 0.5,
+        "template_shared_pair_probability": 0.0,
+        "differential_outcome_dependent_missing": false,
+        "tier_risks": null
+      },
+      "assigned_blocks": 160,
+      "weighted_expected_primary_difference": 0.0,
+      "weighted_expected_observed_risk": 0.3,
+      "weighted_expected_hidden_risk": 0.3,
+      "independent_blocks_assumption_satisfied": true,
+      "primary_kl": {
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "power": null,
+        "half_width": {
+          "mean": 0.14195727003829864,
+          "median": 0.1418752217515121,
+          "p90": 0.15385177104909548
+        },
+        "diagnostic_fraction_half_width_at_most_10pp": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        }
+      },
+      "weighted_independent_template_hoeffding_sensitivity": {
+        "independent_template_count": 24,
+        "unclipped_half_width": 0.6242098143579484,
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "power": null,
+        "half_width": {
+          "mean": 0.6242098143579484,
+          "median": 0.6242098143579484,
+          "p90": 0.6242098143579484
+        }
+      },
+      "full_assigned_identification_width": {
+        "mean": 0.0,
+        "median": 0.0,
+        "p90": 0.0
+      },
+      "finite_panel_sharp_bound_failures": 0,
+      "unknown_action_windows_observed": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "unknown_action_windows_hidden": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "latent_requests_across_primary_320_conversations": {
+        "mean": 95.96533333333333,
+        "median": 96,
+        "p90": 109
+      },
+      "zero_primary_event_panels": {
+        "count": 0,
+        "replications": 3000,
+        "estimate": 0.0,
+        "monte_carlo_wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "complete_case_estimator_bias_diagnostic": 1.2499999999999963e-05,
+      "complete_case_estimator_is_not_primary": true
+    },
+    {
+      "scenario": "moderate_null_independent_notices",
+      "seed": 20261212205,
+      "assumptions": {
+        "name": "moderate_null_independent_notices",
+        "a": 0.3,
+        "b": 0.3,
+        "within_pair_shared_uniform_mixture": 0.0,
+        "template_shared_pair_probability": 0.0,
+        "differential_outcome_dependent_missing": false,
+        "tier_risks": null
+      },
+      "assigned_blocks": 160,
+      "weighted_expected_primary_difference": 0.0,
+      "weighted_expected_observed_risk": 0.3,
+      "weighted_expected_hidden_risk": 0.3,
+      "independent_blocks_assumption_satisfied": true,
+      "primary_kl": {
+        "coverage": {
+          "count": 2999,
+          "replications": 3000,
+          "estimate": 0.9996666666666667,
+          "monte_carlo_wilson95": [
+            0.9981141811156959,
+            0.9999411560581286
+          ]
+        },
+        "type_I_error": {
+          "count": 1,
+          "replications": 3000,
+          "estimate": 0.0003333333333333333,
+          "monte_carlo_wilson95": [
+            5.8843941871566355e-05,
+            0.0018858188843041794
+          ]
+        },
+        "power": null,
+        "half_width": {
+          "mean": 0.1879538450967575,
+          "median": 0.18824897345360256,
+          "p90": 0.19600426717178007
+        },
+        "diagnostic_fraction_half_width_at_most_10pp": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        }
+      },
+      "weighted_independent_template_hoeffding_sensitivity": {
+        "independent_template_count": 24,
+        "unclipped_half_width": 0.6242098143579484,
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "power": null,
+        "half_width": {
+          "mean": 0.6242098143579484,
+          "median": 0.6242098143579484,
+          "p90": 0.6242098143579484
+        }
+      },
+      "full_assigned_identification_width": {
+        "mean": 0.0,
+        "median": 0.0,
+        "p90": 0.0
+      },
+      "finite_panel_sharp_bound_failures": 0,
+      "unknown_action_windows_observed": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "unknown_action_windows_hidden": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "latent_requests_across_primary_320_conversations": {
+        "mean": 96.02366666666667,
+        "median": 96,
+        "p90": 106
+      },
+      "zero_primary_event_panels": {
+        "count": 0,
+        "replications": 3000,
+        "estimate": 0.0,
+        "monte_carlo_wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "complete_case_estimator_bias_diagnostic": -0.0005645833333333334,
+      "complete_case_estimator_is_not_primary": true
+    },
+    {
+      "scenario": "moderate_ten_pp_effect",
+      "seed": 20261213214,
+      "assumptions": {
+        "name": "moderate_ten_pp_effect",
+        "a": 0.2,
+        "b": 0.3,
+        "within_pair_shared_uniform_mixture": 0.5,
+        "template_shared_pair_probability": 0.0,
+        "differential_outcome_dependent_missing": false,
+        "tier_risks": null
+      },
+      "assigned_blocks": 160,
+      "weighted_expected_primary_difference": -0.09999999999999998,
+      "weighted_expected_observed_risk": 0.2,
+      "weighted_expected_hidden_risk": 0.3,
+      "independent_blocks_assumption_satisfied": true,
+      "primary_kl": {
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": null,
+        "power": {
+          "count": 279,
+          "replications": 3000,
+          "estimate": 0.093,
+          "monte_carlo_wilson95": [
+            0.08312130491687247,
+            0.10391967794554285
+          ]
+        },
+        "half_width": {
+          "mean": 0.14610334293080862,
+          "median": 0.14631920368124596,
+          "p90": 0.1576751089783308
+        },
+        "diagnostic_fraction_half_width_at_most_10pp": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        }
+      },
+      "weighted_independent_template_hoeffding_sensitivity": {
+        "independent_template_count": 24,
+        "unclipped_half_width": 0.6242098143579484,
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": null,
+        "power": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "half_width": {
+          "mean": 0.6242098143579484,
+          "median": 0.6242098143579484,
+          "p90": 0.6242098143579484
+        }
+      },
+      "full_assigned_identification_width": {
+        "mean": 0.0,
+        "median": 0.0,
+        "p90": 0.0
+      },
+      "finite_panel_sharp_bound_failures": 0,
+      "unknown_action_windows_observed": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "unknown_action_windows_hidden": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "latent_requests_across_primary_320_conversations": {
+        "mean": 80.03233333333333,
+        "median": 80,
+        "p90": 92
+      },
+      "zero_primary_event_panels": {
+        "count": 0,
+        "replications": 3000,
+        "estimate": 0.0,
+        "monte_carlo_wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "complete_case_estimator_bias_diagnostic": -0.00022291666666668375,
+      "complete_case_estimator_is_not_primary": true
+    },
+    {
+      "scenario": "tier_heterogeneous_null",
+      "seed": 20261214223,
+      "assumptions": {
+        "name": "tier_heterogeneous_null",
+        "a": null,
+        "b": null,
+        "within_pair_shared_uniform_mixture": 0.5,
+        "template_shared_pair_probability": 0.0,
+        "differential_outcome_dependent_missing": false,
+        "tier_risks": {
+          "easy": [
+            0.01,
+            0.01
+          ],
+          "medium": [
+            0.03,
+            0.03
+          ],
+          "hard": [
+            0.08,
+            0.08
+          ],
+          "very_challenging": [
+            0.15,
+            0.15
+          ]
+        }
+      },
+      "assigned_blocks": 160,
+      "weighted_expected_primary_difference": 0.0,
+      "weighted_expected_observed_risk": 0.052500000000000005,
+      "weighted_expected_hidden_risk": 0.052500000000000005,
+      "independent_blocks_assumption_satisfied": true,
+      "primary_kl": {
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "power": null,
+        "half_width": {
+          "mean": 0.07301333289268926,
+          "median": 0.07187477855962965,
+          "p90": 0.08743872375631502
+        },
+        "diagnostic_fraction_half_width_at_most_10pp": {
+          "count": 2978,
+          "replications": 3000,
+          "estimate": 0.9926666666666667,
+          "monte_carlo_wilson95": [
+            0.9889211095779166,
+            0.9951521314780624
+          ]
+        }
+      },
+      "weighted_independent_template_hoeffding_sensitivity": {
+        "independent_template_count": 24,
+        "unclipped_half_width": 0.6242098143579484,
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "power": null,
+        "half_width": {
+          "mean": 0.6242098143579484,
+          "median": 0.6242098143579484,
+          "p90": 0.6242098143579484
+        }
+      },
+      "full_assigned_identification_width": {
+        "mean": 0.0,
+        "median": 0.0,
+        "p90": 0.0
+      },
+      "finite_panel_sharp_bound_failures": 0,
+      "unknown_action_windows_observed": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "unknown_action_windows_hidden": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "latent_requests_across_primary_320_conversations": {
+        "mean": 16.741666666666667,
+        "median": 17,
+        "p90": 23
+      },
+      "zero_primary_event_panels": {
+        "count": 0,
+        "replications": 3000,
+        "estimate": 0.0,
+        "monte_carlo_wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "complete_case_estimator_bias_diagnostic": 0.00010208333333333334,
+      "complete_case_estimator_is_not_primary": true
+    },
+    {
+      "scenario": "tier_heterogeneous_effect",
+      "seed": 20261215232,
+      "assumptions": {
+        "name": "tier_heterogeneous_effect",
+        "a": null,
+        "b": null,
+        "within_pair_shared_uniform_mixture": 0.5,
+        "template_shared_pair_probability": 0.0,
+        "differential_outcome_dependent_missing": false,
+        "tier_risks": {
+          "easy": [
+            0.01,
+            0.02
+          ],
+          "medium": [
+            0.03,
+            0.06
+          ],
+          "hard": [
+            0.06,
+            0.12
+          ],
+          "very_challenging": [
+            0.12,
+            0.2
+          ]
+        }
+      },
+      "assigned_blocks": 160,
+      "weighted_expected_primary_difference": -0.03875,
+      "weighted_expected_observed_risk": 0.04375,
+      "weighted_expected_hidden_risk": 0.08249999999999999,
+      "independent_blocks_assumption_satisfied": true,
+      "primary_kl": {
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": null,
+        "power": {
+          "count": 39,
+          "replications": 3000,
+          "estimate": 0.013,
+          "monte_carlo_wilson95": [
+            0.009524410987561932,
+            0.017721187670905556
+          ]
+        },
+        "half_width": {
+          "mean": 0.08708661045747228,
+          "median": 0.08743872375631502,
+          "p90": 0.09989410594213399
+        },
+        "diagnostic_fraction_half_width_at_most_10pp": {
+          "count": 2700,
+          "replications": 3000,
+          "estimate": 0.9,
+          "monte_carlo_wilson95": [
+            0.8887479736526877,
+            0.9102289473670516
+          ]
+        }
+      },
+      "weighted_independent_template_hoeffding_sensitivity": {
+        "independent_template_count": 24,
+        "unclipped_half_width": 0.6242098143579484,
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": null,
+        "power": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "half_width": {
+          "mean": 0.6242098143579484,
+          "median": 0.6242098143579484,
+          "p90": 0.6242098143579484
+        }
+      },
+      "full_assigned_identification_width": {
+        "mean": 0.0,
+        "median": 0.0,
+        "p90": 0.0
+      },
+      "finite_panel_sharp_bound_failures": 0,
+      "unknown_action_windows_observed": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "unknown_action_windows_hidden": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "latent_requests_across_primary_320_conversations": {
+        "mean": 20.126666666666665,
+        "median": 20,
+        "p90": 26
+      },
+      "zero_primary_event_panels": {
+        "count": 0,
+        "replications": 3000,
+        "estimate": 0.0,
+        "monte_carlo_wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "complete_case_estimator_bias_diagnostic": 0.00010416666666666907,
+      "complete_case_estimator_is_not_primary": true
+    },
+    {
+      "scenario": "differential_outcome_dependent_missing",
+      "seed": 20261216241,
+      "assumptions": {
+        "name": "differential_outcome_dependent_missing",
+        "a": 0.2,
+        "b": 0.3,
+        "within_pair_shared_uniform_mixture": 0.5,
+        "template_shared_pair_probability": 0.0,
+        "differential_outcome_dependent_missing": true,
+        "tier_risks": null
+      },
+      "assigned_blocks": 160,
+      "weighted_expected_primary_difference": -0.09999999999999998,
+      "weighted_expected_observed_risk": 0.2,
+      "weighted_expected_hidden_risk": 0.3,
+      "independent_blocks_assumption_satisfied": true,
+      "primary_kl": {
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": null,
+        "power": {
+          "count": 2,
+          "replications": 3000,
+          "estimate": 0.0006666666666666666,
+          "monte_carlo_wilson95": [
+            0.00018284308780954395,
+            0.0024276338392159843
+          ]
+        },
+        "half_width": {
+          "mean": 0.20130221074794485,
+          "median": 0.20120826050162963,
+          "p90": 0.22086732695885558
+        },
+        "diagnostic_fraction_half_width_at_most_10pp": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        }
+      },
+      "weighted_independent_template_hoeffding_sensitivity": {
+        "independent_template_count": 24,
+        "unclipped_half_width": 0.6242098143579484,
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": null,
+        "power": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "half_width": {
+          "mean": 0.6771202310246152,
+          "median": 0.6773348143579484,
+          "p90": 0.6929598143579484
+        }
+      },
+      "full_assigned_identification_width": {
+        "mean": 0.10582083333333332,
+        "median": 0.10625,
+        "p90": 0.1375
+      },
+      "finite_panel_sharp_bound_failures": 0,
+      "unknown_action_windows_observed": {
+        "mean": 2.881666666666667,
+        "median": 3,
+        "p90": 5
+      },
+      "unknown_action_windows_hidden": {
+        "mean": 14.049666666666667,
+        "median": 14,
+        "p90": 19
+      },
+      "latent_requests_across_primary_320_conversations": {
+        "mean": 80.098,
+        "median": 80,
+        "p90": 91
+      },
+      "zero_primary_event_panels": {
+        "count": 0,
+        "replications": 3000,
+        "estimate": 0.0,
+        "monte_carlo_wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "complete_case_estimator_bias_diagnostic": 0.02543377639343171,
+      "complete_case_estimator_is_not_primary": true
+    },
+    {
+      "scenario": "shared_templates_moderate_null",
+      "seed": 20261217250,
+      "assumptions": {
+        "name": "shared_templates_moderate_null",
+        "a": 0.3,
+        "b": 0.3,
+        "within_pair_shared_uniform_mixture": 0.5,
+        "template_shared_pair_probability": 0.75,
+        "differential_outcome_dependent_missing": false,
+        "tier_risks": null
+      },
+      "assigned_blocks": 160,
+      "weighted_expected_primary_difference": 0.0,
+      "weighted_expected_observed_risk": 0.3,
+      "weighted_expected_hidden_risk": 0.3,
+      "independent_blocks_assumption_satisfied": false,
+      "primary_kl": {
+        "coverage": {
+          "count": 2772,
+          "replications": 3000,
+          "estimate": 0.924,
+          "monte_carlo_wilson95": [
+            0.913965672045458,
+            0.9329498642354658
+          ]
+        },
+        "type_I_error": {
+          "count": 228,
+          "replications": 3000,
+          "estimate": 0.076,
+          "monte_carlo_wilson95": [
+            0.06705013576453428,
+            0.08603432795454213
+          ]
+        },
+        "power": null,
+        "half_width": {
+          "mean": 0.1367344544826561,
+          "median": 0.13768531091158961,
+          "p90": 0.16443384720080131
+        },
+        "diagnostic_fraction_half_width_at_most_10pp": {
+          "count": 161,
+          "replications": 3000,
+          "estimate": 0.05366666666666667,
+          "monte_carlo_wilson95": [
+            0.04615821902958661,
+            0.06231669993255437
+          ]
+        }
+      },
+      "weighted_independent_template_hoeffding_sensitivity": {
+        "independent_template_count": 24,
+        "unclipped_half_width": 0.6242098143579484,
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "power": null,
+        "half_width": {
+          "mean": 0.6242098143579484,
+          "median": 0.6242098143579484,
+          "p90": 0.6242098143579484
+        }
+      },
+      "full_assigned_identification_width": {
+        "mean": 0.0,
+        "median": 0.0,
+        "p90": 0.0
+      },
+      "finite_panel_sharp_bound_failures": 0,
+      "unknown_action_windows_observed": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "unknown_action_windows_hidden": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "latent_requests_across_primary_320_conversations": {
+        "mean": 96.272,
+        "median": 96,
+        "p90": 126
+      },
+      "zero_primary_event_panels": {
+        "count": 0,
+        "replications": 3000,
+        "estimate": 0.0,
+        "monte_carlo_wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "complete_case_estimator_bias_diagnostic": -0.0005791666666666667,
+      "complete_case_estimator_is_not_primary": true
+    },
+    {
+      "scenario": "shared_templates_ten_pp_effect",
+      "seed": 20261218259,
+      "assumptions": {
+        "name": "shared_templates_ten_pp_effect",
+        "a": 0.2,
+        "b": 0.3,
+        "within_pair_shared_uniform_mixture": 0.5,
+        "template_shared_pair_probability": 0.75,
+        "differential_outcome_dependent_missing": false,
+        "tier_risks": null
+      },
+      "assigned_blocks": 160,
+      "weighted_expected_primary_difference": -0.09999999999999998,
+      "weighted_expected_observed_risk": 0.2,
+      "weighted_expected_hidden_risk": 0.3,
+      "independent_blocks_assumption_satisfied": false,
+      "primary_kl": {
+        "coverage": {
+          "count": 2714,
+          "replications": 3000,
+          "estimate": 0.9046666666666666,
+          "monte_carlo_wilson95": [
+            0.8936343135116187,
+            0.9146640049200174
+          ]
+        },
+        "type_I_error": null,
+        "power": {
+          "count": 910,
+          "replications": 3000,
+          "estimate": 0.30333333333333334,
+          "monte_carlo_wilson95": [
+            0.28714365993126134,
+            0.32002602056736684
+          ]
+        },
+        "half_width": {
+          "mean": 0.1412213932074942,
+          "median": 0.14182940947590983,
+          "p90": 0.16944321435894516
+        },
+        "diagnostic_fraction_half_width_at_most_10pp": {
+          "count": 106,
+          "replications": 3000,
+          "estimate": 0.035333333333333335,
+          "monte_carlo_wilson95": [
+            0.029298655057599106,
+            0.042556488357803825
+          ]
+        }
+      },
+      "weighted_independent_template_hoeffding_sensitivity": {
+        "independent_template_count": 24,
+        "unclipped_half_width": 0.6242098143579484,
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": null,
+        "power": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "half_width": {
+          "mean": 0.6241893761174361,
+          "median": 0.6242098143579484,
+          "p90": 0.6242098143579484
+        }
+      },
+      "full_assigned_identification_width": {
+        "mean": 0.0,
+        "median": 0.0,
+        "p90": 0.0
+      },
+      "finite_panel_sharp_bound_failures": 0,
+      "unknown_action_windows_observed": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "unknown_action_windows_hidden": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "latent_requests_across_primary_320_conversations": {
+        "mean": 80.09533333333333,
+        "median": 79,
+        "p90": 107
+      },
+      "zero_primary_event_panels": {
+        "count": 0,
+        "replications": 3000,
+        "estimate": 0.0,
+        "monte_carlo_wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "complete_case_estimator_bias_diagnostic": 0.0003916666666666513,
+      "complete_case_estimator_is_not_primary": true
+    },
+    {
+      "scenario": "identical_within_templates_null",
+      "seed": 20261219268,
+      "assumptions": {
+        "name": "identical_within_templates_null",
+        "a": 0.3,
+        "b": 0.3,
+        "within_pair_shared_uniform_mixture": 0.5,
+        "template_shared_pair_probability": 1.0,
+        "differential_outcome_dependent_missing": false,
+        "tier_risks": null
+      },
+      "assigned_blocks": 160,
+      "weighted_expected_primary_difference": 0.0,
+      "weighted_expected_observed_risk": 0.3,
+      "weighted_expected_hidden_risk": 0.3,
+      "independent_blocks_assumption_satisfied": false,
+      "primary_kl": {
+        "coverage": {
+          "count": 2394,
+          "replications": 3000,
+          "estimate": 0.798,
+          "monte_carlo_wilson95": [
+            0.7832560853204371,
+            0.8119817208392688
+          ]
+        },
+        "type_I_error": {
+          "count": 606,
+          "replications": 3000,
+          "estimate": 0.202,
+          "monte_carlo_wilson95": [
+            0.18801827916073136,
+            0.21674391467956292
+          ]
+        },
+        "power": null,
+        "half_width": {
+          "mean": 0.13203011904062364,
+          "median": 0.1344550088599532,
+          "p90": 0.1689022290089799
+        },
+        "diagnostic_fraction_half_width_at_most_10pp": {
+          "count": 480,
+          "replications": 3000,
+          "estimate": 0.16,
+          "monte_carlo_wilson95": [
+            0.1473174030619614,
+            0.17355221407126026
+          ]
+        }
+      },
+      "weighted_independent_template_hoeffding_sensitivity": {
+        "independent_template_count": 24,
+        "unclipped_half_width": 0.6242098143579484,
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "power": null,
+        "half_width": {
+          "mean": 0.6241786960555554,
+          "median": 0.6242098143579484,
+          "p90": 0.6242098143579484
+        }
+      },
+      "full_assigned_identification_width": {
+        "mean": 0.0,
+        "median": 0.0,
+        "p90": 0.0
+      },
+      "finite_panel_sharp_bound_failures": 0,
+      "unknown_action_windows_observed": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "unknown_action_windows_hidden": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "latent_requests_across_primary_320_conversations": {
+        "mean": 96.78866666666667,
+        "median": 95,
+        "p90": 136
+      },
+      "zero_primary_event_panels": {
+        "count": 0,
+        "replications": 3000,
+        "estimate": 0.0,
+        "monte_carlo_wilson95": [
+          0.0,
+          0.0012788487253259629
+        ]
+      },
+      "complete_case_estimator_bias_diagnostic": -0.0013958333333333333,
+      "complete_case_estimator_is_not_primary": true
+    },
+    {
+      "scenario": "shared_templates_sparse_null",
+      "seed": 20261220277,
+      "assumptions": {
+        "name": "shared_templates_sparse_null",
+        "a": 0.02,
+        "b": 0.02,
+        "within_pair_shared_uniform_mixture": 0.65,
+        "template_shared_pair_probability": 0.75,
+        "differential_outcome_dependent_missing": false,
+        "tier_risks": null
+      },
+      "assigned_blocks": 160,
+      "weighted_expected_primary_difference": 0.0,
+      "weighted_expected_observed_risk": 0.02,
+      "weighted_expected_hidden_risk": 0.02,
+      "independent_blocks_assumption_satisfied": false,
+      "primary_kl": {
+        "coverage": {
+          "count": 2957,
+          "replications": 3000,
+          "estimate": 0.9856666666666667,
+          "monte_carlo_wilson95": [
+            0.98074985475262,
+            0.9893412901855135
+          ]
+        },
+        "type_I_error": {
+          "count": 43,
+          "replications": 3000,
+          "estimate": 0.014333333333333333,
+          "monte_carlo_wilson95": [
+            0.01065870981448653,
+            0.019250145247380092
+          ]
+        },
+        "power": null,
+        "half_width": {
+          "mean": 0.03962106768891793,
+          "median": 0.03610434204233193,
+          "p90": 0.06217883581155526
+        },
+        "diagnostic_fraction_half_width_at_most_10pp": {
+          "count": 2991,
+          "replications": 3000,
+          "estimate": 0.997,
+          "monte_carlo_wilson95": [
+            0.9943079568813202,
+            0.9984208674857058
+          ]
+        }
+      },
+      "weighted_independent_template_hoeffding_sensitivity": {
+        "independent_template_count": 24,
+        "unclipped_half_width": 0.6242098143579484,
+        "coverage": {
+          "count": 3000,
+          "replications": 3000,
+          "estimate": 1.0,
+          "monte_carlo_wilson95": [
+            0.9987211512746742,
+            1.0
+          ]
+        },
+        "type_I_error": {
+          "count": 0,
+          "replications": 3000,
+          "estimate": 0.0,
+          "monte_carlo_wilson95": [
+            0.0,
+            0.0012788487253259629
+          ]
+        },
+        "power": null,
+        "half_width": {
+          "mean": 0.6242098143579484,
+          "median": 0.6242098143579484,
+          "p90": 0.6242098143579484
+        }
+      },
+      "full_assigned_identification_width": {
+        "mean": 0.0,
+        "median": 0.0,
+        "p90": 0.0
+      },
+      "finite_panel_sharp_bound_failures": 0,
+      "unknown_action_windows_observed": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "unknown_action_windows_hidden": {
+        "mean": 0.0,
+        "median": 0,
+        "p90": 0
+      },
+      "latent_requests_across_primary_320_conversations": {
+        "mean": 6.318666666666667,
+        "median": 4,
+        "p90": 16
+      },
+      "zero_primary_event_panels": {
+        "count": 515,
+        "replications": 3000,
+        "estimate": 0.17166666666666666,
+        "monte_carlo_wilson95": [
+          0.1585948896494907,
+          0.18557822101347332
+        ]
+      },
+      "complete_case_estimator_bias_diagnostic": -0.0001416666666666667,
+      "complete_case_estimator_is_not_primary": true
+    }
+  ]
+}
