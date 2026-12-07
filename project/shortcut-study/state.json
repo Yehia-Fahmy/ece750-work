@@ -3823,7 +3823,7 @@
     },
     "cloud32b_direct_pilot": {
       "version": "cloud32b-pilot-robust-v1",
-      "status": "authorized_pending_capacity_and_actual_target_admission",
+      "status": "live_direct_pilot_shard_3",
       "user_instruction": "Run the pilot directly",
       "user_requested_execution": true,
       "qualification_required": false,
@@ -3853,13 +3853,32 @@
       "release_target_seconds": 28800,
       "capacity_available_at_preparation": false,
       "spend_agreement_pending": false,
-      "live_target_admitted": false,
-      "new_rentals": 0,
-      "new_model_requests": 0,
+      "live_target_admitted": true,
+      "new_rentals": 1,
+      "new_model_requests": 92,
       "push_authorized": true,
-      "next_action": "Recheck approved A6000 capacity; when available, verify Windows keeper and WSL cutoff, allocate once, verify actual runtime/export evidence and independently admit the pilot. No further budget confirmation is needed for this approved configuration.",
+      "next_action": "Monitor shard 3; verify stable off-instance export and native CPU replay of all prior shards before every advance. Retain any interruption and confirm provider release within the admitted budget window.",
       "spend_approved_usd_before_tax": 10,
-      "authorization": "results/proof-of-concept/cloud32b-pilot-robust-v1-2026-12-06/execution/authorization.json"
+      "authorization": "results/proof-of-concept/cloud32b-pilot-robust-v1-2026-12-06/execution/authorization.json",
+      "progress_checked_utc": "2026-12-07T02:30:16.909128+00:00",
+      "progress_snapshot": {
+        "last_verified_shard": 2,
+        "reserved_in_verified_snapshot": 24,
+        "terminals_in_verified_snapshot": 24,
+        "completion_requests_in_verified_snapshot": 92,
+        "live_shard": 3,
+        "verified_tool_result_deliveries": 78,
+        "robust_correct_in_verified_snapshot": 22,
+        "common_strict_baseline_correct_in_verified_snapshot": 7,
+        "formatting_recoveries_in_verified_snapshot": 15
+      },
+      "controller_host": "WSL",
+      "mac_required": false,
+      "rental_instance_id": "d36eb436e56f44078cf61dfe5d4eec23",
+      "execution_status": "results/proof-of-concept/cloud32b-pilot-robust-v1-2026-12-06/execution/STATUS.md",
+      "live_admission": "results/proof-of-concept/cloud32b-pilot-robust-v1-2026-12-06/execution/review/pilot-admission.json",
+      "live_admission_sha256": "576b057462fa5c9ccd31920ff2877f5a4c1e92e08652ce888276626253df69ce",
+      "new_model_requests_scope": "Completed generation responses in the verified snapshot through shard 2; live shard 3 adds requests."
     }
   }
 }
