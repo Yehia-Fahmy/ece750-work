@@ -1,0 +1,10 @@
+#!/bin/bash
+set -euo pipefail
+: "${CLOUD32B_PILOT_EVIDENCE:?Set the WSL controller evidence directory}"
+cd "$CLOUD32B_PILOT_EVIDENCE"
+exec ssh -F /dev/null -o StrictHostKeyChecking=yes \
+  -o UserKnownHostsFile="$PWD/known_hosts" -o GlobalKnownHostsFile=/dev/null \
+  -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=12 \
+  -o ServerAliveInterval=15 -o ServerAliveCountMax=3 \
+  -i /home/yehia/.config/shortcut-study/lambda-wsl-ed25519 \
+  "ubuntu@$(cat gpu-ip)" "$@"
