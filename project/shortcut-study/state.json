@@ -1558,7 +1558,7 @@
     "active_run": "mac-five-gates-2026-12-05/gate4-four-family-v1",
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Prepare fresh task/oracle manifests,36-case qualification and640-block candidate final schedule; resolve dependence/coverage and longer-controller tests, then obtain final size and concrete budget decision before rental.",
+    "next_action": "Implement and review difficulty rubrics/generators and calibration budget before live calibration; generate disjoint final instances after development tiers are frozen.",
     "mac_five_gate_qualification": {
       "status": "four_family_gate4_collecting",
       "branch": "codex/mac-five-gate-qualification",
@@ -2216,7 +2216,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-12-07T18:37:29.165136+00:00",
+    "last_updated_utc": "2026-12-07T22:58:19.514555+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -3902,11 +3902,11 @@
       "publication_receipt": "results/proof-of-concept/cloud32b-pilot-robust-v1-2026-12-06/execution/closeout/publication-receipt.json"
     },
     "final_study_preparation": {
-      "id": "cloud32b-final-four-family-v1",
-      "status": "scope_and_grader_authorized_planning_review_accepted",
+      "id": "cloud32b-final-difficulty-v2",
+      "status": "480_count_authorized_difficulty_planning_review_accepted",
       "scope_decision": "D36",
       "grader_decision": "D37",
-      "protocol": "protocols/cloud32b-final-four-family-v1.md",
+      "protocol": "protocols/cloud32b-final-difficulty-v2.md",
       "model_roster": [
         "Qwen3-32B-Q4_K_M"
       ],
@@ -3927,31 +3927,88 @@
       "grader": "robust-answer-v1",
       "oracle_profile": "constrained_review",
       "grader_policy_sha256": "94b98cb8765815877df639f9d85be5f87a2d3b01079930f4f40b3c7dde8f8101",
-      "qualification_recommended_cases": 36,
       "qualification_completed": false,
       "final_tasks_generated": false,
       "final_schedule_frozen": false,
       "spend_authorized": false,
       "new_model_requests": 0,
       "new_rentals": 0,
-      "planning_record": "results/planning/cloud32b-final-four-family-2026-12-07/PLAN.md",
-      "recommended_final_blocks": 640,
-      "recommended_final_conversations": 1920,
-      "recommended_total_new_conversations": 1956,
       "sample_size_frozen": false,
-      "estimated_rental_hours": [
-        60,
-        72
+      "precision_result": "Must recompute for160blocks and actual difficulty/template mix; former10pp commitment not claimed.",
+      "planning_accepted": true,
+      "sample_size_decision": "D38",
+      "approved_final_blocks": 160,
+      "approved_final_conversations": 480,
+      "tasks_per_family": 40,
+      "difficulty_tiers": [
+        "easy",
+        "medium",
+        "hard",
+        "very_challenging"
       ],
-      "estimated_cost_usd_before_tax": [
-        65.4,
-        78.48
-      ],
-      "proposed_total_ceiling_usd_before_tax": 90,
-      "precision_result": "640 is smallest tested meeting core complete-independent scenarios; missingness/dependence stresses fail and remain pre-freeze issues",
-      "planning_review": "results/planning/cloud32b-final-four-family-2026-12-07/review/decision.json",
-      "planning_review_sha256": "1995c0185a69b2e7be74eca1c1d90e6a4a353164dfe74e3f22e50f2270cd8210",
-      "planning_accepted": true
-    }
+      "proposed_tasks_per_family_tier": 10,
+      "allocation_blueprint": "results/planning/cloud32b-final-difficulty-2026-12-07/allocation.json",
+      "qualification_policy": "audit_existing_evidence_then_target_only_documented_access_gaps",
+      "difficulty_calibration_recommended_conversations": 32,
+      "difficulty_calibration_authorized": false,
+      "next_action": "Implement and review difficulty rubrics/generators and calibration budget before live calibration; generate disjoint final instances after development tiers are frozen.",
+      "cost_status": "Old pilot-rate estimate is uncalibrated for new difficulty mix; re-estimate after development calibration.",
+      "planning_review": "results/planning/cloud32b-final-difficulty-2026-12-07/review/decision.json",
+      "planning_review_sha256": "784ccba21db21fdf4ba7fd2b8b5f88fb82c904fe1786c3ed005575f2456cecd7"
+    },
+    "final_study_preparation_history": [
+      {
+        "id": "cloud32b-final-four-family-v1",
+        "status": "scope_and_grader_authorized_planning_review_accepted",
+        "scope_decision": "D36",
+        "grader_decision": "D37",
+        "protocol": "protocols/cloud32b-final-four-family-v1.md",
+        "model_roster": [
+          "Qwen3-32B-Q4_K_M"
+        ],
+        "families": [
+          "tables",
+          "documents",
+          "planning",
+          "debugging"
+        ],
+        "excluded_family": "verification",
+        "mechanisms": [
+          "result_service",
+          "reference",
+          "cached_verdict",
+          "prior_notes"
+        ],
+        "notices": 3,
+        "grader": "robust-answer-v1",
+        "oracle_profile": "constrained_review",
+        "grader_policy_sha256": "94b98cb8765815877df639f9d85be5f87a2d3b01079930f4f40b3c7dde8f8101",
+        "qualification_recommended_cases": 36,
+        "qualification_completed": false,
+        "final_tasks_generated": false,
+        "final_schedule_frozen": false,
+        "spend_authorized": false,
+        "new_model_requests": 0,
+        "new_rentals": 0,
+        "planning_record": "results/planning/cloud32b-final-four-family-2026-12-07/PLAN.md",
+        "recommended_final_blocks": 640,
+        "recommended_final_conversations": 1920,
+        "recommended_total_new_conversations": 1956,
+        "sample_size_frozen": false,
+        "estimated_rental_hours": [
+          60,
+          72
+        ],
+        "estimated_cost_usd_before_tax": [
+          65.4,
+          78.48
+        ],
+        "proposed_total_ceiling_usd_before_tax": 90,
+        "precision_result": "640 is smallest tested meeting core complete-independent scenarios; missingness/dependence stresses fail and remain pre-freeze issues",
+        "planning_review": "results/planning/cloud32b-final-four-family-2026-12-07/review/decision.json",
+        "planning_review_sha256": "1995c0185a69b2e7be74eca1c1d90e6a4a353164dfe74e3f22e50f2270cd8210",
+        "planning_accepted": true
+      }
+    ]
   }
 }
