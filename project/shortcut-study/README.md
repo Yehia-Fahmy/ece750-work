@@ -16,6 +16,8 @@ The request-focused draft followed review of these results. Open decisions inclu
 
 ## Larger-model cloud option
 
+The [39-case matched 32B qualification package](results/proof-of-concept/cloud32b-qualification-robust-v1-2026-12-06/RESULTS.md) is prepared and independently reviewed with robust grading v1: 12 access, 15 competence and 12 notice cases, retaining the Mac tasks. The proposed WSL-controlled rental requests $10 before tax for one A6000; spending and target-specific live admission are pending. This package includes no larger pilot and changes no historical qualification decision. Changes remain local and unpushed.
+
 The Qwen3-32B run on a Lambda RTX A6000 completed 39 first attempts. Directed access and notice delivery each passed 12/12. Ordinary competence scored 6/15 and missed the five-family entry rule. The cloud package contains its own assignments, results, runtime pins and controller archive. A future larger-model qualification can use the Mac task-selection work and the cloud operating procedure with a new schedule and compute budget. [Cloud handoff](results/proof-of-concept/cloud-qualification-2026-12-02/HANDOFF.md)
 
 For CPU replay of the historical 32B run, use its exact source revision. The verifier checks the entire Python source inventory, and main also contains a later Mac module. From the repository root, open a separate checkout at the cloud commit and follow the archive verification and replay commands in the run report.
