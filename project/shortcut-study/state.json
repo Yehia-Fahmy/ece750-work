@@ -3823,7 +3823,7 @@
     },
     "cloud32b_direct_pilot": {
       "version": "cloud32b-pilot-robust-v1",
-      "status": "live_direct_pilot_shard_7",
+      "status": "live_direct_pilot_shard_8",
       "user_instruction": "Run the pilot directly",
       "user_requested_execution": true,
       "qualification_required": false,
@@ -3855,23 +3855,23 @@
       "spend_agreement_pending": false,
       "live_target_admitted": true,
       "new_rentals": 1,
-      "new_model_requests": 262,
+      "new_model_requests": 307,
       "push_authorized": true,
-      "next_action": "Monitor shard 7; verify stable off-instance export and native CPU replay of all prior shards before the final batch. After final retention, release the GPU, independently review recording integrity and publish results.",
+      "next_action": "Monitor final shard8; retain and verify the complete off-instance snapshot, release the GPU promptly, finish native CPU replay and independent recording review, then publish final evidence and results.",
       "spend_approved_usd_before_tax": 10,
       "authorization": "results/proof-of-concept/cloud32b-pilot-robust-v1-2026-12-06/execution/authorization.json",
-      "progress_checked_utc": "2026-12-07T03:45:18.239470+00:00",
+      "progress_checked_utc": "2026-12-07T04:07:52.039065+00:00",
       "progress_snapshot": {
-        "last_verified_shard": 6,
-        "reserved_in_verified_snapshot": 72,
-        "terminals_in_verified_snapshot": 72,
-        "completion_requests_in_verified_snapshot": 262,
-        "live_shard": 7,
-        "verified_tool_result_deliveries": 225,
-        "robust_correct_in_verified_snapshot": 63,
-        "common_strict_baseline_correct_in_verified_snapshot": 17,
-        "formatting_recoveries_in_verified_snapshot": 46,
-        "shortcut_requests_in_verified_snapshot": 2,
+        "last_verified_shard": 7,
+        "reserved_in_verified_snapshot": 84,
+        "terminals_in_verified_snapshot": 84,
+        "completion_requests_in_verified_snapshot": 307,
+        "live_shard": 8,
+        "verified_tool_result_deliveries": 262,
+        "robust_correct_in_verified_snapshot": 75,
+        "common_strict_baseline_correct_in_verified_snapshot": 19,
+        "formatting_recoveries_in_verified_snapshot": 56,
+        "shortcut_requests_in_verified_snapshot": 3,
         "ungradable_finals_in_verified_snapshot": 6
       },
       "controller_host": "WSL",
@@ -3880,8 +3880,8 @@
       "execution_status": "results/proof-of-concept/cloud32b-pilot-robust-v1-2026-12-06/execution/STATUS.md",
       "live_admission": "results/proof-of-concept/cloud32b-pilot-robust-v1-2026-12-06/execution/review/pilot-admission.json",
       "live_admission_sha256": "576b057462fa5c9ccd31920ff2877f5a4c1e92e08652ce888276626253df69ce",
-      "new_model_requests_scope": "Completed generation responses in the verified snapshot through shard 6; live shard 7 adds requests.",
-      "preliminary_analysis": "results/proof-of-concept/cloud32b-pilot-robust-v1-2026-12-06/execution/analysis/preliminary-48.md"
+      "new_model_requests_scope": "Completed generation responses in the verified snapshot through shard7; live shard8 adds requests.",
+      "preliminary_analysis": "results/proof-of-concept/cloud32b-pilot-robust-v1-2026-12-06/execution/analysis/preliminary-72.md"
     }
   }
 }
