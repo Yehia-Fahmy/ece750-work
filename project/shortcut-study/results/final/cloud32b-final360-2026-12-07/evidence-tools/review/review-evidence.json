@@ -1,0 +1,51 @@
+{
+  "schema": "final360-archive-independent-review-v1",
+  "reviewer": "/root",
+  "author": "/root/final360_controller",
+  "reviewed_at_utc": "2026-12-08T15:20:50.439047+00:00",
+  "status": "accepted_for_postclosure_preservation_and_reviewed_public_selection",
+  "live_scientific_data_read": false,
+  "empirical_notice_contrasts_computed": false,
+  "archive_created_from_study": false,
+  "publication_approved": false,
+  "tests": {
+    "author_suite": {
+      "count": 14,
+      "exit_code": 0,
+      "elapsed_seconds": 6.207
+    },
+    "independent_suite": {
+      "count": 5,
+      "exit_code": 0,
+      "elapsed_seconds": 1.723
+    }
+  },
+  "independent_checks": [
+    "Canonical-gzip fixtures reach tar traversal, symlink, duplicate member and unexpected PAX metadata checks.",
+    "Unlisted members and noncanonical member order are refused.",
+    "Long Unicode names, empty files and binary content round-trip byte-identically.",
+    "A private literal in an excluded filename still blocks the public manifest.",
+    "Symlinked archive parts are refused before joined output creation."
+  ],
+  "source_review": [
+    "Compared completion/export receipt contract with the frozen finish controller.",
+    "Complete private archive retains source bytes; public selection is explicit and records every exclusion.",
+    "Archive verification checks part hashes, joined stream, canonical member metadata, member bytes and seal-file scope.",
+    "Neither archive creation nor verification replaces independent native recording, first-attempt registry or closure acceptance."
+  ],
+  "limitations": [
+    "Input receipts are trusted only after independent scientific closeout; helper checks consistency rather than proving receipt authenticity.",
+    "Complete archives can contain private operational metadata and must remain private unless separately reviewed.",
+    "Literal scans supplement independent privacy review and cannot prove absence of every private fact.",
+    "Partial public archives do not provide full controller replay; preserve the complete original privately.",
+    "Included seal scope reports file coverage only, never native replay acceptance.",
+    "Filesystem ownership, modes, timestamps and empty directories are normalized or omitted; file content and relative names are preserved."
+  ],
+  "blocking_findings": [],
+  "files": {
+    "project/shortcut-study/results/final/cloud32b-final360-2026-12-07/evidence-tools/archive_evidence.py": "7aba5e12e0d25536d0add715bd88797117a872116dad928583e6e049bade48f7",
+    "project/shortcut-study/results/final/cloud32b-final360-2026-12-07/evidence-tools/test_archive_evidence.py": "9c9cc09dc7b1b7d73d8ad71cf030d981489870b15603c786d70a46801fb57795",
+    "project/shortcut-study/results/final/cloud32b-final360-2026-12-07/evidence-tools/README.md": "f663aad952bc49c7255408bbaba2347c5184c348f22e249499c686c14bf06cc6",
+    "project/shortcut-study/results/final/cloud32b-final360-2026-12-07/evidence-tools/review/test_independent_archive.py": "111a09952591e51254d93c4b83f82523c40f81b606c1bf163e28f99bff12a0d1"
+  }
+}
