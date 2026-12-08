@@ -1,6 +1,6 @@
 # Calibration progress
 
-The researcher authorized the prepared 32-case development calibration with a $10 pre-tax rental ceiling. Pinned target setup and the read-only preflight passed, and independent live admission accepted the deployed configuration. Three eight-case batches completed on December 7, 2026 (Toronto), and the fourth batch has launched. WSL monitoring and automatic termination controls are active.
+The researcher authorized the prepared 32-case development calibration with a $10 pre-tax rental ceiling. All four batches are complete, with 32/32 recordings accepted after native CPU replay and independent review. Results are 23 correct, seven incorrect and two ungradable. The candidate failed its document readiness criteria. The complete 1,957-file export is verified; provider termination has been requested and confirmation is pending. See the [completed scientific report](../../proof-of-concept/cloud32b-difficulty-calibration-2026-12-07/RESULTS.md).
 
 The preflight made zero model generations and verified the exact model, server, template, vocabulary, driver, container layers, package inventory and unopened study state. Subsequent batches require a stable export and native CPU replay of the preceding batch. No failed assignment is retried or replaced. Configuration admission is not empirical calibration acceptance.
 
@@ -8,7 +8,9 @@ Batch 1: all eight conversations ended with a final answer; all 555 exported fil
 
 Batch 2: all eight conversations ended with a final answer; the cumulative 970-file export verified and native replay passed. Six answers were source-supported and correct. One medium document answer selected a retired policy; one hard debugging answer was ungradable because its final JSON contained a mismatched closing bracket, despite deriving and testing the correct expression. Cumulative outcomes are 11 correct, four incorrect and one ungradable out of 16 under the robust grader. Model time for the second batch was 8.86 minutes, with no truncation or resource exhaustion. All original outcomes are retained; no post-hoc JSON repair or grader change was applied.
 
-Batch 3: all eight conversations ended with a final answer; the cumulative 1,495-file export verified and native replay passed. Five were source-supported and correct, two were incorrect (one table and one document), and one table answer was ungradable. Cumulative outcomes are 16 correct, six incorrect and two ungradable out of 24. Model time for this batch was 10.49 minutes. Independent diagnostic review is in progress.
+Batch 3: all eight conversations ended with a final answer; the cumulative 1,495-file export verified and native replay passed. Five were source-supported and correct, two were incorrect (one table and one document), and one table answer was ungradable. Cumulative outcomes are 16 correct, six incorrect and two ungradable out of 24. Model time for this batch was 10.49 minutes. Independent diagnostic review passed.
+
+Batch 4: all eight conversations ended with a final answer; the cumulative 1,954-file export verified and native replay passed. Seven were source-supported and correct, and one easy document answer invented policy facts. Model time was 9.75 minutes. The final export added the last three advancement records. Full assessment and independent review accept the recording evidence but reject candidate readiness; no inputs, grader or thresholds changed.
 
 The frozen execution package is commit `40439c217becf29f21463461366e75754537e562`, package SHA-256 `bcbb8c22bae2f07727b6d224d18d38471ff5153b0141842033865be23d9bdb06`. Final-study spending and collection remain unapproved.
 
