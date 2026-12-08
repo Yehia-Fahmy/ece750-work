@@ -1,0 +1,62 @@
+{
+  "schema": "cloud32b-final360-finish-validation-v1",
+  "recorded_utc": "2026-12-08T14:26:47.375116+00:00",
+  "execution_amendment_sha256": "35dee848b0bbd4f8066bf68e8ccb31744d5a2d2a4cae3570a6ca4397507c93cf",
+  "task_package_sha256": "492d54fbb97f02108ce8b14dac43fbdc2ea334ee075c21b656fa40f896e9737c",
+  "checks": [
+    {
+      "command": "PYTHONPATH=project/shortcut-study/src python3 -B -m unittest discover -s project/shortcut-study/tests -p 'test_cloud32b_final*.py'",
+      "tests": 146,
+      "passed": true,
+      "scope_note": "Before final two controller tests and control refinements; historical 115 tests remain unchanged."
+    },
+    {
+      "command": "PYTHONPATH=project/shortcut-study/src python3 -B -m unittest discover -s project/shortcut-study/tests -p 'test_cloud32b_final360_finish*.py'",
+      "tests": 33,
+      "passed": true,
+      "scope_note": "After final control refinements; matches the accepted amendment closure."
+    },
+    {
+      "command": "PYTHONPATH=project/shortcut-study/src python3 -B -m unittest discover -s project/shortcut-study/tests -p test_robust_answers.py",
+      "tests": 30,
+      "passed": true
+    },
+    {
+      "check": "original package unchanged",
+      "files": 1298,
+      "passed": true
+    },
+    {
+      "check": "execution amendment verifies current source",
+      "files": 1325,
+      "passed": true
+    },
+    {
+      "check": "historical and design preservation hashes",
+      "files": 112,
+      "passed": true
+    },
+    {
+      "check": "Python parsing and shell syntax",
+      "passed": true
+    }
+  ],
+  "superseded_unrun_draft": {
+    "path": "review/drafts/unrun-before-final-controller-tests.json",
+    "sha256": "49059773aebe91151ae88600618e3472c5c4ba5b3124bb4ba4a13811a7403b46",
+    "reason": "Two final controller regression tests were added during the first manifest snapshot; never committed as execution source, deployed, admitted or run."
+  },
+  "existing_provider_read_only_check": {
+    "owned_matches": 1,
+    "status": "active",
+    "type": "gpu_1x_a6000",
+    "region": "us-south-2",
+    "rate_cents_per_hour": 109,
+    "checked_utc": "2026-12-08T14:22:00Z",
+    "time_precision": "minute"
+  },
+  "amendment_model_requests": 0,
+  "new_provider_allocations": 0,
+  "increased_spend_approved": false,
+  "live_transition_completed": false
+}
