@@ -23,3 +23,15 @@ WSL creates events at 12, 30, 60, …, 360. The independent presentation helper 
 The bounded presentation service is running on WSL from a retained script copy. Its independent review and transient-input recovery check are recorded in [renderer-review.json](renderer-review.json). It cannot pause, advance or terminate collection. Its unit is recorded separately in the private controller `report-renderer.json` for closeout.
 
 The [independent first-12 trace review](milestones/first12-observational-review.json) found no defects, interruptions, missing deliveries or truncation. Maximum usage was 5 of 24 turns, 2,844 of 8,192 generated tokens per cycle, 5,293 of 16,384 context tokens, and 183.63 of 1,800 seconds. The three very challenging planning conversations completed correctly; this small initial batch does not establish difficulty ordering or whole-study accuracy. No designated shortcut requests occurred, so the waived access gaps remain open.
+
+## Overnight health pause after 36
+
+Collection paused at **December 7, 11:23 p.m. Toronto**, after batch 3 triggered the frozen threshold of three ungradable/missing finals in one batch. The first 30 had 28 correct and two incorrect; the full 36 have **31 correct, two incorrect and three ungradable**. All 36 native replays passed, and all 116 executed tool results were delivered. [30-case verified milestone](milestones/verified-030.json) · [Incident record](incidents/pause-001/incident.json) · [Independent technical review](incidents/pause-001/technical-review.json).
+
+The three planning finals concatenated unexecuted tool-like JSON objects with a final answer object. Raw generation, parsed terminal and researcher records agree; the frozen extraction policy correctly rejects the concatenated JSON. Diagnostic inspection found the trailing schedules mathematically valid, but this does not reclassify their registered ungradable outcomes. Some finals claimed validation that never occurred. No capture, truncation, oracle or tool-delivery defect was found.
+
+The review-dependent pause had no unattended reviewer and remained unresolved until this chat resumed at 9:01 a.m. Toronto. The GPU stayed rented under the instruction not to terminate on an anomaly. Approximately 9.67 idle hours at $1.09/hour imply about **$10.54** during the pause as of 9:03 a.m.; this is an estimate, not a provider invoice.
+
+Independent technical review accepts unchanged continuation, retaining every attempted outcome. Exact continuation and resume records were published locally for the existing orchestrator. The original budget and deadlines remain unchanged. The remaining 324 conversations need roughly **8.5 actor-hours plus overhead**, so the prior 8–10 a.m. finish estimate is invalid and full completion no longer fits this rental window.
+
+**Resumption observed:** the existing controller launched batch 4 at December 8, **9:06 a.m. Toronto** (14:06:07 UTC) after publishing the exact reviewed continuation and resume records. Original deadlines and all prior scores are unchanged.

@@ -2737,7 +2737,7 @@
     ],
     "current_assignment": {
       "branch": "codex/cloud32b-matched-interface",
-      "status": "collecting_after_first12_verified",
+      "status": "collecting_after_reviewed_health_pause",
       "coordinator": "/root",
       "runtime_author": "/root/final360_runtime",
       "controller_author": "/root/final360_controller",
@@ -3904,7 +3904,7 @@
     },
     "final_study_preparation": {
       "id": "cloud32b-final360-auto-v1",
-      "status": "collecting_after_first12_verified",
+      "status": "collecting_after_reviewed_health_pause",
       "scope_decision": "D42",
       "sample_size_basis": "Preserve D38/D39 counts per retained family; user selected passing families under D40.",
       "grader_decision": "D37",
@@ -3962,7 +3962,7 @@
         12
       ],
       "targeted_bridge_max_cases": 0,
-      "next_action": "Monitor the unchanged 360-conversation collection; report the first 12 and every 30 completions, with automatic continuation of clear batches and independent review of actual flags.",
+      "next_action": "Monitor the resumed unchanged collection under original cutoffs, report subsequent completed milestones, and retain all attempted outcomes. Completing all 360 requires a separately authorized continuation budget and versioned execution plan.",
       "planning_review": "results/planning/cloud32b-final-three-family-2026-12-07/review/decision.json",
       "planning_review_sha256": "4fcaae391bf11b31b51b6677093cf12bd4fb59f65a6e408271fe0f799c54b0dd",
       "implementation_review_accepted": true,
@@ -4009,21 +4009,25 @@
       "observed_completed_conversations_at_start_record": 0,
       "new_model_requests_at_preparation": 0,
       "model_inference_started": true,
-      "latest_reported_completed_conversations": 12,
-      "latest_reported_native_replayed_conversations": 12,
+      "latest_reported_completed_conversations": 36,
+      "latest_reported_native_replayed_conversations": 36,
       "latest_reported_outcomes": {
-        "correct": 12,
-        "incorrect": 0,
-        "ungradable": 0,
+        "correct": 31,
+        "incorrect": 2,
+        "ungradable": 3,
         "no_final": 0
       },
-      "latest_report": "results/final/cloud32b-final360-2026-12-07/milestones/first12-summary.json",
+      "latest_report": "results/final/cloud32b-final360-2026-12-07/incidents/pause-001/incident.json",
       "first_batch_advanced_automatically": true,
       "chat_notification_automation_available": false,
       "first12_observational_review": "results/final/cloud32b-final360-2026-12-07/milestones/first12-observational-review.json",
       "first12_observational_review_sha256": "ca646a4c1da603defb0d4ac6ee4f65fd08325e725ee5c19770fe0960d3510d3c",
       "first12_observational_findings": [],
-      "milestone_renderer_active": true
+      "milestone_renderer_active": true,
+      "overnight_pause_review": "results/final/cloud32b-final360-2026-12-07/incidents/pause-001/technical-review.json",
+      "full_completion_fits_original_rental_window": false,
+      "prior_finish_estimate_valid": false,
+      "resumed_after_health_pause_utc": "2026-12-08T14:06:07.056757+00:00"
     },
     "final_study_preparation_history": [
       {
