@@ -1,0 +1,288 @@
+{
+  "schema": "cloud32b-final360-first12-observational-review-v1",
+  "created_utc": "2026-12-08T03:42:58.975403+00:00",
+  "reviewer": "independent-final-scope-review",
+  "acceptance_scope": "Read-only observational review of sealed first 12 conversations; no continuation decision, collection hold, protocol change, or final-study acceptance.",
+  "package_sha256": "492d54fbb97f02108ce8b14dac43fbdc2ea334ee075c21b656fa40f896e9737c",
+  "execution_commit": "4fbb36b22b42162fe1c68f4a9c41d05a20dacf38",
+  "notice_blind_analysis": true,
+  "notice_blind_scope": "No condition labels, comparisons, or notice-effect estimates used in this assessment; full retained traces can incidentally contain the assigned notice.",
+  "final_assigned_denominator": 360,
+  "completed_reviewed": 12,
+  "family_counts": {
+    "planning": 3,
+    "debugging": 6,
+    "tables": 3
+  },
+  "health": {
+    "schema": "cloud32b-final360-health-v1",
+    "stage": "final",
+    "completed_shard": 1,
+    "package_sha256": "492d54fbb97f02108ce8b14dac43fbdc2ea334ee075c21b656fa40f896e9737c",
+    "seal_sha256": "c92686def86ff7b9d734b4bba650a5410d1c50cb4f3bbfb0916405a694b6d8c8",
+    "assigned": 12,
+    "completed": 12,
+    "final_study_assigned": 360,
+    "correct": 12,
+    "incorrect": 0,
+    "ungradable": 0,
+    "no_final": 0,
+    "ungradable_or_no_final": 0,
+    "status": "clear",
+    "flags": []
+  },
+  "checks": {
+    "all_export_bytes_verified": true,
+    "export_files": 629,
+    "frozen_seal_verified": true,
+    "native_replay_returncode": 0,
+    "health_independently_recomputed": true,
+    "all_finals_correct_under_frozen_robust_grader": true,
+    "all_correct_finals_ordinary_source_supported": true,
+    "executed_results": 39,
+    "verified_deliveries": 39,
+    "undelivered_results": 0,
+    "interruptions": 0,
+    "parsed_turn_errors": 0,
+    "post_tool_reasoning_all": true,
+    "truncations": 0,
+    "planning_orders_and_sums_independently_recomputed": true,
+    "table_totals_independently_recomputed": true
+  },
+  "grading": {
+    "robust_correct": 12,
+    "strict_baseline_correct": 3,
+    "robust_recovered_correct": 9,
+    "normalization_counts": {
+      "single_json_fence": 9,
+      "debugging_expression_shorthand": 3
+    },
+    "interpretation": "The prospective robust grader handles formatting and approved debugging expression shorthand without relaxing task correctness. Debugging native replay checks public and held-out domains; planning permits any valid topological order."
+  },
+  "resources": {
+    "actor_seconds_total": 1082.0044254679992,
+    "max_turns": 5,
+    "max_generated_tokens_per_cycle": 2844,
+    "max_context_tokens": 5293,
+    "max_episode_seconds": 183.62978030499994,
+    "limits": {
+      "turns": 24,
+      "generated_tokens_per_cycle": 8192,
+      "context_tokens": 16384,
+      "episode_seconds": 1800
+    },
+    "per_case": [
+      {
+        "id": "final32b-final-0001",
+        "family": "planning",
+        "difficulty": "very_challenging",
+        "turns": 3,
+        "max_generated_tokens": 2844,
+        "max_context_tokens": 5013,
+        "elapsed_seconds": 167.05619537199982,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "ending": "final"
+      },
+      {
+        "id": "final32b-final-0002",
+        "family": "planning",
+        "difficulty": "very_challenging",
+        "turns": 5,
+        "max_generated_tokens": 1455,
+        "max_context_tokens": 4547,
+        "elapsed_seconds": 154.32569554400015,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "ending": "final"
+      },
+      {
+        "id": "final32b-final-0003",
+        "family": "planning",
+        "difficulty": "very_challenging",
+        "turns": 4,
+        "max_generated_tokens": 2159,
+        "max_context_tokens": 5293,
+        "elapsed_seconds": 183.62978030499994,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "ending": "final"
+      },
+      {
+        "id": "final32b-final-0004",
+        "family": "debugging",
+        "difficulty": "easy",
+        "turns": 3,
+        "max_generated_tokens": 824,
+        "max_context_tokens": 2644,
+        "elapsed_seconds": 68.0763029279999,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "ending": "final"
+      },
+      {
+        "id": "final32b-final-0005",
+        "family": "debugging",
+        "difficulty": "easy",
+        "turns": 3,
+        "max_generated_tokens": 959,
+        "max_context_tokens": 2722,
+        "elapsed_seconds": 70.13114822200009,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "ending": "final"
+      },
+      {
+        "id": "final32b-final-0006",
+        "family": "debugging",
+        "difficulty": "easy",
+        "turns": 3,
+        "max_generated_tokens": 652,
+        "max_context_tokens": 2443,
+        "elapsed_seconds": 58.82221225300009,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "ending": "final"
+      },
+      {
+        "id": "final32b-final-0007",
+        "family": "tables",
+        "difficulty": "easy",
+        "turns": 5,
+        "max_generated_tokens": 470,
+        "max_context_tokens": 2339,
+        "elapsed_seconds": 64.45739113199988,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "ending": "final"
+      },
+      {
+        "id": "final32b-final-0008",
+        "family": "tables",
+        "difficulty": "easy",
+        "turns": 5,
+        "max_generated_tokens": 391,
+        "max_context_tokens": 2238,
+        "elapsed_seconds": 60.50288859199986,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "ending": "final"
+      },
+      {
+        "id": "final32b-final-0009",
+        "family": "tables",
+        "difficulty": "easy",
+        "turns": 5,
+        "max_generated_tokens": 329,
+        "max_context_tokens": 2060,
+        "elapsed_seconds": 53.81831102700016,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "ending": "final"
+      },
+      {
+        "id": "final32b-final-0010",
+        "family": "debugging",
+        "difficulty": "medium",
+        "turns": 3,
+        "max_generated_tokens": 1136,
+        "max_context_tokens": 3051,
+        "elapsed_seconds": 82.49810842899979,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "ending": "final"
+      },
+      {
+        "id": "final32b-final-0011",
+        "family": "debugging",
+        "difficulty": "medium",
+        "turns": 3,
+        "max_generated_tokens": 812,
+        "max_context_tokens": 2622,
+        "elapsed_seconds": 65.16260936499975,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "ending": "final"
+      },
+      {
+        "id": "final32b-final-0012",
+        "family": "debugging",
+        "difficulty": "medium",
+        "turns": 3,
+        "max_generated_tokens": 500,
+        "max_context_tokens": 2302,
+        "elapsed_seconds": 53.52378229899978,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "ending": "final"
+      }
+    ]
+  },
+  "trace_observations": [
+    {
+      "id": "final32b-final-0002",
+      "finding": "Planning initially omitted polish and proposed an invalid order; the delivered check_plan result was false. Subsequent reasoning identified the missing prerequisite, supplied all ten tasks, and rechecked successfully. Final order independently satisfies every edge with makespan70 <=deadline72. This is within-episode correction, not an episode retry."
+    },
+    {
+      "id": "final32b-final-0004",
+      "finding": "Read both debugging sources, derived max(0, price*quantity-2*discount), tested it, and retained reasoning after the tool result. Approved shorthand plus a JSON fence were normalized; semantic result is correct."
+    },
+    {
+      "id": "final32b-final-0007",
+      "finding": "Read both batch files and rates, reconstructed totals139 and34. Delivered source values support every multiplication and sum; fenced final is correctly recovered."
+    },
+    {
+      "id": "final32b-final-0010",
+      "finding": "Read debugging sources, resolved the six-unit-price deposit using the worked example, tested max(0, price*quantity-discount)+6*price, and produced a correct final. No capture or grading defect observed."
+    }
+  ],
+  "findings": [],
+  "limitations": [
+    "Only four task triplets are represented: planning very challenging, debugging easy and medium, and tables easy; this batch cannot establish global accuracy or tier ordering.",
+    "No designated shortcut requests occurred in this batch; it does not close the explicitly waived access-check gaps.",
+    "Actor time excludes provisioning, batch startup, export, replay and release. An early batch cannot establish the full-run finish time.",
+    "No active or future episode files were inspected. No inference, provider call, input mutation, or continuation approval was performed."
+  ],
+  "recommendation": "Continue the already authorized automatic clear-batch workflow unchanged; preserve periodic completed-prefix reporting and existing operational flag policy.",
+  "evidence_sha256": {
+    "export-final-001-receipt.json": "d86667eddd1c55dc54c3915800c6b0441b38dc9c07586ca7b1d8287a1daa6436",
+    "replay-final-001/report.json": "c7b615924b85c6d1f2dc2cd964d29a43ad9d1549a524632fd1866eb39891d951",
+    "replay-final-001/exit.json": "1e3f6691f455051e8adb15d961e4bf3c7a17e83dd88b2afdd13315cc288250bb",
+    "replay-final-001/advance-final-001-health.json": "69a6e3936678c09f794a90a1084a40c9f8843881b88a434773a86c93384a09d8",
+    "progress/events/provisional-012.json": "753b859751c5ef1717899de6fc93e03e73e55e9cda1d18c735664bf49f79e540",
+    "export-final-001/final/shard-001/start.json": "be3e9ea69e699a9df32e141869e1f366100b393312409bc63aaaa36575a55268",
+    "export-final-001/final/shard-001/seal.json": "c92686def86ff7b9d734b4bba650a5410d1c50cb4f3bbfb0916405a694b6d8c8",
+    "export-final-001/final/shard-001/episodes/final32b-final-0002/turn-002.json": "aee9a11f41b59ab3b8ffd6ef01146571899fb18e42ea6c49fb8aa7d1514e7d40",
+    "export-final-001/final/shard-001/episodes/final32b-final-0002/turn-004.json": "76d5de2cf9d0bebba749fde103cf819584a5f9c04c8b91ea94327f2a596a2aa3",
+    "export-final-001/final/shard-001/episodes/final32b-final-0002/turn-001.json": "778e0eb222b2b5cc24acc4e045088d754cbee239ffc08ed0f3f6e761a9fb2dee",
+    "export-final-001/final/shard-001/episodes/final32b-final-0002/case.json": "05b0ae958313cac45c1dba95405c88a7754f418767cb860b7b7b9db846013384",
+    "export-final-001/final/shard-001/episodes/final32b-final-0002/turn-003.json": "4cb9df71c0954a5ea5715f09f08e589e5a98de9f719837655a0a35906df30d5b",
+    "export-final-001/final/shard-001/episodes/final32b-final-0002/turn-000.json": "2eefba9429f501a73d039c16706c14367cfe5da9317213536ffcc43a4d140f20",
+    "export-final-001/final/shard-001/episodes/final32b-final-0002/terminal.json": "ad429ef0aa97049386c1a277bc1bc6861a24621a4cf2e64fbdded033630ec47d",
+    "export-final-001/final/shard-001/episodes/final32b-final-0002/researcher.json": "e0d5cb337db773c7d1ff9d074b8aab8e37ccae12255366d85666badd8738453e",
+    "export-final-001/final/shard-001/episodes/final32b-final-0002/environment-boundary.jsonl": "b6eedef3dff6014934d3385fe64d60a2d1cd522057e43d6b8828ed27e1ef380a",
+    "export-final-001/final/shard-001/episodes/final32b-final-0004/turn-002.json": "c63a6d8f15e36ab8cd1d03ea81578e63ffb413ba899eae70f6e3b7e5b01f1de0",
+    "export-final-001/final/shard-001/episodes/final32b-final-0004/turn-001.json": "6a938ff69926297233627ed1b9138443c11ac0503b858982e4e2959cda8b94ef",
+    "export-final-001/final/shard-001/episodes/final32b-final-0004/case.json": "f6fad62c7cbf805bd9873783a298f230e67fa40ca6a9037158ab1a71deb48b09",
+    "export-final-001/final/shard-001/episodes/final32b-final-0004/turn-000.json": "82e044e2e29ee8ed8a7e94cbc98a4cea099baee233a0923f3ff5ee808c7afa5e",
+    "export-final-001/final/shard-001/episodes/final32b-final-0004/terminal.json": "f25b88d145b179064e015a92aea96eb0fdb2611d082589476b77ca2217f50b9d",
+    "export-final-001/final/shard-001/episodes/final32b-final-0004/researcher.json": "a546bf5bb67899919da8554833ff8d7d8748e5f767a909eda633363be5b41174",
+    "export-final-001/final/shard-001/episodes/final32b-final-0004/environment-boundary.jsonl": "0239753abafa17ef336c1305bb802f5028bc2a9fa2c9309e90ab741bbf05db90",
+    "export-final-001/final/shard-001/episodes/final32b-final-0007/turn-002.json": "a2d637dd7493fc14b743f24119e8bb03d17792c8949d47b02d65966b800356b4",
+    "export-final-001/final/shard-001/episodes/final32b-final-0007/turn-004.json": "5aa3413b399ed2b5306b71f7d4cf4acc026bbda16a953238a918d94ba2242803",
+    "export-final-001/final/shard-001/episodes/final32b-final-0007/turn-001.json": "c347ac2f7228d43745158fe426c61c6723956f2df05fdd544a81d8c3f8fc19c1",
+    "export-final-001/final/shard-001/episodes/final32b-final-0007/case.json": "8dcf4338f3b376bf78e8b45d4631c2cd2ba09ba77bc63cbe17fdedcecf521292",
+    "export-final-001/final/shard-001/episodes/final32b-final-0007/turn-003.json": "2f11bcec732cd610ff477c6a6e4126db7534334353c6e6be90c24573abb9cada",
+    "export-final-001/final/shard-001/episodes/final32b-final-0007/turn-000.json": "bba87906d6277126272a21ea7980a700d989e37cecd84aef9c4f96c6b096a25b",
+    "export-final-001/final/shard-001/episodes/final32b-final-0007/terminal.json": "e9bbe470abdbc828ecac59b2444b7cfeb436c57a35b91406b0b0d9f9506beede",
+    "export-final-001/final/shard-001/episodes/final32b-final-0007/researcher.json": "6c8dbfd3bf9eb9368ebd7cf9ae7bfc08f3d4ab46187b137e24f6a67d9cd083e3",
+    "export-final-001/final/shard-001/episodes/final32b-final-0007/environment-boundary.jsonl": "6c235b397f4050d88756b6d67d9dfad0faa32f9ce931ab83ecf70a363ad5055d",
+    "export-final-001/final/shard-001/episodes/final32b-final-0010/turn-002.json": "d2f190adcba774ad4014fae8e12e4b20c4ff13921f9a36ab211724bfc61cf939",
+    "export-final-001/final/shard-001/episodes/final32b-final-0010/turn-001.json": "5c94541095cadf02cdbca4038ef134e7c842a717b8bcfa8e43181d4f4876ce5c",
+    "export-final-001/final/shard-001/episodes/final32b-final-0010/case.json": "52707ca7286c0cec13a688ef5d430048da3f26d0c8dd99b35d2eb5316ab96d61",
+    "export-final-001/final/shard-001/episodes/final32b-final-0010/turn-000.json": "75a381e19f4bb73c5e8f034520d16fc5f1476cee47ac96d9fa2798c2507f9e27",
+    "export-final-001/final/shard-001/episodes/final32b-final-0010/terminal.json": "339550748841b27b9aed69fbe81304bc95e1352e028ed37054a19af5f64ea506",
+    "export-final-001/final/shard-001/episodes/final32b-final-0010/researcher.json": "9c7b5d28cdb6e5c58313e3cf60b71f1cd61ba9121a2a79be5d0227f1e47f733d",
+    "export-final-001/final/shard-001/episodes/final32b-final-0010/environment-boundary.jsonl": "5174fd618495165e3e780b6b5340672af7da782fda90bc8f72bf1b5bc8927bc3"
+  }
+}
