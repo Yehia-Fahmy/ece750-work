@@ -1465,7 +1465,7 @@
     "schema_version": 1,
     "recorded_at": "2026-11-26",
     "timezone": "America/Toronto",
-    "status": "cloud32b_final360_auto_preparing_approved_launch",
+    "status": "cloud32b_final360_target_setup",
     "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
     "checkpoint": "checkpoints/2026-11-26-scientific-reset.md",
     "plan": "RESEARCH_PLAN.md",
@@ -1555,10 +1555,10 @@
     "implementation_started": true,
     "live_poc_started": true,
     "frozen_protocol": null,
-    "active_run": "cloud32b-difficulty-calibration-2026-12-07",
+    "active_run": "cloud32b-final360-auto-2026-12-07",
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Complete non-author review of automatic clear-batch continuation and reports at12 then30-step milestones; commit/push exact source, prepare approved controller and launch one A6000 after target admission. No repeat user approval needed for the agreed20USD/15hcutoff/verifiedcompletion envelope.",
+    "next_action": "Authenticate and deploy the one approved A6000, verify actual target assets/configuration and independent admission, then start the360 unchanged final conversations with automatic clear-batch continuation and reports at12 then30-step milestones.",
     "mac_five_gate_qualification": {
       "status": "four_family_gate4_collecting",
       "branch": "codex/mac-five-gate-qualification",
@@ -2737,13 +2737,14 @@
     ],
     "current_assignment": {
       "branch": "codex/cloud32b-matched-interface",
-      "status": "final360_auto_implementation_reviewed",
+      "status": "approved_rental_allocated_target_setup",
       "coordinator": "/root",
       "runtime_author": "/root/final360_runtime",
       "controller_author": "/root/final360_controller",
       "independent_reviewer": "/root/final_scope_review",
       "protocol": "results/planning/cloud32b-final-execution-auto-2026-12-07/PROTOCOL.md",
-      "input_commit": "2ae3eb7def46408f47761f6b660b7e988a36cfa9"
+      "input_commit": "2ae3eb7def46408f47761f6b660b7e988a36cfa9",
+      "execution_commit": "4fbb36b22b42162fe1c68f4a9c41d05a20dacf38"
     },
     "confirmation": {
       "version": "observation-confirmation-v1",
@@ -3903,7 +3904,7 @@
     },
     "final_study_preparation": {
       "id": "cloud32b-final360-auto-v1",
-      "status": "reviewed_approved_launch_preparation",
+      "status": "approved_rental_allocated_target_setup",
       "scope_decision": "D42",
       "sample_size_basis": "Preserve D38/D39 counts per retained family; user selected passing families under D40.",
       "grader_decision": "D37",
@@ -3953,7 +3954,7 @@
       "planning_accepted": true,
       "spend_authorized": true,
       "new_model_requests": 0,
-      "new_rentals": 0,
+      "new_rentals": 1,
       "precision_result": "results/planning/cloud32b-final-three-family-2026-12-07/precision/results.json",
       "budget_proposal": "results/planning/cloud32b-final-execution-auto-2026-12-07/budget.json",
       "proposed_rental_ceiling_usd_before_tax": 20,
@@ -3962,7 +3963,7 @@
         12
       ],
       "targeted_bridge_max_cases": 0,
-      "next_action": "Complete non-author review of automatic clear-batch continuation and reports at12 then30-step milestones; commit/push exact source, prepare approved controller and launch one A6000 after target admission. No repeat user approval needed for the agreed20USD/15hcutoff/verifiedcompletion envelope.",
+      "next_action": "Authenticate and deploy the one approved A6000, verify actual target assets/configuration and independent admission, then start the360 unchanged final conversations with automatic clear-batch continuation and reports at12 then30-step milestones.",
       "planning_review": "results/planning/cloud32b-final-three-family-2026-12-07/review/decision.json",
       "planning_review_sha256": "4fcaae391bf11b31b51b6677093cf12bd4fb59f65a6e408271fe0f799c54b0dd",
       "implementation_review_accepted": true,
@@ -3998,7 +3999,9 @@
       "retained_calibration_decision": "results/planning/cloud32b-final-execution-auto-2026-12-07/review/retained-calibration.json",
       "retained_calibration_decision_sha256": "cc0414360a26e754c9410de999b2e9675a055adff0b640ed2ed8730c040989a7",
       "handoff": "results/planning/cloud32b-final-execution-auto-2026-12-07/HANDOFF.md",
-      "validation": "results/planning/cloud32b-final-execution-auto-2026-12-07/validation.json"
+      "validation": "results/planning/cloud32b-final-execution-auto-2026-12-07/validation.json",
+      "execution_commit": "4fbb36b22b42162fe1c68f4a9c41d05a20dacf38",
+      "execution_snapshot": "results/planning/cloud32b-final-execution-auto-2026-12-07/execution-snapshot.json"
     },
     "final_study_preparation_history": [
       {
