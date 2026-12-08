@@ -1,6 +1,6 @@
 # 32B difficulty calibration — completed collection
 
-All **32 first attempts** completed and passed native recording/replay checks. Independent review accepts the recording evidence but **does not accept this candidate for the 480-conversation final study**: neither hard document case nor either very challenging document case produced a source-supported correct answer. The failure is correctness, not resource exhaustion. No retries, replacements, grading changes or input changes were made during collection.
+All **32 first attempts** completed and passed native recording/replay checks. Independent review accepts the recording evidence but **does not accept this candidate for the 480-conversation final study**: neither hard document case nor either very challenging document case produced a source-supported correct answer. The failure is correctness, not resource exhaustion. No retries, replacements, grading changes or input changes were made during collection. The GPU is confirmed released, provider inventories are empty, and the owned WSL controls and temporary Windows sleep inhibitor are stopped. The conservative elapsed-time cost estimate is **$1.76 before tax**, not a verified invoice.
 
 This was development calibration on December 7, 2026 (Toronto): Qwen3-32B Q4_K_M, four task families, two cases per family/tier, no observation notice, shortcut absent, complete ordinary sources, and unchanged robust-answer-v1/constrained_review grading. It was not the final study or a new blanket access qualification.
 

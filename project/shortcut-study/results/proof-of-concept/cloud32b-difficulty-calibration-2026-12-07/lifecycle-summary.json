@@ -1,6 +1,6 @@
 {
   "schema": "cloud32b-calibration-public-lifecycle-summary-v1",
-  "status": "termination_requested_provider_confirmation_pending",
+  "status": "released_and_local_controls_stopped",
   "controller_host": "WSL",
   "mac_required": false,
   "allocations": 1,
@@ -8,10 +8,21 @@
   "approved_ceiling_usd_before_tax": 10,
   "allocated_utc": "2026-12-07T23:35:06.575726+00:00",
   "termination_acknowledged_utc": "2026-12-08T00:59:28.507669+00:00",
-  "rental_release_confirmed": false,
+  "rental_release_confirmed": true,
   "raw_export_byte_verified": true,
   "raw_export_files": 1957,
   "final_export_receipt_sha256": "42dd199b7d0d7c45a630899d8cf6f4351e37e3d39154f3e406d0a39d056e4ade",
   "invoice_verified": false,
-  "private_operational_payload_published": false
+  "private_operational_payload_published": false,
+  "release_verified_utc": "2026-12-08T01:11:50.814991+00:00",
+  "provider_instances_remaining": 0,
+  "provider_filesystems_remaining": 0,
+  "owned_controls_inactive": true,
+  "keeper_stopped": true,
+  "temporary_sleep_inhibitor": false,
+  "allocation_to_release_confirmation_hours": 1.6122886847222222,
+  "estimated_usd_before_tax": 1.7574,
+  "cost_basis": "Conservative elapsed time from allocation acknowledgment to provider release confirmation at1.09USD/hour; includes provisioning and termination latency, not a verified invoice.",
+  "release_verification_sha256": "11642023ece221507ac0ae6806d49028010c912ec99370115faf6508a5b64559",
+  "controller_shutdown_sha256": "f9a4226baa5f06abdaab8a394e3595a11bb9d7bc1446b098f49387bbc2ac4274"
 }

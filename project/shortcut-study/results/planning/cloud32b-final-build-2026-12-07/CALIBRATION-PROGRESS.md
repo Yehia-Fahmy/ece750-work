@@ -1,6 +1,6 @@
 # Calibration progress
 
-The researcher authorized the prepared 32-case development calibration with a $10 pre-tax rental ceiling. All four batches are complete, with 32/32 recordings accepted after native CPU replay and independent review. Results are 23 correct, seven incorrect and two ungradable. The candidate failed its document readiness criteria. The complete 1,957-file export is verified; provider termination has been requested and confirmation is pending. See the [completed scientific report](../../proof-of-concept/cloud32b-difficulty-calibration-2026-12-07/RESULTS.md).
+The researcher authorized the prepared 32-case development calibration with a $10 pre-tax rental ceiling. All four batches are complete, with 32/32 recordings accepted after native CPU replay and independent review. Results are 23 correct, seven incorrect and two ungradable. The candidate failed its document readiness criteria. The complete 1,957-file export is verified; the GPU is confirmed released, provider inventories are empty and owned local controls are stopped. Estimated elapsed-time cost is $1.76 before tax, not a verified invoice. See the [completed scientific report](../../proof-of-concept/cloud32b-difficulty-calibration-2026-12-07/RESULTS.md).
 
 The preflight made zero model generations and verified the exact model, server, template, vocabulary, driver, container layers, package inventory and unopened study state. Subsequent batches require a stable export and native CPU replay of the preceding batch. No failed assignment is retried or replaced. Configuration admission is not empirical calibration acceptance.
 
@@ -14,4 +14,4 @@ Batch 4: all eight conversations ended with a final answer; the cumulative 1,954
 
 The frozen execution package is commit `40439c217becf29f21463461366e75754537e562`, package SHA-256 `bcbb8c22bae2f07727b6d224d18d38471ff5153b0141842033865be23d9bdb06`. Final-study spending and collection remain unapproved.
 
-Detailed active rental, controller, authorization and admission evidence is retained locally. This public summary omits active instance identifiers and controller locations. Automatic publication review declined the detailed live payload; no such payload was pushed.
+Detailed rental, controller, authorization and admission evidence is retained locally. This public summary omits instance identifiers and controller locations. Automatic publication review declined the detailed live payload; no such payload was pushed. Full raw conversations are preserved locally; reviewed scientific summaries and exact scoring reports are published separately.
