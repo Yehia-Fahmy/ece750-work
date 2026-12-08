@@ -35,3 +35,7 @@ The review-dependent pause had no unattended reviewer and remained unresolved un
 Independent technical review accepts unchanged continuation, retaining every attempted outcome. Exact continuation and resume records were published locally for the existing orchestrator. The original budget and deadlines remain unchanged. The remaining 324 conversations need roughly **8.5 actor-hours plus overhead**, so the prior 8–10 a.m. finish estimate is invalid and full completion no longer fits this rental window.
 
 **Resumption observed:** the existing controller launched batch 4 at December 8, **9:06 a.m. Toronto** (14:06:07 UTC) after publishing the exact reviewed continuation and resume records. Original deadlines and all prior scores are unchanged.
+
+## Approved continuation window
+
+On December 8 at 9:36 a.m. Toronto the researcher approved **$30 total before tax**, inclusive of all prior rental and idle time, for the same instance. The [D43 completion amendment](../../planning/cloud32b-final-finish-2026-12-08/PROTOCOL.md) removes answer-quality review holds while preserving the original tasks, model, grader, evidence and all 360 assignments. No new batch starts after 9 p.m. Toronto; hard termination is 10 p.m., with release recovery through midnight. Verified full completion authorizes earlier release. The new cutoff and extended Windows/WSL keeper are armed; the active batch remains uninterrupted while the exact boundary and independent live admission are prepared. Original launch-time controls and the overnight incident above remain historical evidence.
