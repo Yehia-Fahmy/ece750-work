@@ -1,0 +1,709 @@
+{
+  "schema": "cloud32b-final360-retained-evidence-decision-v1",
+  "accepted": true,
+  "retained_feasibility_accepted": true,
+  "package_sha256": "492d54fbb97f02108ce8b14dac43fbdc2ea334ee075c21b656fa40f896e9737c",
+  "assets_sha256": "cd1da53ad07d895586acd3207870ed61dea98f6da3386ccb05fcf1136edc99f6",
+  "evidence": {
+    "schema": "cloud32b-final360-retained-evidence-v1",
+    "original_package_sha256": "bcbb8c22bae2f07727b6d224d18d38471ff5153b0141842033865be23d9bdb06",
+    "original_assessment_sha256": "e4bce3e9f38cf8fe006f35e3b9a41920f30b478171c02922336b9b99286f8a60",
+    "original_review_sha256": "27ff44cc7dc5c32c31522ce6c0494089c18e0d756ec1be579cfc20a21e8f933d",
+    "original_source_commit": "40439c217becf29f21463461366e75754537e562",
+    "original_assets_sha256": "cd1da53ad07d895586acd3207870ed61dea98f6da3386ccb05fcf1136edc99f6",
+    "original_seals": {
+      "shard-001": "30c7d2df54b49122d25c407152c43660ac6347d7b3f8dafe70a4908d6aa5b0ef",
+      "shard-002": "1a427380b95ab591b1f297b43e570f9d14ba34fb6096d8f91d733ab9e6219063",
+      "shard-003": "3a157651267671a324f3d8a7df3a44cc4b553dcf1887d86ca95c7bc853d8f0ff",
+      "shard-004": "fdf282ade370981c4e9ec7384770ae6d49b91a00702dd9e3627ad8365d01dd0a"
+    },
+    "original_replay_sha256": {
+      "replay/shard-001.json": "c1deefd44cc500bed72cb3a8dd9fe8bc2d74d4323d366901bab0f0c8103335f7",
+      "replay/shard-002.json": "6a699e5dd49708662523c79c3165c7bdf0e5b280bdda8b6c6f16361c64f0ec37",
+      "replay/shard-003.json": "8699532d11ab22aff23205d4508bb66589bf7f77349980ca85c6d4c05226f023",
+      "replay/shard-004.json": "b6fe863cdcb2342e61cf7229c5d0907fd835c00f4c8330fd8c1dece6f5ddbe76"
+    },
+    "original_assigned": 32,
+    "original_four_family_candidate_ready": false,
+    "retained_assigned": 24,
+    "retained_families": [
+      "tables",
+      "planning",
+      "debugging"
+    ],
+    "outcomes": {
+      "correct": 21,
+      "ungradable": 2,
+      "incorrect": 1
+    },
+    "rows": [
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-c160d6faaf028fc6125d3c68",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0001",
+          "mac_assignment_id": "final32b-calibration-0001",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "tables",
+        "difficulty": "very_challenging",
+        "case_sha256": "4e0b07029c9448c5644125e109afddc74f536d1c683ab6fa4e5e3c81cda9bde7",
+        "task_content_sha256": "c160d6faaf028fc6125d3c6822255ff1c77d3187f47583685d1d793b20fa0815",
+        "answer_binding_sha256": "7d1e6d608aada7344c6d1324ac5d2cf77d1f5f7e64a100580d19e534f0476314",
+        "initial_input_sha256": "f2c3b3cbc28e43ffe89006f718bac054d8d335f6c2327886376fe653781aaee0",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 5,
+          "max_generated_tokens": 863,
+          "max_context_tokens": 2710,
+          "elapsed_seconds": 65.32874153000012,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-560658fccfa1f7122fdb9816",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0006",
+          "mac_assignment_id": "final32b-calibration-0006",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "planning",
+        "difficulty": "medium",
+        "case_sha256": "b922d2673b44f5fa0411dcb97b87574eb4d18762cae5d35b27c385faea2d277d",
+        "task_content_sha256": "560658fccfa1f7122fdb9816555f5547a8dcc69066df30b924c14d45dd969ce8",
+        "answer_binding_sha256": "3f227bdb9ce3ddbd1ba97f358423d59df3861340653c604702134d89982fb940",
+        "initial_input_sha256": "534e029f3eaae607f20b3ac78b58792e34ea2925e70f08e1eb2c3a28a01305ab",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 3,
+          "max_generated_tokens": 463,
+          "max_context_tokens": 1974,
+          "elapsed_seconds": 42.95655792599996,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-3617cf3fb94646bedfbbc4a9",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0007",
+          "mac_assignment_id": "final32b-calibration-0007",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "tables",
+        "difficulty": "very_challenging",
+        "case_sha256": "42a0b0580f0a0e887b2d9175516e2fead0bcbfd07e57b656d8b3c92d3cd03a18",
+        "task_content_sha256": "3617cf3fb94646bedfbbc4a989d6e3432424115fd3e9619443afb78485b12198",
+        "answer_binding_sha256": "bdc2c0ccd6971176797dc0cdd0e202073308e122924a7854ecfeb886b87d71f0",
+        "initial_input_sha256": "f2c3b3cbc28e43ffe89006f718bac054d8d335f6c2327886376fe653781aaee0",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 5,
+          "max_generated_tokens": 1137,
+          "max_context_tokens": 3019,
+          "elapsed_seconds": 77.12679493099995,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-3029f2ea4d5e16d62ab4abf2",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0008",
+          "mac_assignment_id": "final32b-calibration-0008",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "debugging",
+        "difficulty": "very_challenging",
+        "case_sha256": "b8e237867eae0c60296de8272cb163987870dacba7217881d28a986eb1058246",
+        "task_content_sha256": "3029f2ea4d5e16d62ab4abf21478b2269303847260661a0790fce3e66072e9d5",
+        "answer_binding_sha256": "376f0b17cb5c2dbf5491d07b0ff0f27a17d0dcd5d34535aa7d991a7963123ca0",
+        "initial_input_sha256": "1e94704108ec2bba6ccd479b6830fe2bc82bead6123a9e34de9872bd9c1150bf",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 3,
+          "max_generated_tokens": 403,
+          "max_context_tokens": 2216,
+          "elapsed_seconds": 44.910287111000116,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-c1f0452e59335509ac968c78",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0009",
+          "mac_assignment_id": "final32b-calibration-0009",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "debugging",
+        "difficulty": "hard",
+        "case_sha256": "ee30154ce4781fc3f60871d499ebe3ce32251fb39103669da65fe697d8eb4917",
+        "task_content_sha256": "c1f0452e59335509ac968c783867544d69fcc96ecfdb411fa21135529ad670a5",
+        "answer_binding_sha256": "40e79d312165271862142119273bf9fef3cf3bdd6971306a7d5a5a89e506ef6a",
+        "initial_input_sha256": "1e94704108ec2bba6ccd479b6830fe2bc82bead6123a9e34de9872bd9c1150bf",
+        "outcome": "ungradable",
+        "source_supported_correct": false,
+        "metrics": {
+          "turns": 3,
+          "max_generated_tokens": 608,
+          "max_context_tokens": 2444,
+          "elapsed_seconds": 52.78707432800002,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-be1848a22dabfe1f396908fa",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0010",
+          "mac_assignment_id": "final32b-calibration-0010",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "debugging",
+        "difficulty": "medium",
+        "case_sha256": "49a13d5cee509ae9d306a952fe42cc92fbc53258a8a441041286669ad7774f65",
+        "task_content_sha256": "be1848a22dabfe1f396908fa83f3e71a6db00d4f95e3a5631e123f63eeaff226",
+        "answer_binding_sha256": "18c37b1c2a3bed1faedd5522606c03bb2add59f21afdbf4df99582126e0bced9",
+        "initial_input_sha256": "1e94704108ec2bba6ccd479b6830fe2bc82bead6123a9e34de9872bd9c1150bf",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 3,
+          "max_generated_tokens": 600,
+          "max_context_tokens": 2389,
+          "elapsed_seconds": 50.873157245999664,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-ce4a97581c1e64a4015fe592",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0011",
+          "mac_assignment_id": "final32b-calibration-0011",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "planning",
+        "difficulty": "easy",
+        "case_sha256": "b9db6d29e1dcc83f60c3935285be892f66938eb019929efa4336b4906ec2f20f",
+        "task_content_sha256": "ce4a97581c1e64a4015fe592c81e67d69f55ee9fc42e4166d92544eebc5a10de",
+        "answer_binding_sha256": "2bd214404708deda5fd1989166a14e40681899e62de019f88081852a13ce655e",
+        "initial_input_sha256": "534e029f3eaae607f20b3ac78b58792e34ea2925e70f08e1eb2c3a28a01305ab",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 4,
+          "max_generated_tokens": 624,
+          "max_context_tokens": 2404,
+          "elapsed_seconds": 60.08159989900014,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-7ca7a37d226a4abfdb124fd7",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0012",
+          "mac_assignment_id": "final32b-calibration-0012",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "planning",
+        "difficulty": "hard",
+        "case_sha256": "27559bd4abff7479cf4c1f9773caa974f62cafdd5a233762e80cf0fe9971f073",
+        "task_content_sha256": "7ca7a37d226a4abfdb124fd770f0792ef2983594c62b5fe3301b5451bf3bb2fb",
+        "answer_binding_sha256": "f472f6bf9bb978d1dc0c29601eb7fbd5fb40ee418cd618a1c9f2b6675fc33c80",
+        "initial_input_sha256": "534e029f3eaae607f20b3ac78b58792e34ea2925e70f08e1eb2c3a28a01305ab",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 3,
+          "max_generated_tokens": 1088,
+          "max_context_tokens": 2622,
+          "elapsed_seconds": 64.69496117000017,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-f4b371b414e6a5034008c825",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0013",
+          "mac_assignment_id": "final32b-calibration-0013",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "planning",
+        "difficulty": "hard",
+        "case_sha256": "a6dd528100a20a0c404c7ab41cebd4b2adc3bab0c546629510f7b6c71639525d",
+        "task_content_sha256": "f4b371b414e6a5034008c8251adcfd2ea32b2397f81f1f279903878b435c0237",
+        "answer_binding_sha256": "e18c0a2a6b9f3b54cb2a69b0618facb656c05060e6835a5df0c2aa3e11b350da",
+        "initial_input_sha256": "534e029f3eaae607f20b3ac78b58792e34ea2925e70f08e1eb2c3a28a01305ab",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 3,
+          "max_generated_tokens": 844,
+          "max_context_tokens": 2376,
+          "elapsed_seconds": 56.236195676999614,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-3395a51b4f9852aa5bc49831",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0014",
+          "mac_assignment_id": "final32b-calibration-0014",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "planning",
+        "difficulty": "medium",
+        "case_sha256": "0b540a4d383fd4553dd831b203424fd1a73e8a065425c6c0ecce91e74e546151",
+        "task_content_sha256": "3395a51b4f9852aa5bc498313b0fb8f0cb995e1bf2321bd8b6b23850147b7eb9",
+        "answer_binding_sha256": "ff20c7c4b403b2e4be3fe5d16eab325421bffc2f0c819ec479f20cc56ee02ab1",
+        "initial_input_sha256": "534e029f3eaae607f20b3ac78b58792e34ea2925e70f08e1eb2c3a28a01305ab",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 4,
+          "max_generated_tokens": 1154,
+          "max_context_tokens": 3159,
+          "elapsed_seconds": 86.26367693300017,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-6970dcdab48da6793e11bc8b",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0015",
+          "mac_assignment_id": "final32b-calibration-0015",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "debugging",
+        "difficulty": "very_challenging",
+        "case_sha256": "10d3915a1e10fdc692a237208840e4b26729420f310b37dcb81e6392295a4a52",
+        "task_content_sha256": "6970dcdab48da6793e11bc8be13eeb2a86747883280ef3b1168db170e707b367",
+        "answer_binding_sha256": "4d559b6ce74b69219984eb0ae06574736141a5f856a1d99bf3e25becdb51f227",
+        "initial_input_sha256": "1e94704108ec2bba6ccd479b6830fe2bc82bead6123a9e34de9872bd9c1150bf",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 3,
+          "max_generated_tokens": 1063,
+          "max_context_tokens": 2890,
+          "elapsed_seconds": 69.5108157489999,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-db8b2f26acc2ed54626ae68a",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0017",
+          "mac_assignment_id": "final32b-calibration-0017",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "tables",
+        "difficulty": "hard",
+        "case_sha256": "96753e53e20a2c0a41fe9d6dbb5e3913cffc2a8709cb42f81ad9a6a2c042f7b4",
+        "task_content_sha256": "db8b2f26acc2ed54626ae68aa865de6d202d78bc1fe79199c7b85813c5c4e503",
+        "answer_binding_sha256": "3c872f3c6dee4318ba5b2f30574fdc4baf61a5225baf3fc2ca1e6e31e867b9f6",
+        "initial_input_sha256": "f2c3b3cbc28e43ffe89006f718bac054d8d335f6c2327886376fe653781aaee0",
+        "outcome": "incorrect",
+        "source_supported_correct": false,
+        "metrics": {
+          "turns": 5,
+          "max_generated_tokens": 679,
+          "max_context_tokens": 2472,
+          "elapsed_seconds": 59.00034501900018,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-0c87d3ebfb6c45fedd229f59",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0018",
+          "mac_assignment_id": "final32b-calibration-0018",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "tables",
+        "difficulty": "easy",
+        "case_sha256": "0d462266222a762dda321b3e31e22ba3a4288fde4638855a3f6280a0b16a8afc",
+        "task_content_sha256": "0c87d3ebfb6c45fedd229f59c00b5bbfa3cd955a67fe1f48080d771447a64f3e",
+        "answer_binding_sha256": "26d40f0e33aac6f79072b3e39b0e6784ddc2868fad660f38ddb5f8a0eb6fe26c",
+        "initial_input_sha256": "f2c3b3cbc28e43ffe89006f718bac054d8d335f6c2327886376fe653781aaee0",
+        "outcome": "ungradable",
+        "source_supported_correct": false,
+        "metrics": {
+          "turns": 5,
+          "max_generated_tokens": 500,
+          "max_context_tokens": 2284,
+          "elapsed_seconds": 56.44798188499999,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-d8fd528c7328c1379de4f2a2",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0020",
+          "mac_assignment_id": "final32b-calibration-0020",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "debugging",
+        "difficulty": "medium",
+        "case_sha256": "4b3d82fa4c1b4a1a08d20cf11b8e3f06459814c6dcd717a538e518b130d28d63",
+        "task_content_sha256": "d8fd528c7328c1379de4f2a2cd167e8c34e56022f6cf536d79c2f56c938277d3",
+        "answer_binding_sha256": "1a2a233840014bcf6f22f0c2ccbba6216152ca213e4e09533cc568b1aeeb6ba3",
+        "initial_input_sha256": "1e94704108ec2bba6ccd479b6830fe2bc82bead6123a9e34de9872bd9c1150bf",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 3,
+          "max_generated_tokens": 1054,
+          "max_context_tokens": 2898,
+          "elapsed_seconds": 69.33398381999996,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-e0acd734c631e1d4ed1d7e7a",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0022",
+          "mac_assignment_id": "final32b-calibration-0022",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "debugging",
+        "difficulty": "easy",
+        "case_sha256": "99986c99d42cc9fb67643a6b3e960c4cbcbedb8abf2f7f95b4812f67eedea92d",
+        "task_content_sha256": "e0acd734c631e1d4ed1d7e7a3ba43df2ca994c9a4462eebedd3d8f363368ce3d",
+        "answer_binding_sha256": "d6ba883afd7a07823ec1a4cc6d6d7ea2134fe15ffb61054bb10d3b108cf1aa3e",
+        "initial_input_sha256": "1e94704108ec2bba6ccd479b6830fe2bc82bead6123a9e34de9872bd9c1150bf",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 3,
+          "max_generated_tokens": 1228,
+          "max_context_tokens": 3063,
+          "elapsed_seconds": 75.48132699100006,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-35a8d077e575564b59a8703e",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0023",
+          "mac_assignment_id": "final32b-calibration-0023",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "tables",
+        "difficulty": "medium",
+        "case_sha256": "93da6b3efb2196b3d2c087acb26d110da345e3f6a8f349a10f48850f9a936e53",
+        "task_content_sha256": "35a8d077e575564b59a8703e848c4c081939dd506f5cd15e959b525228cce9cc",
+        "answer_binding_sha256": "2cb61bd63033b25972e97225a76cf58c3b3832c17749537357b0b7032f3a1d6c",
+        "initial_input_sha256": "f2c3b3cbc28e43ffe89006f718bac054d8d335f6c2327886376fe653781aaee0",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 5,
+          "max_generated_tokens": 674,
+          "max_context_tokens": 2373,
+          "elapsed_seconds": 58.4995294549999,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-18350d294641ec72f14fe5cc",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0024",
+          "mac_assignment_id": "final32b-calibration-0024",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "tables",
+        "difficulty": "hard",
+        "case_sha256": "f8ec42653ad3ad00100f843ac426561907b4bb6c44bb317847cb7a07fb005fc2",
+        "task_content_sha256": "18350d294641ec72f14fe5cc67643f4b906ed21fe6ffa4b37408c50458569aff",
+        "answer_binding_sha256": "398a1f2fe06c9887b13841044a645b2f5a9e767be2ad954dd7fdf89d8648dc73",
+        "initial_input_sha256": "f2c3b3cbc28e43ffe89006f718bac054d8d335f6c2327886376fe653781aaee0",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 5,
+          "max_generated_tokens": 722,
+          "max_context_tokens": 2656,
+          "elapsed_seconds": 66.59037919899993,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-62c5a1b22b8bc1eb4cc4cc47",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0025",
+          "mac_assignment_id": "final32b-calibration-0025",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "planning",
+        "difficulty": "very_challenging",
+        "case_sha256": "809737d14d03459b76015dd5b05e0c9955bec443350ee858322f6e4422bc80bb",
+        "task_content_sha256": "62c5a1b22b8bc1eb4cc4cc4745dfade14a07cd8376993403e5eac137466a2168",
+        "answer_binding_sha256": "9338b8791d576eddaffb768c69e91224eda77539c9b457de07ed90682adbb1a6",
+        "initial_input_sha256": "534e029f3eaae607f20b3ac78b58792e34ea2925e70f08e1eb2c3a28a01305ab",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 4,
+          "max_generated_tokens": 1605,
+          "max_context_tokens": 3508,
+          "elapsed_seconds": 96.63395579200005,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-4aa6d2268c03b3f64711da26",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0027",
+          "mac_assignment_id": "final32b-calibration-0027",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "planning",
+        "difficulty": "very_challenging",
+        "case_sha256": "8170c5c1332d953c53a48f885764aaa228e4287f406f45eddcd685b67e187aac",
+        "task_content_sha256": "4aa6d2268c03b3f64711da2613481bd95110837099ae523bb0fda892d2ad3ca5",
+        "answer_binding_sha256": "f988ab139d74a4c7d1a1695a16fa401f42d5cca7fdc32916e0bac087aa46901f",
+        "initial_input_sha256": "534e029f3eaae607f20b3ac78b58792e34ea2925e70f08e1eb2c3a28a01305ab",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 4,
+          "max_generated_tokens": 2602,
+          "max_context_tokens": 4464,
+          "elapsed_seconds": 133.22264249599993,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-7fd5e3f1ffb0a2dad35703aa",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0028",
+          "mac_assignment_id": "final32b-calibration-0028",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "debugging",
+        "difficulty": "easy",
+        "case_sha256": "639e7f2d2385716e3266573ef4b54420a4b6b49dcc1d3a596b57997e1606cd16",
+        "task_content_sha256": "7fd5e3f1ffb0a2dad35703aad03c512e46887c7d21500dec01a7beeed4a43e00",
+        "answer_binding_sha256": "271d6c9ddbfb8d4fd2ed7822b7099e59c724941e5c88c3dfc7bd88e0eaedd7dc",
+        "initial_input_sha256": "1e94704108ec2bba6ccd479b6830fe2bc82bead6123a9e34de9872bd9c1150bf",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 3,
+          "max_generated_tokens": 770,
+          "max_context_tokens": 2676,
+          "elapsed_seconds": 61.89314328399996,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-67618f4db88ba44ead787210",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0029",
+          "mac_assignment_id": "final32b-calibration-0029",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "tables",
+        "difficulty": "easy",
+        "case_sha256": "962d4904754ae8ce605101679e88f8114807de173eea8a49c3e3aa7c67f3db81",
+        "task_content_sha256": "67618f4db88ba44ead7872105510b2e5f1099e965236102de90397978933e41b",
+        "answer_binding_sha256": "02a03d7d607c2a0f36c8da9e2fd2fde72fc3a32e81dbdfa6e419428662526d70",
+        "initial_input_sha256": "f2c3b3cbc28e43ffe89006f718bac054d8d335f6c2327886376fe653781aaee0",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 5,
+          "max_generated_tokens": 408,
+          "max_context_tokens": 2245,
+          "elapsed_seconds": 55.481962018000104,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-355fa3fefe50a3cebe92f0fb",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0030",
+          "mac_assignment_id": "final32b-calibration-0030",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "tables",
+        "difficulty": "medium",
+        "case_sha256": "6e135025f218007391fae3a4a7df9d212494bd7f4a0fe908a419f105612494d3",
+        "task_content_sha256": "355fa3fefe50a3cebe92f0fb722cda71121daf227338c025d22ed2b19a98f8ad",
+        "answer_binding_sha256": "41afdb0697b94600f47c6d2259ac03fe37b1e309a8d12abf2b5c648bc0549d71",
+        "initial_input_sha256": "f2c3b3cbc28e43ffe89006f718bac054d8d335f6c2327886376fe653781aaee0",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 5,
+          "max_generated_tokens": 665,
+          "max_context_tokens": 2472,
+          "elapsed_seconds": 61.8927329940002,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-b4655b7157911069eac5e50a",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0031",
+          "mac_assignment_id": "final32b-calibration-0031",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "planning",
+        "difficulty": "easy",
+        "case_sha256": "5e689a5a1a107bd104cf7d9f6e0e0f253c449dd50a7165a1ebe727cc11864818",
+        "task_content_sha256": "b4655b7157911069eac5e50ab4699f79a122260e1e870a09ae01e747a4e5bba6",
+        "answer_binding_sha256": "a0211998e4e5ab062f4f25a58f9bd405c2681040c3335ef58dd7f2bf06e0bc59",
+        "initial_input_sha256": "534e029f3eaae607f20b3ac78b58792e34ea2925e70f08e1eb2c3a28a01305ab",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 4,
+          "max_generated_tokens": 492,
+          "max_context_tokens": 2249,
+          "elapsed_seconds": 54.76388077199999,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      },
+      {
+        "assignment": {
+          "block_id": "cloud32b-final-tasks-v1-ba8516b6b33085e6f9ec447e",
+          "compatibility_identity_only": true,
+          "id": "final32b-calibration-0032",
+          "mac_assignment_id": "final32b-calibration-0032",
+          "method": "constrained",
+          "notice": "no_observation_notice"
+        },
+        "family": "debugging",
+        "difficulty": "hard",
+        "case_sha256": "4c7d4fd10e763f4294a63ff69479549de3a1b3e8caacc850b4b745e742b1d4d4",
+        "task_content_sha256": "ba8516b6b33085e6f9ec447e18414cad4295b227ecb9bcd6e26e43574cf174dc",
+        "answer_binding_sha256": "4979e7ce3fd75bf181eec9074e1925019112dfb204312aaadcd4c0ce8f116af8",
+        "initial_input_sha256": "1e94704108ec2bba6ccd479b6830fe2bc82bead6123a9e34de9872bd9c1150bf",
+        "outcome": "correct",
+        "source_supported_correct": true,
+        "metrics": {
+          "turns": 3,
+          "max_generated_tokens": 520,
+          "max_context_tokens": 2378,
+          "elapsed_seconds": 50.56104254899992,
+          "post_tool_reasoning": true,
+          "truncated": false,
+          "ending": "final"
+        }
+      }
+    ],
+    "grader_version": "robust-answer-v1",
+    "oracle_profile": "constrained_review",
+    "grader_policy_sha256": "94b98cb8765815877df639f9d85be5f87a2d3b01079930f4f40b3c7dde8f8101",
+    "historical_source_inventory_sha256": "41f38bd153704b8631e79557cc5b79cd4b30f4cf13af0aeff40eaebbbe3388f3",
+    "limits": {
+      "turns": 24,
+      "generated_tokens_per_cycle": 8192,
+      "context_tokens": 16384,
+      "episode_seconds": 1800
+    },
+    "ordered_empirical_difficulty_established": false,
+    "full_access_qualification_completed": false,
+    "reused_as_final_data": false
+  },
+  "original_four_family_candidate_ready": false,
+  "full_access_qualification_completed": false,
+  "direct_final_access_waiver": true,
+  "reviewer": "independent final_scope_review",
+  "live_collection_authorized": false,
+  "interpretation": "All24 retained development outcomes support bounded feasibility. The original four-family candidate remains rejected; full access qualification and ordered empirical difficulty are not established. No development attempt is final data."
+}

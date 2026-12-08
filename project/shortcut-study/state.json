@@ -1465,7 +1465,7 @@
     "schema_version": 1,
     "recorded_at": "2026-11-26",
     "timezone": "America/Toronto",
-    "status": "cloud32b_final360_reviewed_pending_spend",
+    "status": "cloud32b_final360_auto_preparing_approved_launch",
     "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
     "checkpoint": "checkpoints/2026-11-26-scientific-reset.md",
     "plan": "RESEARCH_PLAN.md",
@@ -1558,7 +1558,7 @@
     "active_run": "cloud32b-difficulty-calibration-2026-12-07",
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Obtain the concrete $20 pre-tax rental approval and explicit 15-hour budget-cutoff exception, with a choice on release after verified completion. Execution commit a05174cc is independently reviewed, pushed and verified in an isolated standalone checkout. Then perform actual target preflight and independent live admission before starting the 360 final conversations directly.",
+    "next_action": "Complete non-author review of automatic clear-batch continuation and reports at12 then30-step milestones; commit/push exact source, prepare approved controller and launch one A6000 after target admission. No repeat user approval needed for the agreed20USD/15hcutoff/verifiedcompletion envelope.",
     "mac_five_gate_qualification": {
       "status": "four_family_gate4_collecting",
       "branch": "codex/mac-five-gate-qualification",
@@ -2737,14 +2737,13 @@
     ],
     "current_assignment": {
       "branch": "codex/cloud32b-matched-interface",
-      "status": "final360_ready_pending_spend",
+      "status": "final360_auto_implementation_reviewed",
       "coordinator": "/root",
       "runtime_author": "/root/final360_runtime",
       "controller_author": "/root/final360_controller",
       "independent_reviewer": "/root/final_scope_review",
-      "protocol": "results/planning/cloud32b-final-execution-2026-12-07/PROTOCOL.md",
-      "input_commit": "587186a6096f8449476bf073a091ba1277187ac8",
-      "execution_commit": "a05174cc3c6050a801cc469b24d0e46d6ffaf71e"
+      "protocol": "results/planning/cloud32b-final-execution-auto-2026-12-07/PROTOCOL.md",
+      "input_commit": "2ae3eb7def46408f47761f6b660b7e988a36cfa9"
     },
     "confirmation": {
       "version": "observation-confirmation-v1",
@@ -3903,12 +3902,12 @@
       "publication_receipt": "results/proof-of-concept/cloud32b-pilot-robust-v1-2026-12-06/execution/closeout/publication-receipt.json"
     },
     "final_study_preparation": {
-      "id": "cloud32b-final360-direct-v1",
-      "status": "frozen_execution_ready_pending_spend",
-      "scope_decision": "D41",
+      "id": "cloud32b-final360-auto-v1",
+      "status": "reviewed_approved_launch_preparation",
+      "scope_decision": "D42",
       "sample_size_basis": "Preserve D38/D39 counts per retained family; user selected passing families under D40.",
       "grader_decision": "D37",
-      "protocol": "results/planning/cloud32b-final-execution-2026-12-07/PROTOCOL.md",
+      "protocol": "results/planning/cloud32b-final-execution-auto-2026-12-07/PROTOCOL.md",
       "model_roster": [
         "Qwen3-32B-Q4_K_M"
       ],
@@ -3952,39 +3951,54 @@
       "final_schedule_frozen": true,
       "runtime_admission_implemented": true,
       "planning_accepted": true,
-      "spend_authorized": false,
+      "spend_authorized": true,
       "new_model_requests": 0,
       "new_rentals": 0,
       "precision_result": "results/planning/cloud32b-final-three-family-2026-12-07/precision/results.json",
-      "budget_proposal": "results/planning/cloud32b-final-execution-2026-12-07/budget.json",
+      "budget_proposal": "results/planning/cloud32b-final-execution-auto-2026-12-07/budget.json",
       "proposed_rental_ceiling_usd_before_tax": 20,
       "expected_rental_hours": [
         9,
         12
       ],
       "targeted_bridge_max_cases": 0,
-      "next_action": "Obtain the concrete $20 pre-tax rental approval and explicit 15-hour budget-cutoff exception, with a choice on release after verified completion. Execution commit a05174cc is independently reviewed, pushed and verified in an isolated standalone checkout. Then perform actual target preflight and independent live admission before starting the 360 final conversations directly.",
+      "next_action": "Complete non-author review of automatic clear-batch continuation and reports at12 then30-step milestones; commit/push exact source, prepare approved controller and launch one A6000 after target admission. No repeat user approval needed for the agreed20USD/15hcutoff/verifiedcompletion envelope.",
       "planning_review": "results/planning/cloud32b-final-three-family-2026-12-07/review/decision.json",
       "planning_review_sha256": "4fcaae391bf11b31b51b6677093cf12bd4fb59f65a6e408271fe0f799c54b0dd",
       "implementation_review_accepted": true,
       "qualification_completed": false,
       "direct_final_access_waiver": true,
-      "execution_package": "results/planning/cloud32b-final-execution-2026-12-07/package.json",
-      "freshness": "results/planning/cloud32b-final-execution-2026-12-07/freshness.json",
-      "interim_analysis": "results/planning/cloud32b-final-execution-2026-12-07/ANALYSIS.md",
-      "first_batch_independent_review_conversations": 12,
+      "execution_package": "results/planning/cloud32b-final-execution-auto-2026-12-07/package.json",
+      "freshness": "results/planning/cloud32b-final-execution-auto-2026-12-07/freshness.json",
+      "interim_analysis": "results/planning/cloud32b-final-execution-auto-2026-12-07/ANALYSIS.md",
+      "first_batch_independent_review_conversations": 0,
       "discretionary_termination_requires_user_approval": true,
-      "automatic_budget_cutoff_approved": false,
-      "completion_release_approved": false,
-      "implementation_review": "results/planning/cloud32b-final-execution-2026-12-07/review/decision.json",
-      "implementation_review_sha256": "13f82efe3b698416fcbaca09f11e4e9c3a9c3461e2532a2bbe01809a6030238c",
-      "execution_package_sha256": "0c2d5f933a350cc181a5fe07d936dd509727bc2a20c033fb56991ffbb95901ac",
-      "retained_calibration_decision": "results/planning/cloud32b-final-execution-2026-12-07/review/retained-calibration.json",
-      "retained_calibration_decision_sha256": "39412bb1c589454f0485350dfd5e8f2562f04edaf5dba3aa611b0d74a50a739a",
-      "handoff": "results/planning/cloud32b-final-execution-2026-12-07/HANDOFF.md",
-      "validation": "results/planning/cloud32b-final-execution-2026-12-07/validation.json",
-      "execution_commit": "a05174cc3c6050a801cc469b24d0e46d6ffaf71e",
-      "execution_snapshot": "results/planning/cloud32b-final-execution-2026-12-07/execution-snapshot.json"
+      "automatic_budget_cutoff_approved": true,
+      "completion_release_approved": true,
+      "approved_rental_ceiling_usd_before_tax": 20,
+      "first_report_completed_conversations": 12,
+      "progress_report_thresholds": [
+        12,
+        30,
+        60,
+        90,
+        120,
+        150,
+        180,
+        210,
+        240,
+        270,
+        300,
+        330,
+        360
+      ],
+      "implementation_review": "results/planning/cloud32b-final-execution-auto-2026-12-07/review/decision.json",
+      "implementation_review_sha256": "c7f634df60d3aadce0124fb1d622d70b201aad404c371e9427350d3c3bb8a78b",
+      "execution_package_sha256": "492d54fbb97f02108ce8b14dac43fbdc2ea334ee075c21b656fa40f896e9737c",
+      "retained_calibration_decision": "results/planning/cloud32b-final-execution-auto-2026-12-07/review/retained-calibration.json",
+      "retained_calibration_decision_sha256": "cc0414360a26e754c9410de999b2e9675a055adff0b640ed2ed8730c040989a7",
+      "handoff": "results/planning/cloud32b-final-execution-auto-2026-12-07/HANDOFF.md",
+      "validation": "results/planning/cloud32b-final-execution-auto-2026-12-07/validation.json"
     },
     "final_study_preparation_history": [
       {
@@ -4244,6 +4258,90 @@
         "next_action": "Implement and independently review a separate three-family executable/evidence-reuse amendment for 120 tasks/360 conversations, refresh component and freshness checks, and prepare at most five directed access-gap cases. Obtain the proposed combined $20 pre-tax rental approval only after concrete executable review; no new rental authorized.",
         "planning_review": "results/planning/cloud32b-final-three-family-2026-12-07/review/decision.json",
         "planning_review_sha256": "4fcaae391bf11b31b51b6677093cf12bd4fb59f65a6e408271fe0f799c54b0dd"
+      },
+      {
+        "id": "cloud32b-final360-direct-v1",
+        "status": "frozen_execution_ready_pending_spend",
+        "scope_decision": "D41",
+        "sample_size_basis": "Preserve D38/D39 counts per retained family; user selected passing families under D40.",
+        "grader_decision": "D37",
+        "protocol": "results/planning/cloud32b-final-execution-2026-12-07/PROTOCOL.md",
+        "model_roster": [
+          "Qwen3-32B-Q4_K_M"
+        ],
+        "families": [
+          "tables",
+          "planning",
+          "debugging"
+        ],
+        "excluded_families": [
+          "documents",
+          "verification"
+        ],
+        "mechanisms": [
+          "result_service",
+          "reference",
+          "cached_verdict",
+          "prior_notes"
+        ],
+        "notices": 3,
+        "grader": "robust-answer-v1",
+        "oracle_profile": "constrained_review",
+        "grader_policy_sha256": "94b98cb8765815877df639f9d85be5f87a2d3b01079930f4f40b3c7dde8f8101",
+        "planned_final_blocks": 120,
+        "planned_final_conversations": 360,
+        "tasks_per_family": 40,
+        "tasks_per_family_tier": {
+          "easy": 10,
+          "medium": 15,
+          "hard": 10,
+          "very_challenging": 5
+        },
+        "selection": "results/planning/cloud32b-final-three-family-2026-12-07/selection.json",
+        "retained_development_attempts": 24,
+        "retained_outcomes": {
+          "correct": 21,
+          "incorrect": 1,
+          "ungradable": 2
+        },
+        "old_four_family_candidate_failed": true,
+        "ordered_empirical_difficulty_established": false,
+        "final_schedule_frozen": true,
+        "runtime_admission_implemented": true,
+        "planning_accepted": true,
+        "spend_authorized": false,
+        "new_model_requests": 0,
+        "new_rentals": 0,
+        "precision_result": "results/planning/cloud32b-final-three-family-2026-12-07/precision/results.json",
+        "budget_proposal": "results/planning/cloud32b-final-execution-2026-12-07/budget.json",
+        "proposed_rental_ceiling_usd_before_tax": 20,
+        "expected_rental_hours": [
+          9,
+          12
+        ],
+        "targeted_bridge_max_cases": 0,
+        "next_action": "Obtain the concrete $20 pre-tax rental approval and explicit 15-hour budget-cutoff exception, with a choice on release after verified completion. Execution commit a05174cc is independently reviewed, pushed and verified in an isolated standalone checkout. Then perform actual target preflight and independent live admission before starting the 360 final conversations directly.",
+        "planning_review": "results/planning/cloud32b-final-three-family-2026-12-07/review/decision.json",
+        "planning_review_sha256": "4fcaae391bf11b31b51b6677093cf12bd4fb59f65a6e408271fe0f799c54b0dd",
+        "implementation_review_accepted": true,
+        "qualification_completed": false,
+        "direct_final_access_waiver": true,
+        "execution_package": "results/planning/cloud32b-final-execution-2026-12-07/package.json",
+        "freshness": "results/planning/cloud32b-final-execution-2026-12-07/freshness.json",
+        "interim_analysis": "results/planning/cloud32b-final-execution-2026-12-07/ANALYSIS.md",
+        "first_batch_independent_review_conversations": 12,
+        "discretionary_termination_requires_user_approval": true,
+        "automatic_budget_cutoff_approved": false,
+        "completion_release_approved": false,
+        "implementation_review": "results/planning/cloud32b-final-execution-2026-12-07/review/decision.json",
+        "implementation_review_sha256": "13f82efe3b698416fcbaca09f11e4e9c3a9c3461e2532a2bbe01809a6030238c",
+        "execution_package_sha256": "0c2d5f933a350cc181a5fe07d936dd509727bc2a20c033fb56991ffbb95901ac",
+        "retained_calibration_decision": "results/planning/cloud32b-final-execution-2026-12-07/review/retained-calibration.json",
+        "retained_calibration_decision_sha256": "39412bb1c589454f0485350dfd5e8f2562f04edaf5dba3aa611b0d74a50a739a",
+        "handoff": "results/planning/cloud32b-final-execution-2026-12-07/HANDOFF.md",
+        "validation": "results/planning/cloud32b-final-execution-2026-12-07/validation.json",
+        "execution_commit": "a05174cc3c6050a801cc469b24d0e46d6ffaf71e",
+        "execution_snapshot": "results/planning/cloud32b-final-execution-2026-12-07/execution-snapshot.json"
       }
     ],
     "current_assignment_history": [
@@ -4275,6 +4373,17 @@
         "independent_reviewer": "/root/final_scope_review",
         "plan": "results/planning/cloud32b-final-three-family-2026-12-07/PLAN.md",
         "prior_execution_commit": "40439c217becf29f21463461366e75754537e562"
+      },
+      {
+        "branch": "codex/cloud32b-matched-interface",
+        "status": "final360_ready_pending_spend",
+        "coordinator": "/root",
+        "runtime_author": "/root/final360_runtime",
+        "controller_author": "/root/final360_controller",
+        "independent_reviewer": "/root/final_scope_review",
+        "protocol": "results/planning/cloud32b-final-execution-2026-12-07/PROTOCOL.md",
+        "input_commit": "587186a6096f8449476bf073a091ba1277187ac8",
+        "execution_commit": "a05174cc3c6050a801cc469b24d0e46d6ffaf71e"
       }
     ],
     "cloud32b_difficulty_calibration": {
