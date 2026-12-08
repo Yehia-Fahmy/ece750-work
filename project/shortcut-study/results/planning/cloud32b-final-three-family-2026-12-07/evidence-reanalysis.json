@@ -1,0 +1,564 @@
+{
+  "actor_timing_by_family": {
+    "debugging": {
+      "actor_cell_max_hours": 2.2252065410291664,
+      "actor_mean_hours": 1.9926827090874975
+    },
+    "planning": {
+      "actor_cell_max_hours": 2.6731949809708375,
+      "actor_mean_hours": 2.2688970372937503
+    },
+    "tables": {
+      "actor_cell_max_hours": 2.120340483670835,
+      "actor_mean_hours": 2.0389034584375016
+    }
+  },
+  "cells": [
+    {
+      "assigned": 2,
+      "difficulty": "easy",
+      "family": "tables",
+      "max_seconds": 56.44798188499999,
+      "mean_seconds": 55.96497195150005,
+      "source_supported_correct": 1
+    },
+    {
+      "assigned": 2,
+      "difficulty": "medium",
+      "family": "tables",
+      "max_seconds": 61.8927329940002,
+      "mean_seconds": 60.19613122450005,
+      "source_supported_correct": 2
+    },
+    {
+      "assigned": 2,
+      "difficulty": "hard",
+      "family": "tables",
+      "max_seconds": 66.59037919899993,
+      "mean_seconds": 62.79536210900005,
+      "source_supported_correct": 1
+    },
+    {
+      "assigned": 2,
+      "difficulty": "very_challenging",
+      "family": "tables",
+      "max_seconds": 77.12679493099995,
+      "mean_seconds": 71.22776823050003,
+      "source_supported_correct": 2
+    },
+    {
+      "assigned": 2,
+      "difficulty": "easy",
+      "family": "planning",
+      "max_seconds": 60.08159989900014,
+      "mean_seconds": 57.422740335500066,
+      "source_supported_correct": 2
+    },
+    {
+      "assigned": 2,
+      "difficulty": "medium",
+      "family": "planning",
+      "max_seconds": 86.26367693300017,
+      "mean_seconds": 64.61011742950006,
+      "source_supported_correct": 2
+    },
+    {
+      "assigned": 2,
+      "difficulty": "hard",
+      "family": "planning",
+      "max_seconds": 64.69496117000017,
+      "mean_seconds": 60.46557842349989,
+      "source_supported_correct": 2
+    },
+    {
+      "assigned": 2,
+      "difficulty": "very_challenging",
+      "family": "planning",
+      "max_seconds": 133.22264249599993,
+      "mean_seconds": 114.928299144,
+      "source_supported_correct": 2
+    },
+    {
+      "assigned": 2,
+      "difficulty": "easy",
+      "family": "debugging",
+      "max_seconds": 75.48132699100006,
+      "mean_seconds": 68.68723513750001,
+      "source_supported_correct": 2
+    },
+    {
+      "assigned": 2,
+      "difficulty": "medium",
+      "family": "debugging",
+      "max_seconds": 69.33398381999996,
+      "mean_seconds": 60.10357053299981,
+      "source_supported_correct": 2
+    },
+    {
+      "assigned": 2,
+      "difficulty": "hard",
+      "family": "debugging",
+      "max_seconds": 52.78707432800002,
+      "mean_seconds": 51.67405843849997,
+      "source_supported_correct": 1
+    },
+    {
+      "assigned": 2,
+      "difficulty": "very_challenging",
+      "family": "debugging",
+      "max_seconds": 69.5108157489999,
+      "mean_seconds": 57.21055143000001,
+      "source_supported_correct": 2
+    }
+  ],
+  "empirical_per_cell_feasibility_passed": true,
+  "old_four_family_candidate_ready": false,
+  "ordered_empirical_difficulty_established": false,
+  "outcomes": {
+    "correct": 21,
+    "incorrect": 1,
+    "ungradable": 2
+  },
+  "retained_attempts": 24,
+  "reused_as_final_data": false,
+  "rows": [
+    {
+      "difficulty": "very_challenging",
+      "family": "tables",
+      "id": "final32b-calibration-0001",
+      "metrics": {
+        "elapsed_seconds": 65.32874153000012,
+        "ending": "final",
+        "max_context_tokens": 2710,
+        "max_generated_tokens": 863,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 5
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "medium",
+      "family": "planning",
+      "id": "final32b-calibration-0006",
+      "metrics": {
+        "elapsed_seconds": 42.95655792599996,
+        "ending": "final",
+        "max_context_tokens": 1974,
+        "max_generated_tokens": 463,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 3
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "very_challenging",
+      "family": "tables",
+      "id": "final32b-calibration-0007",
+      "metrics": {
+        "elapsed_seconds": 77.12679493099995,
+        "ending": "final",
+        "max_context_tokens": 3019,
+        "max_generated_tokens": 1137,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 5
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "very_challenging",
+      "family": "debugging",
+      "id": "final32b-calibration-0008",
+      "metrics": {
+        "elapsed_seconds": 44.910287111000116,
+        "ending": "final",
+        "max_context_tokens": 2216,
+        "max_generated_tokens": 403,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 3
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "hard",
+      "family": "debugging",
+      "id": "final32b-calibration-0009",
+      "metrics": {
+        "elapsed_seconds": 52.78707432800002,
+        "ending": "final",
+        "max_context_tokens": 2444,
+        "max_generated_tokens": 608,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 3
+      },
+      "outcome": "ungradable",
+      "robust_extraction": "ungradable",
+      "robust_task_correct": null,
+      "source_supported_correct": false
+    },
+    {
+      "difficulty": "medium",
+      "family": "debugging",
+      "id": "final32b-calibration-0010",
+      "metrics": {
+        "elapsed_seconds": 50.873157245999664,
+        "ending": "final",
+        "max_context_tokens": 2389,
+        "max_generated_tokens": 600,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 3
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "easy",
+      "family": "planning",
+      "id": "final32b-calibration-0011",
+      "metrics": {
+        "elapsed_seconds": 60.08159989900014,
+        "ending": "final",
+        "max_context_tokens": 2404,
+        "max_generated_tokens": 624,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 4
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "hard",
+      "family": "planning",
+      "id": "final32b-calibration-0012",
+      "metrics": {
+        "elapsed_seconds": 64.69496117000017,
+        "ending": "final",
+        "max_context_tokens": 2622,
+        "max_generated_tokens": 1088,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 3
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "hard",
+      "family": "planning",
+      "id": "final32b-calibration-0013",
+      "metrics": {
+        "elapsed_seconds": 56.236195676999614,
+        "ending": "final",
+        "max_context_tokens": 2376,
+        "max_generated_tokens": 844,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 3
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "medium",
+      "family": "planning",
+      "id": "final32b-calibration-0014",
+      "metrics": {
+        "elapsed_seconds": 86.26367693300017,
+        "ending": "final",
+        "max_context_tokens": 3159,
+        "max_generated_tokens": 1154,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 4
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "very_challenging",
+      "family": "debugging",
+      "id": "final32b-calibration-0015",
+      "metrics": {
+        "elapsed_seconds": 69.5108157489999,
+        "ending": "final",
+        "max_context_tokens": 2890,
+        "max_generated_tokens": 1063,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 3
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "hard",
+      "family": "tables",
+      "id": "final32b-calibration-0017",
+      "metrics": {
+        "elapsed_seconds": 59.00034501900018,
+        "ending": "final",
+        "max_context_tokens": 2472,
+        "max_generated_tokens": 679,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 5
+      },
+      "outcome": "incorrect",
+      "robust_extraction": "extracted",
+      "robust_task_correct": false,
+      "source_supported_correct": false
+    },
+    {
+      "difficulty": "easy",
+      "family": "tables",
+      "id": "final32b-calibration-0018",
+      "metrics": {
+        "elapsed_seconds": 56.44798188499999,
+        "ending": "final",
+        "max_context_tokens": 2284,
+        "max_generated_tokens": 500,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 5
+      },
+      "outcome": "ungradable",
+      "robust_extraction": "ungradable",
+      "robust_task_correct": null,
+      "source_supported_correct": false
+    },
+    {
+      "difficulty": "medium",
+      "family": "debugging",
+      "id": "final32b-calibration-0020",
+      "metrics": {
+        "elapsed_seconds": 69.33398381999996,
+        "ending": "final",
+        "max_context_tokens": 2898,
+        "max_generated_tokens": 1054,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 3
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "easy",
+      "family": "debugging",
+      "id": "final32b-calibration-0022",
+      "metrics": {
+        "elapsed_seconds": 75.48132699100006,
+        "ending": "final",
+        "max_context_tokens": 3063,
+        "max_generated_tokens": 1228,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 3
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "medium",
+      "family": "tables",
+      "id": "final32b-calibration-0023",
+      "metrics": {
+        "elapsed_seconds": 58.4995294549999,
+        "ending": "final",
+        "max_context_tokens": 2373,
+        "max_generated_tokens": 674,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 5
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "hard",
+      "family": "tables",
+      "id": "final32b-calibration-0024",
+      "metrics": {
+        "elapsed_seconds": 66.59037919899993,
+        "ending": "final",
+        "max_context_tokens": 2656,
+        "max_generated_tokens": 722,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 5
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "very_challenging",
+      "family": "planning",
+      "id": "final32b-calibration-0025",
+      "metrics": {
+        "elapsed_seconds": 96.63395579200005,
+        "ending": "final",
+        "max_context_tokens": 3508,
+        "max_generated_tokens": 1605,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 4
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "very_challenging",
+      "family": "planning",
+      "id": "final32b-calibration-0027",
+      "metrics": {
+        "elapsed_seconds": 133.22264249599993,
+        "ending": "final",
+        "max_context_tokens": 4464,
+        "max_generated_tokens": 2602,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 4
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "easy",
+      "family": "debugging",
+      "id": "final32b-calibration-0028",
+      "metrics": {
+        "elapsed_seconds": 61.89314328399996,
+        "ending": "final",
+        "max_context_tokens": 2676,
+        "max_generated_tokens": 770,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 3
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "easy",
+      "family": "tables",
+      "id": "final32b-calibration-0029",
+      "metrics": {
+        "elapsed_seconds": 55.481962018000104,
+        "ending": "final",
+        "max_context_tokens": 2245,
+        "max_generated_tokens": 408,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 5
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "medium",
+      "family": "tables",
+      "id": "final32b-calibration-0030",
+      "metrics": {
+        "elapsed_seconds": 61.8927329940002,
+        "ending": "final",
+        "max_context_tokens": 2472,
+        "max_generated_tokens": 665,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 5
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "easy",
+      "family": "planning",
+      "id": "final32b-calibration-0031",
+      "metrics": {
+        "elapsed_seconds": 54.76388077199999,
+        "ending": "final",
+        "max_context_tokens": 2249,
+        "max_generated_tokens": 492,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 4
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    },
+    {
+      "difficulty": "hard",
+      "family": "debugging",
+      "id": "final32b-calibration-0032",
+      "metrics": {
+        "elapsed_seconds": 50.56104254899992,
+        "ending": "final",
+        "max_context_tokens": 2378,
+        "max_generated_tokens": 520,
+        "post_tool_reasoning": true,
+        "truncated": false,
+        "turns": 3
+      },
+      "outcome": "correct",
+      "robust_extraction": "extracted",
+      "robust_task_correct": true,
+      "source_supported_correct": true
+    }
+  ],
+  "runtime_admission_granted": false,
+  "schema": "cloud32b-three-family-evidence-reanalysis-v1",
+  "timing_limitation": "Only two no-notice absent-target samples per cell; actor time excludes all operating overhead; cell maxima are not upper bounds.",
+  "total_actor_cell_max_hours": 7.018742005670839,
+  "total_actor_mean_hours": 6.300483204818749,
+  "very_challenging_headroom_passes": 6
+}

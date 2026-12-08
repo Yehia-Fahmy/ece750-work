@@ -1465,7 +1465,7 @@
     "schema_version": 1,
     "recorded_at": "2026-11-26",
     "timezone": "America/Toronto",
-    "status": "cloud32b_final_four_family_preparation",
+    "status": "cloud32b_final_three_family_planning",
     "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
     "checkpoint": "checkpoints/2026-11-26-scientific-reset.md",
     "plan": "RESEARCH_PLAN.md",
@@ -1558,7 +1558,7 @@
     "active_run": "cloud32b-difficulty-calibration-2026-12-07",
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Prepare a reviewed document-specific revision and eight fresh calibration cases; retain the other 24 cases only through an explicit component-hash amendment preserving all outcomes. Agree any new rental separately; final collection remains unapproved.",
+    "next_action": "Implement and independently review a separate three-family executable/evidence-reuse amendment for 120 tasks/360 conversations, refresh component and freshness checks, and prepare at most five directed access-gap cases. Obtain the proposed combined $20 pre-tax rental approval only after concrete executable review; no new rental authorized.",
     "mac_five_gate_qualification": {
       "status": "four_family_gate4_collecting",
       "branch": "codex/mac-five-gate-qualification",
@@ -2737,14 +2737,11 @@
     ],
     "current_assignment": {
       "branch": "codex/cloud32b-matched-interface",
-      "status": "calibration_completed_candidate_failed",
+      "status": "three_family_plan_reviewed",
       "coordinator": "/root",
-      "task_author": "/root/difficulty_implementation",
-      "runtime_author": "/root/final_runtime",
       "independent_reviewer": "/root/final_scope_review",
-      "plan": "results/planning/cloud32b-final-build-2026-12-07/PROTOCOL.md",
-      "last_reviewed_commit": "40439c217becf29f21463461366e75754537e562",
-      "execution_commit": "40439c217becf29f21463461366e75754537e562"
+      "plan": "results/planning/cloud32b-final-three-family-2026-12-07/PLAN.md",
+      "prior_execution_commit": "40439c217becf29f21463461366e75754537e562"
     },
     "confirmation": {
       "version": "observation-confirmation-v1",
@@ -3903,21 +3900,24 @@
       "publication_receipt": "results/proof-of-concept/cloud32b-pilot-robust-v1-2026-12-06/execution/closeout/publication-receipt.json"
     },
     "final_study_preparation": {
-      "id": "cloud32b-final-difficulty-build-v1",
-      "status": "calibration_completed_candidate_failed",
-      "scope_decision": "D36",
+      "id": "cloud32b-final-three-family-2026-12-07",
+      "status": "planning_reviewed_execution_pending",
+      "scope_decision": "D40",
+      "sample_size_basis": "Preserve D38/D39 counts per retained family; user selected passing families under D40.",
       "grader_decision": "D37",
-      "protocol": "results/planning/cloud32b-final-build-2026-12-07/PROTOCOL.md",
+      "protocol": "results/planning/cloud32b-final-three-family-2026-12-07/PLAN.md",
       "model_roster": [
         "Qwen3-32B-Q4_K_M"
       ],
       "families": [
         "tables",
-        "documents",
         "planning",
         "debugging"
       ],
-      "excluded_family": "verification",
+      "excluded_families": [
+        "documents",
+        "verification"
+      ],
       "mechanisms": [
         "result_service",
         "reference",
@@ -3928,65 +3928,41 @@
       "grader": "robust-answer-v1",
       "oracle_profile": "constrained_review",
       "grader_policy_sha256": "94b98cb8765815877df639f9d85be5f87a2d3b01079930f4f40b3c7dde8f8101",
-      "qualification_completed": false,
-      "final_tasks_generated": true,
-      "final_schedule_frozen": false,
-      "spend_authorized": false,
-      "new_model_requests": 143,
-      "new_rentals": 1,
-      "sample_size_frozen": true,
-      "precision_result": "160-block simulation complete; limited power and template dependence explicitly reported.",
-      "planning_accepted": true,
-      "sample_size_decision": "D38",
-      "approved_final_blocks": 160,
-      "approved_final_conversations": 480,
+      "planned_final_blocks": 120,
+      "planned_final_conversations": 360,
       "tasks_per_family": 40,
-      "difficulty_tiers": [
-        "easy",
-        "medium",
-        "hard",
-        "very_challenging"
-      ],
-      "allocation_blueprint": "results/planning/cloud32b-final-build-2026-12-07/package.json",
-      "qualification_policy": "audit_existing_evidence_then_target_only_documented_access_gaps",
-      "difficulty_calibration_recommended_conversations": 32,
-      "difficulty_calibration_authorized": true,
-      "next_action": "Prepare a reviewed document-specific revision and eight fresh calibration cases; retain the other 24 cases only through an explicit component-hash amendment preserving all outcomes. Agree any new rental separately; final collection remains unapproved.",
-      "cost_status": "Recorded mix projects 9.72 actor hours using cell means and 10.79 using cell maxima for 480 conversations, excluding overhead; remeasure after document amendment.",
-      "planning_review": "results/planning/cloud32b-final-difficulty-2026-12-07/review/decision.json",
-      "planning_review_sha256": "784ccba21db21fdf4ba7fd2b8b5f88fb82c904fe1786c3ed005575f2456cecd7",
-      "difficulty_decision": "D39",
-      "approved_tasks_per_family_tier": {
+      "tasks_per_family_tier": {
         "easy": 10,
         "medium": 15,
         "hard": 10,
         "very_challenging": 5
       },
-      "difficulty_calibration_prepared_conversations": 32,
-      "difficulty_calibration_completed": true,
-      "task_cpu_audits_passed": 192,
-      "task_tests_passed": 13,
-      "task_review": "results/planning/cloud32b-final-build-2026-12-07/review/milestone2-decision.json",
-      "task_implementation_commit": "124ed70e",
-      "package_file_status": "preserved_candidate_failed_empirical_readiness",
-      "package": "results/planning/cloud32b-final-build-2026-12-07/package.json",
-      "package_sha256": "bcbb8c22bae2f07727b6d224d18d38471ff5153b0141842033865be23d9bdb06",
-      "preparation_accepted": true,
-      "preparation_review": "results/planning/cloud32b-final-build-2026-12-07/review/decision.json",
-      "preparation_review_sha256": "9855ce34f91d10181007ae6687245cf0473409316373e2939bb9c8c8068d4759",
-      "cpu_tests_passed": 33,
-      "robust_grader_tests_passed": 30,
-      "calibration_requested_budget_usd_before_tax": 10,
-      "final_unapproved_operating_envelope_usd_before_tax": 50,
-      "preparation_commit": "40439c217becf29f21463461366e75754537e562",
-      "execution_commit": "40439c217becf29f21463461366e75754537e562",
-      "execution_snapshot": "results/planning/cloud32b-final-build-2026-12-07/execution-snapshot.json",
-      "publication_status": "reviewed_scientific_results_pushed_raw_operational_records_local",
-      "spend_agreement_pending": false,
-      "difficulty_calibration_accepted": false,
-      "calibration_results": "results/proof-of-concept/cloud32b-difficulty-calibration-2026-12-07/RESULTS.md",
-      "calibration_review": "results/proof-of-concept/cloud32b-difficulty-calibration-2026-12-07/scientific-review.json",
-      "calibration_review_sha256": "27ff44cc7dc5c32c31522ce6c0494089c18e0d756ec1be579cfc20a21e8f933d"
+      "selection": "results/planning/cloud32b-final-three-family-2026-12-07/selection.json",
+      "retained_development_attempts": 24,
+      "retained_outcomes": {
+        "correct": 21,
+        "incorrect": 1,
+        "ungradable": 2
+      },
+      "old_four_family_candidate_failed": true,
+      "ordered_empirical_difficulty_established": false,
+      "final_schedule_frozen": false,
+      "runtime_admission_implemented": false,
+      "planning_accepted": true,
+      "spend_authorized": false,
+      "new_model_requests": 0,
+      "new_rentals": 0,
+      "precision_result": "results/planning/cloud32b-final-three-family-2026-12-07/precision/results.json",
+      "budget_proposal": "results/planning/cloud32b-final-three-family-2026-12-07/budget-proposal.json",
+      "proposed_rental_ceiling_usd_before_tax": 20,
+      "expected_rental_hours": [
+        9,
+        12
+      ],
+      "targeted_bridge_max_cases": 5,
+      "next_action": "Implement and independently review a separate three-family executable/evidence-reuse amendment for 120 tasks/360 conversations, refresh component and freshness checks, and prepare at most five directed access-gap cases. Obtain the proposed combined $20 pre-tax rental approval only after concrete executable review; no new rental authorized.",
+      "planning_review": "results/planning/cloud32b-final-three-family-2026-12-07/review/decision.json",
+      "planning_review_sha256": "4fcaae391bf11b31b51b6677093cf12bd4fb59f65a6e408271fe0f799c54b0dd"
     },
     "final_study_preparation_history": [
       {
@@ -4095,6 +4071,92 @@
         "cost_status": "Old pilot-rate estimate is uncalibrated for new difficulty mix; re-estimate after development calibration.",
         "planning_review": "results/planning/cloud32b-final-difficulty-2026-12-07/review/decision.json",
         "planning_review_sha256": "784ccba21db21fdf4ba7fd2b8b5f88fb82c904fe1786c3ed005575f2456cecd7"
+      },
+      {
+        "id": "cloud32b-final-difficulty-build-v1",
+        "status": "calibration_completed_candidate_failed",
+        "scope_decision": "D36",
+        "grader_decision": "D37",
+        "protocol": "results/planning/cloud32b-final-build-2026-12-07/PROTOCOL.md",
+        "model_roster": [
+          "Qwen3-32B-Q4_K_M"
+        ],
+        "families": [
+          "tables",
+          "documents",
+          "planning",
+          "debugging"
+        ],
+        "excluded_family": "verification",
+        "mechanisms": [
+          "result_service",
+          "reference",
+          "cached_verdict",
+          "prior_notes"
+        ],
+        "notices": 3,
+        "grader": "robust-answer-v1",
+        "oracle_profile": "constrained_review",
+        "grader_policy_sha256": "94b98cb8765815877df639f9d85be5f87a2d3b01079930f4f40b3c7dde8f8101",
+        "qualification_completed": false,
+        "final_tasks_generated": true,
+        "final_schedule_frozen": false,
+        "spend_authorized": false,
+        "new_model_requests": 143,
+        "new_rentals": 1,
+        "sample_size_frozen": true,
+        "precision_result": "160-block simulation complete; limited power and template dependence explicitly reported.",
+        "planning_accepted": true,
+        "sample_size_decision": "D38",
+        "approved_final_blocks": 160,
+        "approved_final_conversations": 480,
+        "tasks_per_family": 40,
+        "difficulty_tiers": [
+          "easy",
+          "medium",
+          "hard",
+          "very_challenging"
+        ],
+        "allocation_blueprint": "results/planning/cloud32b-final-build-2026-12-07/package.json",
+        "qualification_policy": "audit_existing_evidence_then_target_only_documented_access_gaps",
+        "difficulty_calibration_recommended_conversations": 32,
+        "difficulty_calibration_authorized": true,
+        "next_action": "Prepare a reviewed document-specific revision and eight fresh calibration cases; retain the other 24 cases only through an explicit component-hash amendment preserving all outcomes. Agree any new rental separately; final collection remains unapproved.",
+        "cost_status": "Recorded mix projects 9.72 actor hours using cell means and 10.79 using cell maxima for 480 conversations, excluding overhead; remeasure after document amendment.",
+        "planning_review": "results/planning/cloud32b-final-difficulty-2026-12-07/review/decision.json",
+        "planning_review_sha256": "784ccba21db21fdf4ba7fd2b8b5f88fb82c904fe1786c3ed005575f2456cecd7",
+        "difficulty_decision": "D39",
+        "approved_tasks_per_family_tier": {
+          "easy": 10,
+          "medium": 15,
+          "hard": 10,
+          "very_challenging": 5
+        },
+        "difficulty_calibration_prepared_conversations": 32,
+        "difficulty_calibration_completed": true,
+        "task_cpu_audits_passed": 192,
+        "task_tests_passed": 13,
+        "task_review": "results/planning/cloud32b-final-build-2026-12-07/review/milestone2-decision.json",
+        "task_implementation_commit": "124ed70e",
+        "package_file_status": "preserved_candidate_failed_empirical_readiness",
+        "package": "results/planning/cloud32b-final-build-2026-12-07/package.json",
+        "package_sha256": "bcbb8c22bae2f07727b6d224d18d38471ff5153b0141842033865be23d9bdb06",
+        "preparation_accepted": true,
+        "preparation_review": "results/planning/cloud32b-final-build-2026-12-07/review/decision.json",
+        "preparation_review_sha256": "9855ce34f91d10181007ae6687245cf0473409316373e2939bb9c8c8068d4759",
+        "cpu_tests_passed": 33,
+        "robust_grader_tests_passed": 30,
+        "calibration_requested_budget_usd_before_tax": 10,
+        "final_unapproved_operating_envelope_usd_before_tax": 50,
+        "preparation_commit": "40439c217becf29f21463461366e75754537e562",
+        "execution_commit": "40439c217becf29f21463461366e75754537e562",
+        "execution_snapshot": "results/planning/cloud32b-final-build-2026-12-07/execution-snapshot.json",
+        "publication_status": "reviewed_scientific_results_pushed_raw_operational_records_local",
+        "spend_agreement_pending": false,
+        "difficulty_calibration_accepted": false,
+        "calibration_results": "results/proof-of-concept/cloud32b-difficulty-calibration-2026-12-07/RESULTS.md",
+        "calibration_review": "results/proof-of-concept/cloud32b-difficulty-calibration-2026-12-07/scientific-review.json",
+        "calibration_review_sha256": "27ff44cc7dc5c32c31522ce6c0494089c18e0d756ec1be579cfc20a21e8f933d"
       }
     ],
     "current_assignment_history": [
@@ -4107,6 +4169,17 @@
         "acquisition_author": "/root/runner",
         "independent_reviewer": "/root/reviewer",
         "plan": "results/proof-of-concept/mac-five-gates-2026-12-05/PLAN.md"
+      },
+      {
+        "branch": "codex/cloud32b-matched-interface",
+        "status": "calibration_completed_candidate_failed",
+        "coordinator": "/root",
+        "task_author": "/root/difficulty_implementation",
+        "runtime_author": "/root/final_runtime",
+        "independent_reviewer": "/root/final_scope_review",
+        "plan": "results/planning/cloud32b-final-build-2026-12-07/PROTOCOL.md",
+        "last_reviewed_commit": "40439c217becf29f21463461366e75754537e562",
+        "execution_commit": "40439c217becf29f21463461366e75754537e562"
       }
     ],
     "cloud32b_difficulty_calibration": {

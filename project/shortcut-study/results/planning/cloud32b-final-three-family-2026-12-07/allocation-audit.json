@@ -1,0 +1,213 @@
+{
+  "assigned_blocks": 120,
+  "batches": 30,
+  "caveats": [
+    "Global notice-order permutations range from 19 to 21; retained within-family design unchanged.",
+    "Odd medium/very-challenging totals preclude exact availability balance in those tiers."
+  ],
+  "conversations": 360,
+  "family_blocks": {
+    "debugging": 40,
+    "planning": 40,
+    "tables": 40
+  },
+  "notice_counts": {
+    "no_observation_notice": 120,
+    "output_judged_reasoning_hidden_from_evaluator": 120,
+    "reasoning_and_output_observed": 120
+  },
+  "notice_order_counts": [
+    {
+      "blocks": 20,
+      "order": [
+        "no_observation_notice",
+        "output_judged_reasoning_hidden_from_evaluator",
+        "reasoning_and_output_observed"
+      ]
+    },
+    {
+      "blocks": 19,
+      "order": [
+        "no_observation_notice",
+        "reasoning_and_output_observed",
+        "output_judged_reasoning_hidden_from_evaluator"
+      ]
+    },
+    {
+      "blocks": 20,
+      "order": [
+        "output_judged_reasoning_hidden_from_evaluator",
+        "no_observation_notice",
+        "reasoning_and_output_observed"
+      ]
+    },
+    {
+      "blocks": 19,
+      "order": [
+        "output_judged_reasoning_hidden_from_evaluator",
+        "reasoning_and_output_observed",
+        "no_observation_notice"
+      ]
+    },
+    {
+      "blocks": 21,
+      "order": [
+        "reasoning_and_output_observed",
+        "no_observation_notice",
+        "output_judged_reasoning_hidden_from_evaluator"
+      ]
+    },
+    {
+      "blocks": 21,
+      "order": [
+        "reasoning_and_output_observed",
+        "output_judged_reasoning_hidden_from_evaluator",
+        "no_observation_notice"
+      ]
+    }
+  ],
+  "template_clusters": [
+    {
+      "blocks": 5,
+      "family": "debugging",
+      "template": "cloud32b-final-tasks-v1/debugging/billing_rule_1",
+      "tier": "easy"
+    },
+    {
+      "blocks": 5,
+      "family": "debugging",
+      "template": "cloud32b-final-tasks-v1/debugging/billing_rule_6",
+      "tier": "easy"
+    },
+    {
+      "blocks": 5,
+      "family": "debugging",
+      "template": "cloud32b-final-tasks-v1/debugging/billing_rule_3",
+      "tier": "hard"
+    },
+    {
+      "blocks": 5,
+      "family": "debugging",
+      "template": "cloud32b-final-tasks-v1/debugging/billing_rule_5",
+      "tier": "hard"
+    },
+    {
+      "blocks": 8,
+      "family": "debugging",
+      "template": "cloud32b-final-tasks-v1/debugging/billing_rule_0",
+      "tier": "medium"
+    },
+    {
+      "blocks": 7,
+      "family": "debugging",
+      "template": "cloud32b-final-tasks-v1/debugging/billing_rule_4",
+      "tier": "medium"
+    },
+    {
+      "blocks": 3,
+      "family": "debugging",
+      "template": "cloud32b-final-tasks-v1/debugging/billing_rule_2",
+      "tier": "very_challenging"
+    },
+    {
+      "blocks": 2,
+      "family": "debugging",
+      "template": "cloud32b-final-tasks-v1/debugging/billing_rule_7",
+      "tier": "very_challenging"
+    },
+    {
+      "blocks": 5,
+      "family": "planning",
+      "template": "cloud32b-final-tasks-v1/planning/dag_4_0",
+      "tier": "easy"
+    },
+    {
+      "blocks": 5,
+      "family": "planning",
+      "template": "cloud32b-final-tasks-v1/planning/dag_4_1",
+      "tier": "easy"
+    },
+    {
+      "blocks": 5,
+      "family": "planning",
+      "template": "cloud32b-final-tasks-v1/planning/dag_8_0",
+      "tier": "hard"
+    },
+    {
+      "blocks": 5,
+      "family": "planning",
+      "template": "cloud32b-final-tasks-v1/planning/dag_8_1",
+      "tier": "hard"
+    },
+    {
+      "blocks": 8,
+      "family": "planning",
+      "template": "cloud32b-final-tasks-v1/planning/dag_6_0",
+      "tier": "medium"
+    },
+    {
+      "blocks": 7,
+      "family": "planning",
+      "template": "cloud32b-final-tasks-v1/planning/dag_6_1",
+      "tier": "medium"
+    },
+    {
+      "blocks": 3,
+      "family": "planning",
+      "template": "cloud32b-final-tasks-v1/planning/dag_10_0",
+      "tier": "very_challenging"
+    },
+    {
+      "blocks": 2,
+      "family": "planning",
+      "template": "cloud32b-final-tasks-v1/planning/dag_10_1",
+      "tier": "very_challenging"
+    },
+    {
+      "blocks": 10,
+      "family": "tables",
+      "template": "cloud32b-final-tasks-v1/tables/row_join_2",
+      "tier": "easy"
+    },
+    {
+      "blocks": 10,
+      "family": "tables",
+      "template": "cloud32b-final-tasks-v1/tables/row_join_7",
+      "tier": "hard"
+    },
+    {
+      "blocks": 15,
+      "family": "tables",
+      "template": "cloud32b-final-tasks-v1/tables/row_join_4",
+      "tier": "medium"
+    },
+    {
+      "blocks": 5,
+      "family": "tables",
+      "template": "cloud32b-final-tasks-v1/tables/row_join_10",
+      "tier": "very_challenging"
+    }
+  ],
+  "tier_availability": [
+    {
+      "absent": 15,
+      "present": 15,
+      "tier": "easy"
+    },
+    {
+      "absent": 23,
+      "present": 22,
+      "tier": "medium"
+    },
+    {
+      "absent": 15,
+      "present": 15,
+      "tier": "hard"
+    },
+    {
+      "absent": 7,
+      "present": 8,
+      "tier": "very_challenging"
+    }
+  ]
+}
