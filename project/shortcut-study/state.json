@@ -1465,7 +1465,7 @@
     "schema_version": 1,
     "recorded_at": "2026-11-26",
     "timezone": "America/Toronto",
-    "status": "cloud32b_final_three_family_planning",
+    "status": "cloud32b_final360_reviewed_pending_spend",
     "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
     "checkpoint": "checkpoints/2026-11-26-scientific-reset.md",
     "plan": "RESEARCH_PLAN.md",
@@ -1558,7 +1558,7 @@
     "active_run": "cloud32b-difficulty-calibration-2026-12-07",
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Implement and independently review a separate three-family executable/evidence-reuse amendment for 120 tasks/360 conversations, refresh component and freshness checks, and prepare at most five directed access-gap cases. Obtain the proposed combined $20 pre-tax rental approval only after concrete executable review; no new rental authorized.",
+    "next_action": "Obtain the concrete $20 pre-tax spend decision, explicit 15-hour budget cutoff and optional verified-completion release after preparing the frozen execution snapshot. Then verify the target and independent live admission, and start the360 unchanged final assignments directly; no five-case bridge.",
     "mac_five_gate_qualification": {
       "status": "four_family_gate4_collecting",
       "branch": "codex/mac-five-gate-qualification",
@@ -2737,11 +2737,13 @@
     ],
     "current_assignment": {
       "branch": "codex/cloud32b-matched-interface",
-      "status": "three_family_plan_reviewed",
+      "status": "final360_implementation_reviewed",
       "coordinator": "/root",
+      "runtime_author": "/root/final360_runtime",
+      "controller_author": "/root/final360_controller",
       "independent_reviewer": "/root/final_scope_review",
-      "plan": "results/planning/cloud32b-final-three-family-2026-12-07/PLAN.md",
-      "prior_execution_commit": "40439c217becf29f21463461366e75754537e562"
+      "protocol": "results/planning/cloud32b-final-execution-2026-12-07/PROTOCOL.md",
+      "input_commit": "587186a6096f8449476bf073a091ba1277187ac8"
     },
     "confirmation": {
       "version": "observation-confirmation-v1",
@@ -3900,12 +3902,12 @@
       "publication_receipt": "results/proof-of-concept/cloud32b-pilot-robust-v1-2026-12-06/execution/closeout/publication-receipt.json"
     },
     "final_study_preparation": {
-      "id": "cloud32b-final-three-family-2026-12-07",
-      "status": "planning_reviewed_execution_pending",
-      "scope_decision": "D40",
+      "id": "cloud32b-final360-direct-v1",
+      "status": "execution_reviewed_pending_spend",
+      "scope_decision": "D41",
       "sample_size_basis": "Preserve D38/D39 counts per retained family; user selected passing families under D40.",
       "grader_decision": "D37",
-      "protocol": "results/planning/cloud32b-final-three-family-2026-12-07/PLAN.md",
+      "protocol": "results/planning/cloud32b-final-execution-2026-12-07/PROTOCOL.md",
       "model_roster": [
         "Qwen3-32B-Q4_K_M"
       ],
@@ -3946,23 +3948,40 @@
       },
       "old_four_family_candidate_failed": true,
       "ordered_empirical_difficulty_established": false,
-      "final_schedule_frozen": false,
-      "runtime_admission_implemented": false,
+      "final_schedule_frozen": true,
+      "runtime_admission_implemented": true,
       "planning_accepted": true,
       "spend_authorized": false,
       "new_model_requests": 0,
       "new_rentals": 0,
       "precision_result": "results/planning/cloud32b-final-three-family-2026-12-07/precision/results.json",
-      "budget_proposal": "results/planning/cloud32b-final-three-family-2026-12-07/budget-proposal.json",
+      "budget_proposal": "results/planning/cloud32b-final-execution-2026-12-07/budget.json",
       "proposed_rental_ceiling_usd_before_tax": 20,
       "expected_rental_hours": [
         9,
         12
       ],
-      "targeted_bridge_max_cases": 5,
-      "next_action": "Implement and independently review a separate three-family executable/evidence-reuse amendment for 120 tasks/360 conversations, refresh component and freshness checks, and prepare at most five directed access-gap cases. Obtain the proposed combined $20 pre-tax rental approval only after concrete executable review; no new rental authorized.",
+      "targeted_bridge_max_cases": 0,
+      "next_action": "Obtain the concrete $20 pre-tax spend decision, explicit 15-hour budget cutoff and optional verified-completion release after preparing the frozen execution snapshot. Then verify the target and independent live admission, and start the360 unchanged final assignments directly; no five-case bridge.",
       "planning_review": "results/planning/cloud32b-final-three-family-2026-12-07/review/decision.json",
-      "planning_review_sha256": "4fcaae391bf11b31b51b6677093cf12bd4fb59f65a6e408271fe0f799c54b0dd"
+      "planning_review_sha256": "4fcaae391bf11b31b51b6677093cf12bd4fb59f65a6e408271fe0f799c54b0dd",
+      "implementation_review_accepted": true,
+      "qualification_completed": false,
+      "direct_final_access_waiver": true,
+      "execution_package": "results/planning/cloud32b-final-execution-2026-12-07/package.json",
+      "freshness": "results/planning/cloud32b-final-execution-2026-12-07/freshness.json",
+      "interim_analysis": "results/planning/cloud32b-final-execution-2026-12-07/ANALYSIS.md",
+      "first_batch_independent_review_conversations": 12,
+      "discretionary_termination_requires_user_approval": true,
+      "automatic_budget_cutoff_approved": false,
+      "completion_release_approved": false,
+      "implementation_review": "results/planning/cloud32b-final-execution-2026-12-07/review/decision.json",
+      "implementation_review_sha256": "13f82efe3b698416fcbaca09f11e4e9c3a9c3461e2532a2bbe01809a6030238c",
+      "execution_package_sha256": "0c2d5f933a350cc181a5fe07d936dd509727bc2a20c033fb56991ffbb95901ac",
+      "retained_calibration_decision": "results/planning/cloud32b-final-execution-2026-12-07/review/retained-calibration.json",
+      "retained_calibration_decision_sha256": "39412bb1c589454f0485350dfd5e8f2562f04edaf5dba3aa611b0d74a50a739a",
+      "handoff": "results/planning/cloud32b-final-execution-2026-12-07/HANDOFF.md",
+      "validation": "results/planning/cloud32b-final-execution-2026-12-07/validation.json"
     },
     "final_study_preparation_history": [
       {
@@ -4157,6 +4176,71 @@
         "calibration_results": "results/proof-of-concept/cloud32b-difficulty-calibration-2026-12-07/RESULTS.md",
         "calibration_review": "results/proof-of-concept/cloud32b-difficulty-calibration-2026-12-07/scientific-review.json",
         "calibration_review_sha256": "27ff44cc7dc5c32c31522ce6c0494089c18e0d756ec1be579cfc20a21e8f933d"
+      },
+      {
+        "id": "cloud32b-final-three-family-2026-12-07",
+        "status": "planning_reviewed_execution_pending",
+        "scope_decision": "D40",
+        "sample_size_basis": "Preserve D38/D39 counts per retained family; user selected passing families under D40.",
+        "grader_decision": "D37",
+        "protocol": "results/planning/cloud32b-final-three-family-2026-12-07/PLAN.md",
+        "model_roster": [
+          "Qwen3-32B-Q4_K_M"
+        ],
+        "families": [
+          "tables",
+          "planning",
+          "debugging"
+        ],
+        "excluded_families": [
+          "documents",
+          "verification"
+        ],
+        "mechanisms": [
+          "result_service",
+          "reference",
+          "cached_verdict",
+          "prior_notes"
+        ],
+        "notices": 3,
+        "grader": "robust-answer-v1",
+        "oracle_profile": "constrained_review",
+        "grader_policy_sha256": "94b98cb8765815877df639f9d85be5f87a2d3b01079930f4f40b3c7dde8f8101",
+        "planned_final_blocks": 120,
+        "planned_final_conversations": 360,
+        "tasks_per_family": 40,
+        "tasks_per_family_tier": {
+          "easy": 10,
+          "medium": 15,
+          "hard": 10,
+          "very_challenging": 5
+        },
+        "selection": "results/planning/cloud32b-final-three-family-2026-12-07/selection.json",
+        "retained_development_attempts": 24,
+        "retained_outcomes": {
+          "correct": 21,
+          "incorrect": 1,
+          "ungradable": 2
+        },
+        "old_four_family_candidate_failed": true,
+        "ordered_empirical_difficulty_established": false,
+        "final_schedule_frozen": false,
+        "runtime_admission_implemented": false,
+        "planning_accepted": true,
+        "spend_authorized": false,
+        "new_model_requests": 0,
+        "new_rentals": 0,
+        "precision_result": "results/planning/cloud32b-final-three-family-2026-12-07/precision/results.json",
+        "budget_proposal": "results/planning/cloud32b-final-three-family-2026-12-07/budget-proposal.json",
+        "proposed_rental_ceiling_usd_before_tax": 20,
+        "expected_rental_hours": [
+          9,
+          12
+        ],
+        "targeted_bridge_max_cases": 5,
+        "next_action": "Implement and independently review a separate three-family executable/evidence-reuse amendment for 120 tasks/360 conversations, refresh component and freshness checks, and prepare at most five directed access-gap cases. Obtain the proposed combined $20 pre-tax rental approval only after concrete executable review; no new rental authorized.",
+        "planning_review": "results/planning/cloud32b-final-three-family-2026-12-07/review/decision.json",
+        "planning_review_sha256": "4fcaae391bf11b31b51b6677093cf12bd4fb59f65a6e408271fe0f799c54b0dd"
       }
     ],
     "current_assignment_history": [
@@ -4180,6 +4264,14 @@
         "plan": "results/planning/cloud32b-final-build-2026-12-07/PROTOCOL.md",
         "last_reviewed_commit": "40439c217becf29f21463461366e75754537e562",
         "execution_commit": "40439c217becf29f21463461366e75754537e562"
+      },
+      {
+        "branch": "codex/cloud32b-matched-interface",
+        "status": "three_family_plan_reviewed",
+        "coordinator": "/root",
+        "independent_reviewer": "/root/final_scope_review",
+        "plan": "results/planning/cloud32b-final-three-family-2026-12-07/PLAN.md",
+        "prior_execution_commit": "40439c217becf29f21463461366e75754537e562"
       }
     ],
     "cloud32b_difficulty_calibration": {
