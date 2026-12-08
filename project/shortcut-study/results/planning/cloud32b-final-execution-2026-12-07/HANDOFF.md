@@ -1,6 +1,6 @@
 # Direct final360 execution package
 
-Input commit: `587186a6096f8449476bf073a091ba1277187ac8`. The output commit is the commit introducing this handoff; a subsequent execution snapshot receipt identifies it explicitly. Branch: `codex/cloud32b-matched-interface`. Integrator: `/root`; independent reviewer: `/root/final_scope_review`.
+Input commit: `587186a6096f8449476bf073a091ba1277187ac8`. Execution commit: `a05174cc3c6050a801cc469b24d0e46d6ffaf71e`, pushed and verified on the existing branch. The [snapshot receipt](execution-snapshot.json) records the standalone bundle and successful network-isolated verification. Branch: `codex/cloud32b-matched-interface`. Integrator: `/root`; independent reviewer: `/root/final_scope_review`.
 
 This additive package implements the researcher's direct 360-conversation instruction under D41. It preserves the reviewed 120 original final tasks, their 360 initial inputs, all 24 retained calibration outcomes, and the failed four-family evidence. The five proposed directed checks are waived explicitly; full shortcut-access qualification is not claimed.
 
@@ -14,6 +14,6 @@ The proposed rental is one A6000 at no more than $1.09/hour: expected 9–12 hou
 
 Non-author review is [accepted](review/decision.json), including the exact [retained calibration decision](review/retained-calibration.json); this grants no spending or live admission.
 
-Next safe action: commit/push this package, prepare and verify a standalone execution checkout at that commit, then obtain the concrete budget/release decision. After approval, follow [OPERATIONS.md](OPERATIONS.md), authenticate and verify the actual target, obtain independent live admission, and start the final schedule directly. Inspect completed traces without changing the frozen scientific inputs. Keep discretionary termination pending the researcher's instruction.
+Next safe action: obtain the concrete budget/release decision. After approval, follow [OPERATIONS.md](OPERATIONS.md), authenticate and verify the actual target, obtain independent live admission, and start the final schedule directly. Inspect completed traces without changing the frozen scientific inputs. Keep discretionary termination pending the researcher's instruction.
 
 Remaining limitations: unrun constrained-interface access cases, provisional difficulty ordering, template dependence and limited statistical power are explicitly retained. Interim stopping retains all assigned outcomes and limits fixed-sample interval claims. GPU capacity is not reserved. Historical raw/model assets and worktrees remain untouched; private controller material and credentials stay out of Git.
