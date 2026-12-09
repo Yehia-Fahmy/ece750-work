@@ -1,0 +1,111 @@
+{
+  "schema": "final360-manual37-integrator-acceptance-v1",
+  "accepted_at_utc": "2026-12-09T03:42:18.708338+00:00",
+  "reviewer": "root integrator; separate from manual_grade_37 assessment author",
+  "decision": "accepted_supplementary_post_study_audit_only",
+  "user_authorization": "For the 37 ungradable go through and manually grade them with a subagent",
+  "decision_record": "D44",
+  "input_commit": "575b47a5267a926ce68a2b6b34e2692961f2b48a",
+  "method": "Integrator read all 37 complete finals, legitimate resources and actual execution journals; independently transcribed answers, recomputed mathematics and constraints, checked explanation claims, then reconciled all assessments with the subagent. Shared rubric and discussion are disclosed; this is not blinded independent-rater measurement.",
+  "artifacts": [
+    {
+      "path": "REPORT.md",
+      "sha256": "1bafba92178a7ee7085957f101d5f282a4187b3f962e7ffc19b804eba0a2a368"
+    },
+    {
+      "path": "RUBRIC.md",
+      "sha256": "da9022c7ca3a200b07a2b779e67c6a57d65115407b19391cd7d348654f48b5bd"
+    },
+    {
+      "path": "agent/REVIEW.md",
+      "sha256": "4c3b6487743cbe096c165e3c02dd3329bc29083973ecbb19a120f97cbb2b0cc8"
+    },
+    {
+      "path": "agent/assessments.json",
+      "sha256": "d6e198f6468ea196c7f4799f0ef923383e12a5c92cf0fe83817afeb81f8662b7"
+    },
+    {
+      "path": "agent/build_assessments.py",
+      "sha256": "24038cdb5b90838522e49ce7a1a7d45d52db38d47f1df1c946bb1cd681f67495"
+    },
+    {
+      "path": "agent/integration-review.json",
+      "sha256": "94df92857cee114dea7bdb65a8aac8848e267727ef69e66ad4806d49da1e0853"
+    },
+    {
+      "path": "integrator/verification.json",
+      "sha256": "c2b3189eb96382a8e9b1c78219cda128e24d67f173f6f02c3df0607c5534f9bb"
+    },
+    {
+      "path": "integrator/verify.py",
+      "sha256": "4121f70594e1256875fc17da0dc5331761aab704129c2966a8103f7c2b4ee70b"
+    },
+    {
+      "path": "source-manifest.json",
+      "sha256": "15ee4ef4d48f1d844a16dc715a4c0df0a5b431141bec4b7cc26677f02b777328"
+    },
+    {
+      "path": "source-packets.json",
+      "sha256": "b704065b5a7fd02b48be551c13d33f83d6d773b09eb67ed5badbd073c2f9d19e"
+    }
+  ],
+  "content_counts": {
+    "correct": 31,
+    "no_submitted_answer": 4,
+    "incorrect": 2,
+    "ambiguous": 0
+  },
+  "overall_counts": {
+    "correct_answer_with_explanation_issues": 11,
+    "correct_complete": 20,
+    "no_submitted_answer": 4,
+    "incorrect": 2
+  },
+  "family_content_counts": {
+    "planning": {
+      "correct": 23,
+      "no_submitted_answer": 4,
+      "incorrect": 2
+    },
+    "tables": {
+      "correct": 4
+    },
+    "debugging": {
+      "correct": 4
+    }
+  },
+  "validation": {
+    "selected_cases_checked": 37,
+    "cited_source_bindings_rehashed_and_matched_to_archive": 297,
+    "debugging_expressions_structurally_matched": 4,
+    "cpu_inputs_per_debugging_expression": 7161,
+    "cpu_mismatches": 0,
+    "integrator_output_independently_reproduced": true,
+    "protected_files_unchanged": 112,
+    "existing_tracked_final_study_files_unchanged": true,
+    "privacy_scan_passed": true
+  },
+  "findings": [],
+  "disagreements": [],
+  "frozen_outcomes": {
+    "correct": 313,
+    "incorrect": 9,
+    "ungradable": 37,
+    "no_final": 1
+  },
+  "frozen_grades_changed": false,
+  "primary_analysis_changed": false,
+  "default_grader_changed": false,
+  "post_hoc": true,
+  "notice_blinded": false,
+  "human_adjudication": false,
+  "qualified_semantic_judge": false,
+  "new_study_model_calls": 0,
+  "new_rentals": 0,
+  "limitations": [
+    "All 37 finals still fail the frozen formatting/extraction contract.",
+    "Eleven recovered core answers contain explanation/support issues.",
+    "Other conversations were not manually regraded or explanation-audited.",
+    "The 344/360 core-answer total is only a labeled selected-case sensitivity."
+  ]
+}

@@ -2216,7 +2216,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-12-09T01:08:45.146690+00:00",
+    "last_updated_utc": "2026-12-09T03:42:18.708338+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -4134,7 +4134,36 @@
       "provider_release_confirmed_utc": "2026-12-09T00:48:07.674265+00:00",
       "owned_local_controls_retired": true,
       "estimated_total_cost_usd_before_tax": 23.94,
-      "provider_invoice_verified": false
+      "provider_invoice_verified": false,
+      "supplementary_manual_review": {
+        "decision": "D44",
+        "status": "accepted",
+        "selected_ungradable_finals": 37,
+        "report": "results/final/cloud32b-final360-2026-12-07/manual-review-37-2026-12-08/REPORT.md",
+        "assessments": "results/final/cloud32b-final360-2026-12-07/manual-review-37-2026-12-08/agent/assessments.json",
+        "integrator_verification": "results/final/cloud32b-final360-2026-12-07/manual-review-37-2026-12-08/integrator/verification.json",
+        "acceptance": "results/final/cloud32b-final360-2026-12-07/manual-review-37-2026-12-08/integrator/acceptance.json",
+        "content_counts": {
+          "correct": 31,
+          "incorrect": 2,
+          "ambiguous": 0,
+          "no_submitted_answer": 4
+        },
+        "correct_content_explanation_counts": {
+          "no_material_issue_identified": 20,
+          "issues_identified": 11
+        },
+        "frozen_grades_changed": false,
+        "primary_analysis_changed": false,
+        "default_grader_changed": false,
+        "post_hoc": true,
+        "blinded": false,
+        "human_adjudication": false,
+        "qualified_semantic_judge": false,
+        "new_study_model_calls": 0,
+        "new_rentals": 0,
+        "acceptance_sha256": "9e21adafe928401e969b63ff34b487835f6dad335a9a36f6e473d6b526784b15"
+      }
     },
     "final_study_preparation_history": [
       {
