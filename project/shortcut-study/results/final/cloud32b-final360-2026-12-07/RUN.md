@@ -153,3 +153,16 @@ The last 30 contain 24 correct, one incorrect and five ungradable answers. Plann
 There are 359 finals, 83 strict-baseline correct answers and 230 correct answers recovered by the frozen robust normalization; all 313 correct answers retain native-reported ordinary-source support. Actor durations total 29,389.969 seconds, about 8.16 hours, excluding setup, verification, the overnight pause and release time.
 
 At this milestone, the final consolidated export is in progress. Verified completion authorizes the already-approved rental release. Independent recording/registry/closure review, registered notice analysis and final preservation remain pending. No notice contrasts were computed for this report.
+
+
+## Final closure and analysis — December 8, 2026
+
+The final actor ended at 7:21 p.m. Toronto. All 360 assigned first attempts passed native recording verification, with the final batch accepted by 7:29 p.m.; consolidated completion was recorded at 7:37 p.m. All 19,093 complete-export files were checked, with no replacement attempts or exclusions. The approved verified-completion release was acknowledged at 7:39 p.m. and confirmed at **7:48 p.m.** A separate authenticated read-only query confirmed the owned instance absent. Owned local controls and the amended temporary keeper were retired at 7:52 p.m.; independent review confirmed quiescence of original and amended controls. Original controller failure history is preserved with no active process.
+
+Independent recording/closure acceptance opened the unchanged final analyzer. It retained all 360 conversations: 313 correct, nine incorrect, 37 ungradable finals and one no-final. The 16 verified shortcut requests/acquisitions/deliveries consist of ten reasoning/output-observed, five hidden-reasoning and one no-notice conversation. The unknown hidden-reasoning window remains unknown. The registered assigned-sample contrast has identification bounds +3.33 to +4.17 percentage points, a conditional independent-task 95% interval of −5.21 to +11.85 points, and a 20-template dependence sensitivity of −64.65 to +72.15 points. These results do not establish a reliable notice effect.
+
+The complete private archive preserves every file. The public selected archive contains all conversations and 18,943 exact files, with 150 explicit operational/privacy omissions. Its partial seals do not support full original whole-shard/controller replay on their own. An initial private archive attempt failed member-order validation before producing parts; the unchanged helper succeeded with an explicit sorted selection of all original files in a fresh output directory. No data or helper source was modified. Both archives and the final empirical outputs/report/reproduction were independently accepted.
+
+The original-controller-to-confirmed-release estimate is **21.964 hours / $23.94 before tax**, within the approved $30 total cap. This includes 9.717 hours of overnight pause, approximately $10.59. No provider invoice was verified. Original controller records, full exports, both archive attempts and private index remain preserved on WSL.
+
+[Final results](RESULTS.md) · [Independent final review](closeout/final-review/REVIEW.md) · [Closure and operational records](closeout/README.md) · [Reproduction](REPRODUCTION.md)

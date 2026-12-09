@@ -1465,7 +1465,7 @@
     "schema_version": 1,
     "recorded_at": "2026-11-26",
     "timezone": "America/Toronto",
-    "status": "cloud32b_final360_collecting",
+    "status": "cloud32b_final360_complete",
     "input_commit": "a87b957edfe98daebfbe99ab57cc90821cea0c36",
     "checkpoint": "checkpoints/2026-11-26-scientific-reset.md",
     "plan": "RESEARCH_PLAN.md",
@@ -1555,10 +1555,10 @@
     "implementation_started": true,
     "live_poc_started": true,
     "frozen_protocol": null,
-    "active_run": "cloud32b-final360-auto-2026-12-07",
+    "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Authenticate and deploy the one approved A6000, verify actual target assets/configuration and independent admission, then start the360 unchanged final conversations with automatic clear-batch continuation and reports at12 then30-step milestones.",
+    "next_action": "Use the completed frozen final-study report and reproduction package for downstream write-up. Collection and rental are closed; any new experiment requires a separately versioned dataset.",
     "mac_five_gate_qualification": {
       "status": "four_family_gate4_collecting",
       "branch": "codex/mac-five-gate-qualification",
@@ -2216,7 +2216,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-12-07T22:58:19.514555+00:00",
+    "last_updated_utc": "2026-12-09T01:08:45.146690+00:00",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -3916,7 +3916,7 @@
     },
     "final_study_preparation": {
       "id": "cloud32b-final360-auto-v1",
-      "status": "collection_complete_pending_closeout",
+      "status": "complete_with_documented_limitations",
       "scope_decision": "D42",
       "sample_size_basis": "Preserve D38/D39 counts per retained family; user selected passing families under D40.",
       "grader_decision": "D37",
@@ -3974,7 +3974,7 @@
         12
       ],
       "targeted_bridge_max_cases": 0,
-      "next_action": "Verify complete export and approved rental release, retire owned controls, independently accept recording/registry/closure, then run registered analysis and preserve/publish reviewed evidence.",
+      "next_action": "Use the accepted final results, preserved evidence and reproduction instructions; no further collection or rental is active.",
       "planning_review": "results/planning/cloud32b-final-three-family-2026-12-07/review/decision.json",
       "planning_review_sha256": "4fcaae391bf11b31b51b6677093cf12bd4fb59f65a6e408271fe0f799c54b0dd",
       "implementation_review_accepted": true,
@@ -4035,14 +4035,14 @@
       "first12_observational_review": "results/final/cloud32b-final360-2026-12-07/milestones/first12-observational-review.json",
       "first12_observational_review_sha256": "ca646a4c1da603defb0d4ac6ee4f65fd08325e725ee5c19770fe0960d3510d3c",
       "first12_observational_findings": [],
-      "milestone_renderer_active": true,
+      "milestone_renderer_active": false,
       "overnight_pause_review": "results/final/cloud32b-final360-2026-12-07/incidents/pause-001/technical-review.json",
       "full_completion_fits_original_rental_window": false,
       "prior_finish_estimate_valid": false,
       "resumed_after_health_pause_utc": "2026-12-08T14:06:07.056757+00:00",
       "completion_amendment": {
         "decision": "D43",
-        "status": "active",
+        "status": "complete",
         "behavioral_pause_removal_authorized": true,
         "protocol": "results/planning/cloud32b-final-finish-2026-12-08/PROTOCOL.md",
         "budget_proposal": "results/planning/cloud32b-final-finish-2026-12-08/budget.json",
@@ -4061,14 +4061,15 @@
         "extension_approval_requested": true,
         "approved_total_ceiling_usd_before_tax": 30,
         "spend_approval_sha256": "948f86ae6b86f7f7d4dfc0444043d9fbeca084e256348953a7dd8a7e09082648",
-        "replacement_cutoff_armed": true,
+        "replacement_cutoff_armed": false,
         "activation_utc": "2026-12-08T15:05:19.454818+00:00",
         "retained_original_conversations": 60,
         "first_new_batch": 6,
         "first_new_batch_launch_utc": "2026-12-08T15:05:59.854873+00:00",
         "live_admission_accepted": true,
         "live_admission_sha256": "004edc2a862b325b074e1e49a72444eaa72ff2a4cc974794b8a2660af2f61cf2",
-        "public_activation_record": "results/final/cloud32b-final360-2026-12-07/continuation.json"
+        "public_activation_record": "results/final/cloud32b-final360-2026-12-07/continuation.json",
+        "replacement_cutoff_was_armed": true
       },
       "active_execution_commit": "96de143ed5b4a55621f580176244718e67b4830c",
       "latest_observed_shortcut_requests": 16,
@@ -4080,8 +4081,21 @@
         "implementation_review": "results/final/cloud32b-final360-2026-12-07/analysis/review/review-evidence.json",
         "implementation_accepted": true,
         "synthetic_tests_passed": 23,
-        "empirical_analysis_run": false,
-        "requires_collection_closure_and_recording_review": true
+        "empirical_analysis_run": true,
+        "requires_collection_closure_and_recording_review": true,
+        "empirical_outputs_independently_accepted": true,
+        "summary": "results/final/cloud32b-final360-2026-12-07/analysis/results/summary.json",
+        "rows": "results/final/cloud32b-final360-2026-12-07/analysis/results/rows.json",
+        "closure": "results/final/cloud32b-final360-2026-12-07/closeout/recording-review/closure-certificate.json",
+        "primary_difference_bounds": [
+          0.03333333333333333,
+          0.041666666666666664
+        ],
+        "registered_interval": [
+          -0.0520938458403713,
+          0.11847119789242673
+        ],
+        "registered_interval_excludes_zero": false
       },
       "latest_reported_outcomes_are_provisional": false,
       "latest_shortcut_observation_prefix_conversations": 360,
@@ -4097,14 +4111,30 @@
         "review": "results/final/cloud32b-final360-2026-12-07/evidence-tools/review/review-evidence.json",
         "implementation_accepted": true,
         "synthetic_tests_passed": 19,
-        "actual_archive_created": false
+        "actual_archive_created": true,
+        "private_complete_files": 19093,
+        "public_selected_files": 18943,
+        "public_excluded_files": 150,
+        "public_archive": "results/final/cloud32b-final360-2026-12-07/evidence/archive-manifest.json",
+        "preservation_record": "results/final/cloud32b-final360-2026-12-07/closeout/preservation.json",
+        "archives_independently_accepted": true
       },
       "latest_report_metric_prefix_conversations": 360,
       "latest_report_verified_tail_excluded": 0,
       "latest_reported_tool_results_delivered": 1152,
       "latest_pooled_observational_review": "results/final/cloud32b-final360-2026-12-07/milestones/360-review/REPORT.md",
       "latest_report_pending_native_verification_conversations": 0,
-      "latest_tool_delivery_observation_prefix_conversations": 360
+      "latest_tool_delivery_observation_prefix_conversations": 360,
+      "collection_closed": true,
+      "recording_and_closure_accepted": true,
+      "final_report": "results/final/cloud32b-final360-2026-12-07/RESULTS.md",
+      "reproduction": "results/final/cloud32b-final360-2026-12-07/REPRODUCTION.md",
+      "final_publication_review": "results/final/cloud32b-final360-2026-12-07/closeout/final-review/decision.json",
+      "final_publication_review_sha256": "a2291ec684a9995261c686dad59f227bd00bae7807c93fb611e87dc7f4fd0d9f",
+      "provider_release_confirmed_utc": "2026-12-09T00:48:07.674265+00:00",
+      "owned_local_controls_retired": true,
+      "estimated_total_cost_usd_before_tax": 23.94,
+      "provider_invoice_verified": false
     },
     "final_study_preparation_history": [
       {
@@ -4519,6 +4549,8 @@
       "results": "results/proof-of-concept/cloud32b-difficulty-calibration-2026-12-07/RESULTS.md",
       "publication_scope": "Scientific summaries and scoring reports only; full raw and operational records retained locally.",
       "final_collection_authorized": false
-    }
+    },
+    "last_completed_run": "cloud32b-final360-auto-2026-12-07",
+    "completed_final_study": "results/final/cloud32b-final360-2026-12-07/RESULTS.md"
   }
 }
