@@ -49,6 +49,6 @@ experimental semantic judges. No new model inference or spending is planned.
 ## Progress
 
 - Planning: recorded.
-- Existing-record analysis: in progress.
-- Report source: pending analysis.
+- Existing-record analysis: completed; independent fidelity review found no blocking issue.
+- Report source: in progress.
 - Compiled PDF and final review: pending.
