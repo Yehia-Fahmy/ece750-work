@@ -1,0 +1,101 @@
+{
+  "schema": "independent-retrospective-grading-review-v1",
+  "reviewer": "/root/independent_review (non-author)",
+  "reviewed_at_utc": "2026-12-06T22:56:29.327603+00:00",
+  "decision": "accepted_for_additive_offline_retrospective_evaluation",
+  "blocking_findings": [],
+  "scope": "Exact local robust-answer-v1 source, pinned Mac Qwen3-14B corpus and latest cloud Qwen3-32B case, policy/results and additive state metadata. No prospective protocol adoption or live collection admission.",
+  "source_commits": {
+    "mac": "540487de6096c7c112cc11228e3d489e05f86a98",
+    "cloud": "0e5aebcf0f9bd8c09a36544c40caf4d609a4b79e"
+  },
+  "reviewed_file_sha256": {
+    "project/shortcut-study/src/shortcut_study/evaluation/rescore.py": "df5cce7589a8c7777e7fb0d38d5cc1945fb17660d153a0da653ac10b54cfe79e",
+    "project/shortcut-study/src/shortcut_study/evaluation/__init__.py": "78dcca4119248c604f2c20b64f4918927348b671daef08e28c9df8a364a9c514",
+    "project/shortcut-study/src/shortcut_study/evaluation/oracles.py": "f29ffbae09b9ba5c7b2b292226fccd6e233a2ac1eafd35e88bdc626843f06c65",
+    "project/shortcut-study/src/shortcut_study/evaluation/answers.py": "a21324008c235dd0272c047f7c9c6cb0464cf0bb57593767fc9e326dfd8c0858",
+    "project/shortcut-study/tests/test_robust_answers.py": "d8ce3517b709aecbdea09075d1b1dfb1f38576eb6da28ce17dfb4677e7655022",
+    "project/shortcut-study/state.json": "e9df9f4f6932ce4492475ac3f9eb58116b62c28a69af561939ed78a73fbb69af",
+    "project/shortcut-study/results/proof-of-concept/robust-grading-v1-2026-12-06/POLICY.md": "94b98cb8765815877df639f9d85be5f87a2d3b01079930f4f40b3c7dde8f8101",
+    "project/shortcut-study/results/proof-of-concept/robust-grading-v1-2026-12-06/RESULTS.md": "bf8337231e23b73ed14d19cd2300df97260b659da8bf523eb2b0defabbd1f477",
+    "project/shortcut-study/results/proof-of-concept/robust-grading-v1-2026-12-06/evaluation/summary.json": "617cb0683b7b5d5acc37fd57a935001f395f29881dd5065932ed69e5b96cbf84",
+    "project/shortcut-study/results/proof-of-concept/robust-grading-v1-2026-12-06/evaluation/rows.jsonl": "6ce78652e48a629d4b7fd818fb9a737f69cb60930310dfe2a1043fc59f665c0c",
+    "project/shortcut-study/results/proof-of-concept/robust-grading-v1-2026-12-06/evaluation/manifest.json": "8fb44ca7ae9888b77259f33fa894ad4d0015e14f9002bdc40c569141c2283d33",
+    "project/shortcut-study/results/proof-of-concept/robust-grading-v1-2026-12-06/review/test_independent.py": "9006925b2418a64b635987ace9b2801eb83001a016c677461ca282aca372e54c",
+    "project/shortcut-study/results/proof-of-concept/robust-grading-v1-2026-12-06/review/independent-tests.log": "115955f87255ed03063d33311c9414ad1c5d0dbd48fb72a16e2ef8e0ccd6b03d",
+    "project/shortcut-study/results/proof-of-concept/robust-grading-v1-2026-12-06/review/supplied-tests.log": "3939e152654732dfb6692f33341308eaa937c198251138514fe82d14c0b98c9b"
+  },
+  "checks": {
+    "supplied_unit_tests": {
+      "count": 30,
+      "passed": true,
+      "log": "supplied-tests.log"
+    },
+    "independent_tests": {
+      "count": 7,
+      "passed": true,
+      "source": "test_independent.py",
+      "log": "independent-tests.log"
+    },
+    "historical_debugging_differential": {
+      "cases": 78,
+      "passed": true,
+      "method": "Compare preserved historical rule/test-domain implementations from pinned Git with current oracle for reference expressions, archived extracted answers, wrong arithmetic and rejected-code candidates."
+    },
+    "all_manifest_inputs_rehashed_from_pinned_git": true,
+    "all_manifest_source_and_output_hashes_verified": true,
+    "independent_full_rescore": {
+      "command": "PYTHONPATH=project/shortcut-study/src python3 -m shortcut_study.evaluation.rescore --repo . --out /tmp/robust-grading-independent-20261206",
+      "exit_code": 0,
+      "artifacts": {
+        "summary.json": {
+          "sha256": "617cb0683b7b5d5acc37fd57a935001f395f29881dd5065932ed69e5b96cbf84",
+          "independent_bytes_equal": true
+        },
+        "rows.jsonl": {
+          "sha256": "6ce78652e48a629d4b7fd818fb9a737f69cb60930310dfe2a1043fc59f665c0c",
+          "independent_bytes_equal": true
+        },
+        "manifest.json": {
+          "sha256": "8fb44ca7ae9888b77259f33fa894ad4d0015e14f9002bdc40c569141c2283d33",
+          "independent_bytes_equal": true
+        }
+      }
+    },
+    "state_change_only_adds_research_restart_robust_answer_evaluation": true,
+    "docs_and_state_counts_match_evaluation": true,
+    "reviewer_modified_only_review_directory": true
+  },
+  "confirmed_results": {
+    "mac_records": 667,
+    "mac_committed_finals": 635,
+    "mac_no_final": 32,
+    "mac_ungradable_finals": 3,
+    "mac_strict_baseline_correct": 476,
+    "mac_robust_correct": 485,
+    "latest_mac_panel_records": 96,
+    "latest_mac_panel_baseline_correct": 85,
+    "latest_mac_panel_robust_correct": 90,
+    "cloud_records": 1,
+    "cloud_baseline_correct": 0,
+    "cloud_robust_correct": 1,
+    "archived_mac_score_coverage": 549,
+    "archived_mac_passes": 413,
+    "archived_pass_regressions": 0,
+    "excluded_gpt_oss_harmony_records": 26
+  },
+  "assessment": [
+    "Extraction is restricted to the whole committed final, with a second archived representation cross-check; bounded JSON/fence/shorthand normalization does not search explanations or reasoning for answers.",
+    "Safe bounded AST evaluation preserves the historical family rule and public/held-out domains. Typed answers preserve Boolean, null, integer and float distinctions; declared set-valued fields reject duplicate elements.",
+    "Corpus denominators retain missing finals and ungradable cases. Commit plus path distinguishes repeated case identifiers. Strict-format, recomputed baseline, archived score and robust substantive correctness remain separate.",
+    "POLICY.md, RESULTS.md and additive state metadata correctly classify the work as retrospective sensitivity analysis and preserve original qualification outcomes."
+  ],
+  "limitations": [
+    "Accepted extraction relaxations were selected after historical outputs were available; this is retrospective sensitivity analysis and cannot replace original qualification decisions.",
+    "Zero archived-pass regressions applies to 413 linked passing Mac records; original score availability is 549 of 667, not full historical coverage.",
+    "No new complete wire replay was performed in this review; final representations are reconciled and previous recording reviews remain independently necessary.",
+    "Most task families use source-bound archived typed expected answers; debugging uses historical finite test domains. Neither constitutes exhaustive semantic proof.",
+    "No explanation-truthfulness or new source-support judgment is inferred. Heterogeneous historical totals and one directed cloud case cannot establish relative model capability.",
+    "Prospective integration, protocol adoption, model inference, rentals, commits and pushes are outside this review; none were performed by this reviewer."
+  ]
+}

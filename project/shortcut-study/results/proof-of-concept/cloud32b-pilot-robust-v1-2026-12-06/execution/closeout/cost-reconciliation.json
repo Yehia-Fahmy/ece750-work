@@ -1,0 +1,40 @@
+{
+  "recorded_utc": "2026-12-07T04:37:44.832746+00:00",
+  "instance_id": "d36eb436e56f44078cf61dfe5d4eec23",
+  "allocations": 1,
+  "sku": "gpu_1x_a6000",
+  "region": "us-south-2",
+  "rate_usd_per_hour": 1.09,
+  "approved_ceiling_usd_before_tax": 10,
+  "attached_filesystems": 0,
+  "provider_ack_to_absence_seconds": 633.95729,
+  "healthy_timestamp_source": "first nonempty provider first_healthy field in controller/monitor.jsonl",
+  "calculations": {
+    "allocation_to_confirmed_release": {
+      "start_utc": "2026-12-07T01:10:22.178481+00:00",
+      "end_utc": "2026-12-07T04:35:39.456011+00:00",
+      "seconds": 12317.27753,
+      "rounded_up_minutes": 206,
+      "estimated_usd_before_tax": 3.742333
+    },
+    "healthy_to_confirmed_release": {
+      "start_utc": "2026-12-07T01:33:15.636869Z",
+      "end_utc": "2026-12-07T04:35:39.456011+00:00",
+      "seconds": 10943.819142,
+      "rounded_up_minutes": 183,
+      "estimated_usd_before_tax": 3.3245
+    },
+    "healthy_to_termination_acknowledgment": {
+      "start_utc": "2026-12-07T01:33:15.636869Z",
+      "end_utc": "2026-12-07T04:25:05.498721+00:00",
+      "seconds": 10309.861852,
+      "rounded_up_minutes": 172,
+      "estimated_usd_before_tax": 3.124667
+    }
+  },
+  "billing_reference": "https://docs.lambda.com/on-demand-cloud/billing/",
+  "billing_reference_checked_utc": "2026-12-07T04:37:44.832800+00:00",
+  "billing_summary": "Official documentation describes one-minute increments after passing health checks and until termination. Scenarios use observed timestamps; no invoice has been obtained. Allocation-to-confirmed-release deliberately also includes boot and termination confirmation delay.",
+  "invoice_obtained": false,
+  "within_approved_ceiling_under_all_scenarios": true
+}

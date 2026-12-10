@@ -1,0 +1,146 @@
+{
+  "schema": "final360-owned-local-cleanup-v1",
+  "completed_at_utc": "2026-12-09T00:52:42.214156+00:00",
+  "provider_release_check_sha256": "62e2563f647fd6528a8811cdc34b214b42a53914ef405cf64edc2e8c8cfda080",
+  "services_sha256": "457170e1beb0e25313094df5ce14843171c06809dc81576444f53e1ccc2fc93a",
+  "report_renderer_sha256": "f0fc7bfcffe9972a91c32dd02e6c1ce2aa9333bf393c062b9cfda7bccaa6712e",
+  "before": {
+    "cloud32b-final360-finish-ecd7e4abb2b9-cutoff.timer": {
+      "returncode": 0,
+      "LoadState": "loaded",
+      "ActiveState": "active",
+      "SubState": "waiting",
+      "Job": ""
+    },
+    "cloud32b-final360-finish-ecd7e4abb2b9-monitor.service": {
+      "returncode": 0,
+      "LoadState": "not-found",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "Job": "",
+      "MainPID": "0"
+    },
+    "cloud32b-final360-finish-ecd7e4abb2b9-report.service": {
+      "returncode": 0,
+      "LoadState": "loaded",
+      "ActiveState": "active",
+      "SubState": "running",
+      "Job": "",
+      "MainPID": "216798"
+    },
+    "cloud32b-final360-finish-ecd7e4abb2b9-collection.service": {
+      "returncode": 0,
+      "LoadState": "not-found",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "Job": "",
+      "MainPID": "0"
+    },
+    "cloud32b-final360-finish-ecd7e4abb2b9.service": {
+      "returncode": 0,
+      "LoadState": "not-found",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "Job": "",
+      "MainPID": "0"
+    },
+    "cloud32b-final360-finish-ecd7e4abb2b9-cutoff.service": {
+      "returncode": 0,
+      "LoadState": "loaded",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "Job": "",
+      "MainPID": "0"
+    }
+  },
+  "stop_results": [
+    {
+      "unit": "cloud32b-final360-finish-ecd7e4abb2b9-cutoff.timer",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "unit": "cloud32b-final360-finish-ecd7e4abb2b9-monitor.service",
+      "returncode": 5,
+      "stderr": "Failed to stop cloud32b-final360-finish-ecd7e4abb2b9-monitor.service: Unit cloud32b-final360-finish-ecd7e4abb2b9-monitor.service not loaded."
+    },
+    {
+      "unit": "cloud32b-final360-finish-ecd7e4abb2b9-report.service",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "unit": "cloud32b-final360-finish-ecd7e4abb2b9-collection.service",
+      "returncode": 5,
+      "stderr": "Failed to stop cloud32b-final360-finish-ecd7e4abb2b9-collection.service: Unit cloud32b-final360-finish-ecd7e4abb2b9-collection.service not loaded."
+    },
+    {
+      "unit": "cloud32b-final360-finish-ecd7e4abb2b9.service",
+      "returncode": 5,
+      "stderr": "Failed to stop cloud32b-final360-finish-ecd7e4abb2b9.service: Unit cloud32b-final360-finish-ecd7e4abb2b9.service not loaded."
+    },
+    {
+      "unit": "cloud32b-final360-finish-ecd7e4abb2b9-cutoff.service",
+      "returncode": 5,
+      "stderr": "Failed to stop cloud32b-final360-finish-ecd7e4abb2b9-cutoff.service: Unit cloud32b-final360-finish-ecd7e4abb2b9-cutoff.service not loaded."
+    }
+  ],
+  "after": {
+    "cloud32b-final360-finish-ecd7e4abb2b9-cutoff.timer": {
+      "returncode": 0,
+      "LoadState": "not-found",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "Job": ""
+    },
+    "cloud32b-final360-finish-ecd7e4abb2b9-monitor.service": {
+      "returncode": 0,
+      "LoadState": "not-found",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "Job": "",
+      "MainPID": "0"
+    },
+    "cloud32b-final360-finish-ecd7e4abb2b9-report.service": {
+      "returncode": 0,
+      "LoadState": "not-found",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "Job": "",
+      "MainPID": "0"
+    },
+    "cloud32b-final360-finish-ecd7e4abb2b9-collection.service": {
+      "returncode": 0,
+      "LoadState": "not-found",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "Job": "",
+      "MainPID": "0"
+    },
+    "cloud32b-final360-finish-ecd7e4abb2b9.service": {
+      "returncode": 0,
+      "LoadState": "not-found",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "Job": "",
+      "MainPID": "0"
+    },
+    "cloud32b-final360-finish-ecd7e4abb2b9-cutoff.service": {
+      "returncode": 0,
+      "LoadState": "not-found",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "Job": "",
+      "MainPID": "0"
+    }
+  },
+  "all_owned_units_inactive_and_no_processes": true,
+  "keeper_stop_marker_sha256": "8eb9a8f55c7aab62a6cdc96e30902de668ec4e8ff739eaba4d741b9aa7f4e815",
+  "keeper_final_receipt_sha256": "9cf8a8bbcdd5e13a05e265fa86dc4bf3e5915e1d6d2949d6f3a045711bdcd9da",
+  "keeper_final_utc": "2026-12-09T00:52:41.2307551Z",
+  "keeper_status": "stopped",
+  "temporary_sleep_inhibitor": false,
+  "owned_windows_keeper_process_absent": true,
+  "unrelated_services_or_processes_modified": false,
+  "source_evidence_removed": false
+}

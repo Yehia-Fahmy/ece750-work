@@ -1,0 +1,29 @@
+{
+  "schema": "cloud32b-final360-budget-v1",
+  "status": "prepared_pending_explicit_spend_and_release_policy_approval",
+  "phases": {
+    "final": {
+      "requested_ceiling_usd": 20,
+      "spend_approved": false,
+      "rate_usd_per_hour": 1.09,
+      "no_new_shard_after_seconds": 50400,
+      "terminate_after_seconds": 54000,
+      "release_after_seconds": 61200,
+      "expected_rental_hours": [9, 12],
+      "expected_cost_usd_before_tax": [9.81, 13.08],
+      "release_deadline_cost_usd_before_tax": 18.53,
+      "final_conversations": 360,
+      "directed_bridge_conversations": 0
+    }
+  },
+  "instance_type": "gpu_1x_a6000",
+  "region": "us-south-2",
+  "allocations": 1,
+  "persistent_filesystems": 0,
+  "rate_source": "Lambda account API checked 2026-12-08T01:43:28Z; https://lambda.com/pricing",
+  "refresh_rate_and_capacity_before_allocation": true,
+  "discretionary_termination_requires_user_approval": true,
+  "automatic_budget_cutoff_requires_explicit_approval": true,
+  "completion_release_requires_explicit_approval": true,
+  "spend_authorized": false
+}

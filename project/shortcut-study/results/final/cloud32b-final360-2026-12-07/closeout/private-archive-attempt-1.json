@@ -1,0 +1,15 @@
+{
+  "schema": "final360-private-archive-attempt-v1",
+  "attempt": "complete-private-preservation",
+  "succeeded": false,
+  "verification_error": "archive member hashes or ordering differ from exact scientific inventory",
+  "failed_output_contains_no_manifest_or_parts": true,
+  "cause": "Default inventory iterates component-sorted pathlib Paths; archive verifier requires lexicographically sorted string member names. The explicit-selection path sorts string keys. Both inventories have identical member sets.",
+  "file_count": 19093,
+  "first_order_difference_index": 747,
+  "path_component_order_name": "final/shard-001/server/device.json",
+  "required_string_order_name": "final/shard-001/server-release.json",
+  "planned_retry": "Use the unchanged helper with an explicit exact list of every source file. All 19093 originals remain selected, all verifier checks remain enabled, and a fresh output directory is required.",
+  "source_modified": false,
+  "helper_modified": false
+}

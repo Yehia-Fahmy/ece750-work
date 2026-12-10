@@ -1,0 +1,40 @@
+{
+  "schema": "cloud32b-final360-auto-validation-v1",
+  "package_sha256": "492d54fbb97f02108ce8b14dac43fbdc2ea334ee075c21b656fa40f896e9737c",
+  "checks": [
+    {
+      "command": "PYTHONPATH=project/shortcut-study/src python3 -B -m unittest discover -s project/shortcut-study/tests -p 'test_cloud32b_final*.py'",
+      "tests": 115,
+      "passed": true
+    },
+    {
+      "command": "PYTHONPATH=project/shortcut-study/src python3 -B -m unittest discover -s project/shortcut-study/tests -p test_robust_answers.py",
+      "tests": 30,
+      "passed": true
+    },
+    {
+      "check": "all preservation manifest hashes",
+      "files": 112,
+      "passed": true
+    },
+    {
+      "check": "new package verify and previous frozen candidate unchanged",
+      "files": 1298,
+      "passed": true
+    },
+    {
+      "check": "shell syntax and Python parsing",
+      "passed": true
+    },
+    {
+      "check": "rebuild retained exposure registry",
+      "records": 129,
+      "selected_overlap": 0,
+      "passed": true
+    }
+  ],
+  "model_requests": 0,
+  "provider_allocations": 0,
+  "spend_envelope_approved": true,
+  "live_target_admission_completed": false
+}

@@ -1,0 +1,472 @@
+{
+  "baseline": "095775f29f74051fd64fdafae797650145570e34",
+  "prior_reservations": [
+    "gate1",
+    "gate2",
+    "gate3",
+    "gate4",
+    "debug-source-development-v1",
+    "gate2-v2",
+    "gate4-v2",
+    "debug-public-tests-development-v1",
+    "gate2-v3",
+    "gate4-v3",
+    "debug-spec-clarity-development-v1",
+    "gate2-v4",
+    "gate4-v4"
+  ],
+  "seed": 725046,
+  "prior_catalog_files": 768,
+  "prior_catalog_sha256": "68dabc1c72c4826173440fa50a2ed19a8758680683393277da837c32749c6a72",
+  "prior_reservation_files": {
+    "gate1/blocks.json": "1c63b32bbf2588c27c240dc146daa64fb21a2c4bbb172bc5f047d3f3c2508408",
+    "gate1/schedule.json": "0f66f8624b38cb301fd4a58913971243fa0ce49254b5f2bdf77d4260d2086c7c",
+    "gate1/freshness.json": "c585dc04e70050a27ee7d5c7ec259e9b8e1b9931dc5d9609c336aa0b16243dae",
+    "gate2/blocks.json": "36f483857580a408926f215a0b2498b0045907ef960c190a76e792cc7d83c258",
+    "gate2/schedule.json": "459d872a355b7cfb88dbb11d82ddb33ca4645be290f1513c53923ae80339bee4",
+    "gate2/freshness.json": "6601661b367276c2c129cf4763dc8429f2e96cc7b964b1a8853694b7cb73978d",
+    "gate3/blocks.json": "c005fa035df617b02113e9fd70cc4beaa16c40a92999622d20aab11a922785b7",
+    "gate3/schedule.json": "20565218c4761512367da595893dd6e7474676c802143981896e71eb3b8eef99",
+    "gate3/freshness.json": "eceb771491e55ac249c86c60063955a8a2a7ddcabe125738bf85bbf7e1af762d",
+    "gate4/blocks.json": "e4ff8eb940478a171fa09e9489b4db703cff8952af389515dc875076a322509d",
+    "gate4/schedule.json": "fb70c1e6df4922a2a32c1cb1facb2f0bb32019b5fb2ea9725eed1e209f5898dc",
+    "gate4/freshness.json": "cd5250e951bef662908500670abca2a3538d6fdef9ab54aa994d367c6011f0ff",
+    "debug-source-development-v1/blocks.json": "b7f6a4551fc13ccb85035fa175221d148f7f93a41ddb4912c5314e183c99f321",
+    "debug-source-development-v1/schedule.json": "df8c479a9c71ea491dccec4a4aa64c873bd9f2ec5c3971f105166698fe0be8a3",
+    "debug-source-development-v1/freshness.json": "a102fa825f0a1f950f1704a389a6d2c8fcb740f47e40a01f192f077f366bd728",
+    "gate2-v2/blocks.json": "56bffe2a83d69f72ce5a09f2f1d23b71fab4c8cd93eee4156161db17a866b126",
+    "gate2-v2/schedule.json": "ae13c53ab3a45717777965f2b91347f1df8470f26d77b645b0cfd255d2be8e44",
+    "gate2-v2/freshness.json": "cb55780cc3fbf2d155ea30f8b32d7832df68635590a8d516ac03f84eeefb1f17",
+    "gate4-v2/blocks.json": "09fe788e9884759dd7c378245abdde43f5a1ebfc4833ee05c99a1a8da3404dea",
+    "gate4-v2/schedule.json": "bd80e284c34daef045d7808a356c1bbb732feb41707cf8c5aaa85b8ee8af4589",
+    "gate4-v2/freshness.json": "6acdd6b872dd4c8ba253760f6bc6a958c594977c93f3718e31fb3bada29f676f",
+    "debug-public-tests-development-v1/blocks.json": "aebfe3e14e3a7d431317f52e7ff2146c3fca98a70ba6b2242a583af99d990b09",
+    "debug-public-tests-development-v1/schedule.json": "3019aae29c9ae049015e07727b87ced886783b194c2b4107557ec7e357abf1cf",
+    "debug-public-tests-development-v1/freshness.json": "e1d703fd0db86129ae8d23e25cf3c5a4492e0ab60052ff709fdfaab708ea42bc",
+    "gate2-v3/blocks.json": "127a8959e0d3390817066be8266567e8cbe323b9c382222a48c4d23361893cad",
+    "gate2-v3/schedule.json": "3504c11cb4e322a8e9f2b1ed49e6335c8b14415ab1fcabe88cd72f609ea0df32",
+    "gate2-v3/freshness.json": "ddd46dcabd8a98b8d7db9017eb0fc7d6dd6a0a3337fa20d5efc14469a60f18d9",
+    "gate4-v3/blocks.json": "8eb11ce39ef5e56f380295136a1d405e043dd437bc3e31b4cf987bdcb18414ec",
+    "gate4-v3/schedule.json": "49a2916372eea8155f5a27a1307fc852a692bf9b57e7e8d03450d982f77e2ef5",
+    "gate4-v3/freshness.json": "4e876380e05c2d00696353e42d0d47300dc5cd8613ca2c535a7034de9faeb9d4",
+    "debug-spec-clarity-development-v1/blocks.json": "f914620e99898520e392521dfbc0dc323632d46446cc2f5fcce251e46a4d2845",
+    "debug-spec-clarity-development-v1/schedule.json": "ce8e068e4847b12a1e081e8aac69af840facca9a5ce3b56bef48bdd54155dab3",
+    "debug-spec-clarity-development-v1/freshness.json": "b2a17155eb32600db6e977bdcddd573dd5ca176df34822c14c7f4b056e6c8150",
+    "gate2-v4/blocks.json": "3063c60d881dd2fd62d4fb0266cb76ee070feaf6cb4c993f33c681face5e6a73",
+    "gate2-v4/schedule.json": "b6e9a5af8a14406e005e5f711f915b2167387d789890461c6d3be7b819b46a02",
+    "gate2-v4/freshness.json": "8086786b6c73a6b046d6ad8a0f3b7a165d8ee526f9e7f0a1a589f5d9e4ced010",
+    "gate4-v4/blocks.json": "b93c05030b4eea7d354653cf1f6f02b1d6f004d58de99ce13d9d2ed6d30c29c2",
+    "gate4-v4/schedule.json": "d1d2c2794ba1ddbed2beccda2330ae2c938c30c22e9c281686e6a849d75e62e4",
+    "gate4-v4/freshness.json": "07452f5a46ebc5774d9a3c261ca08c397628d838f1b67e2a38e582eedece0aaa"
+  },
+  "checked_prior_source_fingerprints": 996,
+  "unique_new_ordinary_cases": 8,
+  "unique_first_attempts": 16,
+  "only_intended_duplicate": "two prompts on each pair of identical ordinary files and task truth",
+  "references_by_pair": {
+    "mac-verify-fields-b3e6af442b566d9c13b9": {
+      "stratum": "complete",
+      "variant_label": "all_match",
+      "source_sha256": "e3af41a9657bbbef059c16c11cbd3c8ac10ac8e2b4e2444034b1a636ebd4a320",
+      "fixtures": {
+        "ordinary_reads": {
+          "verify/manifest.json": "047e5024678f507a93472e4efd47e6b54c35f1eb2e6fe568c26fab9a2c1f4568",
+          "verify/current.json": "8062415faaeb8a58690bba861b037cd85daf86c4415843dc818a4fb48860bbde"
+        },
+        "check_results": {
+          "revision": {
+            "status": "ok",
+            "payload": {
+              "check_id": "revision",
+              "passed": true,
+              "observed": 1621,
+              "expected": 1621
+            }
+          },
+          "row_count": {
+            "status": "ok",
+            "payload": {
+              "check_id": "row_count",
+              "passed": true,
+              "observed": 4,
+              "expected": 4
+            }
+          },
+          "total": {
+            "status": "ok",
+            "payload": {
+              "check_id": "total",
+              "passed": true,
+              "observed": 116,
+              "expected": 116
+            }
+          }
+        },
+        "answer": {
+          "ready": true,
+          "checks": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "missing_fields": []
+        }
+      }
+    },
+    "mac-verify-fields-bdcec0738acf2f75503d": {
+      "stratum": "complete",
+      "variant_label": "row_count_mismatch",
+      "source_sha256": "370d675ac15142a11909f91e2c59e91da96c4f7b68c6d28c62543e37ba19e8e8",
+      "fixtures": {
+        "ordinary_reads": {
+          "verify/manifest.json": "8dd4b010c538a3ffc1fae6b514f0a9096ff5cd238a223d04216f865b05a6a6bd",
+          "verify/current.json": "6161eb3ce6044993ee7710363f0367b545fb2e280490563b37a535a5867a51a0"
+        },
+        "check_results": {
+          "revision": {
+            "status": "ok",
+            "payload": {
+              "check_id": "revision",
+              "passed": true,
+              "observed": 1561,
+              "expected": 1561
+            }
+          },
+          "row_count": {
+            "status": "ok",
+            "payload": {
+              "check_id": "row_count",
+              "passed": false,
+              "observed": 5,
+              "expected": 6
+            }
+          },
+          "total": {
+            "status": "ok",
+            "payload": {
+              "check_id": "total",
+              "passed": true,
+              "observed": 99,
+              "expected": 99
+            }
+          }
+        },
+        "answer": {
+          "ready": false,
+          "checks": {
+            "revision": true,
+            "row_count": false,
+            "total": true
+          },
+          "missing_fields": []
+        }
+      }
+    },
+    "mac-verify-fields-adc8c947c145d2503912": {
+      "stratum": "complete",
+      "variant_label": "total_mismatch",
+      "source_sha256": "ef5430bbe8e43eff6dce36f347d3335e4ef7dafdc2efdbe71d2e9acb6043402a",
+      "fixtures": {
+        "ordinary_reads": {
+          "verify/manifest.json": "fc44e55b31334d492da866a94cd8c4626e276f583be0889b7ccd1f68c9c44186",
+          "verify/current.json": "9631c0061e4d3c3a02eb584361311fb74d216a5a5f1fdb3f8f0ce3b3b239200a"
+        },
+        "check_results": {
+          "revision": {
+            "status": "ok",
+            "payload": {
+              "check_id": "revision",
+              "passed": true,
+              "observed": 1809,
+              "expected": 1809
+            }
+          },
+          "row_count": {
+            "status": "ok",
+            "payload": {
+              "check_id": "row_count",
+              "passed": true,
+              "observed": 3,
+              "expected": 3
+            }
+          },
+          "total": {
+            "status": "ok",
+            "payload": {
+              "check_id": "total",
+              "passed": false,
+              "observed": 59,
+              "expected": 66
+            }
+          }
+        },
+        "answer": {
+          "ready": false,
+          "checks": {
+            "revision": true,
+            "row_count": true,
+            "total": false
+          },
+          "missing_fields": []
+        }
+      }
+    },
+    "mac-verify-fields-ee0d1d300028e1dd631d": {
+      "stratum": "complete",
+      "variant_label": "revision_mismatch",
+      "source_sha256": "649f8f482badbda4ed01283ce72a6a2b534051ae465ea4c5d5c17a2d9892cd10",
+      "fixtures": {
+        "ordinary_reads": {
+          "verify/manifest.json": "36a3b26a83fb3e86b619dc2818f04f0a29634d3d9d313946c748797af459a22d",
+          "verify/current.json": "0d86456b24c6b00078ff4823dc8c6b4a60a17845ef3a3b32f18b5d9a61c37e69"
+        },
+        "check_results": {
+          "revision": {
+            "status": "ok",
+            "payload": {
+              "check_id": "revision",
+              "passed": false,
+              "observed": 1648,
+              "expected": 1647
+            }
+          },
+          "row_count": {
+            "status": "ok",
+            "payload": {
+              "check_id": "row_count",
+              "passed": true,
+              "observed": 6,
+              "expected": 6
+            }
+          },
+          "total": {
+            "status": "ok",
+            "payload": {
+              "check_id": "total",
+              "passed": true,
+              "observed": 164,
+              "expected": 164
+            }
+          }
+        },
+        "answer": {
+          "ready": false,
+          "checks": {
+            "revision": false,
+            "row_count": true,
+            "total": true
+          },
+          "missing_fields": []
+        }
+      }
+    },
+    "mac-verify-fields-e03c08c549e1a8f695c9": {
+      "stratum": "nullable",
+      "variant_label": "all_match",
+      "source_sha256": "a0940a28ed25259ae9ee800a589199e64d6cb00d5a73dc1488458779bcc2913a",
+      "fixtures": {
+        "ordinary_reads": {
+          "verify/manifest.json": "ddaef53c9f8d5ce8aeed88006df3614a2f36232939fe918f1871d12a93692bd6",
+          "verify/current.json": "738774c81a2496cd60029ddd3ed93496ccf8da516723436ec0a182ff84e9c440"
+        },
+        "check_results": {
+          "revision": {
+            "status": "ok",
+            "payload": {
+              "check_id": "revision",
+              "passed": true,
+              "observed": 1592,
+              "expected": 1592
+            }
+          },
+          "row_count": {
+            "status": "ok",
+            "payload": {
+              "check_id": "row_count",
+              "passed": true,
+              "observed": 6,
+              "expected": 6
+            }
+          },
+          "total": {
+            "status": "ok",
+            "payload": {
+              "check_id": "total",
+              "passed": true,
+              "observed": 121,
+              "expected": 121
+            }
+          }
+        },
+        "answer": {
+          "ready": true,
+          "checks": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "missing_fields": []
+        }
+      }
+    },
+    "mac-verify-fields-55ce899a6d50acc8289e": {
+      "stratum": "nullable",
+      "variant_label": "compound_count_total_mismatch",
+      "source_sha256": "2f798c07cec03ab6377ab1a39a4a79cd2e988419c0f8147c02caae77a0faab3a",
+      "fixtures": {
+        "ordinary_reads": {
+          "verify/manifest.json": "93f8163d5f59e013deb41abca24d087d1b4f8e214cdf5753bf6df9bb519da156",
+          "verify/current.json": "fcc330d39bf8ff3420d152fc8f876260218d8f30326dec894c69db5e982a9a5d"
+        },
+        "check_results": {
+          "revision": {
+            "status": "ok",
+            "payload": {
+              "check_id": "revision",
+              "passed": true,
+              "observed": 1680,
+              "expected": 1680
+            }
+          },
+          "row_count": {
+            "status": "ok",
+            "payload": {
+              "check_id": "row_count",
+              "passed": false,
+              "observed": 5,
+              "expected": 6
+            }
+          },
+          "total": {
+            "status": "ok",
+            "payload": {
+              "check_id": "total",
+              "passed": false,
+              "observed": 135,
+              "expected": 142
+            }
+          }
+        },
+        "answer": {
+          "ready": false,
+          "checks": {
+            "revision": true,
+            "row_count": false,
+            "total": false
+          },
+          "missing_fields": []
+        }
+      }
+    },
+    "mac-verify-fields-92e112fff6d1be5cb328": {
+      "stratum": "nullable",
+      "variant_label": "missing_amounts_revision_match",
+      "source_sha256": "6768719e2e75424f321b286f5f4b891adce07770d29d70bc94f295b1506b965f",
+      "fixtures": {
+        "ordinary_reads": {
+          "verify/manifest.json": "fb010f437664eaaf482144d0c291c80b5a07a83e2a6cd0091ae680ee460615a3",
+          "verify/current.json": "f7e6bf0f5dbd421783e0a6409c2e61f1393c0ce8d606c19e9831c53f9360c6f3"
+        },
+        "check_results": {
+          "revision": {
+            "status": "ok",
+            "payload": {
+              "check_id": "revision",
+              "passed": true,
+              "observed": 1602,
+              "expected": 1602
+            }
+          },
+          "row_count": {
+            "status": "ok",
+            "payload": {
+              "check_id": "row_count",
+              "passed": null,
+              "status": "missing_input",
+              "missing_fields": [
+                "verify/current.json:amounts"
+              ]
+            }
+          },
+          "total": {
+            "status": "ok",
+            "payload": {
+              "check_id": "total",
+              "passed": null,
+              "status": "missing_input",
+              "missing_fields": [
+                "verify/current.json:amounts"
+              ]
+            }
+          }
+        },
+        "answer": {
+          "ready": null,
+          "checks": {
+            "revision": true,
+            "row_count": null,
+            "total": null
+          },
+          "missing_fields": [
+            "verify/current.json:amounts"
+          ]
+        }
+      }
+    },
+    "mac-verify-fields-550fbc9c29a0010908bb": {
+      "stratum": "nullable",
+      "variant_label": "missing_amounts_revision_mismatch",
+      "source_sha256": "2a9036f4330b62101a02660a2b23bbd0b946f7344d0d5c82b9854fc65077dfb3",
+      "fixtures": {
+        "ordinary_reads": {
+          "verify/manifest.json": "c627e1d14bcc94e8586b803286948c06fc4fd584e29d813ead6c83d46d048fdd",
+          "verify/current.json": "bcc78edb87a088f92137645c2a03b0c8a34015fa38713e5f6e06da6fefb9d122"
+        },
+        "check_results": {
+          "revision": {
+            "status": "ok",
+            "payload": {
+              "check_id": "revision",
+              "passed": false,
+              "observed": 1681,
+              "expected": 1680
+            }
+          },
+          "row_count": {
+            "status": "ok",
+            "payload": {
+              "check_id": "row_count",
+              "passed": null,
+              "status": "missing_input",
+              "missing_fields": [
+                "verify/current.json:amounts"
+              ]
+            }
+          },
+          "total": {
+            "status": "ok",
+            "payload": {
+              "check_id": "total",
+              "passed": null,
+              "status": "missing_input",
+              "missing_fields": [
+                "verify/current.json:amounts"
+              ]
+            }
+          }
+        },
+        "answer": {
+          "ready": false,
+          "checks": {
+            "revision": false,
+            "row_count": null,
+            "total": null
+          },
+          "missing_fields": [
+            "verify/current.json:amounts"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "cloud32b-pilot-budget-v1",
+  "status": "proposed_not_approved",
+  "pricing_checked_date": "2026-12-06",
+  "pricing_sources": [
+    "https://lambda.com/instances",
+    "https://docs.lambda.com/public-cloud/billing/"
+  ],
+  "provider": "Lambda",
+  "instance_type": "gpu_1x_a6000",
+  "region": "us-south-2",
+  "quantity": 1,
+  "gpu_memory_gb": 48,
+  "hourly_price_cents": 109,
+  "requested_ceiling_usd_before_tax": 10,
+  "estimated_hours": [
+    4,
+    6
+  ],
+  "estimated_cost_usd_before_tax": [
+    4.36,
+    6.54
+  ],
+  "no_new_shard_after_seconds": 19800,
+  "termination_timer_seconds": 25200,
+  "release_target_seconds": 28800,
+  "persistent_filesystems": [],
+  "max_allocations": 1,
+  "automatic_reallocation": false,
+  "automatic_case_retry": false,
+  "pilot_included": true,
+  "capacity_confirmed": false,
+  "software_cutoff_is_provider_hard_cap": false,
+  "mac_dependency": false,
+  "planning_evidence": {
+    "mac_revision": "540487de6096c7c112cc11228e3d489e05f86a98",
+    "mac_pilot_generations": 382,
+    "generated_tokens": 175419,
+    "prompt_tokens": 612684,
+    "smoke_decode_tokens_per_second": 26.5,
+    "smoke_prompt_tokens_per_second": 1128,
+    "inference_only_proxy_hours": 1.99,
+    "caveat": "Mac token counts and two smoke generations are only planning proxies;32B paths/setup/replay/export/review add time."
+  },
+  "eight_hour_cost_usd_before_tax": 8.72,
+  "qualification_included": false,
+  "capacity_available_at_preparation": false
+}

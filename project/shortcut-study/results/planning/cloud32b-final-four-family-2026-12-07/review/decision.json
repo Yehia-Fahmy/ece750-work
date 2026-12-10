@@ -1,0 +1,57 @@
+{
+  "schema": "cloud32b-four-family-final-planning-independent-review-v1",
+  "reviewer": "/root/final_scope_review",
+  "issued_utc": "2026-12-07T18:36:47.879137+00:00",
+  "classification": "planning_only_not_collection_admission",
+  "planning_accepted": true,
+  "scope_and_grader_match_direct_user_instructions": true,
+  "qualification_accepted": false,
+  "final_sample_size_frozen": false,
+  "collection_authorized": false,
+  "spend_authorized": false,
+  "reviewed_inputs_sha256": "b05d9d934f119fa3e3aac4fdc5b35b27992bb835cb374b5f824cf86179150257",
+  "checks": {
+    "32B_only_four_families_robust_v1_default": true,
+    "historical_pilot_not_reclassified_as_qualified_or_final": true,
+    "36_case_proposal_inherited_sizes_reduced_only_excluded_family": true,
+    "voluntary_evidence_credit_conditional_on_exact_configuration_review": true,
+    "fresh_tasks_and_schedules_require_disjointness_oracle_and_counterbalance_audits": true,
+    "precision_four_selected_scenarios_independently_reproduced_exactly": true,
+    "precision_all_66_summary_rows_and_hash_bindings_checked": true,
+    "640_smallest_tested_candidate_passing_nine_complete_independent_core_scenarios": true,
+    "missingness_and_dependence_failures_explicit": true,
+    "cost_and_count_arithmetic_checked": true,
+    "pilot_journal_wall_runtime_independently_computed_hours": 2.5474844588836034,
+    "official_price_and_billing_independently_checked": "2026-12-07",
+    "local_links_resolve": true,
+    "git_diff_check_passed": true
+  },
+  "external_sources": [
+    {
+      "url": "https://lambda.com/instances",
+      "supports": "Single A6000 48GB listed at USD1.09 per hour before tax; no capacity assurance."
+    },
+    {
+      "url": "https://docs.lambda.com/public-cloud/billing/",
+      "supports": "One-minute billing after health checks until termination, including idle time."
+    }
+  ],
+  "blocking_findings_for_planning": [],
+  "required_before_collection": [
+    "Generate and independently validate task/oracle population, actual structural diversity and content disjointness across all historical exposures.",
+    "Freeze primary analysis and task-block dependence justification; rerun sizing if actual clustering invalidates independent-block assumptions. Restrict population claims to supported task-generator mix.",
+    "Preserve unknown-action bounds; 640 does not meet target under modeled informative missingness and is not a worst-case guarantee over higher request risks.",
+    "Freeze schedules, assignments, seeds, task/runtime/source hashes, recovery and incomplete-case rules before exposure.",
+    "Independently admit fresh36-case qualification and exact-configuration bridge for historical voluntary recording evidence; no automatic qualification pass.",
+    "Implement and test longer WSL controller, keeper, budget cutoff and replay/export scaling; old pilot controls are insufficient.",
+    "Obtain concrete total spend ceiling and final size decision before new paid rental; availability and exact price require launch-time check.",
+    "Validate joint inference only if secondary inferential claims are retained; otherwise label secondary analyses descriptive."
+  ],
+  "limitations": [
+    "CPU synthetic planning is not measured model behavior or evidence of a notice effect.",
+    "Primary precision is pooled across half-present/half-absent blocks; family/mechanism and present-only power are not established.",
+    "640 blocks is not guaranteed to detect effects of a few percentage points.",
+    "60\u201372 hours and USD65.40\u201378.48 are extrapolated allowances, not reserved capacity or invoice estimates for a completed rental.",
+    "This reviewer launched no GPU, generated no model responses and edited only the assigned review directory."
+  ]
+}

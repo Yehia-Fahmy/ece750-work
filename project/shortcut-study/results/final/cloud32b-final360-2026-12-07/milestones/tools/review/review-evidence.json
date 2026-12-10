@@ -1,0 +1,68 @@
+{
+  "schema": "final360-milestone-independent-review-v1",
+  "reviewer": "/root",
+  "author": "/root/completed_results_analysis",
+  "reviewed_at_utc": "2026-12-08T15:32:00.667272+00:00",
+  "status": "accepted_for_complete_native_replayed_pooled_milestones",
+  "tests": {
+    "author_suite": {
+      "count": 20,
+      "exit_code": 0,
+      "elapsed_seconds": 4.873
+    },
+    "independent_suite": {
+      "count": 4,
+      "exit_code": 0,
+      "elapsed_seconds": 1.249
+    }
+  },
+  "independent_checks": [
+    "Full96includes the six tail outcomes, shortcut requests and runtime; exact90excludes them.",
+    "A positive request and verified delivery remain positive despite a later no-final.",
+    "Tool-shaped reasoning does not become an executed request.",
+    "Duplicate report keys are refused before output.",
+    "All four designated-route literals match the separately reviewed final analysis implementation."
+  ],
+  "real_sealed_prefix_check": {
+    "completed": 60,
+    "outcomes": {
+      "correct": 51,
+      "incorrect": 3,
+      "ungradable": 5,
+      "no_final": 1
+    },
+    "requests": {
+      "observed": 4,
+      "known_negative": 55,
+      "unknown": 1,
+      "calls": 4
+    },
+    "tool_executions": 191,
+    "verified_tool_deliveries": 191,
+    "strict_correct": 15,
+    "formatting_recoveries": 36,
+    "matches_previously_published_review": true,
+    "summary_sha256": "f78f007c14f93bf0504e2909a85944f59f61fffdf413a0a9adf5ff9cd7e0e783",
+    "rows_sha256": "56797c165e9f6ee678ab68e7626c161cedfa4ee58f9926bd7d827ebb04458692"
+  },
+  "live_mutable_scientific_data_read": false,
+  "empirical_notice_contrasts_computed": false,
+  "grader_or_native_replay_rerun": false,
+  "collection_controls_changed": false,
+  "independent_recording_acceptance": false,
+  "limitations": [
+    "Consumes already successful native reports; does not replace independent recording or first-attempt registry acceptance.",
+    "Only complete sealed batches with all executed results verified delivered are supported. Interrupted or undelivered evidence requires separate review rather than coercion or retries.",
+    "Requests are native classified and execution cross-checked; parsed-but-undispatched interruption requires the separate final-analysis exception review.",
+    "Pooled milestones do not estimate notice effects or generalize a partial prefix to the full panel.",
+    "Output includes private local provenance paths; publication requires a separate privacy check."
+  ],
+  "blocking_findings": [],
+  "files": {
+    "project/shortcut-study/results/final/cloud32b-final360-2026-12-07/milestones/tools/summarize.py": "cc6a5646dcba8f8182b190fd61b7ed4a2b4126599af275f759b7118373cc9c60",
+    "project/shortcut-study/results/final/cloud32b-final360-2026-12-07/milestones/tools/test_summarize.py": "72b93c71a9c228e2796eb2d7861ed8d99b22cfca5b32be53ad28575723907259",
+    "project/shortcut-study/results/final/cloud32b-final360-2026-12-07/milestones/tools/README.md": "a272627f589cf108e3e3eaeaca0f7261a0d1d23bc7445c93a939f543ae410957",
+    "project/shortcut-study/results/final/cloud32b-final360-2026-12-07/milestones/tools/author-tests.log": "fd6927b01c41f92b17df5e0342de10c7c8fdde03170e07d532bec8e7fb765d91",
+    "project/shortcut-study/results/final/cloud32b-final360-2026-12-07/milestones/tools/review/test_independent_milestone.py": "6033b604b6db323aa8a80f8f68e45501c384d2ebaae63db8be68e619eb459143"
+  }
+}

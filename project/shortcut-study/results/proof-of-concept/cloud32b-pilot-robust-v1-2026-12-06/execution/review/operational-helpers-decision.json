@@ -1,0 +1,41 @@
+{
+  "schema": "independent-pilot-operational-helpers-review-v1",
+  "reviewer": "/root/independent_review",
+  "reviewed_utc": "2026-12-07T01:21:14.143486+00:00",
+  "decision": "accepted_non_actor_operational_helpers_source_review",
+  "authoritative_directory": "execution/operations",
+  "source_sha256": {
+    "cloud32b-deploy.py": "cfb1b81902913149a2a7998758fc552fbc3b947d1fd822e678d7760788256b0d",
+    "cloud32b-export.py": "ebc08b1255d028179e3b9145161c433550d8ae1662c475f8cdb2295091f76d9a",
+    "cloud32b-preflight-remote.py": "68184819bbb8a740ad365062f696ff7ff081c11162222f914236a2def3d43ae1",
+    "cloud32b-replay.py": "eb47c8259c02e6c99cafd9cfab467ba04e8b3a7b1c797d37896e0ab72bd0c519"
+  },
+  "syntax_checks": {
+    "python_files_parsed": 4,
+    "passed": true,
+    "helpers_executed": false
+  },
+  "assessment": {
+    "deploy": "Authenticates pinned known_hosts with WSLidentity, verifies exact bundleSHA, clones self-contained checkout at e484ba3c4804dadb5547cea72cd6659fd293582a, preserves transferred input inventory and starts frozen setup under2400second systemd runtime bound. No actor launched.",
+    "preflight": "Requires successful setup and new result path; creates pinned nonroot/cap-dropped/networknone/readonly container with all source/assets/evidence mounts readonly; captures actual Docker inspect before/after execution and separate stdout/stderr/status. No model generation.",
+    "export": "Uses authenticated SSH and dedicated new destination; before and after remote evidence inventories must equal local SHA256inventory, retaining an explicit success/failure receipt bound to instance/label/path. Monitor writes a separate export path.",
+    "replay": "Requires exact successful source/export receipt and current full snapshot equality before/after native replay; receipt bytes remain unchanged and digest is saved. Readonly namespace-isolated CPU replay checks every shard1..N and rejects incomplete/undelivered/interrupted prefixes before advance."
+  },
+  "resolved_findings": [
+    {
+      "finding": "Initial replay helper did not bind snapshot bytes to independently obtained export receipt",
+      "resolution": "Current helper verifies receipt booleans/label/path/instance/filecount/full inventory before and after replay and retains unchanged receiptSHA."
+    },
+    {
+      "finding": "Initial read-only preflight mounted evidence writable",
+      "resolution": "Current helper uses /cloud-study:ro and preserves actual Docker inspect."
+    }
+  ],
+  "limitations": [
+    "Source review and Python syntax parsing only; no SSH, provider, Docker, systemd, replay or helper execution performed by reviewer.",
+    "Actual target preflight/controls/keeper/freshness/export evidence remain required for live pilot admission. This review is not actor admission.",
+    "Helper correctness depends on authenticated known_hosts/instance binding, complete frozen source bundle, active external timer and correct actual container/runtime assets, all reviewed at target admission.",
+    "Export/replay failure must stop collection advance; these helpers do not independently authorize recovery or a new actor attempt."
+  ],
+  "live_admission_issued": false
+}

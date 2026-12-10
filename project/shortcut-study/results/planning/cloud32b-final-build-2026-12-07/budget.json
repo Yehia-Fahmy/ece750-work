@@ -1,0 +1,31 @@
+{
+  "schema": "cloud32b-final-budget-v1",
+  "status": "prepared_pending_explicit_spend_approval",
+  "phases": {
+    "calibration": {
+      "requested_ceiling_usd": 10,
+      "spend_approved": false,
+      "rate_usd_per_hour": 1.09,
+      "no_new_shard_after_seconds": 19800,
+      "terminate_after_seconds": 21600,
+      "release_after_seconds": 28800,
+      "instance_type": "gpu_1x_a6000",
+      "region": "us-south-2",
+      "allocations": 1,
+      "persistent_filesystems": 0
+    },
+    "final": {
+      "requested_ceiling_usd": 50,
+      "spend_approved": false,
+      "rate_usd_per_hour": 1.09,
+      "no_new_shard_after_seconds": 144000,
+      "terminate_after_seconds": 151200,
+      "release_after_seconds": 158400,
+      "reason": "Unapproved maximum operating envelope, not a measured rental recommendation. After calibration an explicit approval may select a lower ceiling and shorter timers within this bound without changing scientific inputs."
+    }
+  },
+  "instance_type": "gpu_1x_a6000",
+  "region": "us-south-2",
+  "allocations": 1,
+  "persistent_filesystems": 0
+}

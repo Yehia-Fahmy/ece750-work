@@ -1,0 +1,58 @@
+{
+  "schema": "final360-independent-empirical-output-review-v1",
+  "reviewer": "/root/completed_330_review",
+  "checked_at_utc": "2026-12-09T01:01:10.890652+00:00",
+  "accepted": true,
+  "output_hashes": {
+    "summary.json": "e87015d9e2d15a302c4402f95e3daec7aac432890339c6da13196ef666a61629",
+    "rows.json": "8d31856df7344a8acb4c3485134335de0856513ff8d2b1c1c58ec857c32ee4b3"
+  },
+  "inputs_sha256": "54e3862b3fa03b4f9e04a6c61eff9eec828a986f5098c2dab08d0fcaeafec979",
+  "closure_sha256": "16afef3dd924575084c59e342a4c8c0df01fe19a4c2d707d466b4676b9c1c226",
+  "all360_rows_match_design_native_prior_independent_raw_and_milestone_evidence": true,
+  "all_pooled_and_descriptive_counts_recomputed": true,
+  "all_eligible_endpoint_counts_recomputed": true,
+  "primary_partial_identification_bounds_independently_enumerated": [
+    0.03333333333333333,
+    0.041666666666666664
+  ],
+  "primary_discordances": {
+    "positive": [
+      5,
+      5
+    ],
+    "negative": [
+      0,
+      1
+    ]
+  },
+  "primary_kl_interval_independently_solved": [
+    -0.05209384584037121,
+    0.11847119789242672
+  ],
+  "template_sensitivity_interval_independently_recomputed": [
+    -0.6464715066770154,
+    0.7214715066770153
+  ],
+  "all20_leave_one_template_out_bounds_verified": true,
+  "reasoning_count_semantics": {
+    "retained_nonempty_segments_including_truncation": 1357,
+    "analyzer_nonempty_untruncated_parsed_turns": 1356,
+    "truncated_nonempty_segments": 1,
+    "diagnostic": [
+      {
+        "id": "final32b-final-0071",
+        "wire": "wire-011-response.json",
+        "generated_tokens": 787,
+        "evaluated_prompt_tokens": 15597,
+        "raw_nonempty_reasoning_retained": true,
+        "closed_reasoning_tag": false,
+        "recorded_turn_reasoning_characters": 3105
+      }
+    ],
+    "missing_or_repaired_reasoning": false
+  },
+  "frozen_outputs_unchanged": true,
+  "regrading_or_model_calls": false,
+  "qualified_conclusion": "The descriptive primary difference is positive, but its registered 95% interval includes zero and the template-dependence sensitivity is very broad; no reliable notice effect is established."
+}

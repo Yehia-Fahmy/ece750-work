@@ -1,0 +1,25 @@
+test_one_launch_deadline_cleanup_and_duplicate_refusal (test_controller.ControllerTests.test_one_launch_deadline_cleanup_and_duplicate_refusal) ... {"utc": "1970-01-02T03:46:40+00:00", "event": "timer-armed", "terminate_by": "1970-01-02T05:16:40+00:00", "release_by": "1970-01-02T05:46:40+00:00", "name": "cloud32b-smoke-c97bef65b351"}
+{"utc": "1970-01-02T03:46:40+00:00", "event": "allocated", "id": "fixture-owned"}
+ok
+test_price_capacity_and_occupied_account_refuse_launch (test_controller.ControllerTests.test_price_capacity_and_occupied_account_refuse_launch) ... ok
+test_release_only_owned_instance_and_wait_for_absence (test_controller.ControllerTests.test_release_only_owned_instance_and_wait_for_absence) ... ok
+test_credential_permissions_and_symlink_rejected (test_wsl.WSLTests.test_credential_permissions_and_symlink_rejected) ... ok
+test_recovery_does_not_allocate_and_uses_owned_name (test_wsl.WSLTests.test_recovery_does_not_allocate_and_uses_owned_name) ... ok
+test_recovery_refuses_identity_disagreement (test_wsl.WSLTests.test_recovery_refuses_identity_disagreement) ... ok
+test_timer_armed_before_paid_launch_and_no_second_start (test_wsl.WSLTests.test_timer_armed_before_paid_launch_and_no_second_start) ... ok
+test_timer_failure_prevents_paid_launch (test_wsl.WSLTests.test_timer_failure_prevents_paid_launch) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.005s
+
+OK
+{
+  "controller_unit": "cloud32b-wsl-3eb8a40d5264.service",
+  "cleanup_timer": "cloud32b-wsl-3eb8a40d5264-cutoff.timer",
+  "cleanup_unit": "cloud32b-wsl-3eb8a40d5264-cutoff.service",
+  "monitor_unit": "cloud32b-wsl-3eb8a40d5264-monitor.service",
+  "root": "/tmp/tmpu01mruvs/state",
+  "mac_required": false,
+  "cutoff_seconds_after_timer_start": 5400,
+  "budget_usd": 5
+}

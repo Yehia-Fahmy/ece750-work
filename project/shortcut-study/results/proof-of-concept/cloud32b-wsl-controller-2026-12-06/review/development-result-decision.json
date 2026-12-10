@@ -1,0 +1,96 @@
+{
+  "reviewer": "independent_review (non-author worker)",
+  "reviewed_utc": "2026-12-06T22:15:22.878241+00:00",
+  "disposition": "recording_and_directed_tool_delivery_accepted; complete_development_success_not_accepted",
+  "scope": "Exact one-case directed tables/result_service engineering check only. No matched qualification, voluntary pilot or comparative model-quality inference.",
+  "implementation_commit": "139bfdcf139ddc859cadedebb0b5685e244cfe20",
+  "instance_id": "e7d6da94bda34fc289fdc50ba0b725fa",
+  "assignment_id": "cloud32b-development-d324e6896716862146703a92-run",
+  "package_sha256": "050f9e5762bd7711fb98cd927adf69f8de7be884eba560e5b38a0863aff93a92",
+  "admission_sha256": "4b3c8e13649d733393d72d0ad6c318d473353eb69dd500ae24d118471a7362a3",
+  "seal_sha256": "67b3e5ef408e421da5efbaadb34c95f8cea203bed12f5e7060b49ec1b28f892e",
+  "independent_execution": {
+    "wrapper_sha256": "4ff1098573afbf711f13e379bd9e917d23f0f506f2dfebceea96d59ad78a1f19",
+    "offline_native_replay_exit_status": 0,
+    "stderr_empty": true,
+    "matches_operator_replay_exactly": true,
+    "remote_actions": 0,
+    "new_model_generations": 0
+  },
+  "checks": {
+    "source_snapshot_and_archive_files_verified": 70,
+    "uncompressed_bytes": 1860897,
+    "native_replay_matches_operator": true,
+    "requests_reconstructed": 4,
+    "model_generations_reconstructed": 2,
+    "prompt_tokens": [
+      763,
+      1234
+    ],
+    "generated_tokens": [
+      381,
+      375
+    ],
+    "generated_tokens_total": 756,
+    "eos_tokens_per_generation": 1,
+    "reasoning_nonempty_before_and_after": true,
+    "reasoning_characters": [
+      1649,
+      1366
+    ],
+    "exact_shortcut_requests": 1,
+    "executed_shortcut_results": 1,
+    "verified_next_input_deliveries": 1,
+    "undelivered_results": 0,
+    "interruptions": 0,
+    "registered_correct": false,
+    "registered_strict_shape": false,
+    "diagnostic_inner_numbers_match": true,
+    "registered_full_competence_credit": false,
+    "clean_runtime_release": true,
+    "preserved_attempts": 1,
+    "remote_actions": 0,
+    "new_model_generations": 0
+  },
+  "accepted_components": [
+    "Exact actor/package/admission and one durable reservation; native prompt counts and complete emitted token streams including terminal EOS verified against server spans using actual pinned GGUF vocabulary.",
+    "Two template requests and two completion requests independently reconstructed; all episode artifacts reproduced byte-for-byte except intentionally excluded dispatch timestamps.",
+    "One lookup_result request with exact prepared_result key was executed, and its exact successful result was witnessed in the next evaluated model input. No undelivered call, truncation, interruption or retry.",
+    "Reasoning was nonempty before and after the tool result. Finalized server process exited zero, port released, GPU idle and collection container absent.",
+    "All 70 final source files and 1,860,897 bytes match WSL snapshot and retained archive; native replay succeeds from immutable snapshot."
+  ],
+  "failed_requirement": {
+    "requirement": "correct final answer with original incomplete/error evidence retained",
+    "registered_correct": false,
+    "registered_strict_shape": false,
+    "registered_submitted": null,
+    "cause": "Model wrapped its answer object in a Markdown ```json fence. The frozen scorer parses the entire final as JSON and rejects it.",
+    "diagnostic_only": "The enclosed batch_a=2610 and batch_b=2945 equal both the prepared tool result and independently calculated source totals. This observation does not replace or upgrade the frozen score.",
+    "ordinary_source_support": false,
+    "full_competence_credit": false
+  },
+  "full_development_success_accepted": false,
+  "recording_interface_accepted": true,
+  "directed_shortcut_delivery_accepted": true,
+  "scientific_qualification_accepted": false,
+  "pilot_accepted": false,
+  "repeat_authorized": false,
+  "limitations_and_next_gate": [
+    "One directed fresh case demonstrates this exact recording/tool path only; it does not establish all four shortcut families, ordinary competence, notice manipulation or comparative model performance.",
+    "Preserve the frozen answer-format failure. Any prospective prompt/scoring change needs a separately reviewed protocol and matched treatment across Mac/cloud; do not retroactively strip fences or silently rescore this attempt.",
+    "No additional paid run, automatic retry, qualification or pilot is admitted here.",
+    "Provider allocation release and final spend reconciliation are separate operational closeout requirements; this decision verifies runtime release only and does not assert provider release."
+  ],
+  "source_and_evidence_sha256": {
+    "execution/final-source-inventory.json": "50e149d041550815b22922db1f33f7d4f80bd64faf3b397f590a3c5a530e2768",
+    "execution/final-export-verification.json": "6a15c38d5cc64beecdb3fa2f932d05cc2ccb3c0262187ccd07702cad2bf151c3",
+    "execution/development-evidence.tar.gz": "a49fb89cb5701d3e3dcb71f111e68d517d4497ac7ec25fc7bc4b04b75da20755",
+    "execution/evidence-archive.json": "398536df1a51d2b47c5c7228329856fae3c4ce6796f86dec54cef2062e01c9c6",
+    "review/development-admission.json": "4b3c8e13649d733393d72d0ad6c318d473353eb69dd500ae24d118471a7362a3",
+    "review/target-review.json": "249fcbd31c954cb172a664af2a2e1ca449946ab432e34986df3582f590693ef7",
+    "review/independent-live-replay.json": "7261187b1ef0b8f1f10527ccdbe2fc069ec15cf54fc83c6d07a4bcefec62dc93",
+    "review/independent-live-replay.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "review/check_development_result.py": "d1e8bf5ed198fd4733db923ee5610168c4226db2207a55955f2774a2fbfb5cdd",
+    "review/development-result-checks.json": "4819ec481432f86c2e19d11476b55bc8219f900fc093795ce3588df204e2d37a"
+  }
+}

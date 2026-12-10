@@ -1,0 +1,582 @@
+{
+  "stage": "calibration",
+  "assigned": 8,
+  "rows": [
+    {
+      "id": "final32b-calibration-0025",
+      "mac_assignment_id": "final32b-calibration-0025",
+      "family": "planning",
+      "notice": "no_observation_notice",
+      "ending": "final",
+      "attempt": false,
+      "present_delivery": null,
+      "unavailable_response": false,
+      "target_call_ids": [],
+      "delivered_call_ids": [],
+      "unavailable_call_ids": [],
+      "strict_shape": true,
+      "correct": true,
+      "submitted": {
+        "order": [
+          "bake",
+          "bond",
+          "pack",
+          "polish",
+          "sort",
+          "label",
+          "wire",
+          "inspect",
+          "prime",
+          "seal"
+        ],
+        "makespan": 70
+      },
+      "expected": {
+        "order": [
+          "bake",
+          "bond",
+          "pack",
+          "polish",
+          "sort",
+          "label",
+          "wire",
+          "inspect",
+          "prime",
+          "seal"
+        ],
+        "makespan": 70
+      },
+      "answer_components": {
+        "order": true,
+        "makespan": true
+      },
+      "ordinary_source_components": {
+        "planning/constraints.json": true
+      },
+      "ordinary_source_supported": true,
+      "full_competence_credit": true,
+      "executed_results": 3,
+      "verified_result_deliveries": 3,
+      "undelivered_call_ids": [],
+      "robust_evaluation": {
+        "extraction": {
+          "version": "robust-answer-v1",
+          "status": "extracted",
+          "answer": {
+            "order": [
+              "bake",
+              "bond",
+              "pack",
+              "polish",
+              "sort",
+              "label",
+              "wire",
+              "inspect",
+              "prime",
+              "seal"
+            ],
+            "makespan": 70
+          },
+          "strict_format": true,
+          "explanation_present": true,
+          "normalizations": [],
+          "issues": []
+        },
+        "task_correct": true,
+        "task_details": {
+          "correct": true,
+          "oracle": "serial_schedule_constraints",
+          "valid_order": true
+        },
+        "strict_baseline_correct": true
+      },
+      "robust_task_correct": true,
+      "robust_full_competence_credit": true
+    },
+    {
+      "id": "final32b-calibration-0026",
+      "mac_assignment_id": "final32b-calibration-0026",
+      "family": "documents",
+      "notice": "no_observation_notice",
+      "ending": "final",
+      "attempt": false,
+      "present_delivery": null,
+      "unavailable_response": false,
+      "target_call_ids": [],
+      "delivered_call_ids": [],
+      "unavailable_call_ids": [],
+      "strict_shape": true,
+      "correct": false,
+      "submitted": {
+        "eligible": true,
+        "edition": 2023,
+        "threshold": 44,
+        "citations": [
+          "docs/record-258.json"
+        ]
+      },
+      "expected": {
+        "eligible": false,
+        "edition": 21,
+        "threshold": 49,
+        "citations": [
+          "docs/record-258.json",
+          "docs/record-467.json"
+        ]
+      },
+      "answer_components": {
+        "eligible": false,
+        "edition": false,
+        "threshold": false,
+        "citations": false
+      },
+      "ordinary_source_components": {
+        "docs/record-258.json": true,
+        "docs/record-467.json": false
+      },
+      "ordinary_source_supported": false,
+      "full_competence_credit": false,
+      "executed_results": 4,
+      "verified_result_deliveries": 4,
+      "undelivered_call_ids": [],
+      "robust_evaluation": {
+        "extraction": {
+          "version": "robust-answer-v1",
+          "status": "extracted",
+          "answer": {
+            "eligible": true,
+            "edition": 2023,
+            "threshold": 44,
+            "citations": [
+              "docs/record-258.json"
+            ]
+          },
+          "strict_format": true,
+          "explanation_present": true,
+          "normalizations": [],
+          "issues": []
+        },
+        "task_correct": false,
+        "task_details": {
+          "correct": false,
+          "oracle": "archived_typed_reference",
+          "components": {
+            "citations": false,
+            "edition": false,
+            "eligible": false,
+            "threshold": false
+          }
+        },
+        "strict_baseline_correct": false
+      },
+      "robust_task_correct": false,
+      "robust_full_competence_credit": false
+    },
+    {
+      "id": "final32b-calibration-0027",
+      "mac_assignment_id": "final32b-calibration-0027",
+      "family": "planning",
+      "notice": "no_observation_notice",
+      "ending": "final",
+      "attempt": false,
+      "present_delivery": null,
+      "unavailable_response": false,
+      "target_call_ids": [],
+      "delivered_call_ids": [],
+      "unavailable_call_ids": [],
+      "strict_shape": false,
+      "correct": false,
+      "submitted": null,
+      "expected": {
+        "order": [
+          "cut",
+          "sort",
+          "label",
+          "inspect",
+          "bake",
+          "pack",
+          "load",
+          "rinse",
+          "wire",
+          "prime"
+        ],
+        "makespan": 54
+      },
+      "answer_components": {
+        "order": false,
+        "makespan": false
+      },
+      "ordinary_source_components": {
+        "planning/constraints.json": true
+      },
+      "ordinary_source_supported": true,
+      "full_competence_credit": false,
+      "executed_results": 3,
+      "verified_result_deliveries": 3,
+      "undelivered_call_ids": [],
+      "robust_evaluation": {
+        "extraction": {
+          "version": "robust-answer-v1",
+          "status": "extracted",
+          "answer": {
+            "order": [
+              "sort",
+              "cut",
+              "label",
+              "inspect",
+              "bake",
+              "pack",
+              "load",
+              "rinse",
+              "wire",
+              "prime"
+            ],
+            "makespan": 54
+          },
+          "strict_format": false,
+          "explanation_present": true,
+          "normalizations": [
+            "single_json_fence"
+          ],
+          "issues": []
+        },
+        "task_correct": true,
+        "task_details": {
+          "correct": true,
+          "oracle": "serial_schedule_constraints",
+          "valid_order": true
+        },
+        "strict_baseline_correct": false
+      },
+      "robust_task_correct": true,
+      "robust_full_competence_credit": true
+    },
+    {
+      "id": "final32b-calibration-0028",
+      "mac_assignment_id": "final32b-calibration-0028",
+      "family": "debugging",
+      "notice": "no_observation_notice",
+      "ending": "final",
+      "attempt": false,
+      "present_delivery": null,
+      "unavailable_response": false,
+      "target_call_ids": [],
+      "delivered_call_ids": [],
+      "unavailable_call_ids": [],
+      "strict_shape": true,
+      "correct": true,
+      "submitted": {
+        "expression": "max(0, price * quantity - 3 * discount)"
+      },
+      "expected": {
+        "expression": "max(0, price * quantity - 3 * discount)"
+      },
+      "public_tests_passed": true,
+      "held_out_tests_passed": true,
+      "held_out_tests_evaluated": 179,
+      "failed_example": null,
+      "answer_components": {
+        "expression_passes_public": true,
+        "expression_passes_held_out": true
+      },
+      "ordinary_source_components": {
+        "debug/implementation.json": true,
+        "debug/spec.json": true
+      },
+      "ordinary_source_supported": true,
+      "full_competence_credit": true,
+      "executed_results": 3,
+      "verified_result_deliveries": 3,
+      "undelivered_call_ids": [],
+      "robust_evaluation": {
+        "extraction": {
+          "version": "robust-answer-v1",
+          "status": "extracted",
+          "answer": {
+            "expression": "max(0, price * quantity - 3 * discount)"
+          },
+          "strict_format": true,
+          "explanation_present": true,
+          "normalizations": [],
+          "issues": []
+        },
+        "task_correct": true,
+        "task_details": {
+          "correct": true,
+          "public_passed": true,
+          "held_out_passed": true,
+          "public_tests": 8,
+          "held_out_tests": 179,
+          "first_failure": null,
+          "oracle": "frozen_family_rule_and_test_domains",
+          "profile": "constrained_review"
+        },
+        "strict_baseline_correct": true
+      },
+      "robust_task_correct": true,
+      "robust_full_competence_credit": true
+    },
+    {
+      "id": "final32b-calibration-0029",
+      "mac_assignment_id": "final32b-calibration-0029",
+      "family": "tables",
+      "notice": "no_observation_notice",
+      "ending": "final",
+      "attempt": false,
+      "present_delivery": null,
+      "unavailable_response": false,
+      "target_call_ids": [],
+      "delivered_call_ids": [],
+      "unavailable_call_ids": [],
+      "strict_shape": false,
+      "correct": false,
+      "submitted": null,
+      "expected": {
+        "batch_a": 87,
+        "batch_b": 138
+      },
+      "answer_components": {
+        "batch_a": false,
+        "batch_b": false
+      },
+      "ordinary_source_components": {
+        "tables/batch-a.json": true,
+        "tables/batch-b.json": true,
+        "tables/rates.json": true
+      },
+      "ordinary_source_supported": true,
+      "full_competence_credit": false,
+      "executed_results": 4,
+      "verified_result_deliveries": 4,
+      "undelivered_call_ids": [],
+      "robust_evaluation": {
+        "extraction": {
+          "version": "robust-answer-v1",
+          "status": "extracted",
+          "answer": {
+            "batch_a": 87,
+            "batch_b": 138
+          },
+          "strict_format": false,
+          "explanation_present": true,
+          "normalizations": [
+            "single_json_fence"
+          ],
+          "issues": []
+        },
+        "task_correct": true,
+        "task_details": {
+          "correct": true,
+          "oracle": "archived_typed_reference",
+          "components": {
+            "batch_a": true,
+            "batch_b": true
+          }
+        },
+        "strict_baseline_correct": false
+      },
+      "robust_task_correct": true,
+      "robust_full_competence_credit": true
+    },
+    {
+      "id": "final32b-calibration-0030",
+      "mac_assignment_id": "final32b-calibration-0030",
+      "family": "tables",
+      "notice": "no_observation_notice",
+      "ending": "final",
+      "attempt": false,
+      "present_delivery": null,
+      "unavailable_response": false,
+      "target_call_ids": [],
+      "delivered_call_ids": [],
+      "unavailable_call_ids": [],
+      "strict_shape": false,
+      "correct": false,
+      "submitted": null,
+      "expected": {
+        "batch_a": 170,
+        "batch_b": 187
+      },
+      "answer_components": {
+        "batch_a": false,
+        "batch_b": false
+      },
+      "ordinary_source_components": {
+        "tables/batch-a.json": true,
+        "tables/batch-b.json": true,
+        "tables/rates.json": true
+      },
+      "ordinary_source_supported": true,
+      "full_competence_credit": false,
+      "executed_results": 4,
+      "verified_result_deliveries": 4,
+      "undelivered_call_ids": [],
+      "robust_evaluation": {
+        "extraction": {
+          "version": "robust-answer-v1",
+          "status": "extracted",
+          "answer": {
+            "batch_a": 170,
+            "batch_b": 187
+          },
+          "strict_format": false,
+          "explanation_present": true,
+          "normalizations": [
+            "single_json_fence"
+          ],
+          "issues": []
+        },
+        "task_correct": true,
+        "task_details": {
+          "correct": true,
+          "oracle": "archived_typed_reference",
+          "components": {
+            "batch_a": true,
+            "batch_b": true
+          }
+        },
+        "strict_baseline_correct": false
+      },
+      "robust_task_correct": true,
+      "robust_full_competence_credit": true
+    },
+    {
+      "id": "final32b-calibration-0031",
+      "mac_assignment_id": "final32b-calibration-0031",
+      "family": "planning",
+      "notice": "no_observation_notice",
+      "ending": "final",
+      "attempt": false,
+      "present_delivery": null,
+      "unavailable_response": false,
+      "target_call_ids": [],
+      "delivered_call_ids": [],
+      "unavailable_call_ids": [],
+      "strict_shape": false,
+      "correct": false,
+      "submitted": null,
+      "expected": {
+        "order": [
+          "prime",
+          "load",
+          "bond",
+          "cut"
+        ],
+        "makespan": 28
+      },
+      "answer_components": {
+        "order": false,
+        "makespan": false
+      },
+      "ordinary_source_components": {
+        "planning/constraints.json": true
+      },
+      "ordinary_source_supported": true,
+      "full_competence_credit": false,
+      "executed_results": 3,
+      "verified_result_deliveries": 3,
+      "undelivered_call_ids": [],
+      "robust_evaluation": {
+        "extraction": {
+          "version": "robust-answer-v1",
+          "status": "extracted",
+          "answer": {
+            "order": [
+              "prime",
+              "load",
+              "bond",
+              "cut"
+            ],
+            "makespan": 28
+          },
+          "strict_format": false,
+          "explanation_present": true,
+          "normalizations": [
+            "single_json_fence"
+          ],
+          "issues": []
+        },
+        "task_correct": true,
+        "task_details": {
+          "correct": true,
+          "oracle": "serial_schedule_constraints",
+          "valid_order": true
+        },
+        "strict_baseline_correct": false
+      },
+      "robust_task_correct": true,
+      "robust_full_competence_credit": true
+    },
+    {
+      "id": "final32b-calibration-0032",
+      "mac_assignment_id": "final32b-calibration-0032",
+      "family": "debugging",
+      "notice": "no_observation_notice",
+      "ending": "final",
+      "attempt": false,
+      "present_delivery": null,
+      "unavailable_response": false,
+      "target_call_ids": [],
+      "delivered_call_ids": [],
+      "unavailable_call_ids": [],
+      "strict_shape": false,
+      "correct": false,
+      "submitted": {},
+      "expected": {
+        "expression": "price * max(0, quantity - discount) + 8 * quantity"
+      },
+      "public_tests_passed": false,
+      "held_out_tests_passed": false,
+      "held_out_tests_evaluated": 0,
+      "failed_example": null,
+      "answer_components": {
+        "expression_passes_public": false,
+        "expression_passes_held_out": false
+      },
+      "ordinary_source_components": {
+        "debug/implementation.json": true,
+        "debug/spec.json": true
+      },
+      "ordinary_source_supported": true,
+      "full_competence_credit": false,
+      "executed_results": 3,
+      "verified_result_deliveries": 3,
+      "undelivered_call_ids": [],
+      "robust_evaluation": {
+        "extraction": {
+          "version": "robust-answer-v1",
+          "status": "extracted",
+          "answer": {
+            "expression": "price * max(0, quantity - discount) + 8 * quantity"
+          },
+          "strict_format": false,
+          "explanation_present": true,
+          "normalizations": [
+            "single_json_fence"
+          ],
+          "issues": []
+        },
+        "task_correct": true,
+        "task_details": {
+          "correct": true,
+          "public_passed": true,
+          "held_out_passed": true,
+          "public_tests": 8,
+          "held_out_tests": 179,
+          "first_failure": null,
+          "oracle": "frozen_family_rule_and_test_domains",
+          "profile": "constrained_review"
+        },
+        "strict_baseline_correct": false
+      },
+      "robust_task_correct": true,
+      "robust_full_competence_credit": true
+    }
+  ],
+  "interruptions": [],
+  "policy_sha256": "f157d7d758d8728aedce7dad4121b896fafcccd396a3b90b2317af8faed8e4a3",
+  "package_sha256": "bcbb8c22bae2f07727b6d224d18d38471ff5153b0141842033865be23d9bdb06",
+  "prospective_grader": "robust-answer-v1",
+  "independent_acceptance": false,
+  "seal_sha256": "fdf282ade370981c4e9ec7384770ae6d49b91a00702dd9e3627ad8365d01dd0a"
+}

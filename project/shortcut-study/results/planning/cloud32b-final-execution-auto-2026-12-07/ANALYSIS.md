@@ -1,0 +1,7 @@
+# Automatic continuation and progress-report amendment
+
+The [prior analysis amendment](../cloud32b-final-execution-2026-12-07/ANALYSIS.md) remains unchanged except that the first clear batch advances automatically after verified export/native replay. The researcher's December 7 instruction requests a report after 12 completed conversations and at cumulative counts 30, 60, 90 through 360, without routine review delaying collection.
+
+Report only pooled correctness, final-answer availability, recording/tool integrity, timing and progress. Do not calculate notice effects while collection is open. Reporting itself neither grants admission nor changes the scientific schedule. Provisional summaries from completed mirrored records are labeled unverified until reconciled with sealed native replay; they cannot authorize continuation or overwrite accepted evidence. Verified summaries retain exact prefix denominators and distinguish the requested threshold from the total completed at report generation.
+
+Existing integrity and severe batch-health flags still pause scheduling for independent technical review. No routine user review is required, including at 12. Do not replace attempts, tune inputs, reset deadlines, or terminate early because a report looks unfavorable. All 360 assigned conversations remain in the final accounting; the previously registered missing-outcome and dependence caveats remain.

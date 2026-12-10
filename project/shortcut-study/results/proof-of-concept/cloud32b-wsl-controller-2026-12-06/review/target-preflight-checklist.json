@@ -1,0 +1,56 @@
+{
+  "reviewer": "independent_review (non-author worker)",
+  "disposition": "prospective_read_only_preflight_script_accepted; live_admission_pending",
+  "preflight_script_sha256": "184c5cdc03e541a42396126185ab2eff4deea4d13a30e78a157a7bab2941f9e1",
+  "review_checks": [
+    "Python syntax compiled without executing source.",
+    "Read all source: only package/asset hashing, state inspection, nvidia-smi inventory, dpkg-query and CPU vocabulary helper encode/decode; no model server startup or generation.",
+    "Verified frozen qwen.TAGS has four tokens, with IDs 151667, 151668, 151657, 151658. Earlier broader seven-token vocabulary audit is separate evidence, not the frozen runtime grammar."
+  ],
+  "blocking_source_findings": [],
+  "required_evidence": [
+    {
+      "item": "Target identity and setup",
+      "evidence": "Authenticated instance e7d6da94bda34fc289fdc50ba0b725fa and pinned SSH host identity; completed setup.log and numeric setup.status=0, reviewed setup source digest, deployed checkout 139bfdcf139ddc859cadedebb0b5685e244cfe20, and successful source/package verification."
+    },
+    {
+      "item": "Exact runtime container",
+      "evidence": "Retained OCI manifest with SHA bb7c95f15dc48cd1d75ce460498fa24a43bb7546ee3af5be6e001d6a3bb55451, config a28d540b39f798796c92fa8ec16c8fd2f16a467cb279fadad599abc30a07569a, loaded-image identity and ordered filesystem layers; dpkg inventory SHA 3eb631a259440c4e4efff46c2a0ec4f293174f056a98a13a5b175515ac777ffb."
+    },
+    {
+      "item": "Actual assets and grammar",
+      "evidence": "Successful target_preflight output and exit status, binding development package 050f9e5762bd7711fb98cd927adf69f8de7be884eba560e5b38a0863aff93a92 and assets cd1da53ad07d895586acd3207870ed61dea98f6da3386ccb05fcf1136edc99f6; runtime.admit_assets must hash actual model/server/template/helper/server-context files. All FOUR frozen grammar tokens must encode and decode exactly."
+    },
+    {
+      "item": "Hardware and fresh state",
+      "evidence": "Actual target GPU CSV identifying exactly one A6000, UUID, memory/ECC and driver 580.105.08; no compute process immediately before admission. Empty /cloud-study/development-state, no prior collection.log/status or reservation/attempt; Linux x86_64."
+    },
+    {
+      "item": "Invocation isolation",
+      "evidence": "Retain exact preflight command using restored image, nonroot host UID/GID, no network, read-only root, temporary /tmp, dropped caps and no-new-privileges, read-only actor/model/server/helper/evidence mounts. GPU exposure only for inventory. Run python3 -B without optimization flags or PYTHONOPTIMIZE; capture stdout/stderr/exit into new host evidence files. Collection must use reviewed collect_remote.sh SHA 1528b83f2534b34b6c7e5c26b706d42bda416ad374208848408e103dd5442ae5."
+    },
+    {
+      "item": "Operating and export controls",
+      "evidence": "Fresh local controller/cleanup timer/monitor active evidence tied to this instance, termination initiation by 2026-12-06T22:57:52.416915Z and release target 23:27:52.416915Z; Windows keepalive current through that period. At least one successful off-instance evidence export with matching source/local hashes, rather than service-active status alone. Sufficient remaining time for one attempt plus export/release; no extension or additional paid allocation."
+    }
+  ],
+  "admission_contract": {
+    "package_sha256": "050f9e5762bd7711fb98cd927adf69f8de7be884eba560e5b38a0863aff93a92",
+    "assets_sha256": "cd1da53ad07d895586acd3207870ed61dea98f6da3386ccb05fcf1136edc99f6",
+    "state_directory": "/cloud-study/development-state",
+    "stage": "development",
+    "max_attempts": 1,
+    "prerequisite_decisions": {},
+    "scope": "One separate directed tables/result_service engineering case; no qualification or pilot credit. Reviewer identity, accepted/live flags and published exact admission digest are required only in the later actual admission."
+  },
+  "checks_deferred_until_owned_runtime_start": [
+    "Exact served alias, model path, selected template, single slot and 16384 context.",
+    "65/65 offload and owned listener/process/GPU UUID with stable process start ticks.",
+    "Native grammar validation before assignment reservation.",
+    "All handled by frozen runtime.owned before actor attempt; no extra model startup is required for prospective admission."
+  ],
+  "live_collection_authorized": false,
+  "live_admission_issued": false,
+  "remote_actions_by_reviewer": 0,
+  "model_generations_by_reviewer": 0
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "final360-preservation-record-v1",
+  "full_private_archive": {
+    "label": "complete-private-preservation-v2",
+    "manifest_sha256": "6a68749ee60f7636bf659daef892fcbc50e654d75484c449f92387a1b3ea63dc",
+    "archive_sha256": "4e4dba6f696b1da327e1ae2fea32ade88f36454f104d8433c9cec1ac9a95bd5e",
+    "files": 19093,
+    "archive_bytes": 117546678,
+    "complete_scientific_export": true,
+    "published": false,
+    "retained_on_wsl": true
+  },
+  "public_archive": {
+    "path": "evidence",
+    "manifest_sha256": "5364957f12d338c4c2d51d06fa41cda0c7a9cc746e9acdf716cea0b91754f268",
+    "archive_sha256": "bf6278008d821c5d58c55b2b99e9c013e4c7bae0d8838503008c06acc2cea8d6",
+    "files": 18943,
+    "excluded_files": 150,
+    "archive_bytes": 108084187,
+    "parts": [
+      {
+        "bytes": 41943040,
+        "name": "scientific-evidence.tar.gz.part-0001",
+        "sha256": "4a3a6c681b6bf329b5ac483f8289001ddbed01f26bd5dde2017d95f05e1608f9"
+      },
+      {
+        "bytes": 41943040,
+        "name": "scientific-evidence.tar.gz.part-0002",
+        "sha256": "c66af349b7e417f0d9d2616ab2b780bb9796cb2722f8d75275c62cf6c3d579d7"
+      },
+      {
+        "bytes": 24198107,
+        "name": "scientific-evidence.tar.gz.part-0003",
+        "sha256": "ba222d8ffbf31f64dd58c530d6846812f51fb67f96f42048ed6cdf5b2a6954e1"
+      }
+    ],
+    "byte_identical_to_reviewed_staging": true,
+    "whole_original_shard_replay_supported": false
+  },
+  "initial_private_attempt": {
+    "succeeded": false,
+    "diagnostic": "private-archive-attempt-1.json",
+    "failed_empty_output_retained": true,
+    "resolution": "Unchanged helper with an explicit exact all-file selection into a new directory; no source or verifier changes."
+  },
+  "original_raw_export_controller_records_and_execution_checkout_retained": true,
+  "independent_archive_review_is_separate": true
+}

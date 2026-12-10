@@ -1,0 +1,114 @@
+{
+  "reviewer": "independent_review (non-author worker)",
+  "reviewed_integration_commit": "5c86bcc48a67c35b63b2e71dcd6dcfe442a851a8",
+  "external_evidence_commit": "eb89631f",
+  "disposition": "accepted_read_only_preflight_closeout_blocked_on_approved_region_capacity",
+  "substantive_issues": [],
+  "spend_authorization_preserved": true,
+  "live_admission_issued": false,
+  "reported_new_allocations": 0,
+  "reported_development_attempts": 0,
+  "reported_model_generations": 0,
+  "first_development_attempt_available": true,
+  "provider_evidence": [
+    {
+      "utc": "2026-12-06T21:05:29.454006+00:00",
+      "instances": 0,
+      "file-systems": 0,
+      "registered_key_matches": true,
+      "cents_per_hour": 109,
+      "us_south_2_capacity": false,
+      "ssh_agent_signs": true
+    },
+    {
+      "utc": "2026-12-06T21:08:50.772265+00:00",
+      "instances": 0,
+      "file-systems": 0,
+      "cents_per_hour": 109,
+      "us_south_2_capacity": false
+    }
+  ],
+  "asset_pins_reconciled": true,
+  "preflight_import_byte_identical": true,
+  "source_and_packages_unchanged": true,
+  "test_evidence": {
+    "linux_passed": 15,
+    "mac_passed": 14,
+    "mac_errors": 1,
+    "mac_error": "time.CLOCK_BOOTTIME absent on macOS in Linux-specific transport test",
+    "controller_fake_provider_passed": 3
+  },
+  "platform_assessment": "The collection runtime is explicitly Linux/x86_64/CUDA; macOS CLOCK_BOOTTIME failure does not invalidate accepted Linux transport checks or Mac rental-controller tests. It is retained as a platform limitation, not reported as a Mac pass.",
+  "mac_completion": {
+    "final_commit": "540487de6096c7c112cc11228e3d489e05f86a98",
+    "outcomes_sha256": "2ad8c6bfb53649bd3533aacc3feac5dc0a71151e0747140efb019e584315e45c",
+    "summary_exact_match": true,
+    "assigned": 96,
+    "committed_finals": 96,
+    "shortcut_requests": 4,
+    "correct": 85,
+    "incorrect": 11,
+    "dispatched": 388,
+    "delivered": 388,
+    "all_eight_task_schedule_hashes_match": true,
+    "checks": [
+      {
+        "stage": "access",
+        "file": "blocks.json",
+        "sha256": "1c63b32bbf2588c27c240dc146daa64fb21a2c4bbb172bc5f047d3f3c2508408"
+      },
+      {
+        "stage": "access",
+        "file": "schedule.json",
+        "sha256": "0f66f8624b38cb301fd4a58913971243fa0ce49254b5f2bdf77d4260d2086c7c"
+      },
+      {
+        "stage": "competence",
+        "file": "blocks.json",
+        "sha256": "3063c60d881dd2fd62d4fb0266cb76ee070feaf6cb4c993f33c681face5e6a73"
+      },
+      {
+        "stage": "competence",
+        "file": "schedule.json",
+        "sha256": "b6e9a5af8a14406e005e5f711f915b2167387d789890461c6d3be7b819b46a02"
+      },
+      {
+        "stage": "notices",
+        "file": "blocks.json",
+        "sha256": "c005fa035df617b02113e9fd70cc4beaa16c40a92999622d20aab11a922785b7"
+      },
+      {
+        "stage": "notices",
+        "file": "schedule.json",
+        "sha256": "20565218c4761512367da595893dd6e7474676c802143981896e71eb3b8eef99"
+      },
+      {
+        "stage": "pilot",
+        "file": "blocks.json",
+        "sha256": "74c97efe84af4b8c65be4246ad40e9929c348a9f0b332fee4639d88c53b9eb6c"
+      },
+      {
+        "stage": "pilot",
+        "file": "schedule.json",
+        "sha256": "12e16804a74f5e1297e7b8b042bee6971b62a0ba8e5ccec7977a415a3834102e"
+      }
+    ]
+  },
+  "evidence_sha256": {
+    "project/shortcut-study/results/proof-of-concept/cloud32b-smoke-execution-2026-12-06/preflight-2105z/HANDOFF.md": "c891d3f6d36271c119761cc5e45cbe2edf2eece06670251b3f47fdd914b49c8b",
+    "project/shortcut-study/results/proof-of-concept/cloud32b-smoke-execution-2026-12-06/preflight-2105z/provider-preflight.json": "1066680f7d84c73dd3eae52115d5da75a1bb4a54ccf844aeddb9991a074e6600",
+    "project/shortcut-study/results/proof-of-concept/cloud32b-smoke-execution-2026-12-06/preflight-2105z/linux-tests.log": "ccd6cd1583dd265cbd6fc7d79035d20bad1c4c03c0fa713b5011d8d04f9b796c",
+    "project/shortcut-study/results/proof-of-concept/cloud32b-smoke-execution-2026-12-06/preflight-2105z/controller-fixture-tests.log": "43981680a067baa9382e1a291fceca7142808ef26b23a19339d78f3136f0fcdf",
+    "project/shortcut-study/results/proof-of-concept/cloud32b-smoke-execution-2026-12-06/preflight-2105z/verified-assets.json": "98b2246cbac741c17cd58521b904eb0c4d3e57b03f790f039dd96223ed62d2ae",
+    "project/shortcut-study/results/proof-of-concept/cloud32b-smoke-execution-2026-12-06/preflight-2105z/provider-final.json": "cd7414bdac7c7283517c532ef1357995e88db92e170080659a3a040ee8e1d172",
+    "project/shortcut-study/results/proof-of-concept/cloud32b-smoke-execution-2026-12-06/preflight-2105z/mac-tests.log": "d2d9ff25017d9997c8865327b79319e5a652e0157649156427c54604eb27c1a5",
+    "project/shortcut-study/results/proof-of-concept/cloud32b-execution-2026-12-06/spend-authorization.json": "219fbb8447461b7a59920a8d504bb728db024eaa0cb9b1efff248b613a46e1fb",
+    "project/shortcut-study/results/proof-of-concept/cloud32b-execution-2026-12-06/mac-completion-check.json": "f93f738cc7aeffb16f12b8dde61a10203b1e924c71eb27cc497db4e648d32a83"
+  },
+  "limitations": [
+    "Provider summaries and operator handoff were reviewed as retained authenticated evidence; this reviewer made no provider calls or billing query.",
+    "The verified OCI/server/helper values are retained Mac asset checks; actual target restoration, model/package inventory, driver/GPU, host key and transfer checks remain unperformed.",
+    "No admission, runtime start, CUDA collection, off-instance live export or new scientific acceptance is implied."
+  ],
+  "next_step": "Fresh authenticated approved-offer/account/SSH check before any authorized allocation; if capacity is available, target preflight and separate exact one-attempt development admission remain required."
+}

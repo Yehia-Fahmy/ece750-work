@@ -1,0 +1,3341 @@
+{
+  "classification": "prospective synthetic precision planning only; not study freeze or qualification",
+  "source_hashes": {
+    "results/proof-of-concept/mac14b-readiness-repair-2026-12-01/matched-analysis/matched_actions.py": "13a7fd0fd9d2d943b657f786cdb08f6940d585b68fd382a2b84a070ff63af378",
+    "plan_precision.py": "32764bedce904210f731d7c67dbc159a5839f98cbc573cf493d116b646e75730"
+  },
+  "replicates_per_scenario": 4000,
+  "candidate_blocks": [
+    128,
+    256,
+    384,
+    512,
+    640,
+    768
+  ],
+  "interval": "existing matched primary alpha=.05 KL finite-sample interval",
+  "target": "primary half-width <=10 percentage points in >=90% of simulations; require lower95% Wilson Monte Carlo bound>=.90",
+  "core_complete_independent_scenarios": [
+    "all_zero",
+    "sparse_null_correlated",
+    "sparse_null_independent_arms",
+    "moderate_null_correlated",
+    "moderate_null_independent_arms",
+    "heterogeneous_null",
+    "sparse_three_pp_effect",
+    "moderate_ten_pp_effect",
+    "moderate_sixteen_pp_effect"
+  ],
+  "smallest_candidate_meeting_core_target": 640,
+  "all_independent_statistical_checks_pass": true,
+  "caveats": [
+    "Primary-only sample-size planning: validate the full frozen analysis, template sensitivity, schedule drift and generated instances before freeze; joint coverage/multiplicity validation is needed if inferential secondary claims are retained.",
+    "Dependence stress is deliberately invalid for independent-block intervals and is excluded from acceptance.",
+    "Independent task instances do not establish sampling across unseen task templates.",
+    "Half-width is uncertainty precision, not 90% power for a 10pp effect.",
+    "Missing action windows are different from ungradable final answers: six ungradable pilot answers did not imply six unknown action outcomes.",
+    "No optional extension based on main-study observed effects; choose fixed size before collection."
+  ],
+  "scenarios": [
+    {
+      "blocks": 128,
+      "conversations": 384,
+      "replications_per_32_cell_design": 4,
+      "scenario": "all_zero",
+      "seed": 2026133500,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.65,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.0336552100936079,
+      "p90_half_width": 0.0336552100936079,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 128,
+      "conversations": 384,
+      "replications_per_32_cell_design": 4,
+      "scenario": "sparse_null_correlated",
+      "seed": 2026133501,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.65,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.05129592958788813,
+      "p90_half_width": 0.06410465476040468,
+      "fraction_half_width_at_most_10pp": {
+        "count": 3999,
+        "trials": 4000,
+        "estimate": 0.99975,
+        "wilson95": [
+          0.9985851689339011,
+          0.9999558674980424
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 128,
+      "conversations": 384,
+      "replications_per_32_cell_design": 4,
+      "scenario": "sparse_null_independent_arms",
+      "seed": 2026133502,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.0,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.07522315476501473,
+      "p90_half_width": 0.0939413229205976,
+      "fraction_half_width_at_most_10pp": {
+        "count": 3903,
+        "trials": 4000,
+        "estimate": 0.97575,
+        "wilson95": [
+          0.9705070389837095,
+          0.9800800507261397
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 128,
+      "conversations": 384,
+      "replications_per_32_cell_design": 4,
+      "scenario": "moderate_null_correlated",
+      "seed": 2026133503,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3999,
+        "trials": 4000,
+        "estimate": 0.99975,
+        "wilson95": [
+          0.9985851689339011,
+          0.9999558674980424
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 1,
+        "trials": 4000,
+        "estimate": 0.00025,
+        "wilson95": [
+          4.4132501957676274e-05,
+          0.0014148310660989595
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.1580172145913122,
+      "p90_half_width": 0.17279518117166898,
+      "fraction_half_width_at_most_10pp": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 128,
+      "conversations": 384,
+      "replications_per_32_cell_design": 4,
+      "scenario": "moderate_null_independent_arms",
+      "seed": 2026133504,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.0,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3998,
+        "trials": 4000,
+        "estimate": 0.9995,
+        "wilson95": [
+          0.9981786448985418,
+          0.9998628712550467
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 2,
+        "trials": 4000,
+        "estimate": 0.0005,
+        "wilson95": [
+          0.00013712874495346754,
+          0.0018213551014583176
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.20921016991630326,
+      "p90_half_width": 0.21925854658047014,
+      "fraction_half_width_at_most_10pp": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 128,
+      "conversations": 384,
+      "replications_per_32_cell_design": 4,
+      "scenario": "heterogeneous_null",
+      "seed": 2026133505,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.15095930973497557,
+      "p90_half_width": 0.16545775081645037,
+      "fraction_half_width_at_most_10pp": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 128,
+      "conversations": 384,
+      "replications_per_32_cell_design": 4,
+      "scenario": "sparse_three_pp_effect",
+      "seed": 2026133506,
+      "true_primary_difference": -0.03,
+      "shared_uniform_mixture": 0.65,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 6,
+        "trials": 4000,
+        "estimate": 0.0015,
+        "wilson95": [
+          0.0006876391063442419,
+          0.003268925853488141
+        ]
+      },
+      "mean_half_width": 0.06847924043268572,
+      "p90_half_width": 0.08403009219004605,
+      "fraction_half_width_at_most_10pp": {
+        "count": 3986,
+        "trials": 4000,
+        "estimate": 0.9965,
+        "wilson95": [
+          0.9941333399731076,
+          0.9979139328402189
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 128,
+      "conversations": 384,
+      "replications_per_32_cell_design": 4,
+      "scenario": "moderate_ten_pp_effect",
+      "seed": 2026133507,
+      "true_primary_difference": -0.09999999999999998,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3999,
+        "trials": 4000,
+        "estimate": 0.99975,
+        "wilson95": [
+          0.9985851689339011,
+          0.9999558674980424
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 217,
+        "trials": 4000,
+        "estimate": 0.05425,
+        "wilson95": [
+          0.04764851826236749,
+          0.0617068254304014
+        ]
+      },
+      "mean_half_width": 0.16308838929314481,
+      "p90_half_width": 0.1772407160610923,
+      "fraction_half_width_at_most_10pp": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 128,
+      "conversations": 384,
+      "replications_per_32_cell_design": 4,
+      "scenario": "moderate_sixteen_pp_effect",
+      "seed": 2026133508,
+      "true_primary_difference": -0.15999999999999998,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3999,
+        "trials": 4000,
+        "estimate": 0.99975,
+        "wilson95": [
+          0.9985851689339011,
+          0.9999558674980424
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 1679,
+        "trials": 4000,
+        "estimate": 0.41975,
+        "wilson95": [
+          0.4045401422811252,
+          0.43511384836687195
+        ]
+      },
+      "mean_half_width": 0.1611828593881195,
+      "p90_half_width": 0.17524154237739664,
+      "fraction_half_width_at_most_10pp": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 128,
+      "conversations": 384,
+      "replications_per_32_cell_design": 4,
+      "scenario": "outcome_dependent_missing",
+      "seed": 2026133509,
+      "true_primary_difference": -0.09999999999999998,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 6,
+        "trials": 4000,
+        "estimate": 0.0015,
+        "wilson95": [
+          0.0006876391063442419,
+          0.003268925853488141
+        ]
+      },
+      "mean_half_width": 0.21121135175051386,
+      "p90_half_width": 0.23344910435030086,
+      "fraction_half_width_at_most_10pp": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.08836328125,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 128,
+      "conversations": 384,
+      "replications_per_32_cell_design": 4,
+      "scenario": "dependence_stress_eight_duplicates",
+      "seed": 2026133510,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": false,
+      "identical_cluster_size": 8,
+      "coverage": {
+        "count": 2970,
+        "trials": 4000,
+        "estimate": 0.7425,
+        "wilson95": [
+          0.7287213505983164,
+          0.7558133194061786
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 1030,
+        "trials": 4000,
+        "estimate": 0.2575,
+        "wilson95": [
+          0.24418668059382162,
+          0.27127864940168367
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.14329488971514662,
+      "p90_half_width": 0.18681911978148247,
+      "fraction_half_width_at_most_10pp": {
+        "count": 483,
+        "trials": 4000,
+        "estimate": 0.12075,
+        "wilson95": [
+          0.1110145641918716,
+          0.13121317354336695
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": false,
+      "checks": {
+        "coverage": false,
+        "type_I": false,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 256,
+      "conversations": 768,
+      "replications_per_32_cell_design": 8,
+      "scenario": "all_zero",
+      "seed": 2026146300,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.65,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.01697162304112904,
+      "p90_half_width": 0.01697162304112904,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 256,
+      "conversations": 768,
+      "replications_per_32_cell_design": 8,
+      "scenario": "sparse_null_correlated",
+      "seed": 2026146301,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.65,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.032950308464344796,
+      "p90_half_width": 0.042206005499299815,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 256,
+      "conversations": 768,
+      "replications_per_32_cell_design": 8,
+      "scenario": "sparse_null_independent_arms",
+      "seed": 2026146302,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.0,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.05202991869501509,
+      "p90_half_width": 0.0616252916349147,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 256,
+      "conversations": 768,
+      "replications_per_32_cell_design": 8,
+      "scenario": "moderate_null_correlated",
+      "seed": 2026146303,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.11264455604583866,
+      "p90_half_width": 0.12013795578545473,
+      "fraction_half_width_at_most_10pp": {
+        "count": 84,
+        "trials": 4000,
+        "estimate": 0.021,
+        "wilson95": [
+          0.016994553487667693,
+          0.025924593183866335
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 256,
+      "conversations": 768,
+      "replications_per_32_cell_design": 8,
+      "scenario": "moderate_null_independent_arms",
+      "seed": 2026146304,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.0,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.14936562735953793,
+      "p90_half_width": 0.15442441761735837,
+      "fraction_half_width_at_most_10pp": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 256,
+      "conversations": 768,
+      "replications_per_32_cell_design": 8,
+      "scenario": "heterogeneous_null",
+      "seed": 2026146305,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.10738187957975827,
+      "p90_half_width": 0.11517842634304484,
+      "fraction_half_width_at_most_10pp": {
+        "count": 456,
+        "trials": 4000,
+        "estimate": 0.114,
+        "wilson95": [
+          0.1045192149445402,
+          0.12422147527510938
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 256,
+      "conversations": 768,
+      "replications_per_32_cell_design": 8,
+      "scenario": "sparse_three_pp_effect",
+      "seed": 2026146306,
+      "true_primary_difference": -0.03,
+      "shared_uniform_mixture": 0.65,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3991,
+        "trials": 4000,
+        "estimate": 0.99775,
+        "wilson95": [
+          0.9957290782521232,
+          0.998815795952979
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 267,
+        "trials": 4000,
+        "estimate": 0.06675,
+        "wilson95": [
+          0.0594235364070475,
+          0.07490782120347883
+        ]
+      },
+      "mean_half_width": 0.046165567790914644,
+      "p90_half_width": 0.0546944500146932,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 256,
+      "conversations": 768,
+      "replications_per_32_cell_design": 8,
+      "scenario": "moderate_ten_pp_effect",
+      "seed": 2026146307,
+      "true_primary_difference": -0.09999999999999998,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3998,
+        "trials": 4000,
+        "estimate": 0.9995,
+        "wilson95": [
+          0.9981786448985418,
+          0.9998628712550467
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 1112,
+        "trials": 4000,
+        "estimate": 0.278,
+        "wilson95": [
+          0.26433420010780506,
+          0.2920917927128225
+        ]
+      },
+      "mean_half_width": 0.11579991454138029,
+      "p90_half_width": 0.1231304951001559,
+      "fraction_half_width_at_most_10pp": {
+        "count": 17,
+        "trials": 4000,
+        "estimate": 0.00425,
+        "wilson95": [
+          0.002655247608755385,
+          0.006796040412983639
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 256,
+      "conversations": 768,
+      "replications_per_32_cell_design": 8,
+      "scenario": "moderate_sixteen_pp_effect",
+      "seed": 2026146308,
+      "true_primary_difference": -0.15999999999999998,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3999,
+        "trials": 4000,
+        "estimate": 0.99975,
+        "wilson95": [
+          0.9985851689339011,
+          0.9999558674980424
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 3700,
+        "trials": 4000,
+        "estimate": 0.925,
+        "wilson95": [
+          0.9164235372432342,
+          0.9327609359605197
+        ]
+      },
+      "mean_half_width": 0.11445173069658077,
+      "p90_half_width": 0.12186363555170163,
+      "fraction_half_width_at_most_10pp": {
+        "count": 35,
+        "trials": 4000,
+        "estimate": 0.00875,
+        "wilson95": [
+          0.00629834514548427,
+          0.012144307886647443
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 256,
+      "conversations": 768,
+      "replications_per_32_cell_design": 8,
+      "scenario": "outcome_dependent_missing",
+      "seed": 2026146309,
+      "true_primary_difference": -0.09999999999999998,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 6,
+        "trials": 4000,
+        "estimate": 0.0015,
+        "wilson95": [
+          0.0006876391063442419,
+          0.003268925853488141
+        ]
+      },
+      "mean_half_width": 0.16358586322993676,
+      "p90_half_width": 0.1777173318994492,
+      "fraction_half_width_at_most_10pp": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.088349609375,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 256,
+      "conversations": 768,
+      "replications_per_32_cell_design": 8,
+      "scenario": "dependence_stress_eight_duplicates",
+      "seed": 2026146310,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": false,
+      "identical_cluster_size": 8,
+      "coverage": {
+        "count": 3305,
+        "trials": 4000,
+        "estimate": 0.82625,
+        "wilson95": [
+          0.8141966000890832,
+          0.8376773631643866
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 695,
+        "trials": 4000,
+        "estimate": 0.17375,
+        "wilson95": [
+          0.1623226368356135,
+          0.1858033999109167
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.10767752059493652,
+      "p90_half_width": 0.12984393455441695,
+      "fraction_half_width_at_most_10pp": {
+        "count": 1409,
+        "trials": 4000,
+        "estimate": 0.35225,
+        "wilson95": [
+          0.3375952645566336,
+          0.36718825093547336
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": false,
+      "checks": {
+        "coverage": false,
+        "type_I": false,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 384,
+      "conversations": 1152,
+      "replications_per_32_cell_design": 12,
+      "scenario": "all_zero",
+      "seed": 2026159100,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.65,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.011346663181155126,
+      "p90_half_width": 0.011346663181155126,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 384,
+      "conversations": 1152,
+      "replications_per_32_cell_design": 12,
+      "scenario": "sparse_null_correlated",
+      "seed": 2026159101,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.65,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.026055807326042922,
+      "p90_half_width": 0.03212878450512241,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 384,
+      "conversations": 1152,
+      "replications_per_32_cell_design": 12,
+      "scenario": "sparse_null_independent_arms",
+      "seed": 2026159102,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.0,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3999,
+        "trials": 4000,
+        "estimate": 0.99975,
+        "wilson95": [
+          0.9985851689339011,
+          0.9999558674980424
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 1,
+        "trials": 4000,
+        "estimate": 0.00025,
+        "wilson95": [
+          4.4132501957676274e-05,
+          0.0014148310660989595
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.04210025333075993,
+      "p90_half_width": 0.04869381122047751,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 384,
+      "conversations": 1152,
+      "replications_per_32_cell_design": 12,
+      "scenario": "moderate_null_correlated",
+      "seed": 2026159103,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.09213105790151072,
+      "p90_half_width": 0.09734826409393484,
+      "fraction_half_width_at_most_10pp": {
+        "count": 3911,
+        "trials": 4000,
+        "estimate": 0.97775,
+        "wilson95": [
+          0.9727000319580753,
+          0.981883219978615
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 384,
+      "conversations": 1152,
+      "replications_per_32_cell_design": 12,
+      "scenario": "moderate_null_independent_arms",
+      "seed": 2026159104,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.0,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3999,
+        "trials": 4000,
+        "estimate": 0.99975,
+        "wilson95": [
+          0.9985851689339011,
+          0.9999558674980424
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 1,
+        "trials": 4000,
+        "estimate": 0.00025,
+        "wilson95": [
+          4.4132501957676274e-05,
+          0.0014148310660989595
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.12230446143220787,
+      "p90_half_width": 0.12563605819449022,
+      "fraction_half_width_at_most_10pp": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 384,
+      "conversations": 1152,
+      "replications_per_32_cell_design": 12,
+      "scenario": "heterogeneous_null",
+      "seed": 2026159105,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.08786975688170119,
+      "p90_half_width": 0.09308558280651896,
+      "fraction_half_width_at_most_10pp": {
+        "count": 3997,
+        "trials": 4000,
+        "estimate": 0.99925,
+        "wilson95": [
+          0.997797095603605,
+          0.9997449002716282
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 384,
+      "conversations": 1152,
+      "replications_per_32_cell_design": 12,
+      "scenario": "sparse_three_pp_effect",
+      "seed": 2026159106,
+      "true_primary_difference": -0.03,
+      "shared_uniform_mixture": 0.65,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3995,
+        "trials": 4000,
+        "estimate": 0.99875,
+        "wilson95": [
+          0.9970769950881988,
+          0.9994659602303242
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 922,
+        "trials": 4000,
+        "estimate": 0.2305,
+        "wilson95": [
+          0.21771084699047086,
+          0.24380629294267828
+        ]
+      },
+      "mean_half_width": 0.03707668861635216,
+      "p90_half_width": 0.043420320548729525,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 384,
+      "conversations": 1152,
+      "replications_per_32_cell_design": 12,
+      "scenario": "moderate_ten_pp_effect",
+      "seed": 2026159107,
+      "true_primary_difference": -0.09999999999999998,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3999,
+        "trials": 4000,
+        "estimate": 0.99975,
+        "wilson95": [
+          0.9985851689339011,
+          0.9999558674980424
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 2163,
+        "trials": 4000,
+        "estimate": 0.54075,
+        "wilson95": [
+          0.5252749337990369,
+          0.5561468715728523
+        ]
+      },
+      "mean_half_width": 0.0949008336553564,
+      "p90_half_width": 0.09968207996392854,
+      "fraction_half_width_at_most_10pp": {
+        "count": 3644,
+        "trials": 4000,
+        "estimate": 0.911,
+        "wilson95": [
+          0.9017769543163012,
+          0.9194343832995642
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 384,
+      "conversations": 1152,
+      "replications_per_32_cell_design": 12,
+      "scenario": "moderate_sixteen_pp_effect",
+      "seed": 2026159108,
+      "true_primary_difference": -0.15999999999999998,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3998,
+        "trials": 4000,
+        "estimate": 0.9995,
+        "wilson95": [
+          0.9981786448985418,
+          0.9998628712550467
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 3985,
+        "trials": 4000,
+        "estimate": 0.99625,
+        "wilson95": [
+          0.9938216688057177,
+          0.9977260837292535
+        ]
+      },
+      "mean_half_width": 0.0936083605421093,
+      "p90_half_width": 0.09843768412831297,
+      "fraction_half_width_at_most_10pp": {
+        "count": 3821,
+        "trials": 4000,
+        "estimate": 0.95525,
+        "wilson95": [
+          0.9483941383876348,
+          0.9612322884970922
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 384,
+      "conversations": 1152,
+      "replications_per_32_cell_design": 12,
+      "scenario": "outcome_dependent_missing",
+      "seed": 2026159109,
+      "true_primary_difference": -0.09999999999999998,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 22,
+        "trials": 4000,
+        "estimate": 0.0055,
+        "wilson95": [
+          0.0036349976110497673,
+          0.008313891802465003
+        ]
+      },
+      "mean_half_width": 0.14176423311222097,
+      "p90_half_width": 0.15302510191420693,
+      "fraction_half_width_at_most_10pp": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.08801822916666667,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 384,
+      "conversations": 1152,
+      "replications_per_32_cell_design": 12,
+      "scenario": "dependence_stress_eight_duplicates",
+      "seed": 2026159110,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": false,
+      "identical_cluster_size": 8,
+      "coverage": {
+        "count": 3219,
+        "trials": 4000,
+        "estimate": 0.80475,
+        "wilson95": [
+          0.7921759014029179,
+          0.816739317912009
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 781,
+        "trials": 4000,
+        "estimate": 0.19525,
+        "wilson95": [
+          0.18326068208799096,
+          0.20782409859708212
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.08970665068117004,
+      "p90_half_width": 0.10346314486749475,
+      "fraction_half_width_at_most_10pp": {
+        "count": 3316,
+        "trials": 4000,
+        "estimate": 0.829,
+        "wilson95": [
+          0.8170177515154436,
+          0.8403509347999328
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": false,
+      "checks": {
+        "coverage": false,
+        "type_I": false,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 512,
+      "conversations": 1536,
+      "replications_per_32_cell_design": 16,
+      "scenario": "all_zero",
+      "seed": 2026171900,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.65,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.008522124826342459,
+      "p90_half_width": 0.008522124826342459,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 512,
+      "conversations": 1536,
+      "replications_per_32_cell_design": 16,
+      "scenario": "sparse_null_correlated",
+      "seed": 2026171901,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.65,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.022290810785667768,
+      "p90_half_width": 0.026848659957222243,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 512,
+      "conversations": 1536,
+      "replications_per_32_cell_design": 16,
+      "scenario": "sparse_null_independent_arms",
+      "seed": 2026171902,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.0,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.03648220367372563,
+      "p90_half_width": 0.04142597367160844,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 512,
+      "conversations": 1536,
+      "replications_per_32_cell_design": 16,
+      "scenario": "moderate_null_correlated",
+      "seed": 2026171903,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.07994198572060512,
+      "p90_half_width": 0.08389753384812655,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 512,
+      "conversations": 1536,
+      "replications_per_32_cell_design": 16,
+      "scenario": "moderate_null_independent_arms",
+      "seed": 2026171904,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.0,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3999,
+        "trials": 4000,
+        "estimate": 0.99975,
+        "wilson95": [
+          0.9985851689339011,
+          0.9999558674980424
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 1,
+        "trials": 4000,
+        "estimate": 0.00025,
+        "wilson95": [
+          4.4132501957676274e-05,
+          0.0014148310660989595
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.10607136876645978,
+      "p90_half_width": 0.10858466025286975,
+      "fraction_half_width_at_most_10pp": {
+        "count": 12,
+        "trials": 4000,
+        "estimate": 0.003,
+        "wilson95": [
+          0.0017169926319577002,
+          0.005236693998005578
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 512,
+      "conversations": 1536,
+      "replications_per_32_cell_design": 16,
+      "scenario": "heterogeneous_null",
+      "seed": 2026171905,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.07637344211630136,
+      "p90_half_width": 0.08026458217202377,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 512,
+      "conversations": 1536,
+      "replications_per_32_cell_design": 16,
+      "scenario": "sparse_three_pp_effect",
+      "seed": 2026171906,
+      "true_primary_difference": -0.03,
+      "shared_uniform_mixture": 0.65,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3997,
+        "trials": 4000,
+        "estimate": 0.99925,
+        "wilson95": [
+          0.997797095603605,
+          0.9997449002716282
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 1746,
+        "trials": 4000,
+        "estimate": 0.4365,
+        "wilson95": [
+          0.42119876923263644,
+          0.4519230800651558
+        ]
+      },
+      "mean_half_width": 0.03169743552115362,
+      "p90_half_width": 0.036356627852282,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 512,
+      "conversations": 1536,
+      "replications_per_32_cell_design": 16,
+      "scenario": "moderate_ten_pp_effect",
+      "seed": 2026171907,
+      "true_primary_difference": -0.09999999999999998,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 3124,
+        "trials": 4000,
+        "estimate": 0.781,
+        "wilson95": [
+          0.7679173208130436,
+          0.7935434720581442
+        ]
+      },
+      "mean_half_width": 0.0822577200295014,
+      "p90_half_width": 0.085848901702718,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 512,
+      "conversations": 1536,
+      "replications_per_32_cell_design": 16,
+      "scenario": "moderate_sixteen_pp_effect",
+      "seed": 2026171908,
+      "true_primary_difference": -0.15999999999999998,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "mean_half_width": 0.08119691491925402,
+      "p90_half_width": 0.08475062235659331,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 512,
+      "conversations": 1536,
+      "replications_per_32_cell_design": 16,
+      "scenario": "outcome_dependent_missing",
+      "seed": 2026171909,
+      "true_primary_difference": -0.09999999999999998,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 18,
+        "trials": 4000,
+        "estimate": 0.0045,
+        "wilson95": [
+          0.0028484168010197756,
+          0.007102391499074396
+        ]
+      },
+      "mean_half_width": 0.12878824316054036,
+      "p90_half_width": 0.1380997076694951,
+      "fraction_half_width_at_most_10pp": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.08772900390625,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 512,
+      "conversations": 1536,
+      "replications_per_32_cell_design": 16,
+      "scenario": "dependence_stress_eight_duplicates",
+      "seed": 2026171910,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": false,
+      "identical_cluster_size": 8,
+      "coverage": {
+        "count": 3253,
+        "trials": 4000,
+        "estimate": 0.81325,
+        "wilson95": [
+          0.8008744704308967,
+          0.8250244383481055
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 747,
+        "trials": 4000,
+        "estimate": 0.18675,
+        "wilson95": [
+          0.17497556165189462,
+          0.19912552956910337
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.07818305772473699,
+      "p90_half_width": 0.08902350533811228,
+      "fraction_half_width_at_most_10pp": {
+        "count": 3990,
+        "trials": 4000,
+        "estimate": 0.9975,
+        "wilson95": [
+          0.9954038968717652,
+          0.9986414570549819
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": false,
+      "checks": {
+        "coverage": false,
+        "type_I": false,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 640,
+      "conversations": 1920,
+      "replications_per_32_cell_design": 20,
+      "scenario": "all_zero",
+      "seed": 2026184700,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.65,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.00682352988919871,
+      "p90_half_width": 0.0068235298891987095,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 640,
+      "conversations": 1920,
+      "replications_per_32_cell_design": 20,
+      "scenario": "sparse_null_correlated",
+      "seed": 2026184701,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.65,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.01979572026450868,
+      "p90_half_width": 0.024091908325118205,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 640,
+      "conversations": 1920,
+      "replications_per_32_cell_design": 20,
+      "scenario": "sparse_null_independent_arms",
+      "seed": 2026184702,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.0,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3999,
+        "trials": 4000,
+        "estimate": 0.99975,
+        "wilson95": [
+          0.9985851689339011,
+          0.9999558674980424
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 1,
+        "trials": 4000,
+        "estimate": 0.00025,
+        "wilson95": [
+          4.4132501957676274e-05,
+          0.0014148310660989595
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.0326319803530477,
+      "p90_half_width": 0.03637655879163776,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 640,
+      "conversations": 1920,
+      "replications_per_32_cell_design": 20,
+      "scenario": "moderate_null_correlated",
+      "seed": 2026184703,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.07161405046193195,
+      "p90_half_width": 0.07464341774193296,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 640,
+      "conversations": 1920,
+      "replications_per_32_cell_design": 20,
+      "scenario": "moderate_null_independent_arms",
+      "seed": 2026184704,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.0,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.09495499414936316,
+      "p90_half_width": 0.09700114801788166,
+      "fraction_half_width_at_most_10pp": {
+        "count": 3999,
+        "trials": 4000,
+        "estimate": 0.99975,
+        "wilson95": [
+          0.9985851689339011,
+          0.9999558674980424
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 640,
+      "conversations": 1920,
+      "replications_per_32_cell_design": 20,
+      "scenario": "heterogeneous_null",
+      "seed": 2026184705,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3999,
+        "trials": 4000,
+        "estimate": 0.99975,
+        "wilson95": [
+          0.9985851689339011,
+          0.9999558674980424
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 1,
+        "trials": 4000,
+        "estimate": 0.00025,
+        "wilson95": [
+          4.4132501957676274e-05,
+          0.0014148310660989595
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.06838963380870126,
+      "p90_half_width": 0.07158630238135694,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 640,
+      "conversations": 1920,
+      "replications_per_32_cell_design": 20,
+      "scenario": "sparse_three_pp_effect",
+      "seed": 2026184706,
+      "true_primary_difference": -0.03,
+      "shared_uniform_mixture": 0.65,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 2407,
+        "trials": 4000,
+        "estimate": 0.60175,
+        "wilson95": [
+          0.5864886971313398,
+          0.6168160561592061
+        ]
+      },
+      "mean_half_width": 0.028298998372503964,
+      "p90_half_width": 0.03210454982925409,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 640,
+      "conversations": 1920,
+      "replications_per_32_cell_design": 20,
+      "scenario": "moderate_ten_pp_effect",
+      "seed": 2026184707,
+      "true_primary_difference": -0.09999999999999998,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3999,
+        "trials": 4000,
+        "estimate": 0.99975,
+        "wilson95": [
+          0.9985851689339011,
+          0.9999558674980424
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 3634,
+        "trials": 4000,
+        "estimate": 0.9085,
+        "wilson95": [
+          0.8991688295808736,
+          0.9170473052514402
+        ]
+      },
+      "mean_half_width": 0.0735731658613458,
+      "p90_half_width": 0.07653721707746497,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 640,
+      "conversations": 1920,
+      "replications_per_32_cell_design": 20,
+      "scenario": "moderate_sixteen_pp_effect",
+      "seed": 2026184708,
+      "true_primary_difference": -0.15999999999999998,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "mean_half_width": 0.07261281744178522,
+      "p90_half_width": 0.0756087659303083,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 640,
+      "conversations": 1920,
+      "replications_per_32_cell_design": 20,
+      "scenario": "outcome_dependent_missing",
+      "seed": 2026184709,
+      "true_primary_difference": -0.09999999999999998,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 28,
+        "trials": 4000,
+        "estimate": 0.007,
+        "wilson95": [
+          0.004847586613478226,
+          0.01009842447016744
+        ]
+      },
+      "mean_half_width": 0.11997769389296963,
+      "p90_half_width": 0.12823204627619172,
+      "fraction_half_width_at_most_10pp": {
+        "count": 2,
+        "trials": 4000,
+        "estimate": 0.0005,
+        "wilson95": [
+          0.00013712874495346754,
+          0.0018213551014583176
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.08787109375,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 640,
+      "conversations": 1920,
+      "replications_per_32_cell_design": 20,
+      "scenario": "dependence_stress_eight_duplicates",
+      "seed": 2026184710,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": false,
+      "identical_cluster_size": 8,
+      "coverage": {
+        "count": 3350,
+        "trials": 4000,
+        "estimate": 0.8375,
+        "wilson95": [
+          0.8257446923842999,
+          0.8486076833951517
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 650,
+        "trials": 4000,
+        "estimate": 0.1625,
+        "wilson95": [
+          0.1513923166048484,
+          0.17425530761570016
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.07043243914620602,
+      "p90_half_width": 0.07887361334578243,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": false,
+      "checks": {
+        "coverage": false,
+        "type_I": false,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 768,
+      "conversations": 2304,
+      "replications_per_32_cell_design": 24,
+      "scenario": "all_zero",
+      "seed": 2026197500,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.65,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.0056895168918088025,
+      "p90_half_width": 0.0056895168918088025,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 768,
+      "conversations": 2304,
+      "replications_per_32_cell_design": 24,
+      "scenario": "sparse_null_correlated",
+      "seed": 2026197501,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.65,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.01800815133329068,
+      "p90_half_width": 0.021341160530535697,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 768,
+      "conversations": 2304,
+      "replications_per_32_cell_design": 24,
+      "scenario": "sparse_null_independent_arms",
+      "seed": 2026197502,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.0,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.029744111387090422,
+      "p90_half_width": 0.03298968674550301,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 768,
+      "conversations": 2304,
+      "replications_per_32_cell_design": 24,
+      "scenario": "moderate_null_correlated",
+      "seed": 2026197503,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.06540685917866927,
+      "p90_half_width": 0.06796162856749029,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 768,
+      "conversations": 2304,
+      "replications_per_32_cell_design": 24,
+      "scenario": "moderate_null_independent_arms",
+      "seed": 2026197504,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.0,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3999,
+        "trials": 4000,
+        "estimate": 0.99975,
+        "wilson95": [
+          0.9985851689339011,
+          0.9999558674980424
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 1,
+        "trials": 4000,
+        "estimate": 0.00025,
+        "wilson95": [
+          4.4132501957676274e-05,
+          0.0014148310660989595
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.08677027045720134,
+      "p90_half_width": 0.08849401364487716,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 768,
+      "conversations": 2304,
+      "replications_per_32_cell_design": 24,
+      "scenario": "heterogeneous_null",
+      "seed": 2026197505,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 0,
+        "trials": 4000,
+        "estimate": 0.0,
+        "wilson95": [
+          5.421010862427522e-20,
+          0.0009594432897014865
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.062363151460391474,
+      "p90_half_width": 0.06501930052612011,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 768,
+      "conversations": 2304,
+      "replications_per_32_cell_design": 24,
+      "scenario": "sparse_three_pp_effect",
+      "seed": 2026197506,
+      "true_primary_difference": -0.03,
+      "shared_uniform_mixture": 0.65,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3998,
+        "trials": 4000,
+        "estimate": 0.9995,
+        "wilson95": [
+          0.9981786448985418,
+          0.9998628712550467
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 3063,
+        "trials": 4000,
+        "estimate": 0.76575,
+        "wilson95": [
+          0.7523737852546133,
+          0.7786162706369104
+        ]
+      },
+      "mean_half_width": 0.025646216857146294,
+      "p90_half_width": 0.028919816574343123,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 768,
+      "conversations": 2304,
+      "replications_per_32_cell_design": 24,
+      "scenario": "moderate_ten_pp_effect",
+      "seed": 2026197507,
+      "true_primary_difference": -0.09999999999999998,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 3999,
+        "trials": 4000,
+        "estimate": 0.99975,
+        "wilson95": [
+          0.9985851689339011,
+          0.9999558674980424
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 3890,
+        "trials": 4000,
+        "estimate": 0.9725,
+        "wilson95": [
+          0.9669609353815386,
+          0.9771323907096937
+        ]
+      },
+      "mean_half_width": 0.06724233404381061,
+      "p90_half_width": 0.0697176505066809,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 768,
+      "conversations": 2304,
+      "replications_per_32_cell_design": 24,
+      "scenario": "moderate_sixteen_pp_effect",
+      "seed": 2026197508,
+      "true_primary_difference": -0.15999999999999998,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "mean_half_width": 0.06635442610145634,
+      "p90_half_width": 0.06881006708643717,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 768,
+      "conversations": 2304,
+      "replications_per_32_cell_design": 24,
+      "scenario": "outcome_dependent_missing",
+      "seed": 2026197509,
+      "true_primary_difference": -0.09999999999999998,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": true,
+      "identical_cluster_size": 1,
+      "coverage": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "primary_type_I_error": null,
+      "primary_power": {
+        "count": 44,
+        "trials": 4000,
+        "estimate": 0.011,
+        "wilson95": [
+          0.00820452353937722,
+          0.014733811997950834
+        ]
+      },
+      "mean_half_width": 0.11361857848125184,
+      "p90_half_width": 0.12111805068073901,
+      "fraction_half_width_at_most_10pp": {
+        "count": 29,
+        "trials": 4000,
+        "estimate": 0.00725,
+        "wilson95": [
+          0.00505273936997787,
+          0.010392791992022947
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": false,
+      "mean_identification_width": 0.0882587890625,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": true,
+      "checks": {
+        "coverage": true,
+        "type_I": true,
+        "sharp_bounds": true
+      }
+    },
+    {
+      "blocks": 768,
+      "conversations": 2304,
+      "replications_per_32_cell_design": 24,
+      "scenario": "dependence_stress_eight_duplicates",
+      "seed": 2026197510,
+      "true_primary_difference": 0.0,
+      "shared_uniform_mixture": 0.5,
+      "independent_blocks_assumption_satisfied": false,
+      "identical_cluster_size": 8,
+      "coverage": {
+        "count": 3322,
+        "trials": 4000,
+        "estimate": 0.8305,
+        "wilson95": [
+          0.8185570215785769,
+          0.8418087864069306
+        ]
+      },
+      "primary_type_I_error": {
+        "count": 678,
+        "trials": 4000,
+        "estimate": 0.1695,
+        "wilson95": [
+          0.15819121359306948,
+          0.18144297842142326
+        ]
+      },
+      "primary_power": null,
+      "mean_half_width": 0.06461346375614203,
+      "p90_half_width": 0.07178647718060435,
+      "fraction_half_width_at_most_10pp": {
+        "count": 4000,
+        "trials": 4000,
+        "estimate": 1.0,
+        "wilson95": [
+          0.9990405567102987,
+          1.0
+        ]
+      },
+      "passes_10pp_in_90pct_with_mc_lower_bound": true,
+      "mean_identification_width": 0.0,
+      "finite_panel_bound_misses": 0,
+      "statistical_checks_apply": false,
+      "checks": {
+        "coverage": false,
+        "type_I": false,
+        "sharp_bounds": true
+      }
+    }
+  ]
+}

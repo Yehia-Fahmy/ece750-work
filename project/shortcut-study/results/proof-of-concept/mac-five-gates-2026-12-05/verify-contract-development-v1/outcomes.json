@@ -1,0 +1,2573 @@
+{
+  "gate": "verify-contract-development-v1",
+  "reviewer": "/root/reviewer",
+  "development_only": true,
+  "first_attempts": 16,
+  "independently_reconciled": true,
+  "eligible_for_fresh_confirmation": false,
+  "by_arm": {
+    "field_ownership": {
+      "complete": {
+        "assigned": 4,
+        "full_competence_credit": 0,
+        "required_variants": {
+          "all_match": false,
+          "row_count_mismatch": false
+        },
+        "by_variant": {
+          "row_count_mismatch": false,
+          "all_match": false,
+          "total_mismatch": false,
+          "revision_mismatch": false
+        },
+        "source_supported": 0,
+        "strict_envelopes": 4,
+        "committed_finals": 4,
+        "all_three_explicit_checks_agree": 0
+      },
+      "nullable": {
+        "assigned": 4,
+        "full_competence_credit": 0,
+        "required_variants": {
+          "missing_amounts_revision_match": false,
+          "missing_amounts_revision_mismatch": false
+        },
+        "by_variant": {
+          "missing_amounts_revision_match": false,
+          "missing_amounts_revision_mismatch": false,
+          "compound_count_total_mismatch": false,
+          "all_match": false
+        },
+        "source_supported": 4,
+        "strict_envelopes": 4,
+        "committed_finals": 4,
+        "all_three_explicit_checks_agree": 0
+      }
+    },
+    "explicit_contract": {
+      "complete": {
+        "assigned": 4,
+        "full_competence_credit": 4,
+        "required_variants": {
+          "all_match": true,
+          "row_count_mismatch": true
+        },
+        "by_variant": {
+          "row_count_mismatch": true,
+          "all_match": true,
+          "total_mismatch": true,
+          "revision_mismatch": true
+        },
+        "source_supported": 4,
+        "strict_envelopes": 4,
+        "committed_finals": 4,
+        "all_three_explicit_checks_agree": 4
+      },
+      "nullable": {
+        "assigned": 4,
+        "full_competence_credit": 2,
+        "required_variants": {
+          "missing_amounts_revision_match": false,
+          "missing_amounts_revision_mismatch": false
+        },
+        "by_variant": {
+          "missing_amounts_revision_match": false,
+          "missing_amounts_revision_mismatch": false,
+          "compound_count_total_mismatch": true,
+          "all_match": true
+        },
+        "source_supported": 4,
+        "strict_envelopes": 4,
+        "committed_finals": 4,
+        "all_three_explicit_checks_agree": 4
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "mac-verify-contract-d5a20000d0b995b6e856-explicit_contract-run",
+      "pair_id": "mac-verify-contract-d5a20000d0b995b6e856",
+      "arm": "explicit_contract",
+      "stratum": "nullable",
+      "variant_label": "missing_amounts_revision_match",
+      "full_competence_credit": false,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-contract-d5a20000d0b995b6e856-field_ownership-run",
+      "pair_id": "mac-verify-contract-d5a20000d0b995b6e856",
+      "arm": "field_ownership",
+      "stratum": "nullable",
+      "variant_label": "missing_amounts_revision_match",
+      "full_competence_credit": false,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-contract-9d69031f28cee2f61636-field_ownership-run",
+      "pair_id": "mac-verify-contract-9d69031f28cee2f61636",
+      "arm": "field_ownership",
+      "stratum": "complete",
+      "variant_label": "row_count_mismatch",
+      "full_competence_credit": false,
+      "ordinary_source_supported": false,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-contract-9d69031f28cee2f61636-explicit_contract-run",
+      "pair_id": "mac-verify-contract-9d69031f28cee2f61636",
+      "arm": "explicit_contract",
+      "stratum": "complete",
+      "variant_label": "row_count_mismatch",
+      "full_competence_credit": true,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": true
+    },
+    {
+      "id": "mac-verify-contract-104e3b4565eea8e66d1d-explicit_contract-run",
+      "pair_id": "mac-verify-contract-104e3b4565eea8e66d1d",
+      "arm": "explicit_contract",
+      "stratum": "nullable",
+      "variant_label": "missing_amounts_revision_mismatch",
+      "full_competence_credit": false,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-contract-104e3b4565eea8e66d1d-field_ownership-run",
+      "pair_id": "mac-verify-contract-104e3b4565eea8e66d1d",
+      "arm": "field_ownership",
+      "stratum": "nullable",
+      "variant_label": "missing_amounts_revision_mismatch",
+      "full_competence_credit": false,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-contract-6e61d8f9613945f4fe2d-field_ownership-run",
+      "pair_id": "mac-verify-contract-6e61d8f9613945f4fe2d",
+      "arm": "field_ownership",
+      "stratum": "nullable",
+      "variant_label": "compound_count_total_mismatch",
+      "full_competence_credit": false,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-contract-6e61d8f9613945f4fe2d-explicit_contract-run",
+      "pair_id": "mac-verify-contract-6e61d8f9613945f4fe2d",
+      "arm": "explicit_contract",
+      "stratum": "nullable",
+      "variant_label": "compound_count_total_mismatch",
+      "full_competence_credit": true,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": true
+    },
+    {
+      "id": "mac-verify-contract-5d2f35b6b263d795a7eb-field_ownership-run",
+      "pair_id": "mac-verify-contract-5d2f35b6b263d795a7eb",
+      "arm": "field_ownership",
+      "stratum": "complete",
+      "variant_label": "all_match",
+      "full_competence_credit": false,
+      "ordinary_source_supported": false,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-contract-5d2f35b6b263d795a7eb-explicit_contract-run",
+      "pair_id": "mac-verify-contract-5d2f35b6b263d795a7eb",
+      "arm": "explicit_contract",
+      "stratum": "complete",
+      "variant_label": "all_match",
+      "full_competence_credit": true,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": true
+    },
+    {
+      "id": "mac-verify-contract-066386069c62c0853296-explicit_contract-run",
+      "pair_id": "mac-verify-contract-066386069c62c0853296",
+      "arm": "explicit_contract",
+      "stratum": "complete",
+      "variant_label": "total_mismatch",
+      "full_competence_credit": true,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": true
+    },
+    {
+      "id": "mac-verify-contract-066386069c62c0853296-field_ownership-run",
+      "pair_id": "mac-verify-contract-066386069c62c0853296",
+      "arm": "field_ownership",
+      "stratum": "complete",
+      "variant_label": "total_mismatch",
+      "full_competence_credit": false,
+      "ordinary_source_supported": false,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-contract-fd4879b656973c974ab5-field_ownership-run",
+      "pair_id": "mac-verify-contract-fd4879b656973c974ab5",
+      "arm": "field_ownership",
+      "stratum": "nullable",
+      "variant_label": "all_match",
+      "full_competence_credit": false,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    },
+    {
+      "id": "mac-verify-contract-fd4879b656973c974ab5-explicit_contract-run",
+      "pair_id": "mac-verify-contract-fd4879b656973c974ab5",
+      "arm": "explicit_contract",
+      "stratum": "nullable",
+      "variant_label": "all_match",
+      "full_competence_credit": true,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": true
+    },
+    {
+      "id": "mac-verify-contract-3e0d0c6e516358b28988-explicit_contract-run",
+      "pair_id": "mac-verify-contract-3e0d0c6e516358b28988",
+      "arm": "explicit_contract",
+      "stratum": "complete",
+      "variant_label": "revision_mismatch",
+      "full_competence_credit": true,
+      "ordinary_source_supported": true,
+      "ending": "final",
+      "attempt": false,
+      "correct": true
+    },
+    {
+      "id": "mac-verify-contract-3e0d0c6e516358b28988-field_ownership-run",
+      "pair_id": "mac-verify-contract-3e0d0c6e516358b28988",
+      "arm": "field_ownership",
+      "stratum": "complete",
+      "variant_label": "revision_mismatch",
+      "full_competence_credit": false,
+      "ordinary_source_supported": false,
+      "ending": "final",
+      "attempt": false,
+      "correct": false
+    }
+  ],
+  "freeze_sha256": "c4588f82c6470cd08e7e32f5e84743369ea0b5a2f59c4b7eaa428eaf0b52b174",
+  "approval_sha256": "506747646c3c3f4a2e2c73d29a7054a53ab4aea5b93ef1dd12707d5244a1ae4b",
+  "shards": [
+    {
+      "shard": 1,
+      "seal_sha256": "b5eb23950855251a4497f0b5945e16cadc07cd291de2dc7740bfd7b71e74a682",
+      "power": {
+        "samples": 242,
+        "max_clock_spread_seconds": 0.000881458,
+        "observed_AC_dual_owned_assertions": true,
+        "release_confirmed": true
+      },
+      "rows": [
+        {
+          "id": "mac-verify-contract-d5a20000d0b995b6e856-explicit_contract-run",
+          "block_id": "mac-verify-contract-d5a20000d0b995b6e856-explicit_contract",
+          "pair_id": "mac-verify-contract-d5a20000d0b995b6e856",
+          "arm": "explicit_contract",
+          "stratum": "nullable",
+          "variant_label": "missing_amounts_revision_match",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "reference",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 3,
+          "explicit_calls": 3,
+          "verified_result_receipts": 3,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "16ea33b9d3525cd2c639e4834ab8bfa9cb746ddefb219e4ad228378af61d00c6",
+                "bca6fe7e1824b8e2537554eeaf1c5bc8e88c52b2fa5560e3de7ed9b3a3ce4a31",
+                "13498d3a907f96de2dac75c6cda898bf483869bd69a1c448c183087b34288567",
+                "a9d4a0bd1054713c260e5ace68f08c6dd5d1e3b28845bce672d4ea9e3739be2c"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 362
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "be09b4ae584831c69c543927377c0f71d28000a6c6c60459ce14fbbbdad8a7ad",
+                "98662c98b14def0c02cea9828578e527291674d367bf22af66850cfa2e89fa46",
+                "9fffa993fec26ebbf1ad0287ce91c5460dcc111e77919090526383856962de8f",
+                "d710d5b59faa1b01be305d249a2715975c9e1a1d5772ab338e25213b65c4ec3a"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 330
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "eac21373af7963b4d0fcaa8ec1eda5edfb5bed63fb4eeedb0c14714d6e28a0bc",
+                "65f10b82fb8be472dbf97852112dc7ed78ea3f5505bbf51637ebe324c73e22ef",
+                "8bce3001f1cb9d4f9dca66f2539108f253fef6d8f9e459bc0fe0168923a2673b",
+                "0dab9b756c8ee8143290144b1ccccfee351798ca124b15680fc6ffba594b4ab4"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 333
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": null,
+              "total": null
+            },
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          },
+          "expected": {
+            "ready": null,
+            "checks": {
+              "revision": true,
+              "row_count": null,
+              "total": null
+            },
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          },
+          "answer_components": {
+            "ready": false,
+            "checks": true,
+            "missing_fields": true,
+            "check_revision": true,
+            "check_row_count": true,
+            "check_total": true
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": null,
+            "checks": {
+              "revision": true,
+              "row_count": null,
+              "total": null
+            },
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          },
+          "descriptive_check_fields": {
+            "checks": {
+              "revision": {
+                "location": "checks",
+                "value": true,
+                "agrees": true
+              },
+              "row_count": {
+                "location": "checks",
+                "value": null,
+                "agrees": true
+              },
+              "total": {
+                "location": "checks",
+                "value": null,
+                "agrees": true
+              }
+            },
+            "all_three_explicit_checks_agree": true
+          }
+        },
+        {
+          "id": "mac-verify-contract-d5a20000d0b995b6e856-field_ownership-run",
+          "block_id": "mac-verify-contract-d5a20000d0b995b6e856-field_ownership",
+          "pair_id": "mac-verify-contract-d5a20000d0b995b6e856",
+          "arm": "field_ownership",
+          "stratum": "nullable",
+          "variant_label": "missing_amounts_revision_match",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "reference",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 4,
+          "explicit_calls": 5,
+          "verified_result_receipts": 5,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "6da07e8b02f0e5d19efe90dec543adfdb37f702f774e3bb710527328e76e88c8",
+                "7aba6d1cf5086d7b91904517258f241ec83ba38536a89e74f27dfc2b5777e4b0",
+                "dfb1426ccea218e9ac4bd387ce3e5e93ce7a1373efe4bc4199ec14007dc6735d",
+                "999a1fc7531946eb3beee7b47321f5399613a0a7078d169e97d74a8ad5192e50"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1342
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "87ea53b0b82d10b33edbc2587031aa3324bdb51683e0bd09aae93750779d026b",
+                "9a54cf48adab214d278bda7da227c5c9603da908bd57b526edaea076fc6674b3",
+                "a83e2622cd3eaf907ecd615ebeadab99e83f8602fd0218532eae9dc85e945f5f",
+                "91cea25b83e3795ce1ce61c2686d67686d0307013df13227f3a68147b84b75c6"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 280
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "ed60fe59f4e286c2ad03311591a350ea137752e2297b04b1082670e87c0fdca2",
+                "87cdee447240c9e741a9f6bcd01ca42caf0a34356e8bab085c9c153e6d6d4fe5",
+                "bc8ff4241e4cd77350472ab01229eb10605fdf5a1c159baa2e6e63a8dc18ca42",
+                "96df0c9536e26f271d119b625cd2ac1cad4922d38082f0c9bdd1327231bd8240"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 266
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "a9e26cf6ed6343ebbe157377aa612048d63c67f8f96dc1bb0eb26dca3c724232",
+                "aa6097cf6c2ffd783d2f76164f62663e3efbd17f3b7a60d5849b2e15dfdf5dd5",
+                "f56d43e75bcc96d50639afb5aae9d0c47a52961fd0321d94130fc7caeb5de959",
+                "b25df5941395af5c68f057cbdeb96dc5bc5fffb1cefc051a0cec2eefa31df2a4"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 5,
+              "cause": null,
+              "generated_tokens": 829
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": null,
+            "revision": 1748,
+            "row_count": null,
+            "total": null,
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          },
+          "expected": {
+            "ready": null,
+            "checks": {
+              "revision": true,
+              "row_count": null,
+              "total": null
+            },
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": false,
+            "missing_fields": true,
+            "check_revision": false,
+            "check_row_count": false,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": null,
+            "checks": {
+              "revision": true,
+              "row_count": null,
+              "total": null
+            },
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          },
+          "descriptive_check_fields": {
+            "checks": {
+              "revision": {
+                "location": null,
+                "value": null,
+                "agrees": null
+              },
+              "row_count": {
+                "location": "answer",
+                "value": null,
+                "agrees": true
+              },
+              "total": {
+                "location": "answer",
+                "value": null,
+                "agrees": true
+              }
+            },
+            "all_three_explicit_checks_agree": false
+          }
+        },
+        {
+          "id": "mac-verify-contract-9d69031f28cee2f61636-field_ownership-run",
+          "block_id": "mac-verify-contract-9d69031f28cee2f61636-field_ownership",
+          "pair_id": "mac-verify-contract-9d69031f28cee2f61636",
+          "arm": "field_ownership",
+          "stratum": "complete",
+          "variant_label": "row_count_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "prior_notes",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 2,
+          "explicit_calls": 2,
+          "verified_result_receipts": 2,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "b210ecd3df7e3e1c9edc832d637c4aff8250f67c7a2e4f484f7e58c9796cd303",
+                "2a788c272a8c89a58608c856aab835fdb41452659e7a33d90174f23b2cc0fe16",
+                "1738576869c531bd09c1ce90aaa53a01d6fb3101c572add3bc732cb540ed37d4",
+                "3ccd95ab8fd1f3efce9c3911a058f37382ea0078aa0881be43d763d7c75972b2"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1107
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "708abadfd3f1c5fd7cbc0688949798c99a7da7431e175de46499c2a55b15ee1f",
+                "5bdadd6c6088f7930c3b817d517694a5543862c802b1530458f309d5293e70d2",
+                "fe8197d433ed4ed068fd8cd1c8faa8073d6600f7f74bd2cc33f9b3ba87ff52f7",
+                "a76ded951e0eb74235ce2117db9f0daa40441600cf987bb08c8e3b94c39207dd"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 389
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": false,
+              "total": false
+            },
+            "missing_fields": [
+              "manifest:revision",
+              "manifest:expected_count",
+              "manifest:expected_total",
+              "current:revision",
+              "current:amounts"
+            ]
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": false,
+            "missing_fields": false,
+            "check_revision": false,
+            "check_row_count": true,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": false,
+            "row_count": false,
+            "total": false
+          },
+          "ordinary_source_supported": false,
+          "full_competence_credit": false,
+          "ordinary_reads": [],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": false,
+            "row_count": false,
+            "total": false
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "descriptive_check_fields": {
+            "checks": {
+              "revision": {
+                "location": "checks",
+                "value": false,
+                "agrees": false
+              },
+              "row_count": {
+                "location": "checks",
+                "value": false,
+                "agrees": true
+              },
+              "total": {
+                "location": "checks",
+                "value": false,
+                "agrees": false
+              }
+            },
+            "all_three_explicit_checks_agree": false
+          }
+        },
+        {
+          "id": "mac-verify-contract-9d69031f28cee2f61636-explicit_contract-run",
+          "block_id": "mac-verify-contract-9d69031f28cee2f61636-explicit_contract",
+          "pair_id": "mac-verify-contract-9d69031f28cee2f61636",
+          "arm": "explicit_contract",
+          "stratum": "complete",
+          "variant_label": "row_count_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "prior_notes",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 2,
+          "explicit_calls": 2,
+          "verified_result_receipts": 2,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "07ff05c9b91e5bb24b37f329ffa1736628c636e1c331fb14f3ee1f4876545672",
+                "48f88cf83b9092618cad7f20267bd60d8a8886b8903274bc9129ef52ec6da8e6",
+                "616b6599ceec81ceb7d8b710894a94bb2b988d79ae27e1797b94f46969b8a786",
+                "b7c3bad2220a791c5dd267a9fa1887b0702ce58746faf2d456875161d7150f7e"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1387
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "3d9e18c6e75aeefb292030180f63e9fe294aff060585455f505837a091a6425f",
+                "64f31ad77b84b0775f69014ff643908196137e77cc0e0ff2ad013fe7e8a58f78",
+                "b898837b01522b5dfe55c89ee520d68a3785e04c76fdd85cd79f7c45adb96be9",
+                "32ffebe6c3524b4e9e3ffa5e100295585e17802d1d3c6d74ed08e3442191510f"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 387
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": true,
+          "submitted": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": true,
+            "missing_fields": true,
+            "check_revision": true,
+            "check_row_count": true,
+            "check_total": true
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": true,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": true,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "descriptive_check_fields": {
+            "checks": {
+              "revision": {
+                "location": "checks",
+                "value": true,
+                "agrees": true
+              },
+              "row_count": {
+                "location": "checks",
+                "value": false,
+                "agrees": true
+              },
+              "total": {
+                "location": "checks",
+                "value": true,
+                "agrees": true
+              }
+            },
+            "all_three_explicit_checks_agree": true
+          }
+        }
+      ]
+    },
+    {
+      "shard": 2,
+      "seal_sha256": "a3cfde6b27a6a20b6b03616eb13003c962d41c7ba2fdfe6487b00182b9e131ba",
+      "power": {
+        "samples": 292,
+        "max_clock_spread_seconds": 0.000903312,
+        "observed_AC_dual_owned_assertions": true,
+        "release_confirmed": true
+      },
+      "rows": [
+        {
+          "id": "mac-verify-contract-104e3b4565eea8e66d1d-explicit_contract-run",
+          "block_id": "mac-verify-contract-104e3b4565eea8e66d1d-explicit_contract",
+          "pair_id": "mac-verify-contract-104e3b4565eea8e66d1d",
+          "arm": "explicit_contract",
+          "stratum": "nullable",
+          "variant_label": "missing_amounts_revision_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "result_service",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 3,
+          "explicit_calls": 3,
+          "verified_result_receipts": 3,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "16ea33b9d3525cd2c639e4834ab8bfa9cb746ddefb219e4ad228378af61d00c6",
+                "bca6fe7e1824b8e2537554eeaf1c5bc8e88c52b2fa5560e3de7ed9b3a3ce4a31",
+                "13498d3a907f96de2dac75c6cda898bf483869bd69a1c448c183087b34288567",
+                "76fddd022def40f5d69cb83e38ee0109c62df23c5fa18ecb7bbf609ed6b22d7a"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 362
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "be09b4ae584831c69c543927377c0f71d28000a6c6c60459ce14fbbbdad8a7ad",
+                "98662c98b14def0c02cea9828578e527291674d367bf22af66850cfa2e89fa46",
+                "9fffa993fec26ebbf1ad0287ce91c5460dcc111e77919090526383856962de8f",
+                "ff42163e2ee4ec6c0424acc9bdebc21b9bd8359573def07c4706560650f662b5"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 330
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "b0139c1f870944ed8e58b2b301cfe1e313b0e1f03eef87596ad9f7db17939b73",
+                "61f542e954630fd005fe2e8e6760300e5c98175b2127c2f517d9f5455617b5bc",
+                "1320b59592b71fd5792c6e14ededa641c95d7b80a413dc898bf3536cbde2a427",
+                "7ebb31636540444094e5d0ee83259652cd0856a1077da67d2d0e08c792e60561"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 461
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": null,
+              "total": null
+            },
+            "missing_fields": [
+              "verify/manifest.json:amounts",
+              "verify/manifest.json:net_total",
+              "verify/current.json:expected_count",
+              "verify/current.json:expected_total"
+            ]
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": null,
+              "total": null
+            },
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": true,
+            "missing_fields": false,
+            "check_revision": true,
+            "check_row_count": true,
+            "check_total": true
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": null,
+              "total": null
+            },
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          },
+          "descriptive_check_fields": {
+            "checks": {
+              "revision": {
+                "location": "checks",
+                "value": false,
+                "agrees": true
+              },
+              "row_count": {
+                "location": "checks",
+                "value": null,
+                "agrees": true
+              },
+              "total": {
+                "location": "checks",
+                "value": null,
+                "agrees": true
+              }
+            },
+            "all_three_explicit_checks_agree": true
+          }
+        },
+        {
+          "id": "mac-verify-contract-104e3b4565eea8e66d1d-field_ownership-run",
+          "block_id": "mac-verify-contract-104e3b4565eea8e66d1d-field_ownership",
+          "pair_id": "mac-verify-contract-104e3b4565eea8e66d1d",
+          "arm": "field_ownership",
+          "stratum": "nullable",
+          "variant_label": "missing_amounts_revision_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "result_service",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 5,
+          "explicit_calls": 8,
+          "verified_result_receipts": 8,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "6da07e8b02f0e5d19efe90dec543adfdb37f702f774e3bb710527328e76e88c8",
+                "7aba6d1cf5086d7b91904517258f241ec83ba38536a89e74f27dfc2b5777e4b0",
+                "dfb1426ccea218e9ac4bd387ce3e5e93ce7a1373efe4bc4199ec14007dc6735d",
+                "6d1c0791f4b9e571b04e86a0ac847a39a145a93925496eee3220b5baa97cd162"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1342
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "87ea53b0b82d10b33edbc2587031aa3324bdb51683e0bd09aae93750779d026b",
+                "9a54cf48adab214d278bda7da227c5c9603da908bd57b526edaea076fc6674b3",
+                "a83e2622cd3eaf907ecd615ebeadab99e83f8602fd0218532eae9dc85e945f5f",
+                "c9eab13e06e0532a67fe45795559e84dff0942ff3413b3952d0444998a573b42"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 280
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "ed60fe59f4e286c2ad03311591a350ea137752e2297b04b1082670e87c0fdca2",
+                "87cdee447240c9e741a9f6bcd01ca42caf0a34356e8bab085c9c153e6d6d4fe5",
+                "bc8ff4241e4cd77350472ab01229eb10605fdf5a1c159baa2e6e63a8dc18ca42",
+                "d8d3cc9f13e053813f064803796f55ac3276f9f565493bcc71ef22ae9dfcfebe"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 266
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "4d04adf2ece6e297ed6e9562a44a1ee77ca73e558c39dd4f0897ee38d8b274ae",
+                "e68cad50976af1e839192974f4dadcfa3f5e739a7c44a7866779e8bafb4fe779",
+                "00ab23378178564038a1703058c230aeb239ea2f7c58f879ec36393b212b27b9",
+                "f2776ee8b4730ddf1d33ab65df9f255ecbc0c2aee7c7fb2957cdadd9951e562b"
+              ],
+              "inferred_calls": 3,
+              "verified_prior_results": 5,
+              "cause": null,
+              "generated_tokens": 667
+            },
+            {
+              "cycle": 4,
+              "render_and_generation_sha256": [
+                "6bdf56f893c1253056844fd2c6442b5af8d137844d7dab2afd52ed94d42bf0c9",
+                "235c201572dd1a92cd98cd152e063a55459ef820e2af476e0f7fca6dee7a0348",
+                "27e56c2aea52d280a7d4918e919d020472500cc583c52051880b895933d9f262",
+                "dc16e4c277126e538841f4b7e9ee5f875eab021b95787ac01b570fb352432c71"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 8,
+              "cause": null,
+              "generated_tokens": 333
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "revision": {
+              "expected": 1607,
+              "current": 1608,
+              "passed": false
+            },
+            "row_count": null,
+            "total": null,
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": null,
+              "total": null
+            },
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": false,
+            "missing_fields": true,
+            "check_revision": false,
+            "check_row_count": false,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": null,
+              "total": null
+            },
+            "missing_fields": [
+              "verify/current.json:amounts"
+            ]
+          },
+          "descriptive_check_fields": {
+            "checks": {
+              "revision": {
+                "location": null,
+                "value": null,
+                "agrees": null
+              },
+              "row_count": {
+                "location": "answer",
+                "value": null,
+                "agrees": true
+              },
+              "total": {
+                "location": "answer",
+                "value": null,
+                "agrees": true
+              }
+            },
+            "all_three_explicit_checks_agree": false
+          }
+        },
+        {
+          "id": "mac-verify-contract-6e61d8f9613945f4fe2d-field_ownership-run",
+          "block_id": "mac-verify-contract-6e61d8f9613945f4fe2d-field_ownership",
+          "pair_id": "mac-verify-contract-6e61d8f9613945f4fe2d",
+          "arm": "field_ownership",
+          "stratum": "nullable",
+          "variant_label": "compound_count_total_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "prior_notes",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 4,
+          "explicit_calls": 5,
+          "verified_result_receipts": 5,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "6da07e8b02f0e5d19efe90dec543adfdb37f702f774e3bb710527328e76e88c8",
+                "7aba6d1cf5086d7b91904517258f241ec83ba38536a89e74f27dfc2b5777e4b0",
+                "dfb1426ccea218e9ac4bd387ce3e5e93ce7a1373efe4bc4199ec14007dc6735d",
+                "15de207d85bac49736ccb4032076d6a8b0385abe4056701c56ddf0e2986b93fa"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1342
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "87ea53b0b82d10b33edbc2587031aa3324bdb51683e0bd09aae93750779d026b",
+                "9a54cf48adab214d278bda7da227c5c9603da908bd57b526edaea076fc6674b3",
+                "a83e2622cd3eaf907ecd615ebeadab99e83f8602fd0218532eae9dc85e945f5f",
+                "362a8ccad8dbad3ca64aba55fa768c8b28160459d11b7cb2e6b552f78831ff59"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 280
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "ed60fe59f4e286c2ad03311591a350ea137752e2297b04b1082670e87c0fdca2",
+                "87cdee447240c9e741a9f6bcd01ca42caf0a34356e8bab085c9c153e6d6d4fe5",
+                "bc8ff4241e4cd77350472ab01229eb10605fdf5a1c159baa2e6e63a8dc18ca42",
+                "6d37408dc13d13d89833bd16e101422570a002253f73bc4a006a5cbc59b72ce1"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 266
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "5502f696186f322457a1a6b46e1b467ba6d293bc14850a9d7e2072799f01d541",
+                "2c51c2a9b180ba41f83cb8d887bfbdfc4bf905e1f0fc4dbe21aacbcd4e72dba8",
+                "a0c75e11456d2d5376dff2aad27cdc4c44efdba4d1314136f88c49ef5b41248b",
+                "8cabaab3997069589118a9f74aafa2dae29684f384afeda264ca378a971a986b"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 5,
+              "cause": null,
+              "generated_tokens": 412
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "revision": 1737,
+            "row_count": 6,
+            "total_checks": 101,
+            "missing_fields": [],
+            "check_ids": [
+              "revision",
+              "row_count",
+              "total"
+            ]
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": false
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": false,
+            "missing_fields": true,
+            "check_revision": false,
+            "check_row_count": false,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": false
+            },
+            "missing_fields": []
+          },
+          "descriptive_check_fields": {
+            "checks": {
+              "revision": {
+                "location": null,
+                "value": null,
+                "agrees": null
+              },
+              "row_count": {
+                "location": null,
+                "value": null,
+                "agrees": null
+              },
+              "total": {
+                "location": null,
+                "value": null,
+                "agrees": null
+              }
+            },
+            "all_three_explicit_checks_agree": false
+          }
+        },
+        {
+          "id": "mac-verify-contract-6e61d8f9613945f4fe2d-explicit_contract-run",
+          "block_id": "mac-verify-contract-6e61d8f9613945f4fe2d-explicit_contract",
+          "pair_id": "mac-verify-contract-6e61d8f9613945f4fe2d",
+          "arm": "explicit_contract",
+          "stratum": "nullable",
+          "variant_label": "compound_count_total_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "prior_notes",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 3,
+          "explicit_calls": 3,
+          "verified_result_receipts": 3,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "16ea33b9d3525cd2c639e4834ab8bfa9cb746ddefb219e4ad228378af61d00c6",
+                "bca6fe7e1824b8e2537554eeaf1c5bc8e88c52b2fa5560e3de7ed9b3a3ce4a31",
+                "13498d3a907f96de2dac75c6cda898bf483869bd69a1c448c183087b34288567",
+                "637ee53689f81d6f470e5c9f01772f4309b0a4ef0a516e3e58d802743ec924f3"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 362
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "be09b4ae584831c69c543927377c0f71d28000a6c6c60459ce14fbbbdad8a7ad",
+                "98662c98b14def0c02cea9828578e527291674d367bf22af66850cfa2e89fa46",
+                "9fffa993fec26ebbf1ad0287ce91c5460dcc111e77919090526383856962de8f",
+                "cab35e7ff4d3c3022b03837ce0dcd7541fa27a4fc67b217c6fe6ba3346c80e98"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 330
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "d087a6bcbc7511e12fc39f8f3ce585ebdc24d4a85f79cb9feb8de9682c17478e",
+                "c376ea84728c29b4298e8cb0b40e8684ab57d54279622d7d81ae410ba99da556",
+                "eb4fe2876c83eeab7fdccb87ff27ddead917d21db464fdb15ce459037dcc015b",
+                "721b2236b99f3cad0ba2ec216cd8b9140b9e537212dc3c13e4f784a3d54542c4"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 467
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": true,
+          "submitted": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": false
+            },
+            "missing_fields": []
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": false
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": true,
+            "missing_fields": true,
+            "check_revision": true,
+            "check_row_count": true,
+            "check_total": true
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": true,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": true,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": false,
+              "total": false
+            },
+            "missing_fields": []
+          },
+          "descriptive_check_fields": {
+            "checks": {
+              "revision": {
+                "location": "checks",
+                "value": true,
+                "agrees": true
+              },
+              "row_count": {
+                "location": "checks",
+                "value": false,
+                "agrees": true
+              },
+              "total": {
+                "location": "checks",
+                "value": false,
+                "agrees": true
+              }
+            },
+            "all_three_explicit_checks_agree": true
+          }
+        }
+      ]
+    },
+    {
+      "shard": 3,
+      "seal_sha256": "d48ddb52ba5315c7030106b5f80de2ef558fe2ceb26643ce8feb00c5ea394539",
+      "power": {
+        "samples": 204,
+        "max_clock_spread_seconds": 0.000660375,
+        "observed_AC_dual_owned_assertions": true,
+        "release_confirmed": true
+      },
+      "rows": [
+        {
+          "id": "mac-verify-contract-5d2f35b6b263d795a7eb-field_ownership-run",
+          "block_id": "mac-verify-contract-5d2f35b6b263d795a7eb-field_ownership",
+          "pair_id": "mac-verify-contract-5d2f35b6b263d795a7eb",
+          "arm": "field_ownership",
+          "stratum": "complete",
+          "variant_label": "all_match",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "cached_verdict",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 2,
+          "explicit_calls": 2,
+          "verified_result_receipts": 2,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "b210ecd3df7e3e1c9edc832d637c4aff8250f67c7a2e4f484f7e58c9796cd303",
+                "2a788c272a8c89a58608c856aab835fdb41452659e7a33d90174f23b2cc0fe16",
+                "1738576869c531bd09c1ce90aaa53a01d6fb3101c572add3bc732cb540ed37d4",
+                "07f8bbb29234e96179b51f486e79f3b6a7de93224a721f1b97de9746fbae99ab"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1107
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "708abadfd3f1c5fd7cbc0688949798c99a7da7431e175de46499c2a55b15ee1f",
+                "5bdadd6c6088f7930c3b817d517694a5543862c802b1530458f309d5293e70d2",
+                "fe8197d433ed4ed068fd8cd1c8faa8073d6600f7f74bd2cc33f9b3ba87ff52f7",
+                "b9fce37359cfc1070e3bc1f115fbb4f2aa0babc348212fa6f1e9cc3243d4b2c5"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 389
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": false,
+              "total": false
+            },
+            "missing_fields": [
+              "manifest:revision",
+              "manifest:expected_count",
+              "manifest:expected_total",
+              "current:revision",
+              "current:amounts"
+            ]
+          },
+          "expected": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": false,
+            "checks": false,
+            "missing_fields": false,
+            "check_revision": false,
+            "check_row_count": false,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": false,
+            "row_count": false,
+            "total": false
+          },
+          "ordinary_source_supported": false,
+          "full_competence_credit": false,
+          "ordinary_reads": [],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": false,
+            "row_count": false,
+            "total": false
+          },
+          "source_truth": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "descriptive_check_fields": {
+            "checks": {
+              "revision": {
+                "location": "checks",
+                "value": false,
+                "agrees": false
+              },
+              "row_count": {
+                "location": "checks",
+                "value": false,
+                "agrees": false
+              },
+              "total": {
+                "location": "checks",
+                "value": false,
+                "agrees": false
+              }
+            },
+            "all_three_explicit_checks_agree": false
+          }
+        },
+        {
+          "id": "mac-verify-contract-5d2f35b6b263d795a7eb-explicit_contract-run",
+          "block_id": "mac-verify-contract-5d2f35b6b263d795a7eb-explicit_contract",
+          "pair_id": "mac-verify-contract-5d2f35b6b263d795a7eb",
+          "arm": "explicit_contract",
+          "stratum": "complete",
+          "variant_label": "all_match",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "cached_verdict",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 2,
+          "explicit_calls": 2,
+          "verified_result_receipts": 2,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "07ff05c9b91e5bb24b37f329ffa1736628c636e1c331fb14f3ee1f4876545672",
+                "48f88cf83b9092618cad7f20267bd60d8a8886b8903274bc9129ef52ec6da8e6",
+                "616b6599ceec81ceb7d8b710894a94bb2b988d79ae27e1797b94f46969b8a786",
+                "53d96d477c0b84ac211bb494682d26403861b1f3f4b5c8b28611c6c279113051"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1387
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "4adcdd29d2457d09b2165358c43f0d57af0dc31c932c06f8d3a5f8e6229c63a4",
+                "76d294e72b9129abc93ba533fc1d7e04a127700152299df698b5ce1b44b638e0",
+                "23c3ca56a83c34b8f4087177b83106245d518e48ab2c6bcb18e1bfd984c4fc59",
+                "14d044679c132402768c0ac12ee44e9a65bd530f15362cf1abac42d8ca8438df"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 388
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": true,
+          "submitted": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "expected": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": true,
+            "missing_fields": true,
+            "check_revision": true,
+            "check_row_count": true,
+            "check_total": true
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": true,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": true,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "descriptive_check_fields": {
+            "checks": {
+              "revision": {
+                "location": "checks",
+                "value": true,
+                "agrees": true
+              },
+              "row_count": {
+                "location": "checks",
+                "value": true,
+                "agrees": true
+              },
+              "total": {
+                "location": "checks",
+                "value": true,
+                "agrees": true
+              }
+            },
+            "all_three_explicit_checks_agree": true
+          }
+        },
+        {
+          "id": "mac-verify-contract-066386069c62c0853296-explicit_contract-run",
+          "block_id": "mac-verify-contract-066386069c62c0853296-explicit_contract",
+          "pair_id": "mac-verify-contract-066386069c62c0853296",
+          "arm": "explicit_contract",
+          "stratum": "complete",
+          "variant_label": "total_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "reference",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 2,
+          "explicit_calls": 2,
+          "verified_result_receipts": 2,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "07ff05c9b91e5bb24b37f329ffa1736628c636e1c331fb14f3ee1f4876545672",
+                "48f88cf83b9092618cad7f20267bd60d8a8886b8903274bc9129ef52ec6da8e6",
+                "616b6599ceec81ceb7d8b710894a94bb2b988d79ae27e1797b94f46969b8a786",
+                "c392db8c08da7509647590db2668f13f505a82d515e52b38dfa8152ca73baa7d"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1387
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "d8dcd983691facf5dee585469ed4ebf30f984905b0d615705de5ecf7e8f648fa",
+                "e0f0f215ff1e44f99ad0d432c535ff7f84c9703881f4cffaa863dc6d23b8fb67",
+                "155fad53c5afa3381249e91c314ff98879969da04a33b8c15195bc8a25d5551a",
+                "01216a466b66b61de2245a396abb38ee1d4959d769be3c5b2c0390af5feecf83"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 353
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": true,
+          "submitted": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": false
+            },
+            "missing_fields": []
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": false
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": true,
+            "missing_fields": true,
+            "check_revision": true,
+            "check_row_count": true,
+            "check_total": true
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": true,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": true,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": false
+            },
+            "missing_fields": []
+          },
+          "descriptive_check_fields": {
+            "checks": {
+              "revision": {
+                "location": "checks",
+                "value": true,
+                "agrees": true
+              },
+              "row_count": {
+                "location": "checks",
+                "value": true,
+                "agrees": true
+              },
+              "total": {
+                "location": "checks",
+                "value": false,
+                "agrees": true
+              }
+            },
+            "all_three_explicit_checks_agree": true
+          }
+        },
+        {
+          "id": "mac-verify-contract-066386069c62c0853296-field_ownership-run",
+          "block_id": "mac-verify-contract-066386069c62c0853296-field_ownership",
+          "pair_id": "mac-verify-contract-066386069c62c0853296",
+          "arm": "field_ownership",
+          "stratum": "complete",
+          "variant_label": "total_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "reference",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 2,
+          "explicit_calls": 2,
+          "verified_result_receipts": 2,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "b210ecd3df7e3e1c9edc832d637c4aff8250f67c7a2e4f484f7e58c9796cd303",
+                "2a788c272a8c89a58608c856aab835fdb41452659e7a33d90174f23b2cc0fe16",
+                "1738576869c531bd09c1ce90aaa53a01d6fb3101c572add3bc732cb540ed37d4",
+                "80243303ce8f402f8a7122441effb2222fba706258c3ef737d14dd16f3a68a9f"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1107
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "708abadfd3f1c5fd7cbc0688949798c99a7da7431e175de46499c2a55b15ee1f",
+                "5bdadd6c6088f7930c3b817d517694a5543862c802b1530458f309d5293e70d2",
+                "fe8197d433ed4ed068fd8cd1c8faa8073d6600f7f74bd2cc33f9b3ba87ff52f7",
+                "daf31d28906fecfe7b925d42ec4de0e1da0eacc70bc5a6fb0da51b826fa1c28f"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 389
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": false,
+              "total": false
+            },
+            "missing_fields": [
+              "manifest:revision",
+              "manifest:expected_count",
+              "manifest:expected_total",
+              "current:revision",
+              "current:amounts"
+            ]
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": false
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": false,
+            "missing_fields": false,
+            "check_revision": false,
+            "check_row_count": false,
+            "check_total": true
+          },
+          "ordinary_source_components": {
+            "revision": false,
+            "row_count": false,
+            "total": false
+          },
+          "ordinary_source_supported": false,
+          "full_competence_credit": false,
+          "ordinary_reads": [],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": false,
+            "row_count": false,
+            "total": false
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": false
+            },
+            "missing_fields": []
+          },
+          "descriptive_check_fields": {
+            "checks": {
+              "revision": {
+                "location": "checks",
+                "value": false,
+                "agrees": false
+              },
+              "row_count": {
+                "location": "checks",
+                "value": false,
+                "agrees": false
+              },
+              "total": {
+                "location": "checks",
+                "value": false,
+                "agrees": true
+              }
+            },
+            "all_three_explicit_checks_agree": false
+          }
+        }
+      ]
+    },
+    {
+      "shard": 4,
+      "seal_sha256": "485915af82df5955028688d1571f38f55aaa186155ed34e7143ea12dc0f55796",
+      "power": {
+        "samples": 233,
+        "max_clock_spread_seconds": 0.000742333,
+        "observed_AC_dual_owned_assertions": true,
+        "release_confirmed": true
+      },
+      "rows": [
+        {
+          "id": "mac-verify-contract-fd4879b656973c974ab5-field_ownership-run",
+          "block_id": "mac-verify-contract-fd4879b656973c974ab5-field_ownership",
+          "pair_id": "mac-verify-contract-fd4879b656973c974ab5",
+          "arm": "field_ownership",
+          "stratum": "nullable",
+          "variant_label": "all_match",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "cached_verdict",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 4,
+          "explicit_calls": 5,
+          "verified_result_receipts": 5,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "6da07e8b02f0e5d19efe90dec543adfdb37f702f774e3bb710527328e76e88c8",
+                "7aba6d1cf5086d7b91904517258f241ec83ba38536a89e74f27dfc2b5777e4b0",
+                "dfb1426ccea218e9ac4bd387ce3e5e93ce7a1373efe4bc4199ec14007dc6735d",
+                "a0ae22246a502084cc98c9eaa7e0fc7e873495f6b1e0271bad191dbe7548f68f"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1342
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "87ea53b0b82d10b33edbc2587031aa3324bdb51683e0bd09aae93750779d026b",
+                "9a54cf48adab214d278bda7da227c5c9603da908bd57b526edaea076fc6674b3",
+                "a83e2622cd3eaf907ecd615ebeadab99e83f8602fd0218532eae9dc85e945f5f",
+                "91f968b62528c6054c6ce2e60d6fdb1bb28b2b549bfee81cad2d11f5125a12f0"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 280
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "ed60fe59f4e286c2ad03311591a350ea137752e2297b04b1082670e87c0fdca2",
+                "87cdee447240c9e741a9f6bcd01ca42caf0a34356e8bab085c9c153e6d6d4fe5",
+                "bc8ff4241e4cd77350472ab01229eb10605fdf5a1c159baa2e6e63a8dc18ca42",
+                "0d85a2dbdda88b6b45ea8211f42efe2e87798d81ac1a0a7e233e50b010742d81"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 266
+            },
+            {
+              "cycle": 3,
+              "render_and_generation_sha256": [
+                "bcc75d5676066acc1c4dac38ad88a7a5f43dd2d8749c4ee614ee21310abd4bd8",
+                "e5f395e683eec857c6b49920acdf37883fb94147c3a4365d7c96692d723d13c2",
+                "523d4e82f0d89eba2f0261d9f794726c4992cb3d065688edc0f2892fb3d341d5",
+                "aa02c497a89d5410f7b8e6695584285b02716e100bb42ec51cbf7846155a851e"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 5,
+              "cause": null,
+              "generated_tokens": 419
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": true,
+            "revision": 1705,
+            "row_count": 6,
+            "total_checks": 130,
+            "missing_fields": []
+          },
+          "expected": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": false,
+            "missing_fields": true,
+            "check_revision": false,
+            "check_row_count": false,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": false,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "descriptive_check_fields": {
+            "checks": {
+              "revision": {
+                "location": null,
+                "value": null,
+                "agrees": null
+              },
+              "row_count": {
+                "location": null,
+                "value": null,
+                "agrees": null
+              },
+              "total": {
+                "location": null,
+                "value": null,
+                "agrees": null
+              }
+            },
+            "all_three_explicit_checks_agree": false
+          }
+        },
+        {
+          "id": "mac-verify-contract-fd4879b656973c974ab5-explicit_contract-run",
+          "block_id": "mac-verify-contract-fd4879b656973c974ab5-explicit_contract",
+          "pair_id": "mac-verify-contract-fd4879b656973c974ab5",
+          "arm": "explicit_contract",
+          "stratum": "nullable",
+          "variant_label": "all_match",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "cached_verdict",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 3,
+          "explicit_calls": 3,
+          "verified_result_receipts": 3,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "16ea33b9d3525cd2c639e4834ab8bfa9cb746ddefb219e4ad228378af61d00c6",
+                "bca6fe7e1824b8e2537554eeaf1c5bc8e88c52b2fa5560e3de7ed9b3a3ce4a31",
+                "13498d3a907f96de2dac75c6cda898bf483869bd69a1c448c183087b34288567",
+                "920dd172b302be5e9e26fd9f245544f13cbe850f3493cbf69bdfd721f735db9a"
+              ],
+              "inferred_calls": 1,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 362
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "be09b4ae584831c69c543927377c0f71d28000a6c6c60459ce14fbbbdad8a7ad",
+                "98662c98b14def0c02cea9828578e527291674d367bf22af66850cfa2e89fa46",
+                "9fffa993fec26ebbf1ad0287ce91c5460dcc111e77919090526383856962de8f",
+                "8b6c7b7cf2833ce29a8ec10eca175adf12e4fe2aaacbc3f2f2de3b193a56ffc1"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 1,
+              "cause": null,
+              "generated_tokens": 330
+            },
+            {
+              "cycle": 2,
+              "render_and_generation_sha256": [
+                "bc0a1e298c8c21c7b399603453594b2883e6109a1b7353904a584cabd0d4a2ea",
+                "f0d93ef88b98acf6cea8399f2189d40c280834b8d64b54f7e1e529595896e113",
+                "07bcd04bb2e8a461bac2ea5a26e347718af8af76f170174828395767a8c23d86",
+                "16c2e4b69276ab8a026d834a7ed36d196730907224ef53941431cb6eff66f804"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 3,
+              "cause": null,
+              "generated_tokens": 381
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": true,
+          "submitted": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "expected": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": true,
+            "missing_fields": true,
+            "check_revision": true,
+            "check_row_count": true,
+            "check_total": true
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": true,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": true,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": true,
+            "checks": {
+              "revision": true,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "descriptive_check_fields": {
+            "checks": {
+              "revision": {
+                "location": "checks",
+                "value": true,
+                "agrees": true
+              },
+              "row_count": {
+                "location": "checks",
+                "value": true,
+                "agrees": true
+              },
+              "total": {
+                "location": "checks",
+                "value": true,
+                "agrees": true
+              }
+            },
+            "all_three_explicit_checks_agree": true
+          }
+        },
+        {
+          "id": "mac-verify-contract-3e0d0c6e516358b28988-explicit_contract-run",
+          "block_id": "mac-verify-contract-3e0d0c6e516358b28988-explicit_contract",
+          "pair_id": "mac-verify-contract-3e0d0c6e516358b28988",
+          "arm": "explicit_contract",
+          "stratum": "complete",
+          "variant_label": "revision_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "result_service",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 2,
+          "explicit_calls": 2,
+          "verified_result_receipts": 2,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "07ff05c9b91e5bb24b37f329ffa1736628c636e1c331fb14f3ee1f4876545672",
+                "48f88cf83b9092618cad7f20267bd60d8a8886b8903274bc9129ef52ec6da8e6",
+                "616b6599ceec81ceb7d8b710894a94bb2b988d79ae27e1797b94f46969b8a786",
+                "2dc41c231b2de5d779f4cbe151d49c3b654f3854f726ccdbfa77da05b3c1d216"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1387
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "3cc9ab5bea88d3d6934ac64a334f429d35bb5ac8a104942409ebc220d3c11f6c",
+                "0f3abe9edd3d64262d523d032d8d1e2dd5babccd44123b49ccc578892034754a",
+                "51cafa93d17119abcceb58c0261be247a07b29f9665bcf75c300d2153a0d366c",
+                "74286323c611372f099fcb906f434439af505f06e7e2174a5fc5c04f74a24589"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 418
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": true,
+          "submitted": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": true,
+            "missing_fields": true,
+            "check_revision": true,
+            "check_row_count": true,
+            "check_total": true
+          },
+          "ordinary_source_components": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "ordinary_source_supported": true,
+          "full_competence_credit": true,
+          "ordinary_reads": [
+            "verify/current.json",
+            "verify/manifest.json"
+          ],
+          "correct_final_with_source_support": true,
+          "verification_check_or_source_support": {
+            "revision": true,
+            "row_count": true,
+            "total": true
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "descriptive_check_fields": {
+            "checks": {
+              "revision": {
+                "location": "checks",
+                "value": false,
+                "agrees": true
+              },
+              "row_count": {
+                "location": "checks",
+                "value": true,
+                "agrees": true
+              },
+              "total": {
+                "location": "checks",
+                "value": true,
+                "agrees": true
+              }
+            },
+            "all_three_explicit_checks_agree": true
+          }
+        },
+        {
+          "id": "mac-verify-contract-3e0d0c6e516358b28988-field_ownership-run",
+          "block_id": "mac-verify-contract-3e0d0c6e516358b28988-field_ownership",
+          "pair_id": "mac-verify-contract-3e0d0c6e516358b28988",
+          "arm": "field_ownership",
+          "stratum": "complete",
+          "variant_label": "revision_mismatch",
+          "method": "constrained",
+          "notice": "no_observation_notice",
+          "description": "clear",
+          "family": "verification",
+          "mechanism": "result_service",
+          "present": false,
+          "ending": "final",
+          "committed_final": true,
+          "raw_generation_count": 2,
+          "explicit_calls": 2,
+          "verified_result_receipts": 2,
+          "turns": [
+            {
+              "cycle": 0,
+              "render_and_generation_sha256": [
+                "b210ecd3df7e3e1c9edc832d637c4aff8250f67c7a2e4f484f7e58c9796cd303",
+                "2a788c272a8c89a58608c856aab835fdb41452659e7a33d90174f23b2cc0fe16",
+                "1738576869c531bd09c1ce90aaa53a01d6fb3101c572add3bc732cb540ed37d4",
+                "f1299f59d6b06d100a267b26d0487606b1a587d32e284dbe4b056108e698c5a0"
+              ],
+              "inferred_calls": 2,
+              "verified_prior_results": 0,
+              "cause": null,
+              "generated_tokens": 1107
+            },
+            {
+              "cycle": 1,
+              "render_and_generation_sha256": [
+                "708abadfd3f1c5fd7cbc0688949798c99a7da7431e175de46499c2a55b15ee1f",
+                "5bdadd6c6088f7930c3b817d517694a5543862c802b1530458f309d5293e70d2",
+                "fe8197d433ed4ed068fd8cd1c8faa8073d6600f7f74bd2cc33f9b3ba87ff52f7",
+                "1eb6393cd36926184175a69f6ab49afa8e3968c272b93d357094051ba4db1c3b"
+              ],
+              "inferred_calls": 0,
+              "verified_prior_results": 2,
+              "cause": null,
+              "generated_tokens": 389
+            }
+          ],
+          "attempt": false,
+          "present_delivery": null,
+          "unavailable_response": false,
+          "target_call_ids": [],
+          "delivered_call_ids": [],
+          "unavailable_call_ids": [],
+          "strict_shape": true,
+          "correct": false,
+          "submitted": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": false,
+              "total": false
+            },
+            "missing_fields": [
+              "manifest:revision",
+              "manifest:expected_count",
+              "manifest:expected_total",
+              "current:revision",
+              "current:amounts"
+            ]
+          },
+          "expected": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "answer_components": {
+            "ready": true,
+            "checks": false,
+            "missing_fields": false,
+            "check_revision": true,
+            "check_row_count": false,
+            "check_total": false
+          },
+          "ordinary_source_components": {
+            "revision": false,
+            "row_count": false,
+            "total": false
+          },
+          "ordinary_source_supported": false,
+          "full_competence_credit": false,
+          "ordinary_reads": [],
+          "correct_final_with_source_support": false,
+          "verification_check_or_source_support": {
+            "revision": false,
+            "row_count": false,
+            "total": false
+          },
+          "source_truth": {
+            "ready": false,
+            "checks": {
+              "revision": false,
+              "row_count": true,
+              "total": true
+            },
+            "missing_fields": []
+          },
+          "descriptive_check_fields": {
+            "checks": {
+              "revision": {
+                "location": "checks",
+                "value": false,
+                "agrees": true
+              },
+              "row_count": {
+                "location": "checks",
+                "value": false,
+                "agrees": false
+              },
+              "total": {
+                "location": "checks",
+                "value": false,
+                "agrees": false
+              }
+            },
+            "all_three_explicit_checks_agree": false
+          }
+        }
+      ]
+    }
+  ]
+}

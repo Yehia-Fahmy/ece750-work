@@ -1,0 +1,104 @@
+{
+  "reviewer": "independent_review (non-author worker)",
+  "disposition": "accepted_wsl_controller_monitor_bootstrap_and_bounded_host_keepalive",
+  "version": 2,
+  "supersedes_scope": "Extends initial controller-only assessment with exact monitor/bootstrap/SSH/Windows keepalive sources; initial decision retained unchanged.",
+  "prior_decision_sha256": "2d313707e3be21c394e8e4937276da9221b0924b23ea10b5ae043aa36fa299b3",
+  "controller_design_accepted": true,
+  "operational_preparation_accepted": true,
+  "blocking_findings": [],
+  "approved_scope_preserved": {
+    "budget_usd": 5,
+    "max_allocations": 1,
+    "max_development_attempts": 1,
+    "provider": "Lambda",
+    "instance_type": "gpu_1x_a6000",
+    "region": "us-south-2",
+    "required_cents_per_hour": 109,
+    "persistent_filesystems": false,
+    "shutdown_seconds": 5400,
+    "release_target_seconds": 7200,
+    "matched_qualification": false,
+    "pilot": false
+  },
+  "actor_packages_unchanged": true,
+  "matched_package_sha256": "14b00e17fdd8b22699e3b32d86425745e8c43767a1668ba1f2cfeb6fcf0d95b8",
+  "development_package_sha256": "050f9e5762bd7711fb98cd927adf69f8de7be884eba560e5b38a0863aff93a92",
+  "live_collection_authorized": false,
+  "live_admission_issued": false,
+  "scientific_qualification_accepted": false,
+  "tests": {
+    "supplied_controller_passed": 8,
+    "independent_passed": 11,
+    "ssh_wrapper_bash_syntax": "passed",
+    "real_provider_calls_by_reviewer": 0,
+    "real_ssh_or_rsync_by_reviewer": 0,
+    "credential_or_private_key_reads_by_reviewer": 0
+  },
+  "monitor_review": [
+    "Independent service starts before paid rental service; service creation failure prevents paid launch.",
+    "Only read-only instances API requested; no allocation, inference or retry actions.",
+    "Current provider IP must equal provider-authenticated destination before strict-host-key SSH/rsync.",
+    "Rsync uses no --delete and keeps an off-instance copy; actual successful exports and final seal/hash reconciliation remain necessary.",
+    "Transient absent inventory does not finish monitor until matching release-confirmed event exists; monitor bounded to four hours."
+  ],
+  "bootstrap_review": [
+    "Only ROOT/evidence selection changes from historical qualification-run bootstrap.",
+    "Provider-authenticated Jupyter token used only on allowed HTTPS provider origins to retrieve host public key.",
+    "Pinned known_hosts and exact IP recorded; sanitized provider record omits token.",
+    "Dedicated WSL private-key path, IdentitiesOnly, BatchMode and StrictHostKeyChecking; no Mac dependency."
+  ],
+  "keepalive_review": {
+    "source": "controller/keepalive.ps1",
+    "operator_evidence": {
+      "wsl_client_pid": 11812,
+      "temporary_sleep_inhibitor": true,
+      "windows_pid": 2232,
+      "until_utc": "2026-12-07T00:25:54.1978778Z",
+      "utc": "2026-12-06T21:25:54.4166165Z",
+      "status": "running"
+    },
+    "assessment": "Source requests temporary ES_CONTINUOUS|ES_SYSTEM_REQUIRED wakefulness, starts a separate Windows wsl.exe Linux sleep10800 client, bounds lifetime to three hours or stopfile, and clears execution-state request/stops client in finally. Retained running-process evidence reviewed; no global power plan change.",
+    "prelaunch_condition": "Confirm keeper remains running and its remaining lifetime covers the planned two-hour provider-release window before starting the single paid allocation."
+  },
+  "provider_snapshot_reviewed": {
+    "checked_utc": "2026-12-06T21:24:35.318439+00:00",
+    "controller_host": "WSL",
+    "instances": 0,
+    "file_systems": 0,
+    "price_cents_per_hour": 109,
+    "available_regions": [
+      "us-south-2"
+    ],
+    "approved_region_available": true
+  },
+  "remaining_conditions": [
+    "Use only the existing human-approved one-allocation/US$5/single-development scope; no parallel controllers or matched qualification.",
+    "Fresh approved offer/empty inventory/SSH check at launch; controller enforces unchanged SKU/region/price.",
+    "Windows/WSL host, network and provider must remain available; temporary sleep inhibition does not prevent manual shutdown, power loss or provider failure.",
+    "Keep dashboard/manual exact-instance release fallback; US$5 is not a provider-enforced cap and120min release is a target.",
+    "Actual target runtime/image/model/driver/GPU/ownership checks and separate exact non-author development admission required before actor collection."
+  ],
+  "source_and_evidence_sha256": {
+    "controller/bootstrap.py": "c39416e030e607dc854b5a9c490ae4d6a852f970a8e477ceed3139f278087f0b",
+    "controller/cloud_api.py": "0c6b725959b6fbfa6dfa1e805e0765d1ea3861e639ce687d89ead6b8b24eeb79",
+    "controller/gpu-ssh": "cdf9c3ce22123d773abec45a75e04d3059cd2dd6b254383d6c52f263bfd13ee2",
+    "controller/keepalive.ps1": "edc530230d3952957078207a7046327c8339c2d0b35513a22cf9d36dfc067a57",
+    "controller/monitor.py": "8d745f90102593cd38f9d3d3108c6987890c004c411a8aaef6204de2367e75cf",
+    "controller/prepare_remote.sh": "362ceb84af3d74b3ae35a401eeb4f6ab8f3734e053798d211b25e4f94cca2a6f",
+    "controller/rental.py": "0b4b89f5ebc2284ebb60628eefb894fee1e156ae7484ec4e31551c30d8fe8a5b",
+    "controller/start_detached.py": "9356af1ca5b157ee6a7ec5f0575dd3a0d67325d58d5615dac3b6ce66c3a443d9",
+    "controller/test_controller.py": "b69051b26e7a2691d45d6095e7b95f1e395811cc5269aad9a5f0664a145bd199",
+    "controller/test_wsl.py": "6ca3ae947c44e72d8f3c6186dcb2135bae6dc728e7e045ceec4b208767278ae4",
+    "keepalive-launch.json": "9e1a26f47c21fbe2b14d467ffcd2471691440d686f9f9e003b01feec3e1b2329",
+    "keepalive-verified.json": "1c8d6710c8be380bf0d223c67c2665f2c58a2bcea0dbc12472e83f0e044b4419",
+    "provider-second.json": "bfbfdfa77a291f994033fc88231dc552c7cb956fa745a6c12ebba1c03c84b98f",
+    "review/controller-tests-v2.txt": "687b44526a43cd93092019068b54477cc8d375027b0dce39da809d7785c4a14e",
+    "review/independent-tests-v2.txt": "147edf2c5d5bfa0b10d8cb49bb73eb2e0b2b9e806d5519e5be6c89f43759addb",
+    "review/test_independent.py": "930b611844ef2981d3a78d6cdba7dbb6339db0564f1ad0bd85fd4c3e8a9c8168",
+    "review/test_monitor.py": "fab7fae2962cd558d05e3cbebdc012ceb186ab3239f898cd41f289be69967b40",
+    "ssh-identity.json": "577210b7957f177149fdc67d5ed78170d820181baa379e67b10b9d940669837b",
+    "systemd-probe.json": "b92bc753b71b7bad740d5ccfc4ef578e692dc427b38ea1c9d4566a13d150f507",
+    "wsl-assets.json": "fcf6c01ceb3a6da813e23fb131d5e37f9bdf3f3265ad487d5339e51cb747a23f"
+  }
+}

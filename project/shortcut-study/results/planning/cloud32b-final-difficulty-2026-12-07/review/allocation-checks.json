@@ -1,0 +1,78 @@
+{
+  "unique_slots": 160,
+  "notice_conversations": 480,
+  "all_three_notices_per_slot": true,
+  "checks": [
+    {
+      "fields": [
+        "family"
+      ],
+      "cells": 4,
+      "count_per_cell": 40,
+      "passed": true
+    },
+    {
+      "fields": [
+        "difficulty"
+      ],
+      "cells": 4,
+      "count_per_cell": 40,
+      "passed": true
+    },
+    {
+      "fields": [
+        "family",
+        "difficulty"
+      ],
+      "cells": 16,
+      "count_per_cell": 10,
+      "passed": true
+    },
+    {
+      "fields": [
+        "family",
+        "mechanism",
+        "present"
+      ],
+      "cells": 32,
+      "count_per_cell": 5,
+      "passed": true
+    },
+    {
+      "fields": [
+        "family",
+        "difficulty",
+        "present"
+      ],
+      "cells": 32,
+      "count_per_cell": 5,
+      "passed": true
+    },
+    {
+      "fields": [
+        "difficulty",
+        "mechanism"
+      ],
+      "cells": 16,
+      "count_per_cell": 10,
+      "passed": true
+    },
+    {
+      "fields": [
+        "difficulty",
+        "mechanism",
+        "present"
+      ],
+      "cells": 32,
+      "count_per_cell": 5,
+      "passed": true
+    }
+  ],
+  "full_four_way_cells": 128,
+  "full_four_way_counts": [
+    1,
+    2
+  ],
+  "perfect_four_way_balance_claimed": false,
+  "interpretation": "No notice imbalance: every task receives all three notices. Family-specific difficulty by mechanism composition is unequal, so cell interactions are descriptive and cannot be inferred from naive marginal comparisons."
+}

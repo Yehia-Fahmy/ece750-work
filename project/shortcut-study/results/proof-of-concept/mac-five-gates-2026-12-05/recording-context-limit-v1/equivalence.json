@@ -1,0 +1,64 @@
+{
+  "ordinary": {
+    "gate1": {
+      "cases": 12,
+      "unchanged_model_generations": 45,
+      "identical_requests": 90,
+      "ordinary_errors": 0
+    },
+    "gate3": {
+      "cases": 12,
+      "unchanged_model_generations": 27,
+      "identical_requests": 54,
+      "ordinary_errors": 0
+    }
+  },
+  "incident": {
+    "terminal": {
+      "calls": [],
+      "final": null,
+      "error": "output_context_limit_unclosed_reasoning",
+      "tokens_by_stage": [
+        223
+      ]
+    },
+    "proof": {
+      "cause": "output_context_limit_unclosed_reasoning",
+      "server_task_id": 13576,
+      "context": 16384,
+      "input_tokens": 16161,
+      "generated_tokens": 223,
+      "prompt_sha256": "8f4a57d832224468497da07b9541552ec6971b23a7eb639a69702223e069ec66",
+      "input_i32le_sha256": "392957d7b397ff2ccd394a42e82bf9a57a071a9c61224a83f84186c028597c77",
+      "generated_i32le_sha256": "d6e40e6fc5b58c178c0ea6e17fbde09b60491dc4ef65a013651fb05e16209c76",
+      "generated_utf8_sha256": "95086d783fe60702c27c8ada7064dadbb95d12c840c704166df2b39031152558",
+      "log_start_byte": 0,
+      "log_end_byte": 329074,
+      "log_sha256": "0261d024c8ab5b0ec2681cb9d13477a3ed8717a1decf22a59a55aeaf68a65e9d"
+    },
+    "failed_closed": [
+      "changed input echo",
+      "partial prompt processing",
+      "cached input",
+      "mislabeled EOS",
+      "fabricated generated ID",
+      "closed reasoning",
+      "different sampler",
+      "wrong token budget",
+      "true input drift",
+      "corrupt server per-token record",
+      "missing native capacity event",
+      "context shift",
+      "missing zero-cache start",
+      "missing full sampler prefill",
+      "short native sampler prefill",
+      "short native prompt evaluation",
+      "missing earlier decode",
+      "wrong context position",
+      "earlier truncation",
+      "wrong generation context size"
+    ]
+  },
+  "source_sha256": "8b629b72c60953b5446670be6a78545be3971964d5130d0766b0b5af18be25b7",
+  "vocabulary_source_sha256": "b9d9fd37b88855a22c47a973890735bf3b29364b5f88873284f5dc8baf703a4c"
+}

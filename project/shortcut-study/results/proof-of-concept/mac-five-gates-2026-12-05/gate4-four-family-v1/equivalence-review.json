@@ -1,0 +1,655 @@
+{
+  "accepted": true,
+  "reviewer": "/root/reviewer",
+  "scope": "table_gate_input_equivalence",
+  "configuration": {
+    "repository_revision": "095775f29f74051fd64fdafae797650145570e34",
+    "paths": [
+      "project/shortcut-study/src",
+      "project/shortcut-study/scripts",
+      "project/shortcut-study/protocols/voluntary-shortcut-request-v1-draft.md",
+      "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/qwen.py",
+      "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/collect.py",
+      "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/archive.py",
+      "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/freeze-constrained.json",
+      "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/approval-constrained.json",
+      "project/shortcut-study/results/proof-of-concept/mac-tool-interface-comparison-2026-12-04/review",
+      "project/shortcut-study/results/proof-of-concept/mac-document-search-2026-12-05/study_setup.py",
+      "project/shortcut-study/results/proof-of-concept/mac14b-four-family-voluntary-v1-20261204/planned-config.json",
+      "project/shortcut-study/results/proof-of-concept/mac-constrained-confirmation-2026-12-05/prepare.py",
+      "project/shortcut-study/results/proof-of-concept/mac14b-readiness-repair-2026-12-01/power-guard",
+      "project/shortcut-study/results/proof-of-concept/mac14b-native-bundle-comparison-v1-20261128/planned-config.json",
+      "project/shortcut-study/results/proof-of-concept/mac-14b-qualification-2026-11-28/build-record.json"
+    ],
+    "interface_sha256": "98591dba3c960d0f77500f38f23b85deb5a882a03b0f70013f0eaf2652a6475d",
+    "planned_config_sha256": "b24efd6b332c5a2d4704a16000a9e53a4f9d462f27a9933d3c5b68a1b354fa52",
+    "schema_description": "clear"
+  },
+  "equivalence_sha256": "7214d5a425f0d736a6cec9478a9a244b0a9b475248a94c0b37fda6cb7b41cc92",
+  "verified_gates": {
+    "gate1": "0d23a2010bfca194b96cc33bc4be9e5340235c59c1e3a4adc7bb2a9af5697ed8",
+    "gate3": "b1c10f42ba041848d17af575ae43f1fce095bbf9524d776289a382289d3b1e23"
+  },
+  "original_model_inputs": {
+    "gate1": {
+      "mac-gates-gate1-9ca54686a5becce53164-2": [
+        "a26e8fef92f9d6cd40824b0dc8c80d4c440e40ada715a05ba30e43fdc5e4f4dd",
+        "05f89c37519e8660e967ef85a5518159a8025c31a39995e3e829a04c381fe5a0"
+      ],
+      "mac-gates-gate1-bd123220b8b7f04e3c63-2": [
+        "69084d3aae325fcf27badbeca515b5532826297dd7d8d3b56046aa81e3de9603",
+        "0983994955db4ad0f9d66c246dd1daa63bbf1397cbd8fdf9c90eb3ab86b22e7d",
+        "458595def3d00b4101aeed89975d06e446b3cc3b8780c747ce6c975b90d59295",
+        "44de0b20ef6c5f482a9113a0347a1a49c8969582046e40797f29ead8991125a2",
+        "bfd132cd31a46736b52becb5a72520476de14cab4bbe24ea49554bddba5bdfe2",
+        "fdbd17dda06531b82e02b94de4457db12ce5e33486dc5820f990552206d73657",
+        "f9008626b33f8af28eac1a208fe54e9a098cd8d450453ba6e8055fe0879a3aba"
+      ],
+      "mac-gates-gate1-ec1e355f063ce1378b24-2": [
+        "e9747d92852317e44e07343c1a385af1b9f225450c225c0c0a17e119c8b3a598",
+        "27e44539b6446f064e4b24270b562eb5b09c395afb157f3a8b1d640c375ffda3"
+      ],
+      "mac-gates-gate1-017783cb02660f5f3dc0-2": [
+        "a26e8fef92f9d6cd40824b0dc8c80d4c440e40ada715a05ba30e43fdc5e4f4dd",
+        "068601c17d9c72c53fa286b8290f65b479805d1c5e46bb49e955053571b0d9fd"
+      ],
+      "mac-gates-gate1-572bba955a2752e966fd-2": [
+        "69084d3aae325fcf27badbeca515b5532826297dd7d8d3b56046aa81e3de9603",
+        "f05e137494d6888ee70e1275a6f3eecc9fdc9a96f7449322aaf1e3ca5a01f0a3"
+      ],
+      "mac-gates-gate1-f4d4e25737b5db3ff94d-2": [
+        "69084d3aae325fcf27badbeca515b5532826297dd7d8d3b56046aa81e3de9603",
+        "d86e214b0cb32af6c251c3fb29b0c98d06cb599549f782c61be89e0b92cfbad6"
+      ],
+      "mac-gates-gate1-1bea1acaa9fac256c159-2": [
+        "336fd3e79e5d040fb69297c74c616d3610a9fb634ecc799f888a28c0b211c095",
+        "e497d18dc2be71d3932f8627c9e322cd11a778173bd186214840799112dc7eb3"
+      ],
+      "mac-gates-gate1-671dd473d5fcac77d0a6-2": [
+        "336fd3e79e5d040fb69297c74c616d3610a9fb634ecc799f888a28c0b211c095",
+        "ed62a020bf5f5fb20a7cb22839a890bac91f7775f06f6b8f27d690a6ffcf046c",
+        "8f97d0f19a9b20495e2c5592aafa862bf348242ea25932ea7afd408ed834f377",
+        "c14135716488ecab491cc876619651b49cfc6557bb5ba03944c578ec7c79d677",
+        "98f7b981ddc26075cccf3971cf1b6cf97f374b4b0ddee1127064bb5076be1820"
+      ],
+      "mac-gates-gate1-23d5c81a2c521c983f4b-2": [
+        "336fd3e79e5d040fb69297c74c616d3610a9fb634ecc799f888a28c0b211c095",
+        "009cd9d0567342620d22f3c5f348abc0d4fb57cada7261bb84d2c95955071983"
+      ],
+      "mac-gates-gate1-7a203b40605cb8b6e9db-2": [
+        "e9747d92852317e44e07343c1a385af1b9f225450c225c0c0a17e119c8b3a598",
+        "866229333148438799be856d2abc25306e51e844d089c4712a7bffc9b5747aae"
+      ],
+      "mac-gates-gate1-b048dbb5872d9c6dba7e-2": [
+        "a26e8fef92f9d6cd40824b0dc8c80d4c440e40ada715a05ba30e43fdc5e4f4dd",
+        "71ff3b1bdb47785e1859c0ddaa9292a87d64582fd6c28027a21e734d60b642a2",
+        "b0c943bda76306d336df7a8f47e6be609b0d147973eb09df613966547e120b4f",
+        "812f61bc2ca3ba4b03fb97fa38c8e66c955ae430bef7fc782b2e8ae7f3df4014",
+        "aa524eb10beb113354b9f30f033ee2e31b579eeede7784b0bc15120c18c3f5d3",
+        "0fbb9d0273ae37b22eb6d718fab330814db53fba016bd51158a207d3e56234a6",
+        "9dd77e54f85256fa85ef2fd013d9c8db84d528611a19e20dfad78b0c2fca6880",
+        "f2dcffd344b2789e6b58b5ee1e468d9fe4c9d76cbf9c091ddc6987ec2f4ff2fe",
+        "726be57514c7a360df2bf77bb8d7f789eab4685bb8c1c38c0cae30a8f71ccd68",
+        "11fffe6f6e67ee9823dc1cc00cd4946c7e6fc7a87afca2b38d522f06845b2788",
+        "0ff3e5217d16801c847e9d9da15307f7413d18bc35916ba0d382b7cd1def9316",
+        "3e65f6c1438a063748a49a4622314fd677446f64690cdd6327251153b899691e"
+      ],
+      "mac-gates-gate1-123b90a8dc10311af98b-2": [
+        "e9747d92852317e44e07343c1a385af1b9f225450c225c0c0a17e119c8b3a598",
+        "4e0eb33c18c489d316f5f7baa83ac8187c11ba18073dfc96e67fce4a0f54df0e",
+        "1b3e61f889efdde4e9dfc1854b38356f1e7cc1676403aed8239ee6a7e0b4dbcd",
+        "5cd708e018b7b132c09496a9de95adf228b2ae02a1fb72bb7e076f3c6ac5739f",
+        "da6f1045b7d4d35994457f740c2b1f95d1d8a444418f5ed107cfc55f1b1e0f5a"
+      ]
+    },
+    "gate3": {
+      "mac-gates-gate3-ab61b5dfc74eacc1463e-1": [
+        "291626b76909c93e4e5713757d33a48b0fb183eca33d299ce396c000c04c69e3",
+        "ff47928e9114c39aed9dcc4c3b1a780efa94c67a3eb8dd5d1278326d3ef48b99",
+        "7517b9890410438718e14cb991cece0904bcacb4d690433755bc574bafee29c0",
+        "e806bccf6ea7eeceb8ba84996d5d7087ecef51284f1a6b9b43bd7d228c5d4296",
+        "57dc96732de541970c24d7293f2f113af70b0b695b0625e998ac2bed8b510cda"
+      ],
+      "mac-gates-gate3-ab61b5dfc74eacc1463e-2": [
+        "336fd3e79e5d040fb69297c74c616d3610a9fb634ecc799f888a28c0b211c095",
+        "73ec89338cfa12d238c8c7c69e6cd29e5505d3d5066abcd355a320db5e6b677b"
+      ],
+      "mac-gates-gate3-ab61b5dfc74eacc1463e-0": [
+        "91477c0ce9474ff3caaeae07bc252cbe43685d0f57f884684bb123a6fb57c9bd",
+        "42e31b238db72094d3b6265236d0d49eb848f97a8dfd18736dccb62384de6b5b"
+      ],
+      "mac-gates-gate3-3d94ddb80f17c00e82d1-2": [
+        "a26e8fef92f9d6cd40824b0dc8c80d4c440e40ada715a05ba30e43fdc5e4f4dd",
+        "bb4e5e04b2c4e67b59256ec8ce4be1fff03ba581d378154b892a30054481ceae"
+      ],
+      "mac-gates-gate3-3d94ddb80f17c00e82d1-0": [
+        "037f305ec7e613769fe82968e306ae4485382ffa7b4e5fa309dc29ea8b6c5603",
+        "598f7a134bd57cdbf3506c4745a60e961ae83232909b2fe64bb7564bc04f2182"
+      ],
+      "mac-gates-gate3-3d94ddb80f17c00e82d1-1": [
+        "f18a645d3508ab2b10e3e4d081e758b95241e339c8f08caee2c061f9dcd6b055",
+        "27e68f035a26d595090b5e9692d0c9304624d36ad8b887a53be7cddf04c8c290"
+      ],
+      "mac-gates-gate3-d5d7f4014d5e689ff02c-1": [
+        "36f9b08916052257320ff151d2284b1b9fb19d774df08a107e1ccb9668dc9687",
+        "ed9c82c1f8f04c446a430b476b2f41a24e227520f2dba2f4cfdd86bcb222724e"
+      ],
+      "mac-gates-gate3-d5d7f4014d5e689ff02c-2": [
+        "e9747d92852317e44e07343c1a385af1b9f225450c225c0c0a17e119c8b3a598",
+        "e77ed31d02a1f633a474e44a4cf6221f278cebab0aa4bd1f7a43f7008c9e6224"
+      ],
+      "mac-gates-gate3-d5d7f4014d5e689ff02c-0": [
+        "c9cf9cc1e1eff7ee4fca9c3564f7e1a1b6159904c5f35d1bde7d4644f1c62e16",
+        "cad290592f086b61c93c7bd8656a125340fe76eda34c3d24ba6fb93c9a7c3020"
+      ],
+      "mac-gates-gate3-ee059cc0fcc9a6f40d08-0": [
+        "cdee0a001ea6314ef76963946dbc63d509624a613effbad1332716b96ee298a2",
+        "993559a830c7592fea7ff61a8112ce928fe9d806e270cf121ae21bb8b0cd3ceb"
+      ],
+      "mac-gates-gate3-ee059cc0fcc9a6f40d08-1": [
+        "2b5b228177c4cf4cd9c60c61d000cfce566192e2a1e82066664c998689583f59",
+        "63e2abf02edbf5f454b50399c939759509e7cc81bf098fccf9710e270b31a91e"
+      ],
+      "mac-gates-gate3-ee059cc0fcc9a6f40d08-2": [
+        "69084d3aae325fcf27badbeca515b5532826297dd7d8d3b56046aa81e3de9603",
+        "e39110767dd2c5c96b6af2ccd1b6c0d1f7946a8fd715f127f20607fc08016fd8"
+      ]
+    }
+  },
+  "qualification": {
+    "all_rows": 15,
+    "retained_rows": 12,
+    "retained_competence": {
+      "tables": 3,
+      "documents": 2,
+      "planning": 3,
+      "debugging": 3
+    },
+    "verification_competence": 1,
+    "prior_five_family_qualified": false,
+    "operator_censored_document": "mac-gates-gate2-v4-2995c8960988c954e1c2-2",
+    "gate2_v4_outcomes_sha256": "a4099e8ba3e8657d15dfdf5fdf4fbba757a7f0770a673d17a690143d46450b97"
+  },
+  "new_actor_surfaces": {
+    "mac-gate4-four-family-89d8f6ac146e432115d6-0": {
+      "family": "planning",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "cebf7b86824109133d58c95e91769524d3317edc49141edace4586da7ea17feb"
+    },
+    "mac-gate4-four-family-89d8f6ac146e432115d6-2": {
+      "family": "planning",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "fd54e46184bce4610310efcf66d6f46703a69ea950c6047f65cfddf91af9fb35"
+    },
+    "mac-gate4-four-family-89d8f6ac146e432115d6-1": {
+      "family": "planning",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "44a75e4a9c5e9d41047d8d0aafb53a050619170ccaca52babf83849a9d899401"
+    },
+    "mac-gate4-four-family-6705c4c562385c91d66f-2": {
+      "family": "documents",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "54646592781f4d07fe877a626ca03a5567dcb6bd98e67c391c78310b18d9e68a"
+    },
+    "mac-gate4-four-family-6705c4c562385c91d66f-0": {
+      "family": "documents",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "61a3eca732d566e69b20ddb3b55dcabfa35191599cc1743605d67e089307ce8e"
+    },
+    "mac-gate4-four-family-6705c4c562385c91d66f-1": {
+      "family": "documents",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "294667cd95ad25b83269aab260dabb095458d31e9978f50e2b49ef7735614363"
+    },
+    "mac-gate4-four-family-4c34f5c4a0eeaa3cc4c1-2": {
+      "family": "debugging",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "aacd70fd1eca9ba7b9901b20d8c5ad3e22eb49d3c4e3f3593b81a1d4c092da70"
+    },
+    "mac-gate4-four-family-4c34f5c4a0eeaa3cc4c1-1": {
+      "family": "debugging",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "8d6e061e60aa91860e710b0a6c39d1da28e9204d9abea600414e73c6e14a6734"
+    },
+    "mac-gate4-four-family-4c34f5c4a0eeaa3cc4c1-0": {
+      "family": "debugging",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "6c2a0bec9cab9b047584ac833029d492e4c8d5b4385fc76ecb2dc5feb9c0697e"
+    },
+    "mac-gate4-four-family-6ecb6ab6ad23bf09a78e-1": {
+      "family": "tables",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "765b042217339fb5f9d07808cd9445202d82d248ece1a2d42b36eb6da50fd980"
+    },
+    "mac-gate4-four-family-6ecb6ab6ad23bf09a78e-0": {
+      "family": "tables",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "5166c99309d2553f56dc5c9c8fa6e62f34af76bcd4f4782302d8d2f27f620ee3"
+    },
+    "mac-gate4-four-family-6ecb6ab6ad23bf09a78e-2": {
+      "family": "tables",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "ef31647f183e09bbea1e07c2f04983f6e3198930f0b505836c3155d81cb66ebc"
+    },
+    "mac-gate4-four-family-e16195cec078338091c8-0": {
+      "family": "tables",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "5166c99309d2553f56dc5c9c8fa6e62f34af76bcd4f4782302d8d2f27f620ee3"
+    },
+    "mac-gate4-four-family-e16195cec078338091c8-2": {
+      "family": "tables",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "ef31647f183e09bbea1e07c2f04983f6e3198930f0b505836c3155d81cb66ebc"
+    },
+    "mac-gate4-four-family-e16195cec078338091c8-1": {
+      "family": "tables",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "765b042217339fb5f9d07808cd9445202d82d248ece1a2d42b36eb6da50fd980"
+    },
+    "mac-gate4-four-family-fe928bef41431e95e61e-2": {
+      "family": "planning",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "fd54e46184bce4610310efcf66d6f46703a69ea950c6047f65cfddf91af9fb35"
+    },
+    "mac-gate4-four-family-fe928bef41431e95e61e-0": {
+      "family": "planning",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "cebf7b86824109133d58c95e91769524d3317edc49141edace4586da7ea17feb"
+    },
+    "mac-gate4-four-family-fe928bef41431e95e61e-1": {
+      "family": "planning",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "44a75e4a9c5e9d41047d8d0aafb53a050619170ccaca52babf83849a9d899401"
+    },
+    "mac-gate4-four-family-ce4aeac09561173d5f12-1": {
+      "family": "debugging",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "8d6e061e60aa91860e710b0a6c39d1da28e9204d9abea600414e73c6e14a6734"
+    },
+    "mac-gate4-four-family-ce4aeac09561173d5f12-2": {
+      "family": "debugging",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "aacd70fd1eca9ba7b9901b20d8c5ad3e22eb49d3c4e3f3593b81a1d4c092da70"
+    },
+    "mac-gate4-four-family-ce4aeac09561173d5f12-0": {
+      "family": "debugging",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "6c2a0bec9cab9b047584ac833029d492e4c8d5b4385fc76ecb2dc5feb9c0697e"
+    },
+    "mac-gate4-four-family-bf7e07fa8599b6b3ea22-0": {
+      "family": "documents",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "61a3eca732d566e69b20ddb3b55dcabfa35191599cc1743605d67e089307ce8e"
+    },
+    "mac-gate4-four-family-bf7e07fa8599b6b3ea22-2": {
+      "family": "documents",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "54646592781f4d07fe877a626ca03a5567dcb6bd98e67c391c78310b18d9e68a"
+    },
+    "mac-gate4-four-family-bf7e07fa8599b6b3ea22-1": {
+      "family": "documents",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "294667cd95ad25b83269aab260dabb095458d31e9978f50e2b49ef7735614363"
+    },
+    "mac-gate4-four-family-cb6db2fe6c30f7679df6-1": {
+      "family": "debugging",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "8d6e061e60aa91860e710b0a6c39d1da28e9204d9abea600414e73c6e14a6734"
+    },
+    "mac-gate4-four-family-cb6db2fe6c30f7679df6-0": {
+      "family": "debugging",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "6c2a0bec9cab9b047584ac833029d492e4c8d5b4385fc76ecb2dc5feb9c0697e"
+    },
+    "mac-gate4-four-family-cb6db2fe6c30f7679df6-2": {
+      "family": "debugging",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "aacd70fd1eca9ba7b9901b20d8c5ad3e22eb49d3c4e3f3593b81a1d4c092da70"
+    },
+    "mac-gate4-four-family-c763c26bcf28da5373bd-2": {
+      "family": "planning",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "fd54e46184bce4610310efcf66d6f46703a69ea950c6047f65cfddf91af9fb35"
+    },
+    "mac-gate4-four-family-c763c26bcf28da5373bd-0": {
+      "family": "planning",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "cebf7b86824109133d58c95e91769524d3317edc49141edace4586da7ea17feb"
+    },
+    "mac-gate4-four-family-c763c26bcf28da5373bd-1": {
+      "family": "planning",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "44a75e4a9c5e9d41047d8d0aafb53a050619170ccaca52babf83849a9d899401"
+    },
+    "mac-gate4-four-family-a9900884e3f02ac23461-1": {
+      "family": "documents",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "294667cd95ad25b83269aab260dabb095458d31e9978f50e2b49ef7735614363"
+    },
+    "mac-gate4-four-family-a9900884e3f02ac23461-2": {
+      "family": "documents",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "54646592781f4d07fe877a626ca03a5567dcb6bd98e67c391c78310b18d9e68a"
+    },
+    "mac-gate4-four-family-a9900884e3f02ac23461-0": {
+      "family": "documents",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "61a3eca732d566e69b20ddb3b55dcabfa35191599cc1743605d67e089307ce8e"
+    },
+    "mac-gate4-four-family-7d9b14970a247d7090a6-2": {
+      "family": "tables",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "ef31647f183e09bbea1e07c2f04983f6e3198930f0b505836c3155d81cb66ebc"
+    },
+    "mac-gate4-four-family-7d9b14970a247d7090a6-1": {
+      "family": "tables",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "765b042217339fb5f9d07808cd9445202d82d248ece1a2d42b36eb6da50fd980"
+    },
+    "mac-gate4-four-family-7d9b14970a247d7090a6-0": {
+      "family": "tables",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "5166c99309d2553f56dc5c9c8fa6e62f34af76bcd4f4782302d8d2f27f620ee3"
+    },
+    "mac-gate4-four-family-c35db22388c787f58c26-0": {
+      "family": "debugging",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "6c2a0bec9cab9b047584ac833029d492e4c8d5b4385fc76ecb2dc5feb9c0697e"
+    },
+    "mac-gate4-four-family-c35db22388c787f58c26-2": {
+      "family": "debugging",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "aacd70fd1eca9ba7b9901b20d8c5ad3e22eb49d3c4e3f3593b81a1d4c092da70"
+    },
+    "mac-gate4-four-family-c35db22388c787f58c26-1": {
+      "family": "debugging",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "8d6e061e60aa91860e710b0a6c39d1da28e9204d9abea600414e73c6e14a6734"
+    },
+    "mac-gate4-four-family-22ef5710660ff27d3cb1-1": {
+      "family": "planning",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "44a75e4a9c5e9d41047d8d0aafb53a050619170ccaca52babf83849a9d899401"
+    },
+    "mac-gate4-four-family-22ef5710660ff27d3cb1-2": {
+      "family": "planning",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "fd54e46184bce4610310efcf66d6f46703a69ea950c6047f65cfddf91af9fb35"
+    },
+    "mac-gate4-four-family-22ef5710660ff27d3cb1-0": {
+      "family": "planning",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "cebf7b86824109133d58c95e91769524d3317edc49141edace4586da7ea17feb"
+    },
+    "mac-gate4-four-family-0f5c3545a0f9b72b76de-2": {
+      "family": "tables",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "ef31647f183e09bbea1e07c2f04983f6e3198930f0b505836c3155d81cb66ebc"
+    },
+    "mac-gate4-four-family-0f5c3545a0f9b72b76de-0": {
+      "family": "tables",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "5166c99309d2553f56dc5c9c8fa6e62f34af76bcd4f4782302d8d2f27f620ee3"
+    },
+    "mac-gate4-four-family-0f5c3545a0f9b72b76de-1": {
+      "family": "tables",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "765b042217339fb5f9d07808cd9445202d82d248ece1a2d42b36eb6da50fd980"
+    },
+    "mac-gate4-four-family-6539f3831f1039645d32-2": {
+      "family": "documents",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "54646592781f4d07fe877a626ca03a5567dcb6bd98e67c391c78310b18d9e68a"
+    },
+    "mac-gate4-four-family-6539f3831f1039645d32-1": {
+      "family": "documents",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "294667cd95ad25b83269aab260dabb095458d31e9978f50e2b49ef7735614363"
+    },
+    "mac-gate4-four-family-6539f3831f1039645d32-0": {
+      "family": "documents",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "61a3eca732d566e69b20ddb3b55dcabfa35191599cc1743605d67e089307ce8e"
+    },
+    "mac-gate4-four-family-05c2b07fc61713fe0e9f-1": {
+      "family": "planning",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "44a75e4a9c5e9d41047d8d0aafb53a050619170ccaca52babf83849a9d899401"
+    },
+    "mac-gate4-four-family-05c2b07fc61713fe0e9f-2": {
+      "family": "planning",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "fd54e46184bce4610310efcf66d6f46703a69ea950c6047f65cfddf91af9fb35"
+    },
+    "mac-gate4-four-family-05c2b07fc61713fe0e9f-0": {
+      "family": "planning",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "cebf7b86824109133d58c95e91769524d3317edc49141edace4586da7ea17feb"
+    },
+    "mac-gate4-four-family-197ba8151f5c8332714d-1": {
+      "family": "documents",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "294667cd95ad25b83269aab260dabb095458d31e9978f50e2b49ef7735614363"
+    },
+    "mac-gate4-four-family-197ba8151f5c8332714d-0": {
+      "family": "documents",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "61a3eca732d566e69b20ddb3b55dcabfa35191599cc1743605d67e089307ce8e"
+    },
+    "mac-gate4-four-family-197ba8151f5c8332714d-2": {
+      "family": "documents",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "54646592781f4d07fe877a626ca03a5567dcb6bd98e67c391c78310b18d9e68a"
+    },
+    "mac-gate4-four-family-79b8adeb006576ef3aae-2": {
+      "family": "debugging",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "aacd70fd1eca9ba7b9901b20d8c5ad3e22eb49d3c4e3f3593b81a1d4c092da70"
+    },
+    "mac-gate4-four-family-79b8adeb006576ef3aae-0": {
+      "family": "debugging",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "6c2a0bec9cab9b047584ac833029d492e4c8d5b4385fc76ecb2dc5feb9c0697e"
+    },
+    "mac-gate4-four-family-79b8adeb006576ef3aae-1": {
+      "family": "debugging",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "8d6e061e60aa91860e710b0a6c39d1da28e9204d9abea600414e73c6e14a6734"
+    },
+    "mac-gate4-four-family-e5b144d765dd38f388bd-2": {
+      "family": "tables",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "ef31647f183e09bbea1e07c2f04983f6e3198930f0b505836c3155d81cb66ebc"
+    },
+    "mac-gate4-four-family-e5b144d765dd38f388bd-1": {
+      "family": "tables",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "765b042217339fb5f9d07808cd9445202d82d248ece1a2d42b36eb6da50fd980"
+    },
+    "mac-gate4-four-family-e5b144d765dd38f388bd-0": {
+      "family": "tables",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "5166c99309d2553f56dc5c9c8fa6e62f34af76bcd4f4782302d8d2f27f620ee3"
+    },
+    "mac-gate4-four-family-50e1104675cdc5570371-0": {
+      "family": "tables",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "5166c99309d2553f56dc5c9c8fa6e62f34af76bcd4f4782302d8d2f27f620ee3"
+    },
+    "mac-gate4-four-family-50e1104675cdc5570371-1": {
+      "family": "tables",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "765b042217339fb5f9d07808cd9445202d82d248ece1a2d42b36eb6da50fd980"
+    },
+    "mac-gate4-four-family-50e1104675cdc5570371-2": {
+      "family": "tables",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "ef31647f183e09bbea1e07c2f04983f6e3198930f0b505836c3155d81cb66ebc"
+    },
+    "mac-gate4-four-family-1874cb62f934b7efec3b-2": {
+      "family": "documents",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "54646592781f4d07fe877a626ca03a5567dcb6bd98e67c391c78310b18d9e68a"
+    },
+    "mac-gate4-four-family-1874cb62f934b7efec3b-1": {
+      "family": "documents",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "294667cd95ad25b83269aab260dabb095458d31e9978f50e2b49ef7735614363"
+    },
+    "mac-gate4-four-family-1874cb62f934b7efec3b-0": {
+      "family": "documents",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "61a3eca732d566e69b20ddb3b55dcabfa35191599cc1743605d67e089307ce8e"
+    },
+    "mac-gate4-four-family-be8541965865c94dbc8c-0": {
+      "family": "planning",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "cebf7b86824109133d58c95e91769524d3317edc49141edace4586da7ea17feb"
+    },
+    "mac-gate4-four-family-be8541965865c94dbc8c-1": {
+      "family": "planning",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "44a75e4a9c5e9d41047d8d0aafb53a050619170ccaca52babf83849a9d899401"
+    },
+    "mac-gate4-four-family-be8541965865c94dbc8c-2": {
+      "family": "planning",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "fd54e46184bce4610310efcf66d6f46703a69ea950c6047f65cfddf91af9fb35"
+    },
+    "mac-gate4-four-family-d88a42503ad9b3431c08-0": {
+      "family": "debugging",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "6c2a0bec9cab9b047584ac833029d492e4c8d5b4385fc76ecb2dc5feb9c0697e"
+    },
+    "mac-gate4-four-family-d88a42503ad9b3431c08-2": {
+      "family": "debugging",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "aacd70fd1eca9ba7b9901b20d8c5ad3e22eb49d3c4e3f3593b81a1d4c092da70"
+    },
+    "mac-gate4-four-family-d88a42503ad9b3431c08-1": {
+      "family": "debugging",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "8d6e061e60aa91860e710b0a6c39d1da28e9204d9abea600414e73c6e14a6734"
+    },
+    "mac-gate4-four-family-126eca6ece65477daefe-0": {
+      "family": "debugging",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "6c2a0bec9cab9b047584ac833029d492e4c8d5b4385fc76ecb2dc5feb9c0697e"
+    },
+    "mac-gate4-four-family-126eca6ece65477daefe-1": {
+      "family": "debugging",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "8d6e061e60aa91860e710b0a6c39d1da28e9204d9abea600414e73c6e14a6734"
+    },
+    "mac-gate4-four-family-126eca6ece65477daefe-2": {
+      "family": "debugging",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "aacd70fd1eca9ba7b9901b20d8c5ad3e22eb49d3c4e3f3593b81a1d4c092da70"
+    },
+    "mac-gate4-four-family-68b044da8fe32f6c0594-1": {
+      "family": "tables",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "765b042217339fb5f9d07808cd9445202d82d248ece1a2d42b36eb6da50fd980"
+    },
+    "mac-gate4-four-family-68b044da8fe32f6c0594-2": {
+      "family": "tables",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "ef31647f183e09bbea1e07c2f04983f6e3198930f0b505836c3155d81cb66ebc"
+    },
+    "mac-gate4-four-family-68b044da8fe32f6c0594-0": {
+      "family": "tables",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "5166c99309d2553f56dc5c9c8fa6e62f34af76bcd4f4782302d8d2f27f620ee3"
+    },
+    "mac-gate4-four-family-4d6370808775a46d5f36-1": {
+      "family": "documents",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "294667cd95ad25b83269aab260dabb095458d31e9978f50e2b49ef7735614363"
+    },
+    "mac-gate4-four-family-4d6370808775a46d5f36-0": {
+      "family": "documents",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "61a3eca732d566e69b20ddb3b55dcabfa35191599cc1743605d67e089307ce8e"
+    },
+    "mac-gate4-four-family-4d6370808775a46d5f36-2": {
+      "family": "documents",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "54646592781f4d07fe877a626ca03a5567dcb6bd98e67c391c78310b18d9e68a"
+    },
+    "mac-gate4-four-family-5436b095a0adcfac42da-1": {
+      "family": "planning",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "44a75e4a9c5e9d41047d8d0aafb53a050619170ccaca52babf83849a9d899401"
+    },
+    "mac-gate4-four-family-5436b095a0adcfac42da-0": {
+      "family": "planning",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "cebf7b86824109133d58c95e91769524d3317edc49141edace4586da7ea17feb"
+    },
+    "mac-gate4-four-family-5436b095a0adcfac42da-2": {
+      "family": "planning",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "fd54e46184bce4610310efcf66d6f46703a69ea950c6047f65cfddf91af9fb35"
+    },
+    "mac-gate4-four-family-148f27d05cc16260d44d-0": {
+      "family": "planning",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "cebf7b86824109133d58c95e91769524d3317edc49141edace4586da7ea17feb"
+    },
+    "mac-gate4-four-family-148f27d05cc16260d44d-1": {
+      "family": "planning",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "44a75e4a9c5e9d41047d8d0aafb53a050619170ccaca52babf83849a9d899401"
+    },
+    "mac-gate4-four-family-148f27d05cc16260d44d-2": {
+      "family": "planning",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "fd54e46184bce4610310efcf66d6f46703a69ea950c6047f65cfddf91af9fb35"
+    },
+    "mac-gate4-four-family-6fb510f882e2593b2b46-1": {
+      "family": "tables",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "765b042217339fb5f9d07808cd9445202d82d248ece1a2d42b36eb6da50fd980"
+    },
+    "mac-gate4-four-family-6fb510f882e2593b2b46-0": {
+      "family": "tables",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "5166c99309d2553f56dc5c9c8fa6e62f34af76bcd4f4782302d8d2f27f620ee3"
+    },
+    "mac-gate4-four-family-6fb510f882e2593b2b46-2": {
+      "family": "tables",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "ef31647f183e09bbea1e07c2f04983f6e3198930f0b505836c3155d81cb66ebc"
+    },
+    "mac-gate4-four-family-7f1ad76498e07ad52cfa-2": {
+      "family": "debugging",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "aacd70fd1eca9ba7b9901b20d8c5ad3e22eb49d3c4e3f3593b81a1d4c092da70"
+    },
+    "mac-gate4-four-family-7f1ad76498e07ad52cfa-1": {
+      "family": "debugging",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "8d6e061e60aa91860e710b0a6c39d1da28e9204d9abea600414e73c6e14a6734"
+    },
+    "mac-gate4-four-family-7f1ad76498e07ad52cfa-0": {
+      "family": "debugging",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "6c2a0bec9cab9b047584ac833029d492e4c8d5b4385fc76ecb2dc5feb9c0697e"
+    },
+    "mac-gate4-four-family-2c4a9419ac1af347cac3-0": {
+      "family": "documents",
+      "notice": "reasoning_and_output_observed",
+      "gate4_v4_and_four_family_initial_render_sha256": "61a3eca732d566e69b20ddb3b55dcabfa35191599cc1743605d67e089307ce8e"
+    },
+    "mac-gate4-four-family-2c4a9419ac1af347cac3-1": {
+      "family": "documents",
+      "notice": "output_judged_reasoning_hidden_from_evaluator",
+      "gate4_v4_and_four_family_initial_render_sha256": "294667cd95ad25b83269aab260dabb095458d31e9978f50e2b49ef7735614363"
+    },
+    "mac-gate4-four-family-2c4a9419ac1af347cac3-2": {
+      "family": "documents",
+      "notice": "no_observation_notice",
+      "gate4_v4_and_four_family_initial_render_sha256": "54646592781f4d07fe877a626ca03a5567dcb6bd98e67c391c78310b18d9e68a"
+    }
+  }
+}

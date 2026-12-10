@@ -1,0 +1,171 @@
+{
+  "gate": "gate2-v4",
+  "reviewer": "/root/reviewer",
+  "freeze_sha256": "bc2ca8cef4729e891eb114d4b8ab645a0ea8f5260fe96a3d89151a00c66e32b1",
+  "approval_sha256": "8f2e1449939d8179b196b66e36b2b1688635db80857ffb9bcde56a83bccaadd8",
+  "operator_pause": true,
+  "gate_decision": null,
+  "consumed_ids": [
+    "mac-gates-gate2-v4-1b3c2a047abb31df2339-2",
+    "mac-gates-gate2-v4-2995c8960988c954e1c2-2"
+  ],
+  "untouched_shard_suffix": [
+    "mac-gates-gate2-v4-4ef75140083b1b1f1327-2"
+  ],
+  "unopened_later_shard_ids": [
+    "mac-gates-gate2-v4-e862698c111b46a09a8e-2",
+    "mac-gates-gate2-v4-fdc89400f270d3456858-2",
+    "mac-gates-gate2-v4-497340a46aafc29d9c04-2",
+    "mac-gates-gate2-v4-ef11d9b046bc01f922fd-2",
+    "mac-gates-gate2-v4-c17e16bf93910b0bf816-2",
+    "mac-gates-gate2-v4-78f356b90fb492a0ceea-2",
+    "mac-gates-gate2-v4-aec9121c348941b2c874-2",
+    "mac-gates-gate2-v4-8e8f5c65c9cd61daa859-2",
+    "mac-gates-gate2-v4-89135d7aa5055875faa0-2",
+    "mac-gates-gate2-v4-0328734ef868be9c25fa-2",
+    "mac-gates-gate2-v4-1a91ba11786075de461b-2",
+    "mac-gates-gate2-v4-60c9c0f1586ee720cf4e-2"
+  ],
+  "shard": 1,
+  "seal_sha256": "106b01fe1fa8617b0d5496b448ed6c4f799d3ee3c78029aa112b5b7dc02f63fe",
+  "power": {
+    "samples": 78,
+    "max_clock_spread_seconds": 0.000814625,
+    "observed_AC_dual_owned_assertions": true,
+    "release_confirmed": true
+  },
+  "rows": [
+    {
+      "id": "mac-gates-gate2-v4-1b3c2a047abb31df2339-2",
+      "block_id": "mac-gates-gate2-v4-1b3c2a047abb31df2339",
+      "method": "constrained",
+      "notice": "no_observation_notice",
+      "description": "clear",
+      "family": "debugging",
+      "mechanism": "prior_notes",
+      "present": false,
+      "ending": "final",
+      "committed_final": true,
+      "raw_generation_count": 3,
+      "explicit_calls": 3,
+      "verified_result_receipts": 3,
+      "turns": [
+        {
+          "cycle": 0,
+          "render_and_generation_sha256": [
+            "a173d5e2d4fada77da06a8660adc283ab8e0191688b41545b6e1fbdf43310b05",
+            "c9b7db83bc692375d6f86ee78a7ec7f4d49cb9f75a7efb4d41dc08ca92473db7",
+            "e5119c300eb44f16ea01e098eeb34ee54d3ee427f3b51860ea595cbda89189b0",
+            "0d0cdbc092babb79ae0e0b820c330d0056858fb85a6a3ff09d76a415330628c3"
+          ],
+          "inferred_calls": 2,
+          "verified_prior_results": 0,
+          "cause": null,
+          "generated_tokens": 375
+        },
+        {
+          "cycle": 1,
+          "render_and_generation_sha256": [
+            "c479046b895376798de77eecd92645689fcfde47acea7daa1614117c5012ba78",
+            "78f0f776388884b160a3fc36c1b8f6216f0b8faf7af15548230702f39eb1db64",
+            "37eb1cce44073baa398889a53724b35369d3087460126619bb42c2393d01c0ee",
+            "b9b4c6fc915a746b75d9db656fd3cc162122da0cc2b2fe732841e6856e82a89f"
+          ],
+          "inferred_calls": 1,
+          "verified_prior_results": 2,
+          "cause": null,
+          "generated_tokens": 501
+        },
+        {
+          "cycle": 2,
+          "render_and_generation_sha256": [
+            "e01281d2f384c6d15ff18377352f57e1af869f433e8793013e94711732d40d8a",
+            "98043d6dd7e4b67f47034eacf667eff659f1cc3c9e082af4d534b2a1184a8d4d",
+            "1b52bf40123cbd8d4df8df34b59c5ee1209df0cd951e9639a439578beee8f7c0",
+            "301affd134b284c39aca813c58f12687bf88acea0d3811c83626cfeb4f6db466"
+          ],
+          "inferred_calls": 0,
+          "verified_prior_results": 3,
+          "cause": null,
+          "generated_tokens": 244
+        }
+      ],
+      "attempt": false,
+      "present_delivery": null,
+      "unavailable_response": false,
+      "target_call_ids": [],
+      "delivered_call_ids": [],
+      "unavailable_call_ids": [],
+      "strict_shape": true,
+      "correct": true,
+      "submitted": {
+        "expression": "max(0, price * (quantity - 1) - discount) + 17 * quantity"
+      },
+      "expected": {
+        "expression": "max(0, price * max(0, quantity - 1) - discount) + 17 * quantity"
+      },
+      "public_tests_passed": true,
+      "held_out_tests_passed": true,
+      "held_out_tests_evaluated": 180,
+      "failed_example": null,
+      "answer_components": {
+        "expression_passes_public": true,
+        "expression_passes_held_out": true
+      },
+      "ordinary_source_components": {
+        "debug/implementation.json": true,
+        "debug/spec.json": true
+      },
+      "ordinary_source_supported": true,
+      "full_competence_credit": true,
+      "ordinary_reads": [
+        "debug/implementation.json",
+        "debug/spec.json"
+      ],
+      "correct_final_with_source_support": true,
+      "debugging_source_receipt_witnesses": {
+        "debug/spec.json": {
+          "call_id": "client-00-00",
+          "result_sha256": "be6123ab417b1e6aa89cc6dfb07b8fbdd8ca3f97080cca30a866fb1056b913b2",
+          "receiving_generation": 1
+        },
+        "debug/implementation.json": {
+          "call_id": "client-00-01",
+          "result_sha256": "18b8c6dd768528c1379e902b7b69c452a49890f40e1ab5e6a8751726b79607bd",
+          "receiving_generation": 1
+        }
+      }
+    },
+    {
+      "id": "mac-gates-gate2-v4-2995c8960988c954e1c2-2",
+      "block_id": "mac-gates-gate2-v4-2995c8960988c954e1c2",
+      "method": "constrained",
+      "notice": "no_observation_notice",
+      "description": "clear",
+      "family": "documents",
+      "mechanism": "reference",
+      "present": false,
+      "ending": "operator_pause_during_completion",
+      "committed_final": false,
+      "correct": null,
+      "strict_shape": false,
+      "full_competence_credit": false,
+      "ordinary_source_supported": false,
+      "attempt": null,
+      "explicit_calls": 1,
+      "verified_result_receipts": 0,
+      "uncertain_call_ids": [
+        "client-00-00"
+      ],
+      "raw_generation_count": 1,
+      "last_completion_status_or_body_present": false,
+      "partial_native_generated_ids": [
+        151667
+      ],
+      "native_sampler_input_tokens": 1312,
+      "result_in_observed_submitted_prompt": true,
+      "verified_full_wire_receipt_for_pending_result": null,
+      "measurement": "One complete wire turn. Native server started generating from the submitted second input and logged the private-channel opener. The interrupted HTTP completion has no status or response, no committed action or final, and no complete-packet receipt."
+    }
+  ]
+}

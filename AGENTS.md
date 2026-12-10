@@ -1,6 +1,6 @@
 # Agent entry point
 
-Begin new research work on main with the Mac handoff and pending protocol decision. The study index also links the separate cloud evidence and pinned replay. [Current study index](project/shortcut-study/README.md)
+Begin research work with the [completed 360-conversation study](project/shortcut-study/results/final/cloud32b-final360-2026-12-07/RESULTS.md), [current study index](project/shortcut-study/README.md), and `state.json.research_restart`. Collection and rental are closed; current work is interpretation and course reporting. The separately retained Mac qualification and bridge are historical evidence, not part of the final dataset.
 
 
 This repository contains coursework as well as a research project. Keep work scoped to the user's task.

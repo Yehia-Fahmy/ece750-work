@@ -1,0 +1,34 @@
+{
+  "reviewer": "independent_review (non-author worker)",
+  "disposition": "accepted_controller_delta_and_fake_provider_checks",
+  "controller_design_accepted": true,
+  "live_collection_authorized": false,
+  "rental_authorized": false,
+  "real_api_requests": 0,
+  "original_tests_passed": 3,
+  "supplemental_tests_passed": 3,
+  "baseline": "cloud-qualification-2026-12-02/controller-snapshot/work/qualification-run",
+  "unchanged_api_client": true,
+  "source_and_test_sha256": {
+    "controller/rental.py": "a4030bf2deba799b384a7c8195c8ffe09e9b69591a57597e58176906ba7c543a",
+    "controller/cloud_api.py": "e41fff85f61fd162f4e281e7d75a842249ac35a78e1eebec96de22c9d4297f38",
+    "controller/test_controller.py": "b69051b26e7a2691d45d6095e7b95f1e395811cc5269aad9a5f0664a145bd199",
+    "review/check_controller.py": "1e049eee24e945baa35106114e381961fc5d8469c0af2151ab0f53a12d667e7e",
+    "review/controller-original-tests.txt": "c93d365ba66aee295af2404fe9343b70f1e7d9a00f0468fd83565b7f9800641f",
+    "review/controller-supplement-tests.txt": "8a877cc5a5139ce15dbf435ac06693c6dfe7ce0871a4e85d7229e94249113b7b"
+  },
+  "scope": [
+    "single exact-offer A6000 request, us-south-2,109 cents/hour,one instance,no volumes",
+    "nonempty instances or persistent-storage inventory refuses before launch",
+    "single-use state and exact-name recovery after uncertain launch",
+    "timer starts before launch; termination requested after90 minutes or stop file",
+    "termination targets only the owned ID and retries until absent/terminated"
+  ],
+  "limitations": [
+    "CLI approval flag does not obtain researcher approval",
+    "release_by at120 minutes is recorded target, not an enforced provider deadline",
+    "US$5 is requested spend authorization, not provider-enforced billing cap",
+    "controller/network/host failure requires the documented manual dashboard fallback",
+    "fresh capacity,account,SSH identity,image/server restoration and launch approval still pending"
+  ]
+}

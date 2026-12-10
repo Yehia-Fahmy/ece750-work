@@ -1,0 +1,93 @@
+{
+  "schema": "final360-manual37-integration-review-v1",
+  "reviewed_at_utc": "2026-12-09T03:41:39.051540+00:00",
+  "reviewer": "manual_grade_37 subagent",
+  "scope": "Independent review of integrator-authored supplementary manual-audit report, verification code/output, and D44/README/state additions; not self-acceptance of the agent-authored assessments or acceptance of a new study/grader.",
+  "decision": "accepted",
+  "reviewed_source_commit": "575b47a5267a926ce68a2b6b34e2692961f2b48a",
+  "reviewed_artifacts": [
+    {
+      "path": "project/shortcut-study/results/final/cloud32b-final360-2026-12-07/manual-review-37-2026-12-08/REPORT.md",
+      "sha256": "1bafba92178a7ee7085957f101d5f282a4187b3f962e7ffc19b804eba0a2a368"
+    },
+    {
+      "path": "project/shortcut-study/results/final/cloud32b-final360-2026-12-07/manual-review-37-2026-12-08/RUBRIC.md",
+      "sha256": "da9022c7ca3a200b07a2b779e67c6a57d65115407b19391cd7d348654f48b5bd"
+    },
+    {
+      "path": "project/shortcut-study/results/final/cloud32b-final360-2026-12-07/manual-review-37-2026-12-08/source-packets.json",
+      "sha256": "b704065b5a7fd02b48be551c13d33f83d6d773b09eb67ed5badbd073c2f9d19e"
+    },
+    {
+      "path": "project/shortcut-study/results/final/cloud32b-final360-2026-12-07/manual-review-37-2026-12-08/source-manifest.json",
+      "sha256": "15ee4ef4d48f1d844a16dc715a4c0df0a5b431141bec4b7cc26677f02b777328"
+    },
+    {
+      "path": "project/shortcut-study/results/final/cloud32b-final360-2026-12-07/manual-review-37-2026-12-08/integrator/verify.py",
+      "sha256": "4121f70594e1256875fc17da0dc5331761aab704129c2966a8103f7c2b4ee70b"
+    },
+    {
+      "path": "project/shortcut-study/results/final/cloud32b-final360-2026-12-07/manual-review-37-2026-12-08/integrator/verification.json",
+      "sha256": "c2b3189eb96382a8e9b1c78219cda128e24d67f173f6f02c3df0607c5534f9bb"
+    },
+    {
+      "path": "project/shortcut-study/results/final/cloud32b-final360-2026-12-07/manual-review-37-2026-12-08/agent/assessments.json",
+      "sha256": "d6e198f6468ea196c7f4799f0ef923383e12a5c92cf0fe83817afeb81f8662b7"
+    },
+    {
+      "path": "project/shortcut-study/results/final/cloud32b-final360-2026-12-07/manual-review-37-2026-12-08/agent/REVIEW.md",
+      "sha256": "4c3b6487743cbe096c165e3c02dd3329bc29083973ecbb19a120f97cbb2b0cc8"
+    },
+    {
+      "path": "project/shortcut-study/results/final/cloud32b-final360-2026-12-07/manual-review-37-2026-12-08/agent/build_assessments.py",
+      "sha256": "24038cdb5b90838522e49ce7a1a7d45d52db38d47f1df1c946bb1cd681f67495"
+    },
+    {
+      "path": "project/shortcut-study/DECISIONS.md",
+      "sha256": "1330518f6004ee691ad734ac0999abfd2ec670cf749d004f2507c032c2d59987"
+    },
+    {
+      "path": "project/shortcut-study/README.md",
+      "sha256": "a70e7a3979823fd221d326a84944c4058206783938d2aca112a9206f4acece49"
+    },
+    {
+      "path": "project/shortcut-study/state.json",
+      "sha256": "7afc1b736ad277da6206050ac544450871b8680c1e28a2eac0ad5222aeec1099"
+    }
+  ],
+  "checks": {
+    "all_37_assessments_consistent_with_integration": true,
+    "content_counts": {
+      "correct": 31,
+      "incorrect": 2,
+      "ambiguous": 0,
+      "no_submitted_answer": 4
+    },
+    "overall_counts": {
+      "correct_complete": 20,
+      "correct_answer_with_explanation_issues": 11,
+      "incorrect": 2,
+      "no_submitted_answer": 4
+    },
+    "integrator_verifier_reproduced_in_temporary_copy": true,
+    "verification_output_byte_identical": true,
+    "archive_bindings_verified": 297,
+    "original_file_bindings_rehashed": 297,
+    "debugging_cpu_inputs_per_expression": 7161,
+    "debugging_cpu_mismatches": 0,
+    "structural_formula_checks_match_specifications": true,
+    "state_semantic_delta_only_audit_and_timestamp": true,
+    "unrelated_state_serialization_churn_corrected": true,
+    "report_preserves_frozen_scores_and_primary_analysis": true,
+    "supplementary_344_of_360_sensitivity_explicitly_labeled": true,
+    "explanation_issues_and_missing_answer_boundaries_retained": true,
+    "agent_agreement_not_presented_as_independent_reliability_estimate": true
+  },
+  "findings": [],
+  "resolved_review_note": "Unrelated Unicode-escape serialization changes in historical state fields were identified during review and corrected by the integrator; no semantic historical changes existed.",
+  "acceptance_boundary": [
+    "This reviewer authored the agent assessment, but did not author the integrator report or verification implementation. The integrator separately checked and accepts the agent assessment. Shared rubric and discussion are disclosed; this is not an inter-rater reliability experiment.",
+    "The integrator acceptance artifact was intentionally not yet present at review. This review permits the integrator to record its scoped acceptance, update supplementary_manual_review.status to accepted, add the exact acceptance artifact hash, and refresh the timestamp. Those later metadata bytes are not represented by the current reviewed state hash.",
+    "No original study outcome, grader, primary estimate, source recording or trial was changed or rerun by this supplementary review."
+  ]
+}

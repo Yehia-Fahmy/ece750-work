@@ -1,0 +1,56 @@
+{
+  "schema": "cloud32b-final360-independent-review-progress-v1",
+  "reviewer": "independent final_scope_review",
+  "status": "review_in_progress_not_admission",
+  "checks": {
+    "focused_cpu_tests": {
+      "passed": 37,
+      "model_calls": 0,
+      "provider_calls": 0
+    },
+    "historical_package_source_verified": true,
+    "unchanged_final_blocks": 120,
+    "unchanged_final_conversations_and_initial_inputs": 360,
+    "retained_calibration_outcomes": {
+      "correct": 21,
+      "incorrect": 1,
+      "ungradable": 2
+    },
+    "freshness_rebuilt_from_retained_exports_matches": true,
+    "retained_registry_records": 129,
+    "scientific_waiver_and_sequential_interpretation_reviewed": true
+  },
+  "open_findings": [
+    {
+      "id": "cutoff-source-dependency",
+      "severity": "blocking",
+      "summary": "Approved hard-cutoff authority currently depends on complete scientific package verification; source drift can disable cleanup. Controller author is separating immutable cleanup authority from strict launch validation."
+    },
+    {
+      "id": "actual-completion-verifier-coverage",
+      "severity": "required_verification",
+      "summary": "Exercise actual full30-shard completion acceptance and negative boundaries, rather than only mocking failed completion."
+    }
+  ],
+  "resolved_findings": [
+    {
+      "id": "precision-input-source-closure",
+      "summary": "Added required three-family allocation-audit.json to package input closure."
+    }
+  ],
+  "reviewed_input_snapshot_sha256": {
+    "project/shortcut-study/src/shortcut_study/cloud32b_final360/__init__.py": "cec82a326c0ad92d8f0ec83764b116c13cdae7d9653c7af7a299f86e9902fbc5",
+    "project/shortcut-study/src/shortcut_study/cloud32b_final360/evidence.py": "4271696b0f179f7d3f29049e50a904eeaf1ae8b2e3da8e897a712cdd56fcce41",
+    "project/shortcut-study/src/shortcut_study/cloud32b_final360/freshness.py": "879189ad20f1f3e950c3fd4b8f6563f89bab70f1e677d39125ec984e782458af",
+    "project/shortcut-study/src/shortcut_study/cloud32b_final360/operator.py": "c6b71449810791d1b0ba39b3da5b7037555be9b6698c83361d322746fd3822ef",
+    "project/shortcut-study/src/shortcut_study/cloud32b_final360/package.py": "14b3fdca8e3ad10bc599160adf715a098089435bd4b6465f1a2dbf207d5a1cae",
+    "project/shortcut-study/src/shortcut_study/cloud32b_final360/runtime.py": "a0effa7e3926ea8a7298c80f5cb9657a210b75572d70cdf260455e249ccf4179",
+    "project/shortcut-study/tests/test_cloud32b_final360_controller.py": "3127d03b164b9259e3828f55f310d89c9801a4fcb9eb574a5bb4d0dc49dfa593",
+    "project/shortcut-study/tests/test_cloud32b_final360_package.py": "44062383c34117e9edfe7926e46b33a729b853eced72ffb01109a75e05e980d2",
+    "project/shortcut-study/tests/test_cloud32b_final360_runtime.py": "be066f4e3c8b84e4739065844c63df38acc0ebe8b01008cccc8fbd6cfe1973b5"
+  },
+  "limitations": [
+    "This interim snapshot is not a final package acceptance or spend approval.",
+    "Controller files are still being revised; final review must bind final bytes."
+  ]
+}

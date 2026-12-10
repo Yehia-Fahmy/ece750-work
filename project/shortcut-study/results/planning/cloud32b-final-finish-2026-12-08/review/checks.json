@@ -1,0 +1,57 @@
+{
+  "schema": "cloud32b-final360-finish-independent-checks-v1",
+  "created_utc": "2026-12-08T14:27:00.556542+00:00",
+  "execution_amendment_sha256": "35dee848b0bbd4f8066bf68e8ccb31744d5a2d2a4cae3570a6ca4397507c93cf",
+  "original_task_manifest_sha256": "492d54fbb97f02108ce8b14dac43fbdc2ea334ee075c21b656fa40f896e9737c",
+  "exact_amendment_verify_passed": true,
+  "all_closure_file_hashes_verified": 1325,
+  "original_closure_hashes_unchanged": 1298,
+  "all_inherited_scientific_fields_identical": true,
+  "only_overridden_inherited_fields": [
+    "budget_sha256",
+    "files",
+    "interim_policy",
+    "policy_sha256",
+    "schema"
+  ],
+  "new_operational_fields": [
+    "task_package_sha256",
+    "task_manifest_relative",
+    "behavioral_pause_required"
+  ],
+  "focused_cpu_tests": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=project/shortcut-study/src:project/shortcut-study/tests python3 -m unittest test_cloud32b_final360_finish_runtime test_cloud32b_final360_finish_controller test_cloud32b_final360_finish_package -q",
+    "returncode": 0,
+    "tests": 33,
+    "runtime": 13,
+    "controller": 18,
+    "package": 2,
+    "duration_seconds": 2.685,
+    "observed_utc": "2026-12-08T14:25:32Z",
+    "scope": "Synthetic CPU contracts; tests mock provider/model transport and do not launch compute."
+  },
+  "budget": {
+    "original_controller_clock_preserved": true,
+    "no_new_allocations": true,
+    "rate_usd_per_hour": 1.09,
+    "total_release_window_cost_rounded_up_usd": 28.53,
+    "proposed_total_cap_usd": 30,
+    "actual_extension_approval_reviewed": false
+  },
+  "reviewed_behavior": [
+    "Behavioral flags recorded without hold or fabricated reviewed=true certificate",
+    "Exact old behavior-pause waiver cannot waive technical or uncertain-attempt holds",
+    "Historical admission/export/replay records checked by historical verifier",
+    "New batches bind unchanged task identity and separate admitted amendment",
+    "Uncertain attempts sealed and retained; duplicate reservations and retries refused",
+    "Immutable source drift rejects collection while retained spend authority still enforces approved cutoff",
+    "Absolute OnCalendar termination timer, same original clock and inclusive cost",
+    "Replacement cutoff armed before old owner/timer retirement; shared ownership/scheduler locks",
+    "Active remote actor left running; exact sealed/replayed boundary required",
+    "Old monitor retired only after replacement monitor active",
+    "Actual owned-instance type/region/rate checked at adoption; no allocation entry point",
+    "Mixed historical/new full360 completion requires original schedule, registry, admitted prefix and exact new admission",
+    "Notice-blind provisional milestones retain raw-input hashes and native reconciliation; reporting lock nonblocking"
+  ],
+  "operational_caveat": "Do not stop the old scheduler in the middle of export or CPU replay: existing boundary code deliberately fails closed on partially created immutable outputs. Quiesce while the scheduler is waiting for a running actor, then let that actor finish; verify no export/replay child is active before stop. Any partial CPU artifacts must be retained and separately resolved without rerunning an actor."
+}

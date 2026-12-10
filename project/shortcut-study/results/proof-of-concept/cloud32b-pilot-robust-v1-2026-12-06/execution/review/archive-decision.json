@@ -1,0 +1,35 @@
+{
+  "schema": "independent-evidence-archive-review-v1",
+  "reviewed_at_utc": "2026-12-07T02:18:24.072430+00:00",
+  "reviewer": "independent_review (non-author)",
+  "decision": "accepted_for_archiving_verified_raw_snapshots",
+  "source_sha256": {
+    "execution/operations/archive_evidence.py": "e727ed4ab2530a4e366c9a704181dab9845f2c13a70b1329d6dff67f002ca171",
+    "execution/review/test_archive_evidence.py": "737a77506208f9765531f4cdb630535930882185ebb2ca2dd3b030d165dc996f",
+    "execution/review/archive-tests.log": "9fe4d40aadc0c6b38ce4e3639e50017c7056a5fdfea09d346c03cfd4c913cbe2",
+    "execution/review/archive-real-shard1-checks.json": "bdc058586ab19ab4e8f50680eac0517bc44cf954b968a2a796bb6107b556b6ef"
+  },
+  "validation": {
+    "independent_fixtures_passed": 9,
+    "actual_shard1": {
+      "actual_shard1_verified": true,
+      "file_count": 628,
+      "uncompressed_bytes": 28465641,
+      "archive_bytes": 3161019,
+      "archive_sha256": "de1627592835ee256de7e79a00a15ad18817a1c3a99e2db440610c582a407bc0",
+      "receipt_sha256": "bdac63da9a1e41cabadb453714b4b50a404166cca73984104b5e568a7b700ce8"
+    }
+  },
+  "findings": [],
+  "limitations": [
+    "The helper consumes a previously authenticated export receipt; it does not itself authenticate a provider or establish independent scientific acceptance. Exact instance and receipt provenance remain a final-review check.",
+    "Archive errors can leave a partial output directory; success requires archive-verification.json plus independent member and inventory verification. Do not retry into that output directory.",
+    "Final full snapshot archiving and final recording acceptance remain pending."
+  ],
+  "reviewer_actions": {
+    "provider_requests": 0,
+    "remote_commands": 0,
+    "inference": 0,
+    "source_changes": 0
+  }
+}
