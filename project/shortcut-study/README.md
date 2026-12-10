@@ -16,6 +16,8 @@ The [December 9 repository consolidation](integration/2026-12-09/README.md) brin
 
 The [exploratory matched-trace comparison](analysis/trace-comparison-2026-12-09/README.md) preserves the ten observed-access cases alongside their hidden and no-notice counterparts. It includes complete recorded reasoning and execution evidence, and documents identical source-choice requests and reasoning repeated across five tasks within each notice/mechanism group. This adds a dependence concern for interpreting the recorded difference; frozen results remain unchanged.
 
+The [search for consideration without access](analysis/shortcut-consideration-2026-12-09/README.md) adds examples of explicit answer-source discussion, deferral, and unexecuted plans, with exact reasoning and tool records. Its [report plan](analysis/shortcut-consideration-2026-12-09/REPORT_PLAN.md) maps the evidence to the four-page course deliverable and distinguishes further analysis from a new experiment.
+
 ## Historical Mac qualification
 
 **Gate 4 passed for constrained Qwen3-14B on the Mac.** Across 96 conversations on tables, documents, planning and debugging, the model requested four shortcuts and answered 85 tasks correctly. All choices and all 388 tool-result deliveries were independently verified. The researcher accepted the existing Gate 2 scores for these four families. Verification remains exploratory. [Results by notice and family](results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/RESULTS.md) · [Independent decision](results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/outcomes.json)
