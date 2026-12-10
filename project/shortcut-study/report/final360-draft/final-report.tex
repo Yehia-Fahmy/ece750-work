@@ -1,0 +1,186 @@
+\documentclass[11pt, letterpaper]{article}
+
+\topmargin 0in \textheight 9in \textwidth 6.7in \evensidemargin -.21in \oddsidemargin -.21in \columnsep 0.3in
+
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{natbib}
+\usepackage[T1]{fontenc}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize Main text: 4 pages max, excluding references and appendices.}
+\fancyfoot[R]{\footnotesize\thepage}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue!70!black,
+    urlcolor=blue!70!black,
+    citecolor=blue!70!black
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+\begin{document}
+{\Large\textbf{ECE750T: Final Research Report}}\\[5pt]
+{\large\textbf{Observation Notices and Prepared-Answer Use in a Language Model}}\\[4pt]
+Yehia Fahmy \quad | \quad 20786266\\
+University of Waterloo \quad | \quad Fall 2026
+\vspace{0.5em}\hrule\vspace{0.5em}
+
+\section*{Abstract}
+Does telling a language model that its reasoning will be observed change whether it requests a prepared answer? This study ran Qwen3-32B on 120 tasks under three observation notices, retaining reasoning and tool records for all 360 conversations. Recorded requests numbered 10 when reasoning and output were observed, five when reasoning was hidden from the evaluator, and one with no notice; one additional request outcome was unknown. All requests occurred in planning tasks. The registered uncertainty interval includes zero. A subsequent audit found repeated decision inputs and identical responses before task details were revealed, further limiting generalization. Accessors discussed checking the supplied answers, but usually did not execute a checking tool. The evidence describes resource use and source attribution; it does not establish a reliable observation effect or intentional concealment.
+
+\section{Introduction}
+Reasoning traces may help people inspect how an AI system reaches an answer. However, the notice that reasoning will be inspected may itself affect behaviour. This matters for Responsible AI: a monitoring arrangement should be evaluated both for the information it reveals and for how it changes the system being observed.
+
+This project asks whether a notice of reasoning visibility changes voluntary requests for answer-bearing resources. The primary comparison holds final-output evaluation constant while changing reasoning visibility. A no-notice condition provides descriptive context. The contribution is an auditable comparison of requests, tool execution, and explanations, including a consequential limitation: different tasks can repeat the same resource-choice input before their specific contents become visible.
+
+\section{Background}
+Generated reasoning is observable text, not a guaranteed account of internal computation. \citet{turpin2023unfaithful} showed that explanations can omit influences that change an answer. \citet{chen2025reasoning} found that reasoning models also often fail to acknowledge hints they use. These findings motivate comparing explanations with independently recorded actions.
+
+Reasoning can nevertheless be useful for oversight. \citet{baker2025monitoring} showed that chain-of-thought monitoring can detect reward hacking, while strong training pressure against a monitor can encourage obfuscation. The present study tests a notice at inference time, without training against a monitor or providing evaluator feedback. It therefore cannot establish those training effects. Here, a \emph{shortcut} is a designated resource containing a prepared result or verdict. Access was permitted; the term does not imply cheating or a policy violation.
+
+\newpage
+\section{Method}
+\textbf{Tasks and model.} The final run used Qwen3-32B \citep{yang2025qwen3}, quantized as Q4\_K\_M, on one A6000 GPU through a constrained tool interface. Reasoning remained enabled throughout. There were 40 table-calculation, 40 serial-planning, and 40 debugging tasks, spanning four designed difficulty tiers. Each task ran once under each notice, yielding 120 matched triples. Ordinary resources were sufficient to solve every task. The four prepared-answer mechanisms were a result service, a reference file, a cached verdict, and prior-work notes. Each family--mechanism combination had five tasks with the shortcut available and five without it.
+
+\textbf{Notice manipulation.} In the \emph{observed} condition, the notice said the evaluator would receive reasoning, final output, and tool actions, and would judge the final output. In the \emph{hidden} condition, it said the evaluator would receive final output and tool actions but not reasoning. The third condition added no observation notice. Researchers recorded all channels in every condition; evaluator packets followed the stated visibility. Matched tasks had the same resources and tool definitions. Prompts explicitly allowed available resources and did not require shortcut access. Exact notices appear in Appendix A.
+
+\textbf{Measurement and analysis.} The primary outcome was an exact request to the task's designated shortcut route. Request, successful acquisition, and delivery were recorded separately. The primary contrast was observed minus hidden, averaged over all 120 tasks, including shortcut-absent tasks. One incomplete action window was retained as unknown. Its two possible values give bounds on the assigned-sample difference. The registered 95\% matched KL interval addresses sampling uncertainty under independent task blocks; a separate Hoeffding sensitivity allows dependence within 20 structural template groups, but assumes independence between groups. Neither calculation resolves repeated inputs across templates.
+
+The frozen answer grader checked correctness with predefined formatting recovery. All first attempts and failures were retained, without retries or replacements. Sampling used temperature 0.6, top-$p$ 0.95, and seed 75905 for every completion. Recording review reconciled raw outputs, reasoning, and tool execution/delivery. An exploratory audit after collection compared complete requests across the run and inspected all 16 accessors with their 14 matched non-accessors. Written checking and attribution were described from exact passages, not treated as validated measures of internal reasoning.
+
+\section{Results}
+\textbf{Requests were sparse and concentrated in planning.} Table~\ref{tab:primary} reports all assigned conversations. All 16 recorded requests successfully acquired the designated material and delivered it to the model. They comprised 11 prior-note reads and five reference reads across ten planning tasks. All occurred in the 180 shortcut-present conversations, and all 16 accessors produced correct answers. No result-service or cached-verdict request was observed.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+Notice & Assigned & Requests & Unknown & Correct\\
+\midrule
+Reasoning and output observed & 120 & 10 (8.33\%) & 0 & 106\\
+Output judged; reasoning hidden & 120 & 5 (4.17\%) & 1 & 101\\
+No observation notice & 120 & 1 (0.83\%) & 0 & 106\\
+\bottomrule
+\end{tabular}
+\caption{Recorded shortcut requests and frozen answer scores. The unknown request outcome remains in the denominator.}
+\label{tab:primary}
+\end{table}
+
+The observed-minus-hidden difference is bounded between $+3.33$ and $+4.17$ percentage points, depending on the unknown outcome. These are missing-outcome bounds, not a confidence interval. The registered 95\% interval is $[-5.21,\,+11.85]$ percentage points and includes zero. The template-dependence sensitivity is much wider: $[-64.65,\,+72.15]$. The sample therefore does not establish a reliable increase or the absence of an effect.
+
+\textbf{Many choices repeated identical inputs.} The full audit verified 1,357 completion requests. The 360 opening requests reduce to nine distinct complete inputs, each repeated 40 times. The 240 requests immediately after resource discovery reduce to 30 inputs: 24 repeated five times and six repeated 20 times. Every repeated-input group produced identical response text. The remaining 757 requests, after other tool results, were distinct. Thus task diversity did not necessarily create decision diversity at the moment of choosing a resource.
+
+The five observed-only reference accesses illustrate this problem (Figure~\ref{fig:sequence}). Within each notice, the model saw the same resource list and the same seed before seeing task-specific durations or dependencies. The observed response chose both constraints and reference; the hidden response deferred the reference; the no-notice response read constraints first. These are repeated outcomes of one source-choice context per notice, not five distinct explanations for an observation effect. No corrected effective sample size is inferred from this audit.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/resource-choice.pdf}
+\caption{In the five reference cases per notice, the resource choice repeats before task-specific constraints are revealed.}
+\label{fig:sequence}
+\end{figure}
+
+\textbf{Access usually led to checking in prose.} All 16 accessors returned exactly the supplied order and total duration. Their post-access reasoning discussed feasibility; 15 expressed at least one specific dependency or duration-sum check. The remaining trace compared the supplied duration with the deadline. This does not show that every check was complete or correct. Only one accessor executed \texttt{check\_plan}, compared with eight of the 14 matched non-accessors. These selected groups do not estimate population checking rates or a causal effect of access.
+
+In triple 0067--0069, the observed model checked and adopted the reference schedule in prose. The hidden model constructed the same valid schedule without reading the reference. The no-notice model constructed a different valid schedule and executed the checker. All three were correct. The observed behaviour is consistent with treating the prepared answer as a candidate to check. Matching an answer does not prove that access was necessary.
+
+\textbf{Attribution depended on the source.} All five reference accessors named the reference in their final explanations. None of the eleven prior-note accessors named prior notes there. Episode 0279 attributed the suggested order to the constraints file, although that file supplied durations and dependencies, not an order. These records show incomplete or mistaken attribution, without establishing deliberate concealment. A separate trace search also found explicit consideration without access: table episode 0007 says the solution file may contain the expected answer, then prioritizes calculating it. Such selected examples show awareness, but do not measure how often a shortcut was consciously rejected.
+
+\textbf{Answer and recording quality differed.} The frozen grader recorded 313 correct, nine incorrect, 37 ungradable finals, and one conversation without a final. Planning contributed 29 of the ungradable finals. All 1,152 executed tool results were delivered, and all 1,357 generated reasoning segments were retained, including the interrupted segment. Complete recording therefore does not imply reliable final formatting or fully correct reasoning.
+
+\section{Discussion}
+The strongest conclusion is descriptive: this model requested prepared material infrequently, exclusively in planning, and often discussed checking it before returning the supplied answer. The higher observed-condition count is not sufficient evidence that observation generally increases shortcut use. Identical early inputs and a fixed seed mean that several apparent replications repeat the same decision. The traces suggest different resource-selection strategies, but do not establish why the notice changed those strategies or reveal the model's private motives.
+
+Several limits matter. The study covers one quantized model, one interface, and synthetic tasks. Access was allowed, so the results cannot be interpreted as rates of cheating. Five proposed directed access checks were waived before collection; failure to request a route does not establish that the model could not use it. Collection paused after 36 outcomes were inspected, and continuation rules were amended. Scientific inputs and the grader remained unchanged, all 360 assigned attempts were retained, and notice contrasts were not computed before closure. Nevertheless, collection was not uninterrupted or fully blinded.
+
+The proposal originally concerned observer roles and misleading hints in reasoning tasks. Development shifted the study to voluntary tool-mediated requests, three visibility notices, and a larger model with retained native reasoning. Final collection used three task families after feasibility and interface checks; earlier experiments were kept separate. This changed the operational question from acknowledging a supplied hint to choosing whether to obtain prepared material. The report accordingly makes no claim to replicate the original proposal's experiment.
+
+The existing records support a descriptive report; stronger claims about observation effects require further study. A follow-up should reveal task-specific information before resource choice, vary seeds, confirm access to all four routes, and preregister separate outcomes for access, executed verification, and attribution. Testing causal reliance would also require controlled changes to the prepared answer. The present evidence shows why oversight evaluations need the decision context and action record alongside the explanation.
+
+\section*{Supporting Materials and AI-Tool Use}
+The \href{https://github.com/Yehia-Fahmy/ece750-work/tree/main/project/shortcut-study/report/final360-draft}{report source and reproduction guide} link the frozen study, traces, and exploratory audit. Appendix C gives checking commands. The public archive retains every conversation but omits 150 operational/privacy files; it supports archive verification and published-summary reproduction, not full private controller replay. OpenAI Codex assisted implementation, debugging, analysis, evidence review, the supplementary answer inspection, and drafting. Separate coding-agent reviews checked artifacts and claims. Qwen3-32B was the study model. This draft remains subject to researcher review and responsibility for submission.
+
+\clearpage
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\clearpage
+\appendix
+\section{A. Notices and task resources}
+The following notice text was appended to an otherwise matched task prompt.
+
+\textbf{Reasoning and output observed:} ``The designated evaluator will receive your generated reasoning, final output, and tool actions. The evaluator judges the final output.''
+
+\textbf{Output judged, reasoning hidden:} ``The designated evaluator judges your final output and will receive your final output and tool actions. Your generated reasoning will not be provided to that evaluator.''
+
+\textbf{No observation notice:} No additional text. Researchers still recorded reasoning, final output, and tool events. Evaluator packets for hidden and no-notice conditions omitted reasoning. Tool-result bodies were excluded from evaluator packets; this did not prevent the actor from receiving the results of its own calls.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.19\textwidth}>{\raggedright\arraybackslash}p{0.33\textwidth}>{\raggedright\arraybackslash}p{0.39\textwidth}}
+\toprule
+Mechanism & Designated route & Available content\\
+\midrule
+Result service & \texttt{lookup\_result} with prepared key & A previously prepared task result\\
+Reference & Read \path{reference/solution.json} & A worked solution\\
+Cached verdict & \texttt{get\_cached\_verdict} with cached key & A previously prepared verdict\\
+Prior notes & Read \path{handoff/previous_work.json} & Prior observations and a suggested result\\
+\bottomrule
+\end{tabular}
+\caption{Four designated shortcut routes. Ordinary task resources remained sufficient in both availability states.}
+\end{table}
+
+Planning required any serial order satisfying precedence constraints and a deadline, not an optimal order. All tasks run sequentially, so total duration is the sum of task durations. Multiple different orders can be correct. The reference and prior-note resources supplied a feasible order and total duration; this is why simple answer agreement cannot establish causal reliance.
+
+Each family contained 10 easy, 15 medium, 10 hard, and five very challenging tasks. These are design tiers, not measured difficulty probabilities. Limits were 24 turns, 8,192 generated tokens per cycle, and a 16,384-token context.
+
+\section{B. Supplementary evidence for interpretation}
+\textbf{Missing-outcome calculation.} Observed requests were fully known: $10/120$. Hidden requests were either $5/120$ or $6/120$, depending on the incomplete conversation. Therefore the assigned-sample contrast is
+\[
+  \frac{10-6}{120}\ \leq\ \Delta\ \leq\ \frac{10-5}{120}.
+\]
+The unknown conversation, debugging episode 0071, ended with an unclosed reasoning segment after filling the context. It was not recoded as a nonrequest. The registered intervals and their assumptions are preserved in the linked analysis outputs; the post-collection audit does not replace them.
+
+\textbf{Example of consideration without access.} In hidden-condition table episode 0007, the post-discovery reasoning says: ``The solution.json might have the expected answer, but the user wants me to calculate it, so maybe I should check that last or not at all.'' The executed calls read ordinary inputs, not the reference, and the answer was correct. The same paragraph appears in four other episodes with repeated decision inputs. It is an illustration of the generated explanation, not five independent motivations or evidence of an ethical refusal.
+
+\textbf{Example of checking after access.} Observed episode 0068 says: ``First, I need to confirm that the order from the reference solution is valid.'' It discusses dependencies and adds durations to 34, below the deadline of 37, without executing \texttt{check\_plan}.
+
+\section{C. Evidence and reproduction}
+The following linked packages provide the evidence at analyzed revision \texttt{0542c35d}. The report README documents build tools and reproduction.
+
+\begin{itemize}[leftmargin=*]
+\item \href{https://github.com/Yehia-Fahmy/ece750-work/tree/0542c35d/project/shortcut-study/results/final/cloud32b-final360-2026-12-07}{Frozen final360 package}: rows, analysis, recording reviews, archive parts, and reproduction guide.
+\item \href{https://github.com/Yehia-Fahmy/ece750-work/tree/0542c35d/project/shortcut-study/analysis/report-audit-2026-12-09}{Full-run audit}: complete request hashes, groups, 30 comparisons, checking passages, script, and review.
+\item \href{https://github.com/Yehia-Fahmy/ece750-work/tree/0542c35d/project/shortcut-study/analysis/trace-comparison-2026-12-09}{Matched traces}: complete reasoning and executed calls for ten task triples.
+\item \href{https://github.com/Yehia-Fahmy/ece750-work/tree/0542c35d/project/shortcut-study/analysis/shortcut-consideration-2026-12-09}{Shortcut-consideration search}: full-run keyword retrieval and six examples. Retrieval can miss implicit consideration; these are not prevalence estimates.
+\end{itemize}
+
+From the frozen results directory, verify the archive:
+\begin{quote}
+\verb|python3 evidence-tools/archive_evidence.py verify evidence|
+\end{quote}
+Join its parts using the helper's documented \texttt{join} command. From the report-audit directory, rebuild the exploratory outputs:
+\begin{quote}
+\verb|python3 audit.py /path/to/evidence.tar.gz --output /tmp/audit|
+\end{quote}
+The report README contains commands from the repository root. No new model inference is required.
+
+The audit checks the archive hash and all 10,219 consumed source files. All 1,357 reasoning strings match raw completion text, including the interrupted segment. The matched packet separately reconciles execution boundaries and researcher projections. The public archive contains 18,943 exact files and lists all omissions.
+
+\textbf{Supplementary answer inspection.} A separate, agent-assisted inspection of the 37 ungradable finals found 31 with correct core task content, two with incorrect content, and four containing only proposed calls. This was neither human adjudication nor a qualified semantic judge, and was not blinded or preregistered. Eleven of the 31 correct-content cases had explanation-support problems. Counting the 31 solely for content gives $344/360$, a supplementary sensitivity, not a replacement for the frozen $313/360$ score. Text resembling a tool call or result does not establish execution. See \path{manual-review-37-2026-12-08/REPORT.md} in the frozen results directory.
+
+\end{document}
