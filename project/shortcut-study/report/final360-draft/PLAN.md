@@ -50,5 +50,7 @@ experimental semantic judges. No new model inference or spending is planned.
 
 - Planning: recorded.
 - Existing-record analysis: completed; independent fidelity review found no blocking issue.
-- Report source: in progress.
-- Compiled PDF and final review: pending.
+- Report source: completed and pushed as `9b0c6b7e`.
+- Compiled PDF: completed; four main-text pages, one reference page, two appendix pages.
+- Final independent review: accepted as a first draft with no blocking findings.
+- Delivery: PDF, sources, validation, and handoff committed to `main`; see `REVIEW.md`.

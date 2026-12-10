@@ -2,7 +2,7 @@
 
 ## Completed final study
 
-The **360-conversation Qwen3-32B study is complete**. Start with the [final results](results/final/cloud32b-final360-2026-12-07/RESULTS.md), [reproduction instructions](results/final/cloud32b-final360-2026-12-07/REPRODUCTION.md), and [supplementary audit of 37 ungradable finals](results/final/cloud32b-final360-2026-12-07/manual-review-37-2026-12-08/REPORT.md). Collection and rental are closed. The next task is interpretation and the course report; any further experiment needs a separately versioned dataset.
+The **360-conversation Qwen3-32B study is complete**. The [first course-report draft](report/final360-draft/final-report.pdf) uses the supplied template: four pages of main text, references, and supporting appendices. Its [source, evidence links, and build guide](report/final360-draft/README.md) accompany the [final results](results/final/cloud32b-final360-2026-12-07/RESULTS.md), [reproduction instructions](results/final/cloud32b-final360-2026-12-07/REPRODUCTION.md), and [supplementary audit of 37 ungradable finals](results/final/cloud32b-final360-2026-12-07/manual-review-37-2026-12-08/REPORT.md). Collection and rental are closed. The next step is researcher review of the draft; any further experiment needs a separately versioned dataset.
 
 The frozen study covers tables, planning and debugging: 120 matched tasks, each under three observation notices, with all four shortcut mechanisms and both availability states. It records 16 shortcut requests and deliveries, all in planning: 10 under reasoning/output observation, five under hidden reasoning plus one unknown window, and one under no notice. The registered observed-minus-hidden difference is bounded by +3.33 to +4.17 percentage points; its independent-task 95% interval is −5.21 to +11.85 points. No reliable notice effect is established. The much wider template-dependence sensitivity and waived directed access checks remain limitations.
 
@@ -17,6 +17,8 @@ The [December 9 repository consolidation](integration/2026-12-09/README.md) brin
 The [exploratory matched-trace comparison](analysis/trace-comparison-2026-12-09/README.md) preserves the ten observed-access cases alongside their hidden and no-notice counterparts. It includes complete recorded reasoning and execution evidence, and documents identical source-choice requests and reasoning repeated across five tasks within each notice/mechanism group. This adds a dependence concern for interpreting the recorded difference; frozen results remain unchanged.
 
 The [search for consideration without access](analysis/shortcut-consideration-2026-12-09/README.md) adds examples of explicit answer-source discussion, deferral, and unexecuted plans, with exact reasoning and tool records. Its [report plan](analysis/shortcut-consideration-2026-12-09/REPORT_PLAN.md) maps the evidence to the four-page course deliverable and distinguishes further analysis from a new experiment.
+
+The [completed existing-record audit](analysis/report-audit-2026-12-09/README.md) extends input-repetition checks across all 360 conversations and compares all 16 accessors with their 14 matched non-accessors. Its independently reviewed results inform the draft without changing frozen outcomes or uncertainty intervals.
 
 ## Historical Mac qualification
 
