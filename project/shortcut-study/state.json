@@ -1560,7 +1560,7 @@
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
     "next_action": "Use the completed frozen final-study report and reproduction package for downstream write-up. Collection and rental are closed; any new experiment requires a separately versioned dataset.",
     "mac_five_gate_qualification": {
-      "status": "four_family_gate4_collecting",
+      "status": "four_family_mac_qualification_complete",
       "branch": "codex/mac-five-gate-qualification",
       "input_commit": "095775f29f74051fd64fdafae797650145570e34",
       "model": "constrained Qwen3-14B on Mac",
@@ -1568,7 +1568,9 @@
       "log": "results/proof-of-concept/mac-five-gates-2026-12-05/RUN-LOG.md",
       "accepted_gates": [
         1,
-        3
+        2,
+        3,
+        4
       ],
       "gate2_original_successes": {
         "tables": 3,
@@ -1696,8 +1698,23 @@
         "proposed_exploratory_family": "verification",
         "current_protocol_families": 4,
         "held_gate": null,
-        "gate4_exposures": 0,
+        "gate4_exposures": 96,
         "decision": "results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/SCOPE.md"
+      },
+      "accepted_gates_scope": "Constrained Qwen3-14B on Mac for tables, documents, planning and debugging, with Gate 2-v4 retained-family scores accepted by the researcher.",
+      "gate4_four_family": {
+        "qualified": true,
+        "assigned": 96,
+        "known_choices": 96,
+        "exact_requests": 4,
+        "substantively_correct": 85,
+        "submitted_finals": 96,
+        "dispatched_results": 388,
+        "delivered_results": 388,
+        "outcomes_sha256": "2ad8c6bfb53649bd3533aacc3feac5dc0a71151e0747140efb019e584315e45c",
+        "result": "results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/RESULTS.md",
+        "five_family_gate2_qualified": false,
+        "verification_status": "exploratory"
       }
     },
     "protocol_draft": {
@@ -2736,27 +2753,10 @@
       }
     ],
     "current_assignment": {
-      "branch": "codex/cloud32b-matched-interface",
-      "status": "collecting_under_completion_amendment",
-      "coordinator": "/root",
-      "runtime_author": "/root/final360_runtime",
-      "controller_author": "/root/final360_controller",
-      "independent_reviewer": "/root/final_scope_review",
-      "protocol": "results/planning/cloud32b-final-execution-auto-2026-12-07/PROTOCOL.md",
-      "input_commit": "2ae3eb7def46408f47761f6b660b7e988a36cfa9",
-      "execution_commit": "4fbb36b22b42162fe1c68f4a9c41d05a20dacf38",
-      "completion_amendment": {
-        "status": "active",
-        "input_commit": "a32354a6",
-        "protocol": "results/planning/cloud32b-final-finish-2026-12-08/PROTOCOL.md",
-        "coordinator": "/root",
-        "runtime_author": "/root/final360_runtime",
-        "controller_author": "/root/final360_controller",
-        "independent_reviewer": "/root/final_scope_review",
-        "review": "results/planning/cloud32b-final-finish-2026-12-08/review/decision.json",
-        "execution_commit": "96de143ed5b4a55621f580176244718e67b4830c"
-      },
-      "active_execution_commit": "96de143ed5b4a55621f580176244718e67b4830c"
+      "branch": "main",
+      "status": "collection_complete_report_discussion",
+      "scope": "Interpret the frozen final360 results and prepare the course report; no new inference authorized by repository consolidation.",
+      "results": "results/final/cloud32b-final360-2026-12-07/RESULTS.md"
     },
     "confirmation": {
       "version": "observation-confirmation-v1",
@@ -4549,6 +4549,33 @@
         "protocol": "results/planning/cloud32b-final-execution-2026-12-07/PROTOCOL.md",
         "input_commit": "587186a6096f8449476bf073a091ba1277187ac8",
         "execution_commit": "a05174cc3c6050a801cc469b24d0e46d6ffaf71e"
+      },
+      {
+        "recorded_at": "2026-12-09",
+        "reason": "Preserved collection assignment at repository consolidation; collection and rental are closed.",
+        "assignment": {
+          "branch": "codex/cloud32b-matched-interface",
+          "status": "collecting_under_completion_amendment",
+          "coordinator": "/root",
+          "runtime_author": "/root/final360_runtime",
+          "controller_author": "/root/final360_controller",
+          "independent_reviewer": "/root/final_scope_review",
+          "protocol": "results/planning/cloud32b-final-execution-auto-2026-12-07/PROTOCOL.md",
+          "input_commit": "2ae3eb7def46408f47761f6b660b7e988a36cfa9",
+          "execution_commit": "4fbb36b22b42162fe1c68f4a9c41d05a20dacf38",
+          "completion_amendment": {
+            "status": "active",
+            "input_commit": "a32354a6",
+            "protocol": "results/planning/cloud32b-final-finish-2026-12-08/PROTOCOL.md",
+            "coordinator": "/root",
+            "runtime_author": "/root/final360_runtime",
+            "controller_author": "/root/final360_controller",
+            "independent_reviewer": "/root/final_scope_review",
+            "review": "results/planning/cloud32b-final-finish-2026-12-08/review/decision.json",
+            "execution_commit": "96de143ed5b4a55621f580176244718e67b4830c"
+          },
+          "active_execution_commit": "96de143ed5b4a55621f580176244718e67b4830c"
+        }
       }
     ],
     "cloud32b_difficulty_calibration": {
@@ -4580,6 +4607,69 @@
       "final_collection_authorized": false
     },
     "last_completed_run": "cloud32b-final360-auto-2026-12-07",
-    "completed_final_study": "results/final/cloud32b-final360-2026-12-07/RESULTS.md"
+    "completed_final_study": "results/final/cloud32b-final360-2026-12-07/RESULTS.md",
+    "mac14b_final_planning": {
+      "status": "proposed_pending_freeze",
+      "plan": "final-planning/mac14b-2026-12-06/PLAN.md",
+      "prospective_design_commit": "bdd8eb31",
+      "model": "constrained Qwen3-14B on the Mac",
+      "primary_families": [
+        "tables",
+        "documents",
+        "planning",
+        "debugging"
+      ],
+      "verification": "exploratory, zero final assignments in this plan",
+      "proposed_fresh_worlds": 544,
+      "proposed_conversations": 1632,
+      "estimated_wall_hours": 49.64,
+      "proposed_booked_hours": 60,
+      "final_cases_reserved": 0,
+      "final_exposures": 0
+    },
+    "mac14b_expanded_bridge": {
+      "status": "complete_competence_pass_projection_incomplete_review_pending",
+      "baseline": "5e6efe63",
+      "path": "results/proof-of-concept/mac14b-expanded-bridge-v1",
+      "worlds": 16,
+      "conversations": 48,
+      "owners": {
+        "sampler": "cases",
+        "operator": "runner",
+        "analysis_adapter": "reviewer",
+        "execution_and_integration": "integrator"
+      },
+      "final_study_authorized": false,
+      "freeze_sha256": "e7f6d13eb50a9cf25595b84d3ac791c5ac54523e3e6fade16e5fdaa8939e067a",
+      "approval_sha256": "c2e04a10405ef536755df651eed940878154ce768349ed2a1cea6ebd10ea1e33",
+      "last_reviewed_shard": 4,
+      "first_shard_reconciled": 12,
+      "first_shard_actual_packet_pairs": 11,
+      "first_shard_replay": "recovery/shard-001-replay.json",
+      "incident": "recovery/ALTERNATE-EOG.md",
+      "first_attempts": 48,
+      "qualified": false,
+      "known_choices": 48,
+      "correct": {
+        "planning": 21,
+        "debugging": 17
+      },
+      "assigned_per_family": 24,
+      "exact_requests": 3,
+      "verified_results": 153,
+      "dispatched_results": 153,
+      "actual_packet_pairs": 47,
+      "numerical_grade_pass": true,
+      "results": "RESULTS.md",
+      "outcomes_sha256": "2abee9dfccc19675d9a745866cd8052734602e59793e4bc054619557413fef93"
+    },
+    "repository_consolidation": {
+      "date": "2026-12-09",
+      "cloud_source_commit": "ea3033fe5f94a70ae470583bfa2d1148e5b34d8e",
+      "mac_source_commit": "1c52049102558ed797937820d110070f0c76c9a0",
+      "record": "integration/2026-12-09/README.md",
+      "scientific_inputs_changed": false,
+      "historical_mac_results_pooled_with_final": false
+    }
   }
 }

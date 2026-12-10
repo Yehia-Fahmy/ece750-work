@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/integration_review",
+  "reviewed_at_utc": "2026-12-10T00:30:15.743230+00:00",
+  "decision": "accepted_for_repository_integration",
+  "scope": "Independent review of pending cloud/Mac merge, navigation, state resolution and local worktree inventory. This does not reopen the historical scientific acceptance or authorize new inference.",
+  "input_commits": {
+    "cloud": "ea3033fe5f94a70ae470583bfa2d1148e5b34d8e",
+    "mac": "1c52049102558ed797937820d110070f0c76c9a0",
+    "merge_base": "22867d0c7d6d51b6477e330e7fe6ba08f5269ea3"
+  },
+  "findings": [],
+  "checks": [
+    {
+      "check": "Compare git diff --name-only merge-base/cloud and merge-base/mac; compare each nonoverlap file byte-for-byte with git show SOURCE:PATH",
+      "outcome": "pass",
+      "mac_nonoverlap_files": 3584,
+      "cloud_nonoverlap_files": 943,
+      "mismatches": 0,
+      "overlapping_paths": [
+        "project/shortcut-study/README.md",
+        "project/shortcut-study/state.json"
+      ]
+    },
+    {
+      "command": "git diff HEAD --name-only -- project/shortcut-study/src project/shortcut-study/tests project/shortcut-study/results/final project/shortcut-study/results/planning project/shortcut-study/configs",
+      "outcome": "pass",
+      "stdout": "",
+      "meaning": "Cloud scientific code, final frozen evidence/analysis and cloud planning are unchanged."
+    },
+    {
+      "check": "Python hashlib.sha256 against every entry of preservation-manifest.json historical_files_sha256 and design_snapshot_sha256",
+      "outcome": "pass",
+      "historical_files_checked": 111,
+      "design_snapshot_files_checked": 1,
+      "mismatches": 0
+    },
+    {
+      "check": "Compare archived cloud-state.json and mac-state.json bytes with git show SOURCE:project/shortcut-study/state.json",
+      "outcome": "pass",
+      "cloud_sha256": "94ad5c83ca8d1f1f9353151a11ee2c4030db3bd6339345635a05f2bda916b7bf",
+      "mac_sha256": "b45c24a4c748f6a6c35a741889aee60d7b177009cc0f98d6d8c3f3737bf7cdf7"
+    },
+    {
+      "check": "Structural JSON comparison of current state with both source states",
+      "outcome": "pass",
+      "details": "Cloud completed_final_study and every root field outside research_restart are unchanged. Mac qualification, final-planning and expanded-bridge records match Mac source exactly. Previous assignment history is preserved, and the exact replaced cloud current_assignment is nested in the appended history entry. Global status and current assignment point to completed cloud-study interpretation. No study outcomes are pooled."
+    },
+    {
+      "check": "Resolve all relative Markdown links in root/study AGENTS, study README and integration README",
+      "outcome": "pass",
+      "missing_targets": 0
+    },
+    {
+      "command": "git -C WORKTREE status --short (each of five other existing checkouts)",
+      "outcome": "pass",
+      "details": "All match inventory: four clean, research-project-plan has only untracked AGENTS.md. Seven registrations, six directories; absent /tmp/ece750-pr7-review retained. Copied historical guidelines exactly match the original bytes and recorded SHA-256."
+    },
+    {
+      "command": "git diff HEAD --check",
+      "outcome": "pass",
+      "exit_code": 0
+    },
+    {
+      "check": "Review archive publication statements in README and inventory",
+      "outcome": "pass",
+      "details": "Sixteen proposed archival tags explicitly marked not created/pushed after automatic approval rejection; local historical branches remain preserved. No remote publication is claimed."
+    },
+    {
+      "command": "git diff HEAD -- README.md; resolve root README relative Markdown links; git diff --name-only --diff-filter=U",
+      "outcome": "pass",
+      "details": "Root README points to completed final360, current study index and course requirements; no missing local links. Integrator has staged the resolved state; no unmerged paths remain."
+    }
+  ],
+  "reviewed_file_sha256": {
+    "AGENTS.md": "ae123b532e88076642582b6fc27deb7507c07c6f7636b3152adebf45b2b6ac53",
+    "project/shortcut-study/AGENTS.md": "21b432e92c58d7131be0d5cfbafa034095635023c04d2c37abb7ab87109fe5b8",
+    "project/shortcut-study/README.md": "cb613edd1b4769af1a18108f7cb294f633a1f181a8dfab260e0ba8d683477fd2",
+    "project/shortcut-study/state.json": "e6f0d797448e44c9b1b33d4881232d674f50585856cc278b253700a7ba286380",
+    "project/shortcut-study/integration/2026-12-09/README.md": "278b2a87d7fb90c5d25fd8688a757ff21e738e84e62bff5701087361bd9b74f5",
+    "project/shortcut-study/integration/2026-12-09/inventory.json": "587b4cb27e02becbb850fc9886f554e006b9db5f8b180de6be8b8556ff276fc3",
+    "project/shortcut-study/integration/2026-12-09/merge-resolution.json": "ca7d52f17ab9f070e6acccd0ea6f639d752884d8fba67a70538190bffca450bf",
+    "project/shortcut-study/integration/2026-12-09/cloud-state.json": "94ad5c83ca8d1f1f9353151a11ee2c4030db3bd6339345635a05f2bda916b7bf",
+    "project/shortcut-study/integration/2026-12-09/mac-state.json": "b45c24a4c748f6a6c35a741889aee60d7b177009cc0f98d6d8c3f3737bf7cdf7",
+    "project/shortcut-study/integration/2026-12-09/historical-worktree-guidelines.txt": "ad2903f2b4b0f43c891557251b69abb996a0e8c9a2865a1d33a91f8d40428ab7",
+    "README.md": "737af367966235693e8b0ecd70daa8676276f093f17f8d4122abdf85ad647002"
+  },
+  "boundaries": [
+    "Working-tree content reviewed before the integrator completes the merge. Resolved state is staged and no unmerged paths remain.",
+    "No remote push or merge completion was independently verified in this review.",
+    "Integrator-reported 40 CPU tests and public archive verification were not rerun by this reviewer; review used independent byte comparisons and preservation checks.",
+    "Other hosts were not inspected; inventory scope is this WSL repository."
+  ]
+}

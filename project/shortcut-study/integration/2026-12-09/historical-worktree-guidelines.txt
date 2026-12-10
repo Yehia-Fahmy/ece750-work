@@ -1,0 +1,44 @@
+# Repository Guidelines
+
+## Project Structure & Module Organization
+
+This repository contains ECE 750T Responsible AI coursework, Python experiments, and LaTeX write-ups.
+
+- `assignments/a1/`: fairness implementations, data loading, training, evaluation, analysis, and metric checks. `report/` holds the written solution; `results/` holds JSON tables and plots.
+- `assignments/a2/`: documentation audit, bibliography, handout, and released template archive.
+- `project/proposal/`: working proposal and bibliography. `project/proposal-template/` contains the supplied template.
+- `lectures/`: original and annotated slides. Root `README.md` summarizes course requirements.
+
+## Build, Test, and Development Commands
+
+Run Assignment 1 commands from `assignments/a1/`:
+
+```sh
+python3.13 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python check_metrics.py
+python train.py --alpha 0 --seed 0 --out runs/baseline
+python evaluate.py runs/baseline
+python run_analysis.py --q11
+```
+
+These commands install pinned dependencies, check metrics, train a baseline, evaluate saved predictions, and generate correlation results. Training requires a fresh output directory. See the assignment README for full reproduction commands.
+
+Build documents from their containing directories with `latexmk -pdf report.tex`, `latexmk -pdf a2-review.tex`, or `latexmk -pdf project-proposal.tex`.
+
+## Coding Style & Naming Conventions
+
+Use four-space Python indentation, `snake_case` functions and variables, and descriptive docstrings. Follow existing NumPy/PyTorch conventions and preserve JSON metric keys. No formatter or linter configuration is present. Keep citations in adjacent `references.bib` files; retain required LaTeX headings, font sizes, margins, and page limits.
+
+## Testing Guidelines
+
+`check_metrics.py` uses plain assertions for accuracy, reweighted accuracy, demographic parity, and missing-group behavior. Run it after metric changes; extend small examples for new edge cases. No coverage threshold or general test framework is configured. Keep seed 0 and documented training settings for reproducibility; select penalty strengths using training predictions only. After document changes, compile and inspect the PDF for overflow and citation errors.
+
+## Commit & Pull Request Guidelines
+
+History uses short, imperative subjects such as “Add ECE 750T research project proposal.” Keep commits focused on one assignment or document. PRs should explain the change, identify affected files, and state validation performed; link relevant issues and include PDF previews when layout changes.
+
+## Artifacts & Configuration
+
+Keep downloaded data, virtual environments, training runs, and checkpoints out of commits and submissions. Preserve supplied handouts and starter archives. Update reported tables and plots together with the analysis that generates them.

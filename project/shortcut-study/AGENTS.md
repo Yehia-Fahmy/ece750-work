@@ -1,6 +1,6 @@
 # Instructions for work in this extension
 
-Start with the [study index](README.md) and `state.json.research_restart` for the December 5 Mac handoff, pending scoring decision and optional cloud path.
+Start with the [study index](README.md), [completed final results](results/final/cloud32b-final360-2026-12-07/RESULTS.md), and `state.json.research_restart`. The 360-conversation study is closed; interpret its frozen results and the separately labeled supplementary answer audit for the course report. Mac qualification and bridge results remain separate historical evidence.
 
 
 November 27 amendment: [OBSERVATION_CRITERIA.md](OBSERVATION_CRITERIA.md) and D23 separate recording integrity from observed behavior. Preserve historical strict scores; future qualification uses a fresh versioned observation confirmation, not perfect scripted compliance. The new descriptive assessor does not alter the legacy collector or automatically accept P4.

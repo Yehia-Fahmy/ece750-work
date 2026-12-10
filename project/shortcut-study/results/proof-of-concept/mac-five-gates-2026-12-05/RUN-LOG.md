@@ -1,6 +1,6 @@
 # Mac four-gate run log
 
-**The researcher approved the four-family Mac Gate 4 on December 6.** Verification remains exploratory. [Decision and criteria](gate4-four-family-v1/SCOPE.md)
+**Four-family Mac Gate 4 passed on December 6.** All 96 first attempts were observed. Qwen made four exact shortcut requests and answered 85 tasks correctly. [Final findings](gate4-four-family-v1/RESULTS.md) · [Independent decision](gate4-four-family-v1/outcomes.json)
 
 | Checkpoint | Evidence and disposition |
 |---|---|
@@ -117,3 +117,7 @@ At checkpoint `175e1631`, an additional independent reader replayed the first 12
 ## Requested live backup · 2:14:09 p.m. Toronto time
 
 At the cutoff, 48 conversations were sealed in four shards, five more had submitted finals in shard 5, and assignment 54 was in progress. The [backup manifest](gate4-four-family-v1/checkpoints/2026-12-06-live-backup/manifest.json) binds all 243 files in the active shard as captured, including the native-log byte prefix. A separate independent reader verified those hashes, replayed all 53 completed conversations and left the open assignment unscored. Totals were two exact requests, 47 correct answers and 209/209 verified deliveries. The 53-case snapshot includes an incomplete matched triplet. The collection schedule continued without interruption. [Interim evaluation](gate4-four-family-v1/checkpoints/2026-12-06-live-backup/evaluation.json)
+
+## Gate 4 outcome · pass
+
+All eight shards were independently replayed. For A/B/C respectively the 32 matched tasks yielded 2/1/1 requests and 27/28/30 correct answers. All four requested targets were present and delivered. Every one of the 388 dispatched results reached a later model input. The shared registry confirmed 96 unique first attempts. The final decision reproduced byte-for-byte, all eight model servers exited cleanly, and the final evidence retained every archived byte prefix in the requested live backup. Verification stays exploratory, and these 96 conversations belong to qualification. [Full analysis and replay instructions](gate4-four-family-v1/RESULTS.md)

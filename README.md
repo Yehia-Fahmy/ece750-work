@@ -2,7 +2,7 @@
 
 Course work for ECE 750T at the University of Waterloo, Fall 2026.
 
-For the current research, start with the Mac qualification results, pending scoring decision and optional 32B cloud replay. [Shortcut study](project/shortcut-study/README.md)
+For the current research, start with the [completed 360-conversation study](project/shortcut-study/results/final/cloud32b-final360-2026-12-07/RESULTS.md) and [study index](project/shortcut-study/README.md). Collection is closed; the next task is interpretation and course reporting under the [final-project rubric and template](project/course-materials/final-project-2026-11-28/README.md).
 
 Instructor: Prof. Elliot Creager. TAs: Chenghao Tan and Ambreesh Parthasarathy.
 

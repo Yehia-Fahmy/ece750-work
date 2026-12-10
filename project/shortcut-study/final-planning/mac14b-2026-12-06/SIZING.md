@@ -1,0 +1,43 @@
+# Precision and sample size for the 14B final study
+
+**Recommend 544 fresh matched tasks and 1,632 first-attempt conversations** on the qualified Mac Qwen3-14B configuration. This yields 17 independent task worlds in each of the 32 family × mechanism × availability cells. Each world appears once under each of notices A, B and C. The primary contrast is the equally weighted difference in designated-shortcut request probability, A minus B. None of the qualification tasks contribute observations to the final estimate. [Prospective decision rule](DESIGN.md) · [Qualification observations](../../results/proof-of-concept/mac-five-gates-2026-12-05/gate4-four-family-v1/RESULTS.md)
+
+At 544 tasks, the most demanding primary scenario met the 10-percentage-point interval half-width target in **18,198 of 20,000 simulations**, or **90.99%**. Its 95% Wilson interval for simulation uncertainty was **90.59%–91.38%**. At the immediately preceding size, 512 tasks, only 77.24% reached the target (76.65%–77.82%). At 576 tasks, 97.73% reached it. The 544-task minimum applies to the prespecified simulation scenarios and independent task draws. A separate 100,000-replicate implementation found 91.41% at 544 and 77.35% at 512. Its reproduction of the published simulation was byte-identical. [Independent review](REVIEW.md)
+
+## Decision by primary scenario
+
+Widths refer to the full assigned A/B contrast, including unknown shortcut choices. A 10-point half-width allows an interval 20 points wide. At each candidate size a scenario passes if the Wilson lower 95% Monte Carlo bound is at least 90% for attaining this width, and at least 93.5% for coverage of the known population contrast by the nominal 95% interval. The 93.5% bound is the historical simulation-validation tolerance. All five scenarios had observed coverage of at least 99.995% at the selected size.
+
+| Primary scenario | Smallest passing task count | Meets width at 544 | 90th percentile half-width at 544 | 95% interval excludes zero at 544 |
+|---|---:|---:|---:|---:|
+| All choices known and no requests | 64 | 100% | 0.80 pp | 0% |
+| Gate 4 discordance, all choices known | 224 | 100% | 5.69 pp | 4.66% |
+| Gate 4 discordance, modest informative loss | 256 | 100% | 6.83 pp | 0.49% |
+| 25% discordance, all choices known | 416 | 100% | 8.66 pp | 0.76% |
+| 25% discordance, modest informative loss | 544 | 90.99% | 9.97 pp | 0.09% |
+
+Gate 4 observed two A-only and one B-only requests in 32 tasks. Both directions matter for precision even when their difference is small. The sparse planning scenario reproduces those probabilities in expectation, with all three discordances in the present-target half. Gate 4 did not establish the future discordance rate or the absence of missingness. The larger design scenarios set total discordance to 25% while retaining the same signed difference of +3.125 points. They allow positive events in absent-target worlds, reflecting that a model can request an unavailable target. Prespecified modest loss rates vary by notice and latent request status. The larger discordance rate and the loss rates were set prospectively for planning. [Scenario probabilities](DESIGN.md)
+
+## Precision and detection power
+
+The recommended design estimates the primary risk difference with the registered precision. Its ability to detect an effect of **+3.125 points** is much lower. Under the complete-data pilot distribution, zero was excluded in 931 of 20,000 experiments at 544 tasks. On the extended grid the probability was 21.55% at 1,024 tasks and 72.73% at 2,048. The first simulated candidate whose **lower Wilson bound** for power exceeded 80% was 2,304 tasks, or 6,912 conversations. Power there was 81.30% (80.75%–81.83%). Independent exact summation gives 80.12% at 2,272 and 81.03% at 2,304. The grid crossing depends on whether the decision uses the probability itself or a simulation lower bound. These figures assume all choices are known and the small pilot effect is real. Power varies with the true loss process and discordance rates. [Independent power calculation](REVIEW.md)
+
+## Stress tests and template dependence
+
+- **40% discordance.** With complete outcomes and the same +3.125-point effect, 28.05% of 544-task experiments reached the width target. This stress case first passed at 608 tasks, or 1,824 conversations.
+- **Severe informative missingness.** A lost 20% of positive and 12% of negative choices. B lost 30% of positive and 18% of negative choices. Zero of 20,000 trials passed the width target at 544, and no size through 1,024 passed the design rule. For an actual finite assignment the identification half-width alone equals the total number of unknown A and B choices divided by twice the number of worlds. A world with both choices unknown contributes two unknown choices. For this scenario the population limit is **16.47 points** before sampling uncertainty. More tasks cannot bring that population width within 10 points while preserving the same loss process. The corresponding limit in the higher-discordance, modest-loss scenario is 1.08 points.
+- **Four tasks sharing a template.** Within a family and availability state, four mechanism variants shared the same A/B draw with probability 0.25. Otherwise they drew independently. In this particular stress case the ordinary block interval covered 99.68% of simulated effects at 544, but treating these worlds as independent has no general coverage guarantee. Grouping the four siblings into one bounded template mean leaves only 136 independent means at 544. The conservative template interval had a 90th-percentile half-width of **17.39 points**, and none of the 20,000 experiments reached the target. At 1,024 worlds its 90th percentile was still 12.59 points. The manifest must justify independent world sampling or use appropriate design-stage cluster sizing. A generator repeatedly using a fixed set of templates supports inference conditional on that set. Repeated numerical variants cannot by themselves establish performance on unseen templates.
+- **Zero-effect check with 25% discordance.** The ordinary interval excluded zero in 3/20,000 experiments at 544. There were no exclusions in the all-zero scenario. For the other primary scenarios the signed simulated effect was +3.125 points.
+
+## Reproduction and interpretation
+
+The simulation uses the original paired discordance interval's four one-sided KL bounds, with a combined primary error budget of 0.05. Each replicate counts observed and possible A-only and B-only discordances. Unknowns expand the admissible counts. Complete-pair selection would condition on successful observation under an informative loss process. The width and coverage calculations retain the assigned denominator. The independent-template stress interval applies the same bounded-mean Chernoff calculation to per-cluster fractions of discordances, with the number of independent clusters as its sample size. [Archived paired estimator](../../results/proof-of-concept/mac14b-readiness-repair-2026-12-01/matched-analysis/matched_actions.py) · [Original simulation protocol](../../results/proof-of-concept/mac14b-readiness-repair-2026-12-01/matched-analysis/ANALYSIS_PROTOCOL.md)
+
+The grid includes every multiple of 32 from 32 through 1,024, with 20,000 draws per size and scenario. The complete-data power extension continues through 4,096. Simulation samples come from the specified matched A/B cell probabilities, with exactly half of the worlds in each availability condition. The fixed family and mechanism counts are implicit in the aggregation because these probabilities depend only on availability. The template sensitivity groups the four mechanisms explicitly. C, answer correctness and reasoning-channel analyses receive fresh observations in the final run but have no separate power guarantee from this calculation. Monte Carlo Wilson bounds quantify uncertainty due to simulated draws. Future model behavior, the case generator and the scope of the task population contribute separate sources of uncertainty.
+
+Run the following command in this directory with Python 3.12 and NumPy 2.3.5. The JSON contains counts, rates, Wilson bounds, coverage, signed-effect zero exclusions, quantiles and identification widths for every scenario and candidate size. PCG64 streams are separately seeded by scenario and size using master seed 20261206. The code compares sampled vectorized endpoints directly with the archived function. The output records code, method and pilot evidence hashes. [Simulation](size_study.py) · [Full numerical results](sizing.json)
+
+```sh
+python3 -B size_study.py > /tmp/mac14b-sizing.json
+cmp /tmp/mac14b-sizing.json sizing.json
+```
