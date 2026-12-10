@@ -1,0 +1,54 @@
+# First report draft and final existing-record analysis
+
+Requested December 9, 2026 (America/Toronto). Starting commit:
+`32522392`. Owner: primary analyst/report author. Independent reviewers check
+extraction, calculations, claims, and template compliance; they do not serve as
+experimental semantic judges. No new model inference or spending is planned.
+
+## 1. Complete the existing-record analysis
+
+- Audit identical actual completion requests across the full 360-conversation
+  run. Distinguish initial requests, choices after resource discovery, and
+  later requests containing task-specific information. Compare inputs,
+  sampling seeds, and generated outputs; report groups and task membership.
+- For all 16 shortcut-access conversations and their 14 matched non-access
+  counterparts, reconcile access, supplied-answer agreement, expressed
+  checking, executed checking tools, and final source attribution. Ground
+  qualitative descriptions in exact passages; retain ambiguity and avoid
+  treating prose as proof of actual verification or internal motivation.
+- Preserve all original scores and intervals. Save reproducible scripts,
+  source bindings, derived tables, and an independent fidelity review in
+  `analysis/report-audit-2026-12-09/`.
+- Commit and push the reviewed analysis milestone to `main`.
+
+## 2. Author a first draft using the supplied template
+
+- Keep the supplied font size, margins, spacing, required sections, and
+  four-page main-text limit. Use the existing proposal's author details.
+- Keep the original notice question and registered access endpoint explicit.
+  Separate primary results from the new exploratory analysis; report the
+  dependence limitations and material changes from the proposal.
+- Use concise language, a compact main-results table, and a figure only where
+  it clarifies the sequence of decisions. Put supporting details in appendices.
+- Verify primary references and include a bibliography, reproduction links,
+  and an accurate AI-tool-use statement. Do not claim researcher approval or
+  submission readiness for this first draft.
+- Commit and push the complete draft source and its reviewed evidence links.
+
+## 3. Build, review, and deliver
+
+- Compile the actual LaTeX template to PDF; inspect every page, citations,
+  captions, links, and overflow. Check that references begin after at most
+  four main-text pages and that no essential limitation is hidden in appendices.
+- Independently review quantitative claims against frozen/derived evidence
+  and check protected-file hashes. Correct any findings and rebuild.
+- Commit and push the PDF, source, reproducible build instructions, and review
+  record. Leave `main` synchronized and the working tree clean. Deliver the
+  first draft for researcher discussion; no course submission is authorized.
+
+## Progress
+
+- Planning: recorded.
+- Existing-record analysis: in progress.
+- Report source: pending analysis.
+- Compiled PDF and final review: pending.
