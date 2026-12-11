@@ -130,3 +130,25 @@ One supporting-materials link remains in Appendix C, all existing internal
 links are preserved, and the original-analysis reference now also links to
 Appendix C. GitHub visibility and unauthenticated access to the exact guide
 and README were verified; `PUBLIC-ACCESS-2026-12-10.json` records the checks.
+
+## December 10 reviewed-answer revision
+
+Starting revision: `dc04cb76`. Remove the same-schedule-without-access sentence
+from the checking subsection because it addresses causal necessity rather
+than checking behaviour. Use the completed individual review in the report's
+answer-quality summary instead of leaving 37 outcomes ungraded.
+
+The accepted review supplies 31 correct, two incorrect, and four incomplete
+answers. Combined with the original 313 correct, nine incorrect, and one
+interrupted conversation, this gives 344 correct out of 360 (95.6%). The 16
+counted incorrect comprise eleven wrong answers and five missing/incomplete
+answers. The Method, Results, and Appendix C disclose this counting rule,
+post-study agent-assisted provenance, and the eleven recovered correct answers
+with explanation problems. No new answer judgments are made and the frozen
+grader, raw outcomes, and accepted audit remain unchanged.
+
+The validator reproduces the complete mapping and verifies the review source
+bindings. Build and validation pass with four main-text pages, seven total,
+nine internal links, one supporting-materials GitHub link, and 112 protected
+hashes. Final independent review is recorded in `REVIEW-2026-12-10-r5.md`;
+the prior validation is preserved as `validation-2026-12-10-r4.json`.

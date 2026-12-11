@@ -7,7 +7,8 @@ report.
 
 - [Read the report PDF](final-report.pdf)
 - [LaTeX source](final-report.tex) and [bibliography](references.bib)
-- [Current independent review: checking and source reporting](REVIEW-2026-12-10-r4.md)
+- [Current independent review: reviewed answer correctness](REVIEW-2026-12-10-r5.md)
+- [Previous revision: checking and source reporting](REVIEW-2026-12-10-r4.md) and its [validation record](validation-2026-12-10-r4.json)
 - [Previous revision: experiment-design limitation](REVIEW-2026-12-10-r3.md) and its [validation record](validation-2026-12-10-r3.json)
 - [Previous revision: eight follow-up PDF comments](REVIEW-2026-12-10-r2.md) and its [validation record](validation-2026-12-10-r2.json)
 - [Previous revision: responses to the first twenty PDF comments](REVIEW-2026-12-10.md) and its [validation record](validation-2026-12-10-r1.json)
@@ -21,32 +22,38 @@ The final build checks below record actual page counts and layout validation.
 The main text contains the essential methods, descriptive results,
 limitations, proposal changes, and AI-tool disclosure.
 
-## Current revision: checking and source reporting
+## Current revision: reviewed answer correctness
 
-The fourth December 10 revision rewrites two Results subsections for readers
-familiar with machine learning but unfamiliar with this study. The first
-explains the scheduling problem, what the prepared answers supplied, the
-model's written checks, and the separate tool that could test a schedule.
-The second asks whether the final explanation identified the prepared source
-the model had read. A concrete example in each subsection supports the
-interpretation without episode numbers or implementation-specific filenames.
+The fifth December 10 revision incorporates the already completed individual
+answer review into the report's answer-content score, as requested by the
+researcher. It reports **344 correct out of 360 (95.6%)** and **16 counted
+incorrect**, including incomplete or missing answers. The accounting is:
 
-These findings help distinguish recorded actions from what an explanation
-says. Written checks do not guarantee complete or correct verification;
-agreement with a prepared answer does not prove it was necessary. Omitted
-or mistaken source reporting does not establish deliberate concealment or a
-causal effect of source type. The selected comparison of checker use in
-16 access and 14 non-access conversations remains in the existing audit,
-rather than distracting from the main explanation. The separate example of
-considering a shortcut without opening it remains in Appendix B.
+| Outcome | Original automatic grading | Individual review | Combined |
+| --- | ---: | ---: | ---: |
+| Correct submitted answer | 313 | 31 | 344 |
+| Wrong submitted answer | 9 | 2 | 11 |
+| No completed answer | 1 | 4 | 5 |
 
-The source and PDF milestone was pushed as `9a0e1f18`. Independent review
-also corrected "before a deadline" to "by a deadline", since equality is
-allowed. The current review and validation bind the final version. The report
-still has four main-text pages, one reference page, and two appendix pages.
-The earlier simplified design-limitation subsection and three-box figure
-remain unchanged. All prior reviews, validation snapshots, and frozen
-scientific results are preserved.
+Only the 37 previously unscored finals received the later agent-assisted
+review. The four reviewed cases without complete answers contained proposed
+tool calls only; the fifth missing answer is the original interrupted
+conversation. The report makes the binary counting rule explicit. Eleven of
+the 31 recovered correct answers had explanation problems, so this is an
+answer-content score, not a measure of fully supported explanations.
+
+The Method, Results, and Appendix C now describe this combined score and the
+review's timing and provenance. The original grader, frozen rows, accepted
+supplementary audit, shortcut outcomes, and interrupted request outcome remain
+unchanged. The validator reconstructs the combined totals from all 360 rows
+and the accepted 37-case assessments, with the source hashes recorded in
+`validation.json`.
+
+The same-schedule-without-access sentence was removed from the checking
+subsection: it addressed causal necessity rather than that subsection's
+question of what happened after access. The report still has four main-text
+pages, one reference page, and two appendix pages. Previous report versions,
+reviews, and validation snapshots remain preserved.
 
 ## Supporting materials and public access
 
@@ -79,8 +86,9 @@ exploratory and do not change the frozen study scores or registered intervals.
 - [Ten matched trace triples](../../analysis/trace-comparison-2026-12-09/README.md)
   and [consideration without access](../../analysis/shortcut-consideration-2026-12-09/README.md).
 - [Separate answer-content inspection](../../results/final/cloud32b-final360-2026-12-07/manual-review-37-2026-12-08/REPORT.md).
-  This is an agent-assisted post-hoc inspection, not human adjudication or a
-  replacement grader.
+  This agent-assisted post-hoc inspection supplies the additional content
+  judgments used in the combined score. It is not human adjudication and does
+  not change the original automatic grader.
 - [Original proposal](../../../proposal/project-proposal.tex) and
   [course requirements](../../../course-materials/final-project-2026-11-28/README.md).
 
@@ -169,7 +177,8 @@ page count, page boundaries, undefined references, missing glyphs, overfull
 boxes, counts by shortcut type and notice, all nine full-phrase internal links,
 the single GitHub supporting-materials link,
 the model identifier's monospaced rendering, and all 112 historical
-preservation hashes. It also checks the 240 early-choice conversations and
+preservation hashes. It also reconstructs the combined 344-correct/16-incorrect answer score from
+the original rows and accepted individual review, and checks the 240 early-choice conversations and
 identical reasoning/response hashes within their matching groups. It does not replace visually reading the rendered
 pages or checking interpretation.
 
@@ -178,13 +187,14 @@ pages or checking interpretation.
 The analysis passed an independent raw-evidence review before the report
 was written. Report review checks facts, limitations, citations, template
 preservation, page count, and rendered pages. Exact checked artifact hashes
-and actual results are recorded in `REVIEW-2026-12-10-r4.md` and `validation.json`.
+and actual results are recorded in `REVIEW-2026-12-10-r5.md` and `validation.json`.
 The December 9 review remains unchanged; `validation-2026-12-09.json` preserves
 the original validation bytes from commit `f49d239d`. The first December 10
 review is also unchanged; `validation-2026-12-10-r1.json` preserves its validation
 bytes from `51ab3c81`. The second revision's validation is preserved in
 `validation-2026-12-10-r2.json` from `6204dccf`; the third revision's is in
-`validation-2026-12-10-r3.json` from `594c55e8`. Each review binds its own
+`validation-2026-12-10-r3.json` from `594c55e8`; the fourth revision's is in
+`validation-2026-12-10-r4.json` from `dc04cb76`. Each review binds its own
 report version and hashes.
 The researcher should review interpretation and voice before submitting.
 The separate course presentation is not part of this draft package.

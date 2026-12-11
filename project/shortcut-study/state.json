@@ -1558,7 +1558,7 @@
     "active_run": null,
     "old_main_run": "main-s0-tab-v0-20261118",
     "old_main_classification": "Preserve as main under its original protocol; do not relabel or pool with redesigned study.",
-    "next_action": "Researcher review of the rewritten checking and source-reporting findings. Supporting materials are linked through the verified public GitHub guide. Collection and rental are closed; any new experiment requires a separately versioned dataset.",
+    "next_action": "Researcher review of the updated report and combined answer-content score. Supporting materials are linked through the verified public GitHub guide. Collection and rental are closed; any new experiment requires a separately versioned dataset.",
     "mac_five_gate_qualification": {
       "status": "four_family_mac_qualification_complete",
       "branch": "codex/mac-five-gate-qualification",
@@ -2233,7 +2233,7 @@
       "astra_used": false,
       "experimental_actors": "owned local Qwen model servers only; coding/review agents never actors or task judges"
     },
-    "last_updated_utc": "2026-12-11T02:24:43Z",
+    "last_updated_utc": "2026-12-11T02:46:41Z",
     "diagnostics_8b": {
       "classification": "historical_continuation_diagnostics_not_acceptance",
       "summary": "results/proof-of-concept/8b-diagnostics-v1/SUMMARY.md",
@@ -4801,6 +4801,38 @@
       "protected_hashes_verified": 112,
       "pdf_sha256": "59f1f43404d5314ad42a6febd83c15942a93d793eedef14f322de3b61db84b55",
       "scientific_results_changed": false,
+      "inference": "none",
+      "submission_performed": false
+    },
+    "report_revision_2026_12_10_r5": {
+      "date": "2026-12-10",
+      "input_commit": "dc04cb76",
+      "source_and_pdf_commit": "f6429188",
+      "scope": "Remove the unrelated same-schedule sentence and report combined automatic and individually reviewed answer correctness, counting missing or incomplete answers as incorrect.",
+      "report_status": "revision_accepted_after_independent_review",
+      "report": "report/final360-draft/final-report.pdf",
+      "report_review": "report/final360-draft/REVIEW-2026-12-10-r5.md",
+      "validation": "report/final360-draft/validation.json",
+      "previous_revision_validation": "report/final360-draft/validation-2026-12-10-r4.json",
+      "main_text_pages": 4,
+      "total_pages": 7,
+      "internal_links_verified": 9,
+      "github_supporting_materials_links": 1,
+      "protected_hashes_verified": 112,
+      "reported_answer_content_score": {
+        "correct": 344,
+        "incorrect_including_missing_or_incomplete": 16,
+        "wrong_submitted_answers": 11,
+        "missing_or_incomplete_answers": 5,
+        "correct_percent_rounded": 95.6,
+        "individually_reviewed_responses": 37,
+        "recovered_correct_answers_with_explanation_issues": 11
+      },
+      "pdf_sha256": "448ba816e6462dd10ca4a095e60d989911ef825782c5ef9a34b134b326f8c522",
+      "report_answer_measure_changed": true,
+      "frozen_grader_or_rows_changed": false,
+      "primary_shortcut_results_changed": false,
+      "new_answer_judgments": false,
       "inference": "none",
       "submission_performed": false
     }
