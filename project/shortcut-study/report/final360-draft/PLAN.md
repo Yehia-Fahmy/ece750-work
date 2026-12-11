@@ -98,3 +98,35 @@ The source, three-box diagram, PDF, and validation were committed and pushed
 as `56176c16`. Four main-text pages and the supplied template are preserved.
 Independent acceptance is recorded in `REVIEW-2026-12-10-r3.md`; all prior
 reviews, outcomes, and analysis artifacts remain intact.
+
+## December 10 checking-and-source explanation revision
+
+Starting revision: `594c55e8`. Reevaluate the scientific purpose of the
+checking and attribution subsections, then write for an ML/AI reader with
+no knowledge of the study's implementation. Both findings support comparing
+an explanation with recorded actions: written checking differs from running
+the checking tool, and final explanations can omit or misidentify a source
+that was read.
+
+The rewritten sections introduce the scheduling requirements, prepared
+schedule, and checking tool before interpreting the records. They use plain
+examples instead of episode IDs and filenames, retain the noncausal limits,
+and leave the unrelated consideration-without-access example in Appendix B.
+The Discussion opening explains their relevance to oversight. The original
+checking-rate comparison remains available in the existing audit.
+
+The source/PDF milestone was committed and pushed as `9a0e1f18`. Independent
+review requested one precision fix: a valid schedule may finish exactly at
+the deadline. The final source says "by a deadline". Build and validation
+pass with four main-text pages, nine internal links, and all 112 protected
+hashes. Final independent review is recorded in `REVIEW-2026-12-10-r4.md`;
+earlier reviews and validation bytes are preserved.
+
+The researcher also requested a check of the course's GitHub requirement.
+The authoritative rubric requires linked supporting materials and running
+instructions, but does not require GitHub. After that distinction was
+explained, the researcher authorized keeping GitHub if publicly accessible.
+One supporting-materials link remains in Appendix C, all existing internal
+links are preserved, and the original-analysis reference now also links to
+Appendix C. GitHub visibility and unauthenticated access to the exact guide
+and README were verified; `PUBLIC-ACCESS-2026-12-10.json` records the checks.

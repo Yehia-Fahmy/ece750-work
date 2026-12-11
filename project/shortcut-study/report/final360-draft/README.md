@@ -7,7 +7,8 @@ report.
 
 - [Read the report PDF](final-report.pdf)
 - [LaTeX source](final-report.tex) and [bibliography](references.bib)
-- [Current independent review: experiment-design limitation](REVIEW-2026-12-10-r3.md)
+- [Current independent review: checking and source reporting](REVIEW-2026-12-10-r4.md)
+- [Previous revision: experiment-design limitation](REVIEW-2026-12-10-r3.md) and its [validation record](validation-2026-12-10-r3.json)
 - [Previous revision: eight follow-up PDF comments](REVIEW-2026-12-10-r2.md) and its [validation record](validation-2026-12-10-r2.json)
 - [Previous revision: responses to the first twenty PDF comments](REVIEW-2026-12-10.md) and its [validation record](validation-2026-12-10-r1.json)
 - [Historical first-draft review](REVIEW.md) and its [original validation record](validation-2026-12-09.json)
@@ -20,27 +21,48 @@ The final build checks below record actual page counts and layout validation.
 The main text contains the essential methods, descriptive results,
 limitations, proposal changes, and AI-tool disclosure.
 
-## Current revision: experiment-design limitation
+## Current revision: checking and source reporting
 
-The third December 10 revision removes the detailed repetition table and
-multi-paragraph audit explanation from the report. A short Results subsection
-explains that task details arrived after the model's early resource choice.
-The new three-box diagram shows: same starting information, choose what to
-read, then see task differences. Its caption limits the diagram to matching
-notices and resource lists within table-calculation and planning tasks.
+The fourth December 10 revision rewrites two Results subsections for readers
+familiar with machine learning but unfamiliar with this study. The first
+explains the scheduling problem, what the prepared answers supplied, the
+model's written checks, and the separate tool that could test a schedule.
+The second asks whether the final explanation identified the prepared source
+the model had read. A concrete example in each subsection supports the
+interpretation without episode numbers or implementation-specific filenames.
 
-The checked scope is 240 of 360 conversations, or two-thirds: those two task
-families repeated early resource-choice situations, with the same seed and
-identical recorded reasoning and responses within each matching group.
-This limits the opportunity for task differences to influence those choices;
-it does not establish that the model was unable to behave differently or
-that most later turns were identical. The complete audit remains available
-in the evidence package below. Frozen outcomes and analyses are unchanged.
+These findings help distinguish recorded actions from what an explanation
+says. Written checks do not guarantee complete or correct verification;
+agreement with a prepared answer does not prove it was necessary. Omitted
+or mistaken source reporting does not establish deliberate concealment or a
+causal effect of source type. The selected comparison of checker use in
+16 access and 14 non-access conversations remains in the existing audit,
+rather than distracting from the main explanation. The separate example of
+considering a shortcut without opening it remains in Appendix B.
 
-The revised source, diagram, seven-page PDF, and validation were committed
-and pushed as `56176c16`. The main text remains four pages. Earlier reviews
-and their validation snapshots are retained above; they describe earlier
-versions, including the repetition table that has now been removed.
+The source and PDF milestone was pushed as `9a0e1f18`. Independent review
+also corrected "before a deadline" to "by a deadline", since equality is
+allowed. The current review and validation bind the final version. The report
+still has four main-text pages, one reference page, and two appendix pages.
+The earlier simplified design-limitation subsection and three-box figure
+remain unchanged. All prior reviews, validation snapshots, and frozen
+scientific results are preserved.
+
+## Supporting materials and public access
+
+The professor's [rubric, page 1](../../../course-materials/final-project-2026-11-28/research-project-rubric.pdf)
+requires links to the code, derivations, or other materials needed to check
+the results, together with code-running instructions. It does not prescribe
+GitHub or public publication. After this requirement was checked, the
+researcher chose to retain GitHub, provided the repository is public.
+
+The PDF contains one GitHub link in Appendix C to this guide, which leads to
+the code, evidence, and checking instructions below. All internal appendix,
+table, and figure links remain; an additional Appendix C reference brings
+the total to nine. Links to cited papers also remain. The
+[public-access check](PUBLIC-ACCESS-2026-12-10.json) records that GitHub
+reported the repository as public and that unauthenticated requests to the
+repository API, exact report-guide URL, and raw README all returned HTTP 200.
 
 ## Evidence behind this draft
 
@@ -144,7 +166,8 @@ python3 project/shortcut-study/report/final360-draft/validate_report.py
 
 This checks the unchanged template preamble, required sections, author fields,
 page count, page boundaries, undefined references, missing glyphs, overfull
-boxes, counts by shortcut type and notice, all eight full-phrase internal links,
+boxes, counts by shortcut type and notice, all nine full-phrase internal links,
+the single GitHub supporting-materials link,
 the model identifier's monospaced rendering, and all 112 historical
 preservation hashes. It also checks the 240 early-choice conversations and
 identical reasoning/response hashes within their matching groups. It does not replace visually reading the rendered
@@ -155,12 +178,13 @@ pages or checking interpretation.
 The analysis passed an independent raw-evidence review before the report
 was written. Report review checks facts, limitations, citations, template
 preservation, page count, and rendered pages. Exact checked artifact hashes
-and actual results are recorded in `REVIEW-2026-12-10-r3.md` and `validation.json`.
+and actual results are recorded in `REVIEW-2026-12-10-r4.md` and `validation.json`.
 The December 9 review remains unchanged; `validation-2026-12-09.json` preserves
 the original validation bytes from commit `f49d239d`. The first December 10
 review is also unchanged; `validation-2026-12-10-r1.json` preserves its validation
 bytes from `51ab3c81`. The second revision's validation is preserved in
-`validation-2026-12-10-r2.json` from `6204dccf`. Each review binds its own report
-version and hashes.
+`validation-2026-12-10-r2.json` from `6204dccf`; the third revision's is in
+`validation-2026-12-10-r3.json` from `594c55e8`. Each review binds its own
+report version and hashes.
 The researcher should review interpretation and voice before submitting.
 The separate course presentation is not part of this draft package.
