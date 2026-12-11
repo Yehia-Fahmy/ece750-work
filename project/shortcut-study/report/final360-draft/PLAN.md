@@ -74,3 +74,13 @@ Steps 1–3 are complete: source, seven-page PDF (four main pages), and extended
 validation were committed and pushed as `612658f4`. The separate reviewer
 verified all twenty responses and the final PDF; the dated acceptance and
 handoff accompany this revision's completion commit.
+
+## December 10 follow-up revision
+
+Starting revision: `51ab3c81`. Eight further comments requested explicit notice
+wording, an unambiguous read-then-check description, shorter results prose,
+and a self-contained explanation of model turns, inputs, and responses.
+The revised source and seven-page PDF were built and validated with the
+unchanged template, then committed and pushed as `9121817d`. The new review
+is `REVIEW-2026-12-10-r2.md`; earlier reviews and validation records remain
+preserved. No new data or analysis was introduced.

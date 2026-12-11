@@ -7,7 +7,8 @@ report.
 
 - [Read the report PDF](final-report.pdf)
 - [LaTeX source](final-report.tex) and [bibliography](references.bib)
-- [Current independent review and responses to all twenty PDF comments](REVIEW-2026-12-10.md)
+- [Current independent review and responses to eight follow-up PDF comments](REVIEW-2026-12-10-r2.md)
+- [Previous revision: responses to the first twenty PDF comments](REVIEW-2026-12-10.md) and its [validation record](validation-2026-12-10-r1.json)
 - [Historical first-draft review](REVIEW.md) and its [original validation record](validation-2026-12-09.json)
 - [Work plan and completed milestones](PLAN.md)
 
@@ -19,6 +20,20 @@ The main text contains the essential methods, descriptive results,
 limitations, proposal changes, and AI-tool disclosure.
 
 ## December 10 revision
+
+The second revision addresses eight follow-up comments. The abstract now
+reports **shortcut** accesses and describes what the model **was told** about
+reasoning visibility, without inferring its beliefs. It makes clear that the
+model had already read a prepared answer before discussing checks in writing;
+only one of the 16 conversations with access ran the checking tool.
+The results identify planning tasks explicitly and omit the two requested
+sentences. The repeated-information section defines a model turn, input, and
+response with a file-reading example, removes completion-request jargon,
+and uses clearer table headings. The source and validated PDF were pushed
+as `9121817d`. The separate dated review records the final acceptance.
+
+The first revision, retained in the previous review linked above, made the
+following changes:
 
 The revision simplifies the abstract and methods, replaces statistical
 interval details with a brief statement of the limited notice conclusion,
@@ -152,9 +167,10 @@ pages or checking interpretation.
 The analysis passed an independent raw-evidence review before the report
 was written. Report review checks facts, limitations, citations, template
 preservation, page count, and rendered pages. Exact checked artifact hashes
-and actual results are recorded in `REVIEW-2026-12-10.md` and `validation.json`.
+and actual results are recorded in `REVIEW-2026-12-10-r2.md` and `validation.json`.
 The December 9 review remains unchanged; `validation-2026-12-09.json` preserves
-the original validation bytes from commit `f49d239d`. The revised source and
-PDF were committed and pushed as `612658f4` before final review documentation.
+the original validation bytes from commit `f49d239d`. The first December 10
+review is also unchanged; `validation-2026-12-10-r1.json` preserves its validation
+bytes from `51ab3c81`. Each review binds its own report version and hashes.
 The researcher should review interpretation and voice before submitting.
 The separate course presentation is not part of this draft package.
