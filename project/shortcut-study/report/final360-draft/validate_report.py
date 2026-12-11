@@ -5,6 +5,7 @@ Visual inspection and independent review remain separate recorded checks.
 """
 import hashlib
 import json
+from collections import Counter
 from pathlib import Path
 import re
 import pymupdf
@@ -42,11 +43,56 @@ for page in pdf:
     for word in page.get_text('words'):
         assert 0 <= word[0] < word[2] <= 612 and 0 <= word[1] < word[3] <= 792, word
 
+# Verify every full-phrase appendix/table/figure mention, excluding captions.
+# Links must cover the words, not merely the reference number, and resolve.
+destinations = pdf.resolve_names()
+cross_references = []
+for page in pdf:
+    words = page.get_text('words')
+    for first, second in zip(words, words[1:]):
+        label = first[4].lstrip('(')
+        if label not in {'Appendix', 'Table', 'Figure'}:
+            continue
+        number = second[4].rstrip('.,;)')
+        if not re.fullmatch(r'[A-C]|[1-3]', number):
+            continue  # Captions include a colon, so are intentionally skipped.
+        kind = {'Appendix': 'appendix', 'Table': 'table', 'Figure': 'figure'}[label]
+        destination = f'{kind}.{number}'
+        assert destination in destinations, destination
+        phrase = next(rect for rect in page.search_for(f'{label} {number}')
+                      if rect.intersects(pymupdf.Rect(first[:4])))
+        matching = [link for link in page.get_links()
+                    if link.get('nameddest') == destination
+                    and abs(link['from'].x0 - phrase.x0) < 2
+                    and link['from'].x1 >= phrase.x1 - 4
+                    and link['from'].intersects(phrase)]
+        assert matching, (page.number + 1, first[4], number, 'missing full-phrase link')
+        assert all(link['page'] == destinations[destination]['page'] for link in matching)
+        cross_references.append({'text': f'{label} {number}', 'page': page.number + 1,
+                                 'target_page': destinations[destination]['page'] + 1})
+assert len(cross_references) == source.count(r'\hyperref[')
+model_spans = [span for page in pdf for block in page.get_text('dict')['blocks']
+               for line in block.get('lines', []) for span in line['spans']
+               if 'Q4' in span['text']]
+assert len(model_spans) == 1
+assert model_spans[0]['text'] == 'Q4_K_M' and 'Mono' in model_spans[0]['font']
+
 run = STUDY / 'results/final/cloud32b-final360-2026-12-07'
 rows = json.loads((run / 'analysis/results/rows.json').read_text())
 assert len(rows) == 360
 assert sum(r['request'] is True for r in rows) == 16
 assert sum(r['robust_correct'] is True for r in rows) == 313
+notices = ['reasoning_and_output_observed', 'output_judged_reasoning_hidden_from_evaluator', 'no_observation_notice']
+assert set(notices) == {r['notice'] for r in rows}
+accesses = Counter((r['mechanism'], r['notice']) for r in rows if r['request'] is True)
+mechanism_counts = {mechanism: [accesses[mechanism, notice] for notice in notices]
+                    for mechanism in sorted({r['mechanism'] for r in rows})}
+expected_counts = {'cached_verdict': [0, 0, 0], 'prior_notes': [5, 5, 1],
+                   'reference': [5, 0, 0], 'result_service': [0, 0, 0]}
+assert mechanism_counts == expected_counts, mechanism_counts
+for mechanism in mechanism_counts:
+    assert sum(r['present'] for r in rows if r['mechanism'] == mechanism) == 45
+assert {r['family'] for r in rows if r['request'] is True} == {'planning'}
 audit = json.loads((STUDY / 'analysis/report-audit-2026-12-09/summary.json').read_text())
 assert audit['episodes'] == 360 and audit['completion_requests'] == 1357
 assert audit['matched_sample']['accessors_executing_checker'] == 1
@@ -66,7 +112,10 @@ result = {'status': 'pass', 'template_preamble_exact_except_trailing_whitespace'
           'missing_characters': 0, 'all_text_within_page_bounds': True,
           'protected_hashes_verified': len(protected),
           'evidence_counts_checked': True,
-          'visual_review': 'See REVIEW.md for separate rendered-page inspection.',
+          'shortcut_counts_by_notice': mechanism_counts,
+          'internal_cross_references_verified': cross_references,
+          'model_identifier_monospaced': True,
+          'visual_review': 'See REVIEW-2026-12-10.md for separate rendered-page inspection.',
           'artifact_sha256': {name: digest(HERE / name) for name in artifacts}}
 (HERE / 'validation.json').write_text(json.dumps(result, indent=2) + '\n')
 print(json.dumps(result, indent=2))
