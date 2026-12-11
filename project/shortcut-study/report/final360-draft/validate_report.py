@@ -129,7 +129,7 @@ result = {'status': 'pass', 'template_preamble_exact_except_trailing_whitespace'
           'shortcut_counts_by_notice': mechanism_counts,
           'internal_cross_references_verified': cross_references,
           'model_identifier_monospaced': True,
-          'visual_review': 'See REVIEW-2026-12-10-r3.md for separate rendered-page inspection.',
+          'visual_review': 'See REVIEW-2026-12-10-r4.md for separate rendered-page inspection.',
           'artifact_sha256': {name: digest(HERE / name) for name in artifacts}}
 (HERE / 'validation.json').write_text(json.dumps(result, indent=2) + '\n')
 print(json.dumps(result, indent=2))
