@@ -84,3 +84,17 @@ The revised source and seven-page PDF were built and validated with the
 unchanged template, then committed and pushed as `9121817d`. The new review
 is `REVIEW-2026-12-10-r2.md`; earlier reviews and validation records remain
 preserved. No new data or analysis was introduced.
+
+## December 10 design-limitation revision
+
+Starting revision: `6204dccf`. Verify the researcher's interpretation, remove
+the detailed repetition table and audit explanation, and replace them with
+a short subsection and simple flow diagram. Existing records confirm repeated
+early resource-choice situations in 240 of 360 conversations, with identical
+reasoning and responses within matching groups. The report limits this claim
+to those early choices; it does not generalize repetition to whole conversations.
+
+The source, three-box diagram, PDF, and validation were committed and pushed
+as `56176c16`. Four main-text pages and the supplied template are preserved.
+Independent acceptance is recorded in `REVIEW-2026-12-10-r3.md`; all prior
+reviews, outcomes, and analysis artifacts remain intact.

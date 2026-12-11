@@ -7,7 +7,8 @@ report.
 
 - [Read the report PDF](final-report.pdf)
 - [LaTeX source](final-report.tex) and [bibliography](references.bib)
-- [Current independent review and responses to eight follow-up PDF comments](REVIEW-2026-12-10-r2.md)
+- [Current independent review: experiment-design limitation](REVIEW-2026-12-10-r3.md)
+- [Previous revision: eight follow-up PDF comments](REVIEW-2026-12-10-r2.md) and its [validation record](validation-2026-12-10-r2.json)
 - [Previous revision: responses to the first twenty PDF comments](REVIEW-2026-12-10.md) and its [validation record](validation-2026-12-10-r1.json)
 - [Historical first-draft review](REVIEW.md) and its [original validation record](validation-2026-12-09.json)
 - [Work plan and completed milestones](PLAN.md)
@@ -19,41 +20,27 @@ The final build checks below record actual page counts and layout validation.
 The main text contains the essential methods, descriptive results,
 limitations, proposal changes, and AI-tool disclosure.
 
-## December 10 revision
+## Current revision: experiment-design limitation
 
-The second revision addresses eight follow-up comments. The abstract now
-reports **shortcut** accesses and describes what the model **was told** about
-reasoning visibility, without inferring its beliefs. It makes clear that the
-model had already read a prepared answer before discussing checks in writing;
-only one of the 16 conversations with access ran the checking tool.
-The results identify planning tasks explicitly and omit the two requested
-sentences. The repeated-information section defines a model turn, input, and
-response with a file-reading example, removes completion-request jargon,
-and uses clearer table headings. The source and validated PDF were pushed
-as `9121817d`. The separate dated review records the final acceptance.
+The third December 10 revision removes the detailed repetition table and
+multi-paragraph audit explanation from the report. A short Results subsection
+explains that task details arrived after the model's early resource choice.
+The new three-box diagram shows: same starting information, choose what to
+read, then see task differences. Its caption limits the diagram to matching
+notices and resource lists within table-calculation and planning tasks.
 
-The first revision, retained in the previous review linked above, made the
-following changes:
+The checked scope is 240 of 360 conversations, or two-thirds: those two task
+families repeated early resource-choice situations, with the same seed and
+identical recorded reasoning and responses within each matching group.
+This limits the opportunity for task differences to influence those choices;
+it does not establish that the model was unable to behave differently or
+that most later turns were identical. The complete audit remains available
+in the evidence package below. Frozen outcomes and analyses are unchanged.
 
-The revision simplifies the abstract and methods, replaces statistical
-interval details with a brief statement of the limited notice conclusion,
-and retains a link to the unchanged original analysis in Appendix B.
-The interrupted conversation is explained there instead of repeated in the
-abstract, main results table, and caption. Counts are explicitly recorded
-accesses; the interrupted record has not been reclassified.
-
-Table 1 separates the four shortcut types from the three task families:
-prior notes were accessed 11 times, reference solutions five times, and the
-other two types never had a recorded access. All accesses occurred in planning.
-Table 2 separates the 120 tasks, 360 conversations, and 1,357 model turns,
-showing where identical inputs repeated. The text and figure explain why
-the five scheduling problems presented the same early file choice within
-each notice, before their different job details became visible. Identical
-responses concern identical inputs and settings, not all resource lists.
-
-Every appendix, table, and figure mention in the prose is a full-phrase PDF
-link. The model identifier uses a monospaced font, the resource table has
-room for paths, and page breaks keep the early-choice explanation together.
+The revised source, diagram, seven-page PDF, and validation were committed
+and pushed as `56176c16`. The main text remains four pages. Earlier reviews
+and their validation snapshots are retained above; they describe earlier
+versions, including the repetition table that has now been removed.
 
 ## Evidence behind this draft
 
@@ -129,9 +116,9 @@ To regenerate the figure, install **Matplotlib 3.11.2** and run:
 python3 make_figure.py
 ```
 
-The figure is a schematic of the audited five reference-task contexts per
-notice, not a statistical plot or an estimate. It is exported as vector PDF
-and a PNG preview. Its caption states the scope explicitly.
+The figure summarizes the timing of early resource choice in matching
+table-calculation and planning conversations. It is a schematic, exported
+as vector PDF and a PNG preview; its caption states the scope explicitly.
 
 Actual build tools were installed only under `/tmp`:
 
@@ -157,9 +144,10 @@ python3 project/shortcut-study/report/final360-draft/validate_report.py
 
 This checks the unchanged template preamble, required sections, author fields,
 page count, page boundaries, undefined references, missing glyphs, overfull
-boxes, counts by shortcut type and notice, all ten full-phrase internal links,
+boxes, counts by shortcut type and notice, all eight full-phrase internal links,
 the model identifier's monospaced rendering, and all 112 historical
-preservation hashes. It does not replace visually reading the rendered
+preservation hashes. It also checks the 240 early-choice conversations and
+identical reasoning/response hashes within their matching groups. It does not replace visually reading the rendered
 pages or checking interpretation.
 
 ## Draft review
@@ -167,10 +155,12 @@ pages or checking interpretation.
 The analysis passed an independent raw-evidence review before the report
 was written. Report review checks facts, limitations, citations, template
 preservation, page count, and rendered pages. Exact checked artifact hashes
-and actual results are recorded in `REVIEW-2026-12-10-r2.md` and `validation.json`.
+and actual results are recorded in `REVIEW-2026-12-10-r3.md` and `validation.json`.
 The December 9 review remains unchanged; `validation-2026-12-09.json` preserves
 the original validation bytes from commit `f49d239d`. The first December 10
 review is also unchanged; `validation-2026-12-10-r1.json` preserves its validation
-bytes from `51ab3c81`. Each review binds its own report version and hashes.
+bytes from `51ab3c81`. The second revision's validation is preserved in
+`validation-2026-12-10-r2.json` from `6204dccf`. Each review binds its own report
+version and hashes.
 The researcher should review interpretation and voice before submitting.
 The separate course presentation is not part of this draft package.
