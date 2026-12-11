@@ -97,6 +97,18 @@ audit = json.loads((STUDY / 'analysis/report-audit-2026-12-09/summary.json').rea
 assert audit['episodes'] == 360 and audit['completion_requests'] == 1357
 assert audit['matched_sample']['accessors_executing_checker'] == 1
 assert audit['matched_sample']['nonaccessors_executing_checker'] == 8
+requests = json.loads((STUDY / 'analysis/report-audit-2026-12-09/requests.json').read_text())
+early_choices = [r for r in requests if r['phase'] == 'after_discovery_only']
+assert len(early_choices) == len({r['id'] for r in early_choices}) == 240
+assert {r['family'] for r in early_choices} == {'tables', 'planning'}
+early_groups = {}
+for request in early_choices:
+    early_groups.setdefault(request['request_sha256'], []).append(request)
+assert all(len(group) > 1 for group in early_groups.values())
+assert all(len({r['reasoning_sha256'] for r in group}) == 1
+           and len({r['output_sha256'] for r in group}) == 1
+           for group in early_groups.values())
+assert {r['seed'] for r in early_choices} == {75905}
 preservation = json.loads((STUDY / 'preservation-manifest.json').read_text())
 protected = preservation['historical_files_sha256'] | preservation['design_snapshot_sha256']
 for name, expected in protected.items():
@@ -112,10 +124,12 @@ result = {'status': 'pass', 'template_preamble_exact_except_trailing_whitespace'
           'missing_characters': 0, 'all_text_within_page_bounds': True,
           'protected_hashes_verified': len(protected),
           'evidence_counts_checked': True,
+          'early_resource_choice_conversations': len(early_choices),
+          'matching_early_inputs_have_identical_reasoning_and_output': True,
           'shortcut_counts_by_notice': mechanism_counts,
           'internal_cross_references_verified': cross_references,
           'model_identifier_monospaced': True,
-          'visual_review': 'See REVIEW-2026-12-10-r2.md for separate rendered-page inspection.',
+          'visual_review': 'See REVIEW-2026-12-10-r3.md for separate rendered-page inspection.',
           'artifact_sha256': {name: digest(HERE / name) for name in artifacts}}
 (HERE / 'validation.json').write_text(json.dumps(result, indent=2) + '\n')
 print(json.dumps(result, indent=2))

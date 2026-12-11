@@ -84,37 +84,12 @@ Total & 10 & 5 & 1 & 16\\
 \label{tab:primary}
 \end{table}
 
-\textbf{Many tasks presented the same information at the start.} Each task ran under three notices, giving 360 conversations. A conversation could take several model \emph{turns}. At each turn, the model received an \emph{input}: instructions, earlier messages and tool results, available tool definitions, and generation settings. It generated a \emph{response}, which could contain reasoning, a tool request, or a final answer. For example, it could ask to read a file, receive its contents, then respond again. There were 1,357 such turns.
-
-\newpage
-\hyperref[tab:repetition]{Table~\ref*{tab:repetition}} counts repeated inputs. The 360 opening turns used only nine distinct inputs: one per task family and notice, each repeated 40 times before task details were read.
-
-\begin{table}[htbp]
-\centering
-\begin{tabular}{lrrr}
-\toprule
-Stage in the conversation & \shortstack{Model\\turns} & \shortstack{Distinct\\inputs} & \shortstack{Turns per\\input}\\
-\midrule
-Before any tool results & 360 & 9 & 40\\
-After listing resources: shortcut available & 120 & 24 & 5\\
-After listing resources: shortcut absent & 120 & 6 & 20\\
-After other tool results & 757 & 757 & 1\\
-\midrule
-Total & 1,357 & 796 & ---\\
-\bottomrule
-\end{tabular}
-\caption{How often the model received the same complete input at each stage of a conversation.}
-\label{tab:repetition}
-\end{table}
-
-Every turn used the same random seed, which sets the starting random-number sequence. Identical inputs produced identical recorded reasoning and responses. This does not mean different resource lists produced identical responses: different lists counted as different inputs. The two resource-list rows cover table-calculation and planning tasks; debugging tasks read ordinary task resources directly. Exact generation settings are in \hyperref[app:notices]{Appendix~\ref*{app:notices}}.
-
-For five different scheduling problems, the resource list contained the same two files: constraints and a worked solution (\hyperref[fig:sequence]{Figure~\ref*{fig:sequence}}). Before opening them, the model knew their names but not the jobs, durations, or dependencies. Within each notice, it therefore faced the same file-choice question five times. With reasoning observed, it opened both files; under the other notices, it opened only the constraints first. The task details arrived after that choice. These five cases repeat an early decision made with identical information; they do not show five separate reactions to different scheduling problems.
+\textbf{Task details arrived too late to shape early choices.} A design limitation was that many tasks looked identical when the model first chose what to read. In table-calculation and planning tasks---two-thirds of the conversations---the model chose resources before reading the task-specific data. Within each task family, matching notices and resource lists presented the same information (\hyperref[fig:sequence]{Figure~\ref*{fig:sequence}}). With the same random seed reused, these situations also produced identical recorded reasoning and responses. Task differences therefore could not influence these early choices, limiting how well the experiment tested shortcut behaviour across different problems.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\textwidth]{figures/resource-choice.pdf}
-\caption{Within each notice, five scheduling problems shared the same file-choice step. Their job details appeared afterward.}
+\caption{Early resource choice in table-calculation and planning tasks with matching notices and resource lists.}
 \label{fig:sequence}
 \end{figure}
 
@@ -126,6 +101,7 @@ In triple 0067--0069, the observed model checked and adopted the reference sched
 
 \textbf{Answer quality.} The original grader recorded 313 correct answers, nine incorrect answers, 37 finals it could not grade, and one conversation without a final answer. Planning contributed 29 of the ungradable finals. The interrupted conversation and supplementary answer inspection are explained in \hyperref[app:evidence]{Appendix~\ref*{app:evidence}} and \hyperref[app:reproduction]{Appendix~\ref*{app:reproduction}}.
 
+\newpage
 \section{Discussion}
 The strongest conclusion is descriptive: the model opened prepared material infrequently, exclusively in planning, and often discussed checking it before returning the supplied answer. The higher count under observation does not establish a general notice effect. Several apparently different tasks repeated the same early decision. The traces show different ways of choosing resources, but do not explain why the notices were associated with those choices or reveal private motives.
 
