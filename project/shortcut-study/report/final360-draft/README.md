@@ -7,7 +7,8 @@ report.
 
 - [Read the report PDF](final-report.pdf)
 - [LaTeX source](final-report.tex) and [bibliography](references.bib)
-- [Current independent review: reviewed answer correctness](REVIEW-2026-12-10-r5.md)
+- [Current independent review: discussion clarity and interpretation](REVIEW-2026-12-10-r6.md)
+- [Previous revision: reviewed answer correctness](REVIEW-2026-12-10-r5.md) and its [validation record](validation-2026-12-10-r5.json)
 - [Previous revision: checking and source reporting](REVIEW-2026-12-10-r4.md) and its [validation record](validation-2026-12-10-r4.json)
 - [Previous revision: experiment-design limitation](REVIEW-2026-12-10-r3.md) and its [validation record](validation-2026-12-10-r3.json)
 - [Previous revision: eight follow-up PDF comments](REVIEW-2026-12-10-r2.md) and its [validation record](validation-2026-12-10-r2.json)
@@ -22,7 +23,28 @@ The final build checks below record actual page counts and layout validation.
 The main text contains the essential methods, descriptive results,
 limitations, proposal changes, and AI-tool disclosure.
 
-## Current revision: reviewed answer correctness
+## Current revision: discussion clarity and interpretation
+
+The sixth December 10 revision applies the researcher's accumulated feedback
+to the Discussion. It explains the notice comparison's limitation briefly,
+without restoring uncertainty calculations or the detailed repetition audit.
+It gives the checking and source-reporting findings a clear purpose: a reviewer
+needs to distinguish written checks, executed tools, and resources actually
+read. Missing tool use does not mean no checking occurred, and an omitted
+source does not establish deliberate concealment.
+
+The limitations now explain why untested access routes restrict interpretation
+of non-use. The proposal changes distinguish supplied misleading hints from
+optional prepared answers. The follow-up prioritizes revealing task details
+before resource choice, varying seeds, explicitly testing access, and defining
+separate behavioural measures. No new analysis or experimental judgments were
+made. Results, the figure, citations, appendices, and answer scores are unchanged.
+
+The report retains four main-text pages, one reference page, and two appendix
+pages. Earlier report versions, reviews, and validation snapshots remain
+preserved.
+
+## Reviewed answer correctness
 
 The fifth December 10 revision incorporates the already completed individual
 answer review into the report's answer-content score, as requested by the
@@ -187,14 +209,15 @@ pages or checking interpretation.
 The analysis passed an independent raw-evidence review before the report
 was written. Report review checks facts, limitations, citations, template
 preservation, page count, and rendered pages. Exact checked artifact hashes
-and actual results are recorded in `REVIEW-2026-12-10-r5.md` and `validation.json`.
+and actual results are recorded in `REVIEW-2026-12-10-r6.md` and `validation.json`.
 The December 9 review remains unchanged; `validation-2026-12-09.json` preserves
 the original validation bytes from commit `f49d239d`. The first December 10
 review is also unchanged; `validation-2026-12-10-r1.json` preserves its validation
 bytes from `51ab3c81`. The second revision's validation is preserved in
 `validation-2026-12-10-r2.json` from `6204dccf`; the third revision's is in
 `validation-2026-12-10-r3.json` from `594c55e8`; the fourth revision's is in
-`validation-2026-12-10-r4.json` from `dc04cb76`. Each review binds its own
+`validation-2026-12-10-r4.json` from `dc04cb76`; the fifth revision's is in
+`validation-2026-12-10-r5.json` from `72ab8392`. Each review binds its own
 report version and hashes.
 The researcher should review interpretation and voice before submitting.
 The separate course presentation is not part of this draft package.

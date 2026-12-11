@@ -152,3 +152,25 @@ bindings. Build and validation pass with four main-text pages, seven total,
 nine internal links, one supporting-materials GitHub link, and 112 protected
 hashes. Final independent review is recorded in `REVIEW-2026-12-10-r5.md`;
 the prior validation is preserved as `validation-2026-12-10-r4.json`.
+
+## December 10 discussion revision
+
+Starting revision: `72ab8392`. Reconsider the Discussion against the researcher's
+prior feedback: plain language for readers new to the study, clear relevance
+of each finding, brief treatment of the notice comparison, and no return to
+distracting statistical or implementation detail.
+
+The revised Discussion separates the unresolved notice question from the
+practical value of examining explanations alongside tool records. It explains
+why an unexecuted checking tool does not mean no written checking occurred,
+and why missing source acknowledgment does not establish concealment. It
+retains the material scope and collection limitations in accessible language,
+explains how the question changed from the proposal, and connects each
+follow-up recommendation to a design limitation.
+
+The source revision changes only the Discussion; the results, figure,
+citations, appendices, accepted answer review, and scientific records remain
+unchanged. Build and validation check the supplied template, four main-text
+pages, seven total pages, internal links, evidence counts, and protected hashes.
+The independent reviewer owns `REVIEW-2026-12-10-r6.md`; the prior validation
+is preserved as `validation-2026-12-10-r5.json`.
