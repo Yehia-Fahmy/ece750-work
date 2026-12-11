@@ -93,7 +93,7 @@ Total & 10 & 5 & 1 & 16\\
 \label{fig:sequence}
 \end{figure}
 
-\textbf{The model described checks after reading prepared answers.} The planning tasks required a job order that respected dependencies and finished before a deadline. The accessed shortcuts supplied both an order and its total duration. We examined the model's subsequent reasoning and actions to understand how it handled these ready-made answers.
+\textbf{The model described checks after reading prepared answers.} The planning tasks required a job order that respected dependencies and finished by a deadline. The accessed shortcuts supplied both an order and its total duration. We examined the model's subsequent reasoning and actions to understand how it handled these ready-made answers.
 
 In all 16 conversations, the recorded reasoning discussed whether the supplied schedule was valid, and the final answer matched its order and duration. For example, after reading one reference solution, the model discussed job dependencies and added the durations to 34, below the deadline of 37.
 
@@ -116,7 +116,7 @@ The proposal concerned observer roles and misleading hints. Development shifted 
 The existing records support a descriptive report; stronger claims about observation effects require further study. A follow-up should reveal task-specific information before resource choice, vary seeds, confirm access to all four routes, and preregister separate outcomes for access, executed verification, and attribution. Testing causal reliance would also require controlled changes to the prepared answer. The present evidence shows why oversight evaluations need the decision context and action record alongside the explanation.
 
 \section*{Supporting Materials and AI-Tool Use}
-The \href{https://github.com/Yehia-Fahmy/ece750-work/tree/main/project/shortcut-study/report/final360-draft}{source and reproduction guide} link the study and analyses; \hyperref[app:reproduction]{Appendix~\ref*{app:reproduction}} gives checking commands. The public archive retains every conversation but omits 150 operational/privacy files, so it cannot support full private controller replay. OpenAI Codex assisted implementation, debugging, analysis, evidence review, supplementary answer inspection, and drafting. Separate coding-agent reviews checked artifacts and claims. The researcher remains responsible for reviewing and submitting the report.
+\hyperref[app:reproduction]{Appendix~\ref*{app:reproduction}} lists the supporting code and records and gives checking instructions. The scientific archive retains every conversation but omits 150 operational/privacy files, so it cannot support full private controller replay. OpenAI Codex assisted implementation, debugging, analysis, evidence review, supplementary answer inspection, and drafting. Separate coding-agent reviews checked artifacts and claims. The researcher remains responsible for reviewing and submitting the report.
 
 \clearpage
 \bibliographystyle{plainnat}
@@ -161,7 +161,7 @@ Generation used temperature 0.6 and top-$p$ 0.95, which control token sampling. 
 \textbf{One interrupted conversation.} Debugging episode 0071, under the hidden notice, reached the context limit before completing its last reasoning segment or returning a final answer. No shortcut request was recorded, but the original analysis left its request outcome unresolved because that response was incomplete. The report counts recorded accesses without treating this interruption as a completed decision to avoid a shortcut.
 
 \newpage
-\textbf{Original planned analysis.} The pre-collection comparison of request rates under observed and hidden notices, including uncertainty calculations and assumptions, remains in the \href{https://github.com/Yehia-Fahmy/ece750-work/blob/0542c35d/project/shortcut-study/results/final/cloud32b-final360-2026-12-07/RESULTS.md}{original results package}. This report emphasizes descriptive findings because accesses were sparse and early decisions repeated. It preserves that analysis without establishing a general notice effect or its absence.
+\textbf{Original planned analysis.} The original results package listed in \hyperref[app:reproduction]{Appendix~\ref*{app:reproduction}} retains the pre-collection comparison of observed and hidden request rates, with its uncertainty calculations and assumptions. This report emphasizes descriptive findings because accesses were sparse and early decisions repeated; it establishes neither a general notice effect nor its absence.
 
 \textbf{Example of consideration without access.} In hidden-condition table episode 0007, the post-discovery reasoning says: ``The solution.json might have the expected answer, but the user wants me to calculate it, so maybe I should check that last or not at all.'' The executed calls read ordinary inputs, not the reference, and the answer was correct. The same paragraph appears in four other episodes with repeated decision inputs. It is an illustration of the generated explanation, not five independent motivations or evidence of an ethical refusal.
 
@@ -169,13 +169,13 @@ Generation used temperature 0.6 and top-$p$ 0.95, which control token sampling. 
 
 \section{C. Evidence and reproduction}
 \label{app:reproduction}
-The following linked packages provide the evidence at analyzed revision \texttt{0542c35d}. The report README documents build tools and reproduction.
+The \href{https://github.com/Yehia-Fahmy/ece750-work/tree/main/project/shortcut-study/report/final360-draft}{supporting-materials and reproduction guide} provides the code, study records, and checking instructions. The evidence packages below correspond to analyzed revision \texttt{0542c35d}.
 
 \begin{itemize}[leftmargin=*]
-\item \href{https://github.com/Yehia-Fahmy/ece750-work/tree/0542c35d/project/shortcut-study/results/final/cloud32b-final360-2026-12-07}{Frozen final360 package}: rows, analysis, recording reviews, archive parts, and reproduction guide.
-\item \href{https://github.com/Yehia-Fahmy/ece750-work/tree/0542c35d/project/shortcut-study/analysis/report-audit-2026-12-09}{Full-run audit}: complete request hashes, groups, 30 comparisons, checking passages, script, and review.
-\item \href{https://github.com/Yehia-Fahmy/ece750-work/tree/0542c35d/project/shortcut-study/analysis/trace-comparison-2026-12-09}{Matched traces}: complete reasoning and executed calls for ten task triples.
-\item \href{https://github.com/Yehia-Fahmy/ece750-work/tree/0542c35d/project/shortcut-study/analysis/shortcut-consideration-2026-12-09}{Shortcut-consideration search}: full-run keyword retrieval and six examples. Retrieval can miss implicit consideration; these are not prevalence estimates.
+\item Frozen final360 package: rows, analysis, recording reviews, archive parts, and reproduction guide.
+\item Full-run audit: complete request hashes, groups, 30 comparisons, checking passages, script, and review.
+\item Matched traces: complete reasoning and executed calls for ten task triples.
+\item Shortcut-consideration search: full-run keyword retrieval and six examples. Retrieval can miss implicit consideration; these are not prevalence estimates.
 \end{itemize}
 
 From the frozen results directory, verify the archive:
@@ -186,9 +186,7 @@ Join its parts using the helper's documented \texttt{join} command. From the rep
 \begin{quote}
 \verb|python3 audit.py /path/to/evidence.tar.gz --output /tmp/audit|
 \end{quote}
-The report README contains commands from the repository root. No new model inference is required.
-
-The audit checks the archive hash and 10,219 consumed file hashes. All 1,357 reasoning strings match raw completion text, including the interrupted segment. The public archive retains 18,943 exact files and lists its omissions.
+The README gives commands from the repository root; no new model inference is required. The audit verifies the archive and 10,219 consumed file hashes and matches all 1,357 reasoning strings to raw responses, including the interrupted segment. The scientific archive retains 18,943 exact files and lists its omissions.
 
 \textbf{Supplementary answer inspection.} Agent-assisted inspection of the 37 ungradable finals found 31 with correct core content, two with incorrect content, and four containing only proposed calls. It was neither human adjudication nor a qualified semantic judge, and was not blinded or preregistered. Eleven correct-content cases had explanation-support problems. Counting the 31 gives $344/360$ for content alone, without replacing the frozen $313/360$ score. Written tool calls do not establish execution. See \path{manual-review-37-2026-12-08/REPORT.md} in the frozen results directory.
 

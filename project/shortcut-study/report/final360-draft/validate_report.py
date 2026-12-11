@@ -33,6 +33,11 @@ assert not re.search(r'Missing character:', log)
 
 pdf = pymupdf.open(HERE / 'final-report.pdf')
 texts = [page.get_text() for page in pdf]
+personal_github = 'github.com/Yehia-Fahmy/'
+supporting_url = 'https://github.com/Yehia-Fahmy/ece750-work/tree/main/project/shortcut-study/report/final360-draft'
+personal_github_links = [link['uri'] for page in pdf for link in page.get_links()
+                         if personal_github in link.get('uri', '')]
+assert source.count(personal_github) == 1 and personal_github_links == [supporting_url]
 references = next(i + 1 for i, t in enumerate(texts) if t.startswith('References\n'))
 appendix = next(i + 1 for i, t in enumerate(texts) if t.startswith('A. Notices and task resources\n'))
 assert references == 5, f'Main text must be <=4 pages; reference starts on {references}'
@@ -129,6 +134,7 @@ result = {'status': 'pass', 'template_preamble_exact_except_trailing_whitespace'
           'shortcut_counts_by_notice': mechanism_counts,
           'internal_cross_references_verified': cross_references,
           'model_identifier_monospaced': True,
+          'personal_github_links': len(personal_github_links),
           'visual_review': 'See REVIEW-2026-12-10-r4.md for separate rendered-page inspection.',
           'artifact_sha256': {name: digest(HERE / name) for name in artifacts}}
 (HERE / 'validation.json').write_text(json.dumps(result, indent=2) + '\n')
