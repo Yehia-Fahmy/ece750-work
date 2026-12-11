@@ -54,3 +54,23 @@ experimental semantic judges. No new model inference or spending is planned.
 - Compiled PDF: completed; four main-text pages, one reference page, two appendix pages.
 - Final independent review: accepted as a first draft with no blocking findings.
 - Delivery: PDF, sources, validation, and handoff committed to `main`; see `REVIEW.md`.
+
+## December 10 revision
+
+Starting revision: `f49d239d`. Respond to all twenty PDF comments without
+changing frozen outcomes or collecting new data.
+
+1. Simplify the abstract, definitions, and notice conclusion; explain the
+   interrupted record in the appendix and link the original analysis.
+2. Show accesses by all four shortcut types and repeated inputs by stage in
+   two tables. Explain task families, conversations, model turns, and the
+   timing of task details with plain language and a revised figure.
+3. Fix identifier formatting and every internal cross-reference; rebuild
+   with the supplied template and inspect all pages.
+4. Obtain independent factual and PDF review, preserve the earlier review,
+   and commit/push the revision and completion records.
+
+Steps 1–3 are complete: source, seven-page PDF (four main pages), and extended
+validation were committed and pushed as `612658f4`. The separate reviewer
+verified all twenty responses and the final PDF; the dated acceptance and
+handoff accompany this revision's completion commit.
