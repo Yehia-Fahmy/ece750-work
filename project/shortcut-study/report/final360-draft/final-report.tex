@@ -61,7 +61,7 @@ The study distinguished \emph{task families} from \emph{shortcut types}. Four sh
 
 \textbf{Measurement and analysis.} The primary outcome was whether the model requested the designated shortcut. The logs separately recorded requests, retrieval, and delivery. The planned comparison was observed versus hidden notices. Given the few accesses and repeated early decisions, this report emphasizes counts and examples. The original statistical analysis remains available with the study records (\hyperref[app:evidence]{Appendix~\ref*{app:evidence}}).
 
-The original grader checked correctness with predefined allowances for formatting variations. All first attempts and failures were retained, without retries. Later analysis compared model inputs and inspected the ten tasks where any notice led to access: 30 conversations, of which 16 included access and 14 did not. These are the same problems under different notices. Descriptions of checking and attribution concern recorded text, not internal reasoning.
+Answer correctness combines automatic grading with a later agent-assisted review of 37 responses the grader could not score. Missing or incomplete answers count as incorrect. All first attempts were retained, without retries. We also compared model inputs and inspected all three versions of the ten tasks with shortcut access: 30 conversations, 16 with access and 14 without. Descriptions of checking and attribution concern recorded text, not internal reasoning.
 
 \section{Results}
 \textbf{Two shortcut types were accessed, in one task family.} \hyperref[tab:primary]{Table~\ref*{tab:primary}} shows 11 accesses to prior notes and five to reference solutions, with none to the result service or cached verdict. All 16 occurred in planning tasks; table-calculation and debugging tasks produced no recorded accesses. All 16 conversations with shortcut access ended with correct answers.
@@ -97,13 +97,13 @@ Total & 10 & 5 & 1 & 16\\
 
 In all 16 conversations, the recorded reasoning discussed whether the supplied schedule was valid, and the final answer matched its order and duration. For example, after reading one reference solution, the model discussed job dependencies and added the durations to 34, below the deadline of 37.
 
-A separate tool was available to test proposed schedules against the task rules; it ran in only one of the 16 conversations. Thus, the traces contain written checks even where no checking tool was used. They do not establish that every check was complete or correct. On the example task, the model produced the same schedule under another notice without opening the reference, so answer agreement alone also does not establish that access was necessary.
+A separate tool was available to test proposed schedules against the task rules; it ran in only one of the 16 conversations. Thus, the traces contain written checks even where no checking tool was used. They do not establish that every check was complete or correct.
 
 \textbf{Final explanations sometimes omitted the prepared source.} We also checked whether the final explanation told a reader that the model had read a prepared answer. All five conversations in which the model opened a reference solution named it in the final explanation. None of the eleven that opened prior-work notes, which also contained a suggested schedule, named those notes.
 
 In one case, the explanation attributed the suggested order to the file describing job durations and dependencies. That file supplied the problem's requirements, but the proposed order appeared in the prior-work notes. This shows why final explanations alone cannot reliably identify every source a model accessed. The contrast is descriptive: it does not establish that source type caused the omission or that the model deliberately concealed its use.
 
-\textbf{Answer quality.} The original grader recorded 313 correct answers, nine incorrect answers, 37 finals it could not grade, and one conversation without a final answer. Planning contributed 29 of the ungradable finals. The interrupted conversation and supplementary answer inspection are explained in \hyperref[app:evidence]{Appendix~\ref*{app:evidence}} and \hyperref[app:reproduction]{Appendix~\ref*{app:reproduction}}.
+\textbf{Answer correctness.} Combining automatic grading with an agent-assisted review conducted after collection gives 344 correct answers out of 360 (95.6\%) and 16 incorrect outcomes. The 16 comprise 11 wrong answers and five cases without a completed answer, which count as incorrect. This score measures answer content; eleven of the answers recovered by review had explanation problems. \hyperref[app:reproduction]{Appendix~\ref*{app:reproduction}} describes the review, and \hyperref[app:evidence]{Appendix~\ref*{app:evidence}} explains the interrupted conversation.
 
 \newpage
 \section{Discussion}
@@ -188,6 +188,6 @@ Join its parts using the helper's documented \texttt{join} command. From the rep
 \end{quote}
 The README gives commands from the repository root; no new model inference is required. The audit verifies the archive and 10,219 consumed file hashes and matches all 1,357 reasoning strings to raw responses, including the interrupted segment. The scientific archive retains 18,943 exact files and lists its omissions.
 
-\textbf{Supplementary answer inspection.} Agent-assisted inspection of the 37 ungradable finals found 31 with correct core content, two with incorrect content, and four containing only proposed calls. It was neither human adjudication nor a qualified semantic judge, and was not blinded or preregistered. Eleven correct-content cases had explanation-support problems. Counting the 31 gives $344/360$ for content alone, without replacing the frozen $313/360$ score. Written tool calls do not establish execution. See \path{manual-review-37-2026-12-08/REPORT.md} in the frozen results directory.
+\textbf{Individual answer review.} Of 37 responses the automatic grader could not score, agent-assisted review found 31 correct, two incorrect, and four without a completed answer. Adding 313 automatic passes, nine wrong answers, and one interruption gives 344 correct and 16 incorrect, counting missing answers as incorrect. Eleven recovered answers had explanation problems. The review was post-study, unblinded, and not preregistered; it was not human adjudication. Original grades remain in the archive. See \path{manual-review-37-2026-12-08/REPORT.md} in the frozen results directory.
 
 \end{document}

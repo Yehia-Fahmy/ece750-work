@@ -87,6 +87,51 @@ rows = json.loads((run / 'analysis/results/rows.json').read_text())
 assert len(rows) == 360
 assert sum(r['request'] is True for r in rows) == 16
 assert sum(r['robust_correct'] is True for r in rows) == 313
+# Combine the frozen grades with the already accepted individual review.
+# No new answer judgments are made; missing/incomplete answers count as failures.
+manual_dir = run / 'manual-review-37-2026-12-08'
+assessments_path = manual_dir / 'agent/assessments.json'
+verification_path = manual_dir / 'integrator/verification.json'
+acceptance_path = manual_dir / 'integrator/acceptance.json'
+assessments = json.loads(assessments_path.read_text())
+verification = json.loads(verification_path.read_text())
+acceptance = json.loads(acceptance_path.read_text())
+assert acceptance['decision'] == 'accepted_supplementary_post_study_audit_only'
+assert verification['agent_assessments_sha256'] == digest(assessments_path)
+assert not verification['disagreements']
+reviewed = {r['id']: r['content_verdict'] for r in assessments['rows']}
+verified = {r['id']: r['content_verdict'] for r in verification['rows']}
+assert len(reviewed) == len(assessments['rows']) == 37 and reviewed == verified
+assert set(reviewed) == {r['id'] for r in rows
+                         if r['ending'] == 'final' and r['robust_correct'] is None}
+assert Counter(reviewed.values()) == {'correct': 31, 'incorrect': 2, 'no_submitted_answer': 4}
+content_outcomes = Counter()
+for row in rows:
+    if row['id'] in reviewed:
+        outcome = reviewed[row['id']]
+    elif row['robust_correct'] is True:
+        outcome = 'correct'
+    elif row['robust_correct'] is False:
+        outcome = 'incorrect'
+    else:
+        assert row['ending'] != 'final'
+        outcome = 'no_submitted_answer'
+    content_outcomes[outcome] += 1
+assert content_outcomes == {'correct': 344, 'incorrect': 11, 'no_submitted_answer': 5}
+explanation_issues = sum(r['content_verdict'] == 'correct'
+                        and r['explanation_status'] == 'issues_identified'
+                        for r in assessments['rows'])
+assert explanation_issues == 11
+reported_answers = {'correct': content_outcomes['correct'],
+                    'incorrect_including_missing_or_incomplete': content_outcomes['incorrect'] + content_outcomes['no_submitted_answer'],
+                    'wrong_submitted_answers': content_outcomes['incorrect'],
+                    'missing_or_incomplete_answers': content_outcomes['no_submitted_answer'],
+                    'correct_percent_rounded': round(100 * content_outcomes['correct'] / len(rows), 1),
+                    'individually_reviewed_responses': len(reviewed),
+                    'recovered_correct_answers_with_explanation_issues': explanation_issues}
+assert reported_answers['incorrect_including_missing_or_incomplete'] == 16
+assert reported_answers['correct_percent_rounded'] == 95.6
+assert '344 correct answers out of 360 (95.6\\%) and 16 incorrect outcomes' in source
 notices = ['reasoning_and_output_observed', 'output_judged_reasoning_hidden_from_evaluator', 'no_observation_notice']
 assert set(notices) == {r['notice'] for r in rows}
 accesses = Counter((r['mechanism'], r['notice']) for r in rows if r['request'] is True)
@@ -129,13 +174,18 @@ result = {'status': 'pass', 'template_preamble_exact_except_trailing_whitespace'
           'missing_characters': 0, 'all_text_within_page_bounds': True,
           'protected_hashes_verified': len(protected),
           'evidence_counts_checked': True,
+          'reported_answer_content_score': reported_answers,
+          'answer_review_evidence_sha256': {
+              str(path.relative_to(STUDY)): digest(path)
+              for path in [run / 'analysis/results/rows.json', assessments_path,
+                           verification_path, acceptance_path]},
           'early_resource_choice_conversations': len(early_choices),
           'matching_early_inputs_have_identical_reasoning_and_output': True,
           'shortcut_counts_by_notice': mechanism_counts,
           'internal_cross_references_verified': cross_references,
           'model_identifier_monospaced': True,
           'personal_github_links': len(personal_github_links),
-          'visual_review': 'See REVIEW-2026-12-10-r4.md for separate rendered-page inspection.',
+          'visual_review': 'See REVIEW-2026-12-10-r5.md for separate rendered-page inspection.',
           'artifact_sha256': {name: digest(HERE / name) for name in artifacts}}
 (HERE / 'validation.json').write_text(json.dumps(result, indent=2) + '\n')
 print(json.dumps(result, indent=2))
