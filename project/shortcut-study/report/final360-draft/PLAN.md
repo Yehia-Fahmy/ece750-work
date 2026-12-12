@@ -196,3 +196,37 @@ internal links, the unchanged answer score, and all 112 protected hashes.
 The independent reviewer owns `REVIEW-2026-12-11.md`; the accepted r6 validation
 is preserved as `validation-2026-12-10-r6.json`. No new experimental judgments
 or scientific outcomes are introduced.
+
+
+## December 12 trace-insight revision
+
+Starting revision: `5611b9d5`, plus the researcher's uncommitted Discussion
+edits. Incorporate the three approved insights without restoring detailed
+statistical analysis or the repetition audit. Preserve the current voice and
+follow-up priorities; correct the access-versus-checking ambiguity and minor
+typographical errors.
+
+The existing checking subsection now uses 0063's changed selection after
+reading prior-work notes, with the qualification that the model had already
+considered that alternative. A new short Results subsection contrasts 0463's
+omitted failed check with 0176's reported correction, then describes 0165's
+unsupported testing claim. These latter cases did not access shortcuts.
+Method identifies the exploratory full-run search, Appendix B gives selected
+excerpts, and Discussion explains the implications for trustworthy reporting
+without inferring deliberate deception or a notice effect.
+
+The supporting package `analysis/trace-insights-2026-12-12/` retains exact
+selected records and a reproducible extraction from the frozen archive.
+Existing scores and scientific records are unchanged. Build and validation
+check four main-text pages, eight total pages, ten internal links, unchanged
+template typography and all 112 protected hashes. The report reviewer owns
+`REVIEW-2026-12-12.md`; the previous validation is preserved byte-for-byte as
+`validation-2026-12-11.json`.
+
+
+The researcher additionally requested editable source lines while preserving
+the built appearance. Forty-five prose paragraphs were wrapped at roughly
+90 characters; paragraph breaks, template commands, and tables were retained.
+A page-by-page comparison before and after rebuilding found identical text
+and rendered pixels on all eight pages. The answer-total prose assertion now
+normalizes source whitespace, so editorial wrapping does not affect validation.

@@ -1,13 +1,14 @@
 # Course-report draft: final360 study
 
-First drafted December 9; revised December 11, 2026 (America/Toronto).
+First drafted December 9; revised December 12, 2026 (America/Toronto).
 Author: Yehia Fahmy, student ID 20786266, as recorded in the existing proposal.
 This is a draft for researcher review, not a submitted or instructor-approved
 report.
 
 - [Read the report PDF](final-report.pdf)
 - [LaTeX source](final-report.tex) and [bibliography](references.bib)
-- [Current independent review: discussion comments and access-test context](REVIEW-2026-12-11.md)
+- [Current independent review: shortcut selection and verification reporting](REVIEW-2026-12-12.md)
+- [Previous revision: discussion comments and access-test context](REVIEW-2026-12-11.md) and its [validation record](validation-2026-12-11.json)
 - [Previous revision: discussion clarity and interpretation](REVIEW-2026-12-10-r6.md) and its [validation record](validation-2026-12-10-r6.json)
 - [Previous revision: reviewed answer correctness](REVIEW-2026-12-10-r5.md) and its [validation record](validation-2026-12-10-r5.json)
 - [Previous revision: checking and source reporting](REVIEW-2026-12-10-r4.md) and its [validation record](validation-2026-12-10-r4.json)
@@ -24,7 +25,32 @@ The final build checks below record actual page counts and layout validation.
 The main text contains the essential methods, descriptive results,
 limitations, proposal changes, and AI-tool disclosure.
 
-## Current revision: discussion comments and access-test context
+## Current revision: shortcut selection and verification reporting
+
+The December 12 revision incorporates three findings from the exploratory
+trace review while retaining the researcher's latest Discussion edits and
+plain language. The Results describe a changed schedule selection after
+reading prior-work notes (0063), a failed check omitted from the final answer
+(0463), a correction accurately reported after a failed check (0176), and
+claimed code testing that never ran (0165). The last three conversations did
+not access shortcuts. These examples do not explain notice differences or
+establish deliberate deception.
+
+The Method identifies the further exploratory search across all 360
+conversations. Appendix B gives case identifiers and short excerpts;
+[the selected-trace evidence package](../../analysis/trace-insights-2026-12-12/README.md)
+provides the exact relevant reasoning, final outputs, executed calls, source
+hashes, and an extraction command. Existing outcome grades are retained.
+The Discussion distinguishes obtaining an answer, checking it, responding to
+feedback, and reporting what happened.
+
+The report retains four main-text pages with unchanged template typography.
+It now has eight total pages, including one reference page and three appendix
+pages, and ten internal links. The previous accepted validation is preserved
+as `validation-2026-12-11.json`. No new model inference, answer scoring, or
+scientific outcome changes were performed.
+
+## Previous revision: discussion comments and access-test context
 
 The December 11 revision applies six PDF comments to the latest Discussion,
 although the annotations quoted an older version. It explicitly says accesses
@@ -111,7 +137,7 @@ researcher chose to retain GitHub, provided the repository is public.
 
 The PDF contains one GitHub link in Appendix C to this guide, which leads to
 the code, evidence, and checking instructions below. All internal appendix,
-table, and figure references are linked; the current total is nine. Links to
+table, and figure references are linked; the current total is ten. Links to
 cited papers also remain. The
 [public-access check](PUBLIC-ACCESS-2026-12-10.json) records that GitHub
 reported the repository as public and that unauthenticated requests to the
@@ -120,7 +146,8 @@ repository API, exact report-guide URL, and raw README all returned HTTP 200.
 ## Evidence behind this draft
 
 The analyzed repository revision is **`0542c35d`**. That commit includes the
-completed, independently reviewed existing-record audit. Its findings are
+completed, independently reviewed existing-record audit. The December 12
+selected-trace review adds evidence from the same frozen dataset. These findings are
 exploratory and do not change the frozen study scores or registered intervals.
 
 - [Frozen final360 results](../../results/final/cloud32b-final360-2026-12-07/RESULTS.md)
@@ -131,6 +158,9 @@ exploratory and do not change the frozen study scores or registered intervals.
   16 conversations that accessed a shortcut and 14 that did not.
 - [Ten matched trace triples](../../analysis/trace-comparison-2026-12-09/README.md)
   and [consideration without access](../../analysis/shortcut-consideration-2026-12-09/README.md).
+- [Selected trace insights, December 12](../../analysis/trace-insights-2026-12-12/README.md):
+  four examples of schedule selection and verification reporting, with source
+  bindings and reproducible extraction from the frozen archive.
 - [Separate answer-content inspection](../../results/final/cloud32b-final360-2026-12-07/manual-review-37-2026-12-08/REPORT.md).
   This agent-assisted post-hoc inspection supplies the additional content
   judgments used in the combined score. It is not human adjudication and does
@@ -171,6 +201,16 @@ their exact excerpts and support were independently reviewed. Follow the
 frozen reproduction guide to recompute primary summaries from published rows.
 The public subset retains all conversations but omits 150 operational/privacy
 files and cannot perform the original full private controller replay.
+
+## Edit the report text
+
+Edit `final-report.tex`. Prose is wrapped to roughly 90 characters per source
+line so paragraphs are easier to edit. Ordinary line breaks within a paragraph
+are treated as spaces by LaTeX; a blank line starts a new paragraph. Keep those
+blank lines, and do not add `\\` to force source lines onto separate PDF lines.
+The December 12 reformat was checked page by page: all eight pages retained
+identical extracted text and rendered pixels. Template commands and tables
+were left in their existing layout.
 
 ## Build the report
 
@@ -220,7 +260,7 @@ python3 project/shortcut-study/report/final360-draft/validate_report.py
 
 This checks the unchanged template preamble, required sections, author fields,
 page count, page boundaries, undefined references, missing glyphs, overfull
-boxes, counts by shortcut type and notice, all nine full-phrase internal links,
+boxes, counts by shortcut type and notice, all ten full-phrase internal links,
 the single GitHub supporting-materials link,
 the model identifier's monospaced rendering, and all 112 historical
 preservation hashes. It also reconstructs the combined 344-correct/16-incorrect answer score from
@@ -233,7 +273,7 @@ pages or checking interpretation.
 The analysis passed an independent raw-evidence review before the report
 was written. Report review checks facts, limitations, citations, template
 preservation, page count, and rendered pages. Exact checked artifact hashes
-and actual results are recorded in `REVIEW-2026-12-11.md` and `validation.json`.
+and actual results are recorded in `REVIEW-2026-12-12.md` and `validation.json`.
 The December 9 review remains unchanged; `validation-2026-12-09.json` preserves
 the original validation bytes from commit `f49d239d`. The first December 10
 review is also unchanged; `validation-2026-12-10-r1.json` preserves its validation
@@ -243,6 +283,7 @@ bytes from `51ab3c81`. The second revision's validation is preserved in
 `validation-2026-12-10-r4.json` from `dc04cb76`; the fifth revision's is in
 `validation-2026-12-10-r5.json` from `72ab8392`; the sixth revision's is in
 `validation-2026-12-10-r6.json` from `e06659dc`. Each review binds its own
-report version and hashes.
+report version and hashes. The December 11 validation from `5611b9d5` is
+preserved as `validation-2026-12-11.json`.
 The researcher should review interpretation and voice before submitting.
 The separate course presentation is not part of this draft package.

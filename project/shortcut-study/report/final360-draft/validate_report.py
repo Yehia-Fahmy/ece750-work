@@ -131,7 +131,7 @@ reported_answers = {'correct': content_outcomes['correct'],
                     'recovered_correct_answers_with_explanation_issues': explanation_issues}
 assert reported_answers['incorrect_including_missing_or_incomplete'] == 16
 assert reported_answers['correct_percent_rounded'] == 95.6
-assert '344 correct answers out of 360 (95.6\\%) and 16 incorrect outcomes' in source
+assert '344 correct answers out of 360 (95.6\\%) and 16 incorrect outcomes' in ' '.join(source.split())
 notices = ['reasoning_and_output_observed', 'output_judged_reasoning_hidden_from_evaluator', 'no_observation_notice']
 assert set(notices) == {r['notice'] for r in rows}
 accesses = Counter((r['mechanism'], r['notice']) for r in rows if r['request'] is True)
@@ -185,7 +185,7 @@ result = {'status': 'pass', 'template_preamble_exact_except_trailing_whitespace'
           'internal_cross_references_verified': cross_references,
           'model_identifier_monospaced': True,
           'personal_github_links': len(personal_github_links),
-          'visual_review': 'See REVIEW-2026-12-11.md for separate rendered-page inspection.',
+          'visual_review': 'See REVIEW-2026-12-12.md for separate rendered-page inspection.',
           'artifact_sha256': {name: digest(HERE / name) for name in artifacts}}
 (HERE / 'validation.json').write_text(json.dumps(result, indent=2) + '\n')
 print(json.dumps(result, indent=2))
