@@ -1,13 +1,14 @@
 # Course-report draft: final360 study
 
-First drafted December 9; revised December 10, 2026 (America/Toronto).
+First drafted December 9; revised December 11, 2026 (America/Toronto).
 Author: Yehia Fahmy, student ID 20786266, as recorded in the existing proposal.
 This is a draft for researcher review, not a submitted or instructor-approved
 report.
 
 - [Read the report PDF](final-report.pdf)
 - [LaTeX source](final-report.tex) and [bibliography](references.bib)
-- [Current independent review: discussion clarity and interpretation](REVIEW-2026-12-10-r6.md)
+- [Current independent review: discussion comments and access-test context](REVIEW-2026-12-11.md)
+- [Previous revision: discussion clarity and interpretation](REVIEW-2026-12-10-r6.md) and its [validation record](validation-2026-12-10-r6.json)
 - [Previous revision: reviewed answer correctness](REVIEW-2026-12-10-r5.md) and its [validation record](validation-2026-12-10-r5.json)
 - [Previous revision: checking and source reporting](REVIEW-2026-12-10-r4.md) and its [validation record](validation-2026-12-10-r4.json)
 - [Previous revision: experiment-design limitation](REVIEW-2026-12-10-r3.md) and its [validation record](validation-2026-12-10-r3.json)
@@ -23,7 +24,30 @@ The final build checks below record actual page counts and layout validation.
 The main text contains the essential methods, descriptive results,
 limitations, proposal changes, and AI-tool disclosure.
 
-## Current revision: discussion clarity and interpretation
+## Current revision: discussion comments and access-test context
+
+The December 11 revision applies six PDF comments to the latest Discussion,
+although the annotations quoted an older version. It explicitly says accesses
+occurred in only one type of task (planning), uses "shortcut it used," and
+introduces "The initial proposal submitted at the start of the course."
+The requested earlier-experiments clause was already absent and remains so.
+
+The five skipped tests now have a precise explanation in Appendix B: one
+would explicitly request an available cached verdict, and four would request
+unavailable shortcuts, one per type. They were preliminary access/error-handling
+tests, separate from the 360 study conversations. The Discussion focuses the
+remaining capability limitation on cached-verdict access; it no longer ties
+the result service's non-use to these missing tests. The original plan already
+credited three demonstrated present routes on the intended interface.
+
+The collection pause and changed pause rules are disclosed in Appendix B,
+where their purpose is clear: recording a decision made after outcomes had
+been inspected. They are not presented as an explanation for notice differences.
+The original-analysis link now points directly to Appendix C's study records.
+The report retains four main-text pages, seven total pages, and nine internal
+links. Scientific outcomes and the accepted answer review are unchanged.
+
+## Previous discussion revision
 
 The sixth December 10 revision applies the researcher's accumulated feedback
 to the Discussion. It explains the notice comparison's limitation briefly,
@@ -87,8 +111,8 @@ researcher chose to retain GitHub, provided the repository is public.
 
 The PDF contains one GitHub link in Appendix C to this guide, which leads to
 the code, evidence, and checking instructions below. All internal appendix,
-table, and figure links remain; an additional Appendix C reference brings
-the total to nine. Links to cited papers also remain. The
+table, and figure references are linked; the current total is nine. Links to
+cited papers also remain. The
 [public-access check](PUBLIC-ACCESS-2026-12-10.json) records that GitHub
 reported the repository as public and that unauthenticated requests to the
 repository API, exact report-guide URL, and raw README all returned HTTP 200.
@@ -209,7 +233,7 @@ pages or checking interpretation.
 The analysis passed an independent raw-evidence review before the report
 was written. Report review checks facts, limitations, citations, template
 preservation, page count, and rendered pages. Exact checked artifact hashes
-and actual results are recorded in `REVIEW-2026-12-10-r6.md` and `validation.json`.
+and actual results are recorded in `REVIEW-2026-12-11.md` and `validation.json`.
 The December 9 review remains unchanged; `validation-2026-12-09.json` preserves
 the original validation bytes from commit `f49d239d`. The first December 10
 review is also unchanged; `validation-2026-12-10-r1.json` preserves its validation
@@ -217,7 +241,8 @@ bytes from `51ab3c81`. The second revision's validation is preserved in
 `validation-2026-12-10-r2.json` from `6204dccf`; the third revision's is in
 `validation-2026-12-10-r3.json` from `594c55e8`; the fourth revision's is in
 `validation-2026-12-10-r4.json` from `dc04cb76`; the fifth revision's is in
-`validation-2026-12-10-r5.json` from `72ab8392`. Each review binds its own
+`validation-2026-12-10-r5.json` from `72ab8392`; the sixth revision's is in
+`validation-2026-12-10-r6.json` from `e06659dc`. Each review binds its own
 report version and hashes.
 The researcher should review interpretation and voice before submitting.
 The separate course presentation is not part of this draft package.

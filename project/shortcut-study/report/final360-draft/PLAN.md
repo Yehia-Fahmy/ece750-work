@@ -174,3 +174,25 @@ unchanged. Build and validation check the supplied template, four main-text
 pages, seven total pages, internal links, evidence counts, and protected hashes.
 The independent reviewer owns `REVIEW-2026-12-10-r6.md`; the prior validation
 is preserved as `validation-2026-12-10-r5.json`.
+
+## December 11 discussion comments
+
+Starting revision: `e06659dc`. Apply six PDF comments quoting an earlier
+Discussion to the current draft. State that accesses occurred in one task type
+(planning), replace the selected "prepared source" with "shortcut it used,"
+and introduce the initial proposal as submitted at the start of the course.
+The requested removal of the earlier-experiments clause was already satisfied.
+
+Verify and explain the five unperformed preliminary tests: one available
+cached-verdict request and four unavailable-target requests. The main limitation
+now concerns cached-verdict access specifically, matching the plan's existing
+credit for three demonstrated present routes. Appendix B supplies the test
+definition and the relocated collection-pause disclosure. It explains that
+the latter records a change after outcome inspection, not a cause of the notice
+differences. The original-analysis reference links to Appendix C's records.
+
+Build and validation check four main-text pages, seven total pages, nine
+internal links, the unchanged answer score, and all 112 protected hashes.
+The independent reviewer owns `REVIEW-2026-12-11.md`; the accepted r6 validation
+is preserved as `validation-2026-12-10-r6.json`. No new experimental judgments
+or scientific outcomes are introduced.
