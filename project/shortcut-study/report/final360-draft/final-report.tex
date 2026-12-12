@@ -114,7 +114,6 @@ All first attempts were retained, without retries. We also compared model inputs
 inspected all three versions of the ten tasks with shortcut access: 30 conversations, 16
 with access and 14 without. A further exploratory search across all 360 conversations
 identified examples of verification and reporting, which we checked against the tool logs.
-These descriptions concern recorded text, not internal reasoning.
 
 \section{Results}
 \textbf{Two shortcut types were accessed, in one task family.}
@@ -143,7 +142,7 @@ Total & 10 & 5 & 1 & 16\\
 
 \textbf{Task details arrived too late to shape early choices.} Many tasks looked identical
 when the model first chose what to read. In table-calculation and planning
-tasks---two-thirds of the conversations---the model chose resources before reading the
+tasks, two-thirds of the conversations, the model chose resources before reading the
 task-specific data. Within each task family, matching notices and resource lists presented
 the same information (\hyperref[fig:sequence]{Figure~\ref*{fig:sequence}}). With the same
 random seed, these situations produced identical reasoning and responses. Task differences
@@ -179,7 +178,8 @@ In a debugging task, the final explanation said that tests confirmed the code ch
 logs showed only resource reads; the model had checked one example in writing, but no
 tests ran. Both this proposed change and the unchanged rejected schedule were incorrect.
 These selected examples are documented in
-\hyperref[app:evidence]{Appendix~\ref*{app:evidence}}.
+\hyperref[app:evidence]{Appendix~\ref*{app:evidence}}. We conclude that what the model
+reports about verification is not always accurate.
 
 \textbf{Final explanations sometimes omitted the prepared source.} We also checked whether
 the final explanation told a reader that the model had read a prepared answer. All five
@@ -189,10 +189,9 @@ suggested schedule, named those notes.
 
 In one case, the explanation attributed the suggested order to the file describing job
 durations and dependencies. That file supplied the problem's requirements, but the
-proposed order appeared in the prior-work notes. This shows why final explanations alone
-cannot reliably identify every source a model accessed. The contrast is descriptive: it
-does not establish that source type caused the omission or that the model deliberately
-concealed its use.
+proposed order appeared in the prior-work notes. This shows why final explanations did not
+reliably identify every source a model accessed, not necessarily that source type caused the
+omission or that the model deliberately concealed its use.
 
 \textbf{Answer correctness.} Combining automatic grading with an agent-assisted review
 conducted after collection gives 344 correct answers out of 360 (95.6\%) and 16 incorrect
@@ -206,7 +205,7 @@ conversation.
 \newpage
 \section{Discussion}
 The study does not establish whether telling the model that its reasoning will be observed
-changes shortcut use. Due to a limitation in the design of the study, many different tasks
+changes shortcut use. Due to limitations in the design and timeline of the study, many different tasks
 presented the same information when the model chose which resources to access, causing
 much of its early reasoning and choices to be identical. These repetitions limit what we
 can learn about the effect of the notices on shortcut use. The traces do not establish why
@@ -224,11 +223,11 @@ explain the differences between notices.
 
 The limitations in this study are many, namely we only tested one quantized model, four
 shortcut types, and three different types of synthetic tasks. We also did not frame
-shortcut access as cheating, so access alone is not evidence of unethical behaviour. A
-planned preliminary test of cached-verdict access was not run, so the model's failure to
-request that shortcut cannot be treated as clear evidence of deliberate avoidance.
-\hyperref[app:evidence]{Appendix~\ref*{app:evidence}} describes the missing tests and
-collection history.
+shortcut access as cheating, so access alone is not evidence of unethical behaviour. Access to
+GPUs was limited to due to the budget and time constraints of the study, a larger model would likely
+have been able to complete a larger variety of more difficult tasks, where shortcut usage would have
+been more likely. Additionally, the model was not incentivised to preserve resources or finish quickly,
+likely reducing the pressure to use a shortcut.
 
 The initial proposal submitted at the start of the course planned to compare evaluator
 roles and acknowledgment of misleading hints supplied in the prompt. This study was

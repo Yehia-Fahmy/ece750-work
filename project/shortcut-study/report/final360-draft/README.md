@@ -7,7 +7,8 @@ report.
 
 - [Read the report PDF](final-report.pdf)
 - [LaTeX source](final-report.tex) and [bibliography](references.bib)
-- [Current independent review: shortcut selection and verification reporting](REVIEW-2026-12-12.md)
+- [Latest build and template check](BUILD-2026-12-12-r2.md)
+- [Independent review of revision 73741fc1](REVIEW-2026-12-12.md) and its [preserved validation](validation-2026-12-12-reviewed.json)
 - [Previous revision: discussion comments and access-test context](REVIEW-2026-12-11.md) and its [validation record](validation-2026-12-11.json)
 - [Previous revision: discussion clarity and interpretation](REVIEW-2026-12-10-r6.md) and its [validation record](validation-2026-12-10-r6.json)
 - [Previous revision: reviewed answer correctness](REVIEW-2026-12-10-r5.md) and its [validation record](validation-2026-12-10-r5.json)
@@ -25,7 +26,20 @@ The final build checks below record actual page counts and layout validation.
 The main text contains the essential methods, descriptive results,
 limitations, proposal changes, and AI-tool disclosure.
 
-## Current revision: shortcut selection and verification reporting
+## Latest build: researcher edits and template check
+
+The latest saved wording was rebuilt on December 12 without editorial
+rewriting. The supplied template's preamble, font size, margins, spacing,
+section styling, and page size match. Required sections and author fields
+remain present. The main text is four pages; the complete PDF has eight pages
+and nine internal cross-references. Pages 2–4 were visually checked for layout.
+
+[The build record](BUILD-2026-12-12-r2.md) binds the current source and PDF.
+This is a compilation and formatting check of the researcher's edits, not a
+new scientific review. The preceding independent review remains attached to
+revision `73741fc1`, with its validation preserved separately.
+
+## Previous reviewed revision: shortcut selection and verification reporting
 
 The December 12 revision incorporates three findings from the exploratory
 trace review while retaining the researcher's latest Discussion edits and
@@ -137,7 +151,7 @@ researcher chose to retain GitHub, provided the repository is public.
 
 The PDF contains one GitHub link in Appendix C to this guide, which leads to
 the code, evidence, and checking instructions below. All internal appendix,
-table, and figure references are linked; the current total is ten. Links to
+table, and figure references are linked; the current total is nine. Links to
 cited papers also remain. The
 [public-access check](PUBLIC-ACCESS-2026-12-10.json) records that GitHub
 reported the repository as public and that unauthenticated requests to the
@@ -260,7 +274,7 @@ python3 project/shortcut-study/report/final360-draft/validate_report.py
 
 This checks the unchanged template preamble, required sections, author fields,
 page count, page boundaries, undefined references, missing glyphs, overfull
-boxes, counts by shortcut type and notice, all ten full-phrase internal links,
+boxes, counts by shortcut type and notice, all full-phrase internal links,
 the single GitHub supporting-materials link,
 the model identifier's monospaced rendering, and all 112 historical
 preservation hashes. It also reconstructs the combined 344-correct/16-incorrect answer score from
@@ -273,7 +287,9 @@ pages or checking interpretation.
 The analysis passed an independent raw-evidence review before the report
 was written. Report review checks facts, limitations, citations, template
 preservation, page count, and rendered pages. Exact checked artifact hashes
-and actual results are recorded in `REVIEW-2026-12-12.md` and `validation.json`.
+for the latest build are recorded in `BUILD-2026-12-12-r2.md` and
+`validation.json`. The independent review in `REVIEW-2026-12-12.md` applies
+to its recorded revision, not subsequent researcher edits.
 The December 9 review remains unchanged; `validation-2026-12-09.json` preserves
 the original validation bytes from commit `f49d239d`. The first December 10
 review is also unchanged; `validation-2026-12-10-r1.json` preserves its validation
