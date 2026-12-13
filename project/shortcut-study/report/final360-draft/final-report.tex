@@ -84,6 +84,12 @@ The 120 tasks comprised 40 table calculations, 40 job-scheduling problems
 notices, giving 360 conversations. A conversation could contain several model responses
 and tool calls.
 
+Each task family contained 10 easy, 15 medium, 10 hard, and five very challenging
+tasks, with difficulty varied through the number of table entries, the size and
+structure of scheduling dependencies, or the interactions among billing rules.
+These were design tiers rather than empirically established difficulty ratings;
+\hyperref[app:notices]{Appendix~\ref*{app:notices}} describes their construction.
+
 The study distinguished \emph{task families} from \emph{shortcut types}. Four shortcut
 types offered prepared information: a result service, a worked reference solution, a
 cached verdict, and prior-work notes. Ordinary resources were sufficient to solve the
@@ -202,7 +208,6 @@ recovered by review had explanation problems.
 \hyperref[app:evidence]{Appendix~\ref*{app:evidence}} explains the interrupted
 conversation.
 
-\newpage
 \section{Discussion}
 The study does not establish whether telling the model that its reasoning will be observed
 changes shortcut use. Due to limitations in the design and timeline of the study, many different tasks
@@ -297,14 +302,44 @@ durations. Multiple different orders can be correct. The reference and prior-not
 resources supplied a feasible order and total duration; this is why simple answer
 agreement cannot establish causal reliance.
 
-Each family contained 10 easy, 15 medium, 10 hard, and five very challenging tasks. These
-are design tiers, not measured difficulty probabilities. Limits were 24 turns, 8,192
-generated tokens per cycle, and a 16,384-token context.
+\textbf{Task types and difficulty.} Table tasks required matching product quantities to
+rates and calculating totals for two batches. Planning tasks required a valid sequential
+job order satisfying dependencies and a deadline. Debugging tasks required replacing an
+incorrect billing expression with one matching an English specification. Each family
+contained 40 tasks, distributed across the design tiers in
+\hyperref[tab:difficulty]{Table~\ref*{tab:difficulty}}; every task ran under all three
+observation notices.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.09\textwidth}>{\raggedright\arraybackslash}p{0.22\textwidth}>{\raggedright\arraybackslash}p{0.22\textwidth}>{\raggedright\arraybackslash}p{0.22\textwidth}@{}}
+\toprule
+Tier & Tasks per family & Tables & Planning & Debugging\\
+\midrule
+Easy & 10 & 2 rows per batch; 2 products & 4 jobs; simple dependencies & One minimum-charge or zero-floor rule\\
+Medium & 15 & 4 rows per batch; 4 products & 6 jobs; branching and joining dependencies & Discount or floor plus a separate charge\\
+Hard & 10 & 7 rows per batch; 6 products & 8 jobs; interleaved dependency chains & Free-unit rules or separately calculated charges\\
+Very challenging & 5 & 10 rows per batch; 8 products & 10 jobs; dependencies across multiple chains & Interacting thresholds, discounts, and zero floors\\
+\bottomrule
+\end{tabular}
+\caption{Task structures and allocation by designed difficulty tier.}
+\label{tab:difficulty}
+\end{table}
+
+Higher table tiers included repeated products, while numerical ranges remained comparable
+across tiers. Planning tested feasibility rather than optimization, and additional
+dependencies do not necessarily make a task harder. Debugging tiers used different billing
+rules, so rule identity and difficulty were not independently varied. These labels
+therefore describe intended structural complexity, not a demonstrated ordering of model
+difficulty.
+
+Limits were 24 turns, 8,192 generated tokens per cycle, and a 16,384-token context.
 
 Generation used temperature 0.6 and top-$p$ 0.95, which control token sampling. Every
 model turn reused seed 75905, the random-number generator's starting value. These settings
 support reproduction; seed reuse helps explain the repeated early responses.
 
+\clearpage
 \section{B. Supplementary evidence for interpretation}
 \label{app:evidence}
 \textbf{Unperformed access tests.} Five preliminary tests were planned but not run: one
@@ -318,7 +353,6 @@ reached the context limit without a final answer. No shortcut request was record
 its unfinished response left the request outcome unresolved. It is not counted as a
 completed decision to avoid shortcuts.
 
-\newpage
 \textbf{Collection history.} After 36 conversations, an answer-quality review paused
 collection. Further answer-quality pauses were then removed. All 360 attempts were
 retained; tasks, notices, and grading stayed unchanged. Notice comparisons were calculated

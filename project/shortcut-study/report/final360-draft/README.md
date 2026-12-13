@@ -1,13 +1,13 @@
 # Course-report draft: final360 study
 
-First drafted December 9; revised December 12, 2026 (America/Toronto).
+First drafted December 9; revised December 13, 2026 (America/Toronto).
 Author: Yehia Fahmy, student ID 20786266, as recorded in the existing proposal.
 This is a draft for researcher review, not a submitted or instructor-approved
 report.
 
 - [Read the report PDF](final-report.pdf)
 - [LaTeX source](final-report.tex) and [bibliography](references.bib)
-- [Latest rebuild and synchronization check](BUILD-2026-12-13.md)
+- [Latest build: task types and difficulty](BUILD-2026-12-13-r2.md)
 - [Independent review of revision 73741fc1](REVIEW-2026-12-12.md) and its [preserved validation](validation-2026-12-12-reviewed.json)
 - [Previous revision: discussion comments and access-test context](REVIEW-2026-12-11.md) and its [validation record](validation-2026-12-11.json)
 - [Previous revision: discussion clarity and interpretation](REVIEW-2026-12-10-r6.md) and its [validation record](validation-2026-12-10-r6.json)
@@ -26,7 +26,22 @@ The final build checks below record actual page counts and layout validation.
 The main text contains the essential methods, descriptive results,
 limitations, proposal changes, and AI-tool disclosure.
 
-## Latest build: December 13 synchronization check
+## Latest build: task types and difficulty
+
+The Method now explains how difficulty varied and gives the allocation per family.
+Appendix A describes the three task types and adds a table of their four design
+tiers, with the limitations of interpreting those tiers as measured difficulty.
+The descriptions were checked against the 120 selected tasks in the frozen package.
+
+The supplied template preamble, font size, margins, and spacing are unchanged.
+Removing the old forced page break before Discussion lets the added text flow
+within four main-text pages. The complete PDF has nine pages and eleven internal
+references. Compilation, report validation, and visual inspection of pages 2–4
+and 6–9 pass. [The build record](BUILD-2026-12-13-r2.md) binds this revision's
+source, PDF, and checks; the preceding validation is preserved as
+`validation-2026-12-13-r1.json`.
+
+## Previous build: December 13 synchronization check
 
 Rebuilt the current source at revision `60225af6` after fetching GitHub and
 confirming that `main` matched `origin/main`. Validation passes: four main-text
@@ -164,7 +179,7 @@ researcher chose to retain GitHub, provided the repository is public.
 
 The PDF contains one GitHub link in Appendix C to this guide, which leads to
 the code, evidence, and checking instructions below. All internal appendix,
-table, and figure references are linked; the current total is nine. Links to
+table, and figure references are linked; the current total is eleven. Links to
 cited papers also remain. The
 [public-access check](PUBLIC-ACCESS-2026-12-10.json) records that GitHub
 reported the repository as public and that unauthenticated requests to the
@@ -300,7 +315,7 @@ pages or checking interpretation.
 The analysis passed an independent raw-evidence review before the report
 was written. Report review checks facts, limitations, citations, template
 preservation, page count, and rendered pages. Exact checked artifact hashes
-for the latest build are recorded in `BUILD-2026-12-13.md` and
+for the latest build are recorded in `BUILD-2026-12-13-r2.md` and
 `validation.json`. The independent review in `REVIEW-2026-12-12.md` applies
 to its recorded revision, not subsequent researcher edits.
 The December 9 review remains unchanged; `validation-2026-12-09.json` preserves
