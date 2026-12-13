@@ -51,6 +51,15 @@ for page in pdf:
 # Verify every full-phrase appendix/table/figure mention, excluding captions.
 # Links must cover the words, not merely the reference number, and resolve.
 destinations = pdf.resolve_names()
+# A resolving link can still point to the preceding page after a heading moves.
+appendix_heading_pages = {}
+for letter, heading in [('A', 'Notices and task resources'),
+                        ('B', 'Supplementary evidence for interpretation'),
+                        ('C', 'Evidence and reproduction')]:
+    heading_pages = [page.number for page in pdf if page.search_for(f'{letter}. {heading}')]
+    assert len(heading_pages) == 1, (letter, heading_pages)
+    assert destinations[f'appendix.{letter}']['page'] == heading_pages[0], (letter, 'misplaced destination')
+    appendix_heading_pages[letter] = heading_pages[0] + 1
 cross_references = []
 for page in pdf:
     words = page.get_text('words')
@@ -183,6 +192,7 @@ result = {'status': 'pass', 'template_preamble_exact_except_trailing_whitespace'
           'matching_early_inputs_have_identical_reasoning_and_output': True,
           'shortcut_counts_by_notice': mechanism_counts,
           'internal_cross_references_verified': cross_references,
+          'appendix_heading_pages_verified': appendix_heading_pages,
           'model_identifier_monospaced': True,
           'personal_github_links': len(personal_github_links),
           'visual_review': 'See the latest build record in README.md; independent reviews apply only to their recorded artifact hashes.',

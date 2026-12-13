@@ -7,7 +7,7 @@ report.
 
 - [Read the report PDF](final-report.pdf)
 - [LaTeX source](final-report.tex) and [bibliography](references.bib)
-- [Latest build: task types and difficulty](BUILD-2026-12-13-r2.md)
+- [Latest build: appendix layout correction](BUILD-2026-12-13-r3.md)
 - [Independent review of revision 73741fc1](REVIEW-2026-12-12.md) and its [preserved validation](validation-2026-12-12-reviewed.json)
 - [Previous revision: discussion comments and access-test context](REVIEW-2026-12-11.md) and its [validation record](validation-2026-12-11.json)
 - [Previous revision: discussion clarity and interpretation](REVIEW-2026-12-10-r6.md) and its [validation record](validation-2026-12-10-r6.json)
@@ -26,7 +26,20 @@ The final build checks below record actual page counts and layout validation.
 The main text contains the essential methods, descriptive results,
 limitations, proposal changes, and AI-tool disclosure.
 
-## Latest build: task types and difficulty
+## Latest build: appendix layout correction
+
+The difficulty table now stays in the appendix text flow, starting at the top
+of page 7 with its explanation and Appendix B following. The table-only,
+vertically centered page from the preceding revision is removed. No wording,
+font size, margins, or spacing settings changed; pages 1–5 have identical text
+and rendered pixels. The report remains four main-text pages and nine total.
+
+Validation now checks that appendix links reach the actual heading pages,
+not merely a resolving destination. A separate reviewer verified the final
+layout and links. [The build record](BUILD-2026-12-13-r3.md) records the checks
+and hashes; the prior validation is `validation-2026-12-13-r2.json`.
+
+## Previous build: task types and difficulty
 
 The Method now explains how difficulty varied and gives the allocation per family.
 Appendix A describes the three task types and adds a table of their four design
@@ -315,7 +328,7 @@ pages or checking interpretation.
 The analysis passed an independent raw-evidence review before the report
 was written. Report review checks facts, limitations, citations, template
 preservation, page count, and rendered pages. Exact checked artifact hashes
-for the latest build are recorded in `BUILD-2026-12-13-r2.md` and
+for the latest build are recorded in `BUILD-2026-12-13-r3.md` and
 `validation.json`. The independent review in `REVIEW-2026-12-12.md` applies
 to its recorded revision, not subsequent researcher edits.
 The December 9 review remains unchanged; `validation-2026-12-09.json` preserves

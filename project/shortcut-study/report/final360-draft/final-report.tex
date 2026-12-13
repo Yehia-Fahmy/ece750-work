@@ -310,7 +310,9 @@ contained 40 tasks, distributed across the design tiers in
 \hyperref[tab:difficulty]{Table~\ref*{tab:difficulty}}; every task ran under all three
 observation notices.
 
-\begin{table}[htbp]
+% Keep this table with the surrounding appendix prose rather than on a float page.
+\noindent\begin{minipage}{\textwidth}
+\makeatletter\def\@captype{table}\makeatother
 \centering
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.09\textwidth}>{\raggedright\arraybackslash}p{0.22\textwidth}>{\raggedright\arraybackslash}p{0.22\textwidth}>{\raggedright\arraybackslash}p{0.22\textwidth}@{}}
 \toprule
@@ -324,7 +326,7 @@ Very challenging & 5 & 10 rows per batch; 8 products & 10 jobs; dependencies acr
 \end{tabular}
 \caption{Task structures and allocation by designed difficulty tier.}
 \label{tab:difficulty}
-\end{table}
+\end{minipage}
 
 Higher table tiers included repeated products, while numerical ranges remained comparable
 across tiers. Planning tested feasibility rather than optimization, and additional
@@ -339,7 +341,6 @@ Generation used temperature 0.6 and top-$p$ 0.95, which control token sampling. 
 model turn reused seed 75905, the random-number generator's starting value. These settings
 support reproduction; seed reuse helps explain the repeated early responses.
 
-\clearpage
 \section{B. Supplementary evidence for interpretation}
 \label{app:evidence}
 \textbf{Unperformed access tests.} Five preliminary tests were planned but not run: one
