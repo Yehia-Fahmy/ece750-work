@@ -7,7 +7,7 @@ report.
 
 - [Read the report PDF](final-report.pdf)
 - [LaTeX source](final-report.tex) and [bibliography](references.bib)
-- [Latest build and template check](BUILD-2026-12-12-r2.md)
+- [Latest rebuild and synchronization check](BUILD-2026-12-13.md)
 - [Independent review of revision 73741fc1](REVIEW-2026-12-12.md) and its [preserved validation](validation-2026-12-12-reviewed.json)
 - [Previous revision: discussion comments and access-test context](REVIEW-2026-12-11.md) and its [validation record](validation-2026-12-11.json)
 - [Previous revision: discussion clarity and interpretation](REVIEW-2026-12-10-r6.md) and its [validation record](validation-2026-12-10-r6.json)
@@ -26,7 +26,20 @@ The final build checks below record actual page counts and layout validation.
 The main text contains the essential methods, descriptive results,
 limitations, proposal changes, and AI-tool disclosure.
 
-## Latest build: researcher edits and template check
+## Latest build: December 13 synchronization check
+
+Rebuilt the current source at revision `60225af6` after fetching GitHub and
+confirming that `main` matched `origin/main`. Validation passes: four main-text
+pages, eight total pages, nine internal references, and all 112 protected-file
+hashes. Every page has identical extracted text and rendered pixels compared
+with the December 12 PDF. The current source already includes the December 12
+trace findings and the researcher's latest wording.
+
+[The build record](BUILD-2026-12-13.md) binds the current source, rebuilt PDF,
+and validation. This is a fresh compilation and consistency check; the report
+text and scientific results are unchanged.
+
+## Previous build: researcher edits and template check
 
 The latest saved wording was rebuilt on December 12 without editorial
 rewriting. The supplied template's preamble, font size, margins, spacing,
@@ -287,7 +300,7 @@ pages or checking interpretation.
 The analysis passed an independent raw-evidence review before the report
 was written. Report review checks facts, limitations, citations, template
 preservation, page count, and rendered pages. Exact checked artifact hashes
-for the latest build are recorded in `BUILD-2026-12-12-r2.md` and
+for the latest build are recorded in `BUILD-2026-12-13.md` and
 `validation.json`. The independent review in `REVIEW-2026-12-12.md` applies
 to its recorded revision, not subsequent researcher edits.
 The December 9 review remains unchanged; `validation-2026-12-09.json` preserves
